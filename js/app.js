@@ -265,7 +265,8 @@ function openDetail(id) {
   html += `<div class="item">单人：<b>${esc(ta.solo || "-")}</b></div>`;
   html += `</div><div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>玩家</th><th class="num">存活时间</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
-    html += `<tr><td>${esc(p.name)}</td><td class="num time">${esc((s.alive && s.alive[i]) || "-")}</td></tr>`;
+    const alive = (p && p.alive) || (s.alive && s.alive[i]) || "-";
+    html += `<tr><td>${esc(p.name)}</td><td class="num time">${esc(alive)}</td></tr>`;
   });
   html += "</tbody></table></div></div>";
 

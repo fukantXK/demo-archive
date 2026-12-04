@@ -559,7 +559,7 @@ const DEMOS = [
       "hs": 3.51,
       "ffGiven": 0,
       "ffTaken": 13,
-      "alive": "34:13.60"
+      "alive": "31:19.13"
     },
     {
       "name": "ヰ世界情緒",
@@ -571,7 +571,7 @@ const DEMOS = [
       "hs": 5.96,
       "ffGiven": 0,
       "ffTaken": 64,
-      "alive": "34:13.60"
+      "alive": "33:36.53"
     },
     {
       "name": "小龙虾",
@@ -583,7 +583,7 @@ const DEMOS = [
       "hs": 7.66,
       "ffGiven": 9,
       "ffTaken": 6,
-      "alive": "34:13.60"
+      "alive": "33:16.60"
     }
   ],
   "stats": {
