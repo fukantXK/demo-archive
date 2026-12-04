@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Demo Archive · 生存纪录</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◆</span>
+      <span class="brand-text">CSS Demo Archive</span>
+      <span class="brand-sub">Chinese Survival Server · 生存纪录</span>
+    </div>
+    <div class="topbar-right">
+      <button class="btn ghost" id="themeToggle" title="切换深浅色">🌓</button>
+      <button class="btn primary" disabled title="登录功能待接入">Steam 登录</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <div class="nav-group">
+        <div class="nav-group-title">存档</div>
+        <a class="nav-item active" data-view="archive">录像存档</a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-title">排行榜</div>
+        <a class="nav-item" data-view="leaderboard" data-region="verified">认证榜</a>
+        <a class="nav-item" data-view="leaderboard" data-region="all">服务器榜</a>
+        <a class="nav-item" data-view="leaderboard" data-region="North America">北美</a>
+        <a class="nav-item" data-view="leaderboard" data-region="South America">南美</a>
+        <a class="nav-item" data-view="leaderboard" data-region="Europe">欧洲</a>
+        <a class="nav-item" data-view="leaderboard" data-region="Asia &amp; Oceania">亚洲及大洋洲</a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-title">个人</div>
+        <a class="nav-item" data-view="personal">最佳时间</a>
+        <a class="nav-item" data-view="personal">玩家统计</a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-title">链接</div>
+        <a class="nav-item" data-view="rules">规则</a>
+        <a class="nav-item" data-view="rules">常见问题</a>
+        <a class="nav-item" data-view="stats">统计</a>
+        <a class="nav-item" data-view="personal">提交录像</a>
+      </div>
+    </nav>
+
+    <main class="main">
+      <!-- 存档 -->
+      <section class="view" id="view-archive">
+        <h1 class="page-title">录像存档</h1>
+        <div class="filters">
+          <select id="filterMap"><option value="">全部地图</option></select>
+          <select id="filterCategory">
+            <option value="">全部阵容</option>
+            <option value="full-team">满编（full-team）</option>
+            <option value="trio">三人（trio）</option>
+            <option value="duo">双人（duo）</option>
+            <option value="solo">单人（solo）</option>
+          </select>
+          <input type="number" id="filterMin" placeholder="最短时间（分钟）" min="0" step="1">
+          <input type="number" id="filterMax" placeholder="最长时间（分钟）" min="0" step="1">
+          <select id="filterSort">
+            <option value="newest">最新提交</option>
+            <option value="oldest">最早提交</option>
+            <option value="highest">成绩最高</option>
+          </select>
+          <input type="text" id="filterPlayer" placeholder="玩家搜索">
+          <button class="btn" id="filterReset">重置</button>
+        </div>
+
+        <div id="archiveResults" class="archive-results"></div>
+      </section>
+
+      <!-- 排行榜 -->
+      <section class="view hidden" id="view-leaderboard">
+        <h1 class="page-title" id="lbTitle">认证排行榜</h1>
+        <div class="lb-tabs" id="lbTabs">
+          <button class="tab active" data-cat="full-team">满编</button>
+          <button class="tab" data-cat="trio">三人</button>
+          <button class="tab" data-cat="duo">双人</button>
+          <button class="tab" data-cat="solo">单人</button>
+        </div>
+        <div id="lbContent"></div>
+      </section>
+
+      <!-- 录像详情 -->
+      <section class="view hidden" id="view-detail">
+        <button class="btn ghost back-btn" id="backToArchive">← 返回存档</button>
+        <div id="detailContent"></div>
+      </section>
+
+      <!-- 统计 -->
+      <section class="view hidden" id="view-stats">
+        <h1 class="page-title">档案统计</h1>
+        <div class="stat-cards" id="statCards"></div>
+        <div class="panel">
+          <h2>地图热度</h2>
+          <div id="mapPopularity" class="bars"></div>
+        </div>
+        <div class="panel">
+          <h2>各阵容平均 SI/min</h2>
+          <div id="siAverages" class="bars"></div>
+        </div>
+      </section>
+
+      <!-- 规则 -->
+      <section class="view hidden" id="view-rules">
+        <h1 class="page-title">规则</h1>
+        <div class="panel prose">
+          <h2>提交要求</h2>
+          <ol>
+            <li>从所有玩家处获得带 SI Posing 的记分板截图</li>
+            <li>SourceTV Demo 或所有玩家手动录制的 demo</li>
+            <li>观察名单玩家需额外直播游戏过程</li>
+            <li>被封禁玩家无权提交任何回合</li>
+          </ol>
+          <h2>验证要求</h2>
+          <ol>
+            <li>所有时间需由管理员通过观看 demo 或在服务器旁观全程来验证</li>
+            <li>涉及管理员的回合需由另一位未参与的管理员复核</li>
+          </ol>
+          <h2>轻微违规</h2>
+          <ol>
+            <li>回合必须达到当地图/阵容的最低 SI/min 要求</li>
+            <li>不允许卡住的特感；需主动解除（击杀/移动/诱导导演清除）</li>
+            <li>禁止用弹药包制造坦克爬墙或卡感染者路径</li>
+            <li>禁止在梯顶堵路</li>
+            <li>禁止使用 God Spot（站着不动可被攻击的位置除外）</li>
+            <li>提交的回合不允许中途换人，所有玩家必须从开局在场</li>
+          </ol>
+          <h2>最低 SI 要求</h2>
+          <div id="siReqTable" class="table-wrap"></div>
+        </div>
+      </section>
+
+      <!-- 个人（占位） -->
+      <section class="view hidden" id="view-personal">
+        <h1 class="page-title">个人</h1>
+        <div class="panel empty-state">
+          <p>登录 Steam 后可以查看你的个人最佳时间、玩家统计与提交记录。</p>
+          <p class="muted">（登录功能待接入 Steam OpenID）</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <span>CSS Demo Archive · 示例数据</span>
+    <span class="muted">参考 GM Demo Archive 结构 · 中文界面</span>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

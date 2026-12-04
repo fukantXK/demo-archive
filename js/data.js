@@ -1,0 +1,715 @@
+// 数据文件：结构参考 GM Demo Archive。
+// 添加真实数据时，按 DEMOS 的字段结构填入。
+
+const MAPS = [
+  {
+    campaign: "死亡中心",
+    maps: [
+      { id: "c1m2_streets", name: "枪店" },
+      { id: "c1m4_atrium", name: "商场中庭" }
+    ]
+  },
+  {
+    campaign: "短暂时刻",
+    maps: [
+      { id: "c6m1_riverbank", name: "河岸" },
+      { id: "c6m2_bedlam", name: "地下" },
+      { id: "c6m3_port", name: "港口" }
+    ]
+  },
+  {
+    campaign: "黑色嘉年华",
+    maps: [
+      { id: "c2m1_highway", name: "汽车旅馆" },
+      { id: "c2m4_barns", name: "体育场大门" },
+      { id: "c2m5_concert", name: "演唱会" }
+    ]
+  },
+  {
+    campaign: "沼泽热",
+    maps: [
+      { id: "c3m1_plankcountry", name: "鳄鱼村" },
+      { id: "c3m3_shantytown", name: "棚户区" },
+      { id: "c3m4_plantation", name: "种植园" }
+    ]
+  },
+  {
+    campaign: "暴雨",
+    maps: [
+      { id: "c4m1_milltown_a", name: "汉堡坦克" },
+      { id: "c4m2_sugarmill_a", name: "糖厂" },
+      { id: "c4m3_sugarmill_b", name: "甘蔗田" }
+    ]
+  },
+  {
+    campaign: "教区",
+    maps: [
+      { id: "c5m1_waterfront", name: "滨水区" },
+      { id: "c5m2_park", name: "公交总站" },
+      { id: "c5m3_cemetery", name: "墓地" },
+      { id: "c5m4_quarter", name: "浮桥" },
+      { id: "c5m5_bridge", name: "大桥（教区）" }
+    ]
+  },
+  {
+    campaign: "牺牲",
+    maps: [
+      { id: "c7m1_docks", name: "火车车厢" },
+      { id: "c7m2_barge", name: "驳船" },
+      { id: "c7m3_port", name: "港口（牺牲）" }
+    ]
+  },
+  {
+    campaign: "毫不留情",
+    maps: [
+      { id: "c8m2_subway", name: "发电机房" },
+      { id: "c8m3_sewers", name: "加油站" },
+      { id: "c8m4_interior", name: "医院" },
+      { id: "c8m5_rooftop", name: "屋顶" }
+    ]
+  }
+];
+
+const SI_REQUIREMENTS = {
+  "c1m2_streets": { full: 12, trio: 4, duo: 3, solo: 2 },
+  "c1m4_atrium": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c2m1_highway": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c2m4_barns": { full: 9, trio: 4, duo: 3, solo: 2 },
+  "c2m5_concert": { full: 12, trio: 4, duo: 3, solo: 2 },
+  "c3m1_plankcountry": { full: 13, trio: 4, duo: 3, solo: 2 },
+  "c3m3_shantytown": { full: 9, trio: 4, duo: 3, solo: 2 },
+  "c3m4_plantation": { full: 9, trio: 4, duo: 3, solo: 2 },
+  "c4m1_milltown_a": { full: 13, trio: 4, duo: 3, solo: 2 },
+  "c4m2_sugarmill_a": { full: 10, trio: 4, duo: 3, solo: 2 },
+  "c4m3_sugarmill_b": { full: 12, trio: 4, duo: 3, solo: 2 },
+  "c5m1_waterfront": { full: 7, trio: 4, duo: 3, solo: 2 },
+  "c5m2_park": { full: 12, trio: 4, duo: 3, solo: 2 },
+  "c5m3_cemetery": { full: 9, trio: 4, duo: 3, solo: 2 },
+  "c5m4_quarter": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c5m5_bridge": { full: 10, trio: 4, duo: 3, solo: 2 },
+  "c6m1_riverbank": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c6m2_bedlam": { full: 9, trio: 4, duo: 3, solo: 2 },
+  "c6m3_port": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c7m1_docks": { full: 10, trio: 4, duo: 3, solo: 2 },
+  "c7m2_barge": { full: 8, trio: 4, duo: 3, solo: 2 },
+  "c7m3_port": { full: 9, trio: 4, duo: 3, solo: 2 },
+  "c8m2_subway": { full: 14, trio: 4, duo: 3, solo: 2 },
+  "c8m3_sewers": { full: 9, trio: 4, duo: 3, solo: 2 },
+  "c8m4_interior": { full: 16, trio: 4, duo: 3, solo: 2 },
+  "c8m5_rooftop": { full: 11, trio: 4, duo: 3, solo: 2 }
+};
+
+// 真实数据：2026-12-04 演唱会（满编）34:13.60
+const DEMOS = [
+{
+  "id": 1,
+  "map": "c2m5_concert",
+  "category": "solo",
+  "server": "[CSS] Nanjing 2",
+  "time": "03:17.90",
+  "siMin": 0.90955,
+  "date": "2026-12-04",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 100,
+      "ci": 0,
+      "tank": 0,
+      "acc": 72.92,
+      "hs": 6.25,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-"
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      0
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      72.92
+    ],
+    "hs": [
+      6.25
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 3,
+      "siMin": 0.90955,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 42,
+      "ciMin": 12.733702
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  }
+},
+{
+  "id": 2,
+  "map": "c2m5_concert",
+  "category": "solo",
+  "server": "[CSS] Nanjing 2",
+  "time": "01:50.56",
+  "siMin": 1.627977,
+  "date": "2026-12-04",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 100,
+      "ci": 0,
+      "tank": 0,
+      "acc": 62.07,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-"
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      0
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      62.07
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 3,
+      "siMin": 1.627977,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 13,
+      "ciMin": 7.054568
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  }
+},
+{
+  "id": 3,
+  "map": "c2m5_concert",
+  "category": "solo",
+  "server": "[CSS] Nanjing 2",
+  "time": "00:50.30",
+  "siMin": 1.192841,
+  "date": "2026-12-04",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 100,
+      "ci": 0,
+      "tank": 0,
+      "acc": 79.17,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-"
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      0
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      79.17
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 1,
+      "siMin": 1.192841,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 18,
+      "ciMin": 21.471151
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  }
+},
+{
+  "id": 4,
+  "map": "c2m5_concert",
+  "category": "solo",
+  "server": "[CSS] Nanjing 2",
+  "time": "05:00.46",
+  "siMin": 2.79565,
+  "date": "2026-12-04",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 100,
+      "ci": 0,
+      "tank": 100,
+      "acc": 78.57,
+      "hs": 7.14,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-"
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      0
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      78.57
+    ],
+    "hs": [
+      7.14
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 1,
+      "hunters": 5,
+      "jockeys": 2,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 14,
+      "siMin": 2.79565,
+      "tanks": 1,
+      "tankMin": 0.199689,
+      "commons": 134,
+      "ciMin": 26.758363
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  }
+},
+{
+  "id": 5,
+  "map": "c2m5_concert",
+  "category": "solo",
+  "server": "[CSS] Nanjing 2",
+  "time": "06:25.26",
+  "siMin": 3.270462,
+  "date": "2026-12-04",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 66.33,
+      "hs": 8.16,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-"
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      66.33
+    ],
+    "hs": [
+      8.16
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 4,
+        "p": 3,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 3,
+      "hunters": 4,
+      "jockeys": 4,
+      "chargers": 5,
+      "spitters": 2,
+      "totalSI": 21,
+      "siMin": 3.270462,
+      "tanks": 2,
+      "tankMin": 0.311472,
+      "commons": 193,
+      "ciMin": 30.057107
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  }
+},
+{
+  "id": 6,
+  "map": "c2m5_concert",
+  "category": "full-team",
+  "server": "[CSS] Nanjing 2",
+  "time": "34:13.60",
+  "siMin": 18.056095,
+  "date": "2026-12-04",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 26,
+      "ci": 41,
+      "tank": 33,
+      "acc": 49.43,
+      "hs": 5.31,
+      "ffGiven": 83,
+      "ffTaken": 9,
+      "alive": "-"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 14,
+      "ci": 5,
+      "tank": 25,
+      "acc": 55.17,
+      "hs": 3.51,
+      "ffGiven": 0,
+      "ffTaken": 13,
+      "alive": "-"
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "si": 26,
+      "ci": 44,
+      "tank": 27,
+      "acc": 48.93,
+      "hs": 5.96,
+      "ffGiven": 0,
+      "ffTaken": 64,
+      "alive": "-"
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "si": 33,
+      "ci": 11,
+      "tank": 15,
+      "acc": 57.88,
+      "hs": 7.66,
+      "ffGiven": 9,
+      "ffTaken": 6,
+      "alive": "-"
+    }
+  ],
+  "stats": {
+    "si": [
+      26,
+      14,
+      26,
+      33
+    ],
+    "ci": [
+      41,
+      5,
+      44,
+      11
+    ],
+    "tank": [
+      33,
+      25,
+      27,
+      15
+    ],
+    "acc": [
+      49.43,
+      55.17,
+      48.93,
+      57.88
+    ],
+    "hs": [
+      5.31,
+      3.51,
+      5.96,
+      7.66
+    ],
+    "ffGiven": [
+      83,
+      0,
+      0,
+      9
+    ],
+    "ffTaken": [
+      9,
+      13,
+      64,
+      6
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 3,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 2,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 3,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 3,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 72,
+      "smokers": 100,
+      "hunters": 121,
+      "jockeys": 129,
+      "chargers": 124,
+      "spitters": 72,
+      "totalSI": 618,
+      "siMin": 18.056095,
+      "tanks": 73,
+      "tankMin": 2.132839,
+      "commons": 2100,
+      "ciMin": 61.355663
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  }
+}
+];
+
+// 排行榜区域
+const REGIONS = ["North America", "South America", "Europe", "Asia & Oceania"];
+
+// 站点统计
+const SITE_STATS = {
+  totalPlayers: 4,
+  tanksKilled: 73,
+  commonsKilled: 2100,
+  siKilled: 618
+};

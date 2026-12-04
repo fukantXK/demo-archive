@@ -1,0 +1,457 @@
+/* ===================== 工具函数 ===================== */
+const $ = (sel) => document.querySelector(sel);
+const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+function esc(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function mapById(id) {
+  for (const c of MAPS) {
+    const m = c.maps.find((x) => x.id === id);
+    if (m) return { campaign: c.campaign, name: m.name, id: m.id };
+  }
+  return { campaign: "未知", name: id, id };
+}
+
+function timeToSeconds(t) {
+  const m = String(t).match(/^(\d+):(\d+(?:\.\d+)?)$/);
+  return m ? parseInt(m[1], 10) * 60 + parseFloat(m[2]) : 0;
+}
+
+function catLabel(c) {
+  return { "full-team": "满编", trio: "三人", duo: "双人", solo: "单人" }[c] || c;
+}
+
+function playerLinks(players) {
+  return players
+    .map((p) => {
+      const steam = p.steam
+        ? `<a class="player-link" href="https://steamcommunity.com/profiles/${p.steam}" target="_blank" rel="noopener">${esc(p.name)}</a>`
+        : esc(p.name);
+      return steam;
+    })
+    .join(", ");
+}
+
+/* ===================== 主题 ===================== */
+function initTheme() {
+  const saved = localStorage.getItem("da-theme");
+  if (saved) document.documentElement.setAttribute("data-theme", saved);
+  $("#themeToggle").addEventListener("click", () => {
+    const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", cur);
+    localStorage.setItem("da-theme", cur);
+  });
+}
+
+/* ===================== 视图切换 ===================== */
+let currentView = "archive";
+function showView(name, keepNav = false) {
+  currentView = name;
+  $$(".view").forEach((v) => v.classList.add("hidden"));
+  $("#view-" + name).classList.remove("hidden");
+  if (!keepNav) {
+    $$(".nav-item").forEach((n) => n.classList.remove("active"));
+    // 排行榜有多个入口（认证/服务器/各区域），active 由点击时具体指定，这里只处理单入口视图
+    if (name !== "leaderboard") {
+      $$('.nav-item[data-view="' + name + '"]').forEach((n) => n.classList.add("active"));
+    }
+  }
+  window.scrollTo({ top: 0 });
+}
+
+/* ===================== Archive ===================== */
+const archiveState = { map: "", category: "", min: "", max: "", sort: "newest", player: "" };
+
+function fillMapSelect() {
+  const sel = $("#filterMap");
+  for (const c of MAPS) {
+    const og = document.createElement("optgroup");
+    og.label = c.campaign;
+    for (const m of c.maps) {
+      const o = document.createElement("option");
+      o.value = m.id;
+      o.textContent = m.name;
+      og.appendChild(o);
+    }
+    sel.appendChild(og);
+  }
+}
+
+function filteredDemos() {
+  let list = DEMOS.slice();
+  if (archiveState.map) list = list.filter((d) => d.map === archiveState.map);
+  if (archiveState.category) list = list.filter((d) => d.category === archiveState.category);
+  if (archiveState.player) {
+    const q = archiveState.player.toLowerCase();
+    list = list.filter((d) => d.players.some((p) => p.name.toLowerCase().includes(q)));
+  }
+  if (archiveState.min !== "") {
+    const min = parseFloat(archiveState.min) * 60;
+    list = list.filter((d) => timeToSeconds(d.time) >= min);
+  }
+  if (archiveState.max !== "") {
+    const max = parseFloat(archiveState.max) * 60;
+    list = list.filter((d) => timeToSeconds(d.time) <= max);
+  }
+  if (archiveState.sort === "newest") list.sort((a, b) => new Date(b.date) - new Date(a.date));
+  else if (archiveState.sort === "oldest") list.sort((a, b) => new Date(a.date) - new Date(b.date));
+  else if (archiveState.sort === "highest") list.sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time));
+  return list;
+}
+
+function renderArchive() {
+  const box = $("#archiveResults");
+  if (!DEMOS.length) {
+    box.innerHTML = '<div class="panel empty-state">暂无数据，等待第一份提交</div>';
+    return;
+  }
+  const list = filteredDemos();
+  if (!list.length) {
+    box.innerHTML = '<div class="panel empty-state">没有匹配的记录</div>';
+    return;
+  }
+  // 分组：campaign -> map -> category
+  const byCampaign = new Map();
+  for (const d of list) {
+    const m = mapById(d.map);
+    if (!byCampaign.has(m.campaign)) byCampaign.set(m.campaign, new Map());
+    const mapGroup = byCampaign.get(m.campaign);
+    if (!mapGroup.has(m.id)) mapGroup.set(m.id, new Map());
+    const catGroup = mapGroup.get(m.id);
+    if (!catGroup.has(d.category)) catGroup.set(d.category, []);
+    catGroup.get(d.category).push(d);
+  }
+  const catOrder = ["full-team", "trio", "duo", "solo"];
+  let html = "";
+  for (const [campaign, maps] of byCampaign) {
+    html += `<h2 class="campaign-title">${esc(campaign)}</h2>`;
+    for (const [mapId, cats] of maps) {
+      const map = mapById(mapId);
+      html += `<div class="map-block"><h3 class="map-title">${esc(map.name)}</h3>`;
+      for (const cat of catOrder) {
+        if (!cats.has(cat)) continue;
+        const rows = cats.get(cat).sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time));
+        html += `<div class="cat-title">${esc(catLabel(cat))}</div>`;
+        html += '<div class="table-wrap"><table><thead><tr>';
+        html += '<th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th>';
+        html += "</tr></thead><tbody>";
+        rows.forEach((d, i) => {
+          html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
+          html += `<td class="rank">${i + 1}</td>`;
+          html += `<td>${playerLinks(d.players)}</td>`;
+          html += `<td class="num time">${esc(d.time)}</td>`;
+          html += `<td class="num">${d.siMin.toFixed(2)}</td>`;
+          html += `<td>${formatDate(d.date)}</td>`;
+          html += `<td><a class="download-link" href="#" data-id="${d.id}">下载</a></td>`;
+          html += "</tr>";
+        });
+        html += "</tbody></table></div>";
+      }
+      html += "</div>";
+    }
+  }
+  box.innerHTML = html;
+  $$(".demo-row").forEach((row) => {
+    row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
+  });
+  $$(".download-link").forEach((a) => {
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      alert("演示站：下载 demo 需要接入后端文件存储。\n记录 ID: " + a.dataset.id);
+    });
+  });
+}
+
+function formatDate(iso) {
+  const d = new Date(iso + "T00:00:00");
+  return d.toLocaleDateString("zh-CN", { year: "numeric", month: "long", day: "numeric" });
+}
+
+function bindFilters() {
+  $("#filterMap").addEventListener("change", (e) => { archiveState.map = e.target.value; renderArchive(); });
+  $("#filterCategory").addEventListener("change", (e) => { archiveState.category = e.target.value; renderArchive(); });
+  $("#filterMin").addEventListener("input", (e) => { archiveState.min = e.target.value; renderArchive(); });
+  $("#filterMax").addEventListener("input", (e) => { archiveState.max = e.target.value; renderArchive(); });
+  $("#filterSort").addEventListener("change", (e) => { archiveState.sort = e.target.value; renderArchive(); });
+  $("#filterPlayer").addEventListener("input", (e) => { archiveState.player = e.target.value; renderArchive(); });
+  $("#filterReset").addEventListener("click", () => {
+    archiveState.map = "";
+    archiveState.category = "";
+    archiveState.min = "";
+    archiveState.max = "";
+    archiveState.sort = "newest";
+    archiveState.player = "";
+    $("#filterMap").value = "";
+    $("#filterCategory").value = "";
+    $("#filterMin").value = "";
+    $("#filterMax").value = "";
+    $("#filterSort").value = "newest";
+    $("#filterPlayer").value = "";
+    renderArchive();
+  });
+}
+
+/* ===================== 详情 ===================== */
+let currentDetailId = null;
+
+function openDetail(id) {
+  const d = DEMOS.find((x) => x.id === id);
+  if (!d) return;
+  currentDetailId = id;
+  const map = mapById(d.map);
+  const s = d.stats;
+  const rows = (arr, fmt) =>
+    d.players
+      .map((p, i) => {
+        const v = arr && arr[i] !== undefined ? fmt(arr[i]) : "-";
+        return `<tr><td>${esc(p.name)}</td><td class="num">${v}</td></tr>`;
+      })
+      .join("");
+
+  let html = "";
+  html += `<div class="detail-head">`;
+  html += `<div><div class="big-time">${esc(d.time)}</div>`;
+  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))} · SI/min ${d.siMin.toFixed(2)} · ${formatDate(d.date)}</div>`;
+  html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span></div></div>`;
+  html += `</div>`;
+
+  html += '<div class="detail-grid">';
+  // 玩家统计
+  html += `<div class="panel"><h3>玩家统计（SI% / CI% / 坦克%）</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">SI%</th><th class="num">CI%</th><th class="num">坦克%</th></tr></thead><tbody>`;
+  d.players.forEach((p, i) => {
+    html += `<tr><td>${esc(p.name)}</td><td class="num">${(s.si && s.si[i] !== undefined ? s.si[i].toFixed(2) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? s.ci[i].toFixed(2) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? s.tank[i].toFixed(2) : "-")}%</td></tr>`;
+  });
+  html += "</tbody></table></div></div>";
+
+  // 武器统计
+  html += `<div class="panel"><h3>武器统计</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">命中</th><th class="num">爆头</th><th class="num">友伤出</th><th class="num">友伤受</th></tr></thead><tbody>`;
+  d.players.forEach((p, i) => {
+    const acc = s.acc && s.acc[i] !== undefined ? s.acc[i].toFixed(2) + "%" : "-";
+    const hs = s.hs && s.hs[i] !== undefined ? s.hs[i].toFixed(2) + "%" : "-";
+    const fg = s.ffGiven && s.ffGiven[i] !== undefined ? s.ffGiven[i] : "-";
+    const ft = s.ffTaken && s.ffTaken[i] !== undefined ? s.ffTaken[i] : "-";
+    html += `<tr><td>${esc(p.name)}</td><td class="num">${acc}</td><td class="num">${hs}</td><td class="num">${fg}</td><td class="num">${ft}</td></tr>`;
+  });
+  html += "</tbody></table></div></div>";
+
+  // Team Kill Stats
+  const tk = s.teamKills || {};
+  html += `<div class="panel"><h3>击杀统计</h3><div class="kv">`;
+  const items = [
+    ["Boomer", tk.boomers], ["Smoker", tk.smokers], ["Hunter", tk.hunters],
+    ["Jockey", tk.jockeys], ["Charger", tk.chargers], ["Spitter", tk.spitters],
+    ["特感总数", tk.totalSI], ["SI/min", tk.siMin], ["坦克", tk.tanks],
+    ["坦克/min", tk.tankMin], ["普通感染者", tk.commons], ["CI/min", tk.ciMin]
+  ];
+  for (const [k, v] of items) {
+    if (v === undefined) continue;
+    html += `<div class="item">${k}: <b>${typeof v === "number" ? (Number.isInteger(v) ? v : v.toFixed(2)) : esc(v)}</b></div>`;
+  }
+  html += `</div></div>`;
+
+  // 存活时间
+  const ta = s.timeAlive || {};
+  html += `<div class="panel"><h3>存活时间</h3><div class="kv">`;
+  html += `<div class="item">满编：<b>${esc(ta.full || "-")}</b></div>`;
+  html += `<div class="item">三人：<b>${esc(ta.trio || "-")}</b></div>`;
+  html += `<div class="item">双人：<b>${esc(ta.duo || "-")}</b></div>`;
+  html += `<div class="item">单人：<b>${esc(ta.solo || "-")}</b></div>`;
+  html += `</div><div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>玩家</th><th class="num">存活时间</th></tr></thead><tbody>`;
+  d.players.forEach((p, i) => {
+    html += `<tr><td>${esc(p.name)}</td><td class="num time">${esc((s.alive && s.alive[i]) || "-")}</td></tr>`;
+  });
+  html += "</tbody></table></div></div>";
+
+  // 连接摘要
+  const cn = s.connections || {};
+  html += `<div class="panel"><h3>连接摘要</h3><div class="kv">`;
+  for (const [k, label] of [["disconnects", "断线"], ["reconnects", "重连"], ["subs", "替补"], ["charSwitches", "换角色"], ["teamSwitches", "换队"]]) {
+    html += `<div class="item">${label}: <b>${cn[k] !== undefined ? cn[k] : "-"}</b></div>`;
+  }
+  html += `</div></div>`;
+
+  // Misc Events
+  if (s.miscEvents && s.miscEvents.length) {
+    html += `<div class="panel" style="grid-column: 1 / -1"><h3>杂项事件</h3><ul class="event-list">`;
+    for (const ev of s.miscEvents) html += `<li>${esc(ev)}</li>`;
+    html += `</ul></div>`;
+  }
+
+  html += `</div>`;
+  $("#detailContent").innerHTML = html;
+  showView("detail");
+}
+
+/* ===================== Leaderboard ===================== */
+let lbRegion = "verified";
+let lbCategory = "full-team";
+
+function renderLeaderboard() {
+  const title = $("#lbTitle");
+  const regionCN = { "North America": "北美", "South America": "南美", "Europe": "欧洲", "Asia & Oceania": "亚洲及大洋洲" };
+  title.textContent =
+    lbRegion === "verified" ? "认证排行榜" :
+    lbRegion === "all" ? "服务器排行榜" :
+    `${regionCN[lbRegion] || lbRegion} 排行榜`;
+  let list = DEMOS.filter((d) => d.category === lbCategory);
+  if (lbRegion === "verified") list = list.filter((d) => d.verified);
+  else if (lbRegion !== "all") list = list.filter((d) => d.region === lbRegion);
+
+  const box = $("#lbContent");
+  if (!DEMOS.length) {
+    box.innerHTML = '<div class="panel empty-state">暂无数据，等待第一份提交</div>';
+    return;
+  }
+  if (!list.length) {
+    box.innerHTML = '<div class="panel empty-state">该筛选下暂无记录</div>';
+    return;
+  }
+  // 按地图分组，每图取前 5
+  const byMap = new Map();
+  for (const d of list) {
+    if (!byMap.has(d.map)) byMap.set(d.map, []);
+    byMap.get(d.map).push(d);
+  }
+  let html = "";
+  for (const [mapId, rows] of byMap) {
+    const map = mapById(mapId);
+    rows.sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time));
+    html += `<h2 class="campaign-title">${esc(map.campaign)} — ${esc(map.name)}</h2>`;
+    html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
+    rows.slice(0, 5).forEach((d, i) => {
+      html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
+      html += `<td class="rank">${i + 1}</td>`;
+      html += `<td>${playerLinks(d.players)}</td>`;
+      html += `<td class="num time">${esc(d.time)}</td>`;
+      html += `<td class="num">${d.siMin.toFixed(2)}</td>`;
+      html += `<td>${formatDate(d.date)}</td>`;
+      html += `<td><a class="download-link" href="#" data-id="${d.id}">下载</a></td>`;
+      html += "</tr>";
+    });
+    html += "</tbody></table></div>";
+  }
+  box.innerHTML = html;
+  $$("#lbContent .demo-row").forEach((row) => {
+    row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
+  });
+  $$("#lbContent .download-link").forEach((a) => {
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      alert("演示站：下载 demo 需要接入后端文件存储。\n记录 ID: " + a.dataset.id);
+    });
+  });
+}
+
+function bindLeaderboardTabs() {
+  $$("#lbTabs .tab").forEach((t) => {
+    t.addEventListener("click", () => {
+      $$("#lbTabs .tab").forEach((x) => x.classList.remove("active"));
+      t.classList.add("active");
+      lbCategory = t.dataset.cat;
+      renderLeaderboard();
+    });
+  });
+}
+
+/* ===================== 统计页 ===================== */
+function renderStats() {
+  if (!DEMOS.length) {
+    $("#statCards").innerHTML = [
+      { label: "总玩家数", value: "0" },
+      { label: "坦克击杀", value: "0" },
+      { label: "普通感染者击杀", value: "0" },
+      { label: "特感击杀", value: "0" }
+    ].map((c) => `<div class="stat-card"><div class="value">${c.value}</div><div class="label">${c.label}</div></div>`).join("");
+    $("#mapPopularity").innerHTML = '<div class="empty-state">暂无数据</div>';
+    $("#siAverages").innerHTML = '<div class="empty-state">暂无数据</div>';
+    return;
+  }
+  const cards = [
+    { label: "总玩家数", value: SITE_STATS.totalPlayers.toLocaleString() },
+    { label: "坦克击杀", value: SITE_STATS.tanksKilled.toLocaleString() },
+    { label: "普通感染者击杀", value: SITE_STATS.commonsKilled.toLocaleString() },
+    { label: "特感击杀", value: SITE_STATS.siKilled.toLocaleString() }
+  ];
+  $("#statCards").innerHTML = cards
+    .map((c) => `<div class="stat-card"><div class="value">${c.value}</div><div class="label">${c.label}</div></div>`)
+    .join("");
+
+  // 地图热度（按记录数）
+  const counts = new Map();
+  for (const d of DEMOS) counts.set(d.map, (counts.get(d.map) || 0) + 1);
+  const max = Math.max(...counts.values(), 1);
+  let bars = "";
+  for (const [mapId, n] of [...counts.entries()].sort((a, b) => b[1] - a[1])) {
+    const map = mapById(mapId);
+    bars += `<div class="bar-row"><span>${esc(map.name)}</span><div class="bar-track"><div class="bar-fill" style="width:${(n / max) * 100}%"></div></div><span class="bar-val">${n}</div>`;
+  }
+  $("#mapPopularity").innerHTML = bars;
+
+  // 各类别平均 SI/min
+  const cats = ["full-team", "trio", "duo", "solo"];
+  const avg = cats.map((c) => {
+    const rows = DEMOS.filter((d) => d.category === c);
+    return { cat: c, val: rows.length ? rows.reduce((s, d) => s + d.siMin, 0) / rows.length : 0, n: rows.length };
+  });
+  const maxAvg = Math.max(...avg.map((a) => a.val), 1);
+  $("#siAverages").innerHTML = avg
+    .map(
+      (a) =>
+        `<div class="bar-row"><span>${esc(a.cat)} (${a.n})</span><div class="bar-track"><div class="bar-fill" style="width:${(a.val / maxAvg) * 100}%"></div></div><span class="bar-val">${a.val.toFixed(2)}</span></div>`
+    )
+    .join("");
+}
+
+/* ===================== 规则页 ===================== */
+function renderRules() {
+  const maps = [];
+  for (const c of MAPS) for (const m of c.maps) maps.push(m);
+  let html = '<table><thead><tr><th>地图</th><th class="num">满编</th><th class="num">三人</th><th class="num">双人</th><th class="num">单人</th></tr></thead><tbody>';
+  for (const m of maps) {
+    const req = SI_REQUIREMENTS[m.id];
+    if (!req) continue;
+    html += `<tr><td>${esc(m.name)}</td><td class="num">${req.full}</td><td class="num">${req.trio}</td><td class="num">${req.duo}</td><td class="num">${req.solo}</td></tr>`;
+  }
+  html += "</tbody></table>";
+  $("#siReqTable").innerHTML = html;
+}
+
+/* ===================== 导航绑定 ===================== */
+function bindNav() {
+  $$(".nav-item").forEach((item) => {
+    item.addEventListener("click", () => {
+      const view = item.dataset.view;
+      $$(".nav-item").forEach((n) => n.classList.remove("active"));
+      item.classList.add("active");
+      if (view === "leaderboard") {
+        lbRegion = item.dataset.region || "verified";
+        renderLeaderboard();
+      }
+      if (view === "stats") renderStats();
+      if (view === "rules") renderRules();
+      showView(view, true);
+    });
+  });
+  $("#backToArchive").addEventListener("click", () => showView("archive"));
+}
+
+/* ===================== 初始化 ===================== */
+document.addEventListener("DOMContentLoaded", () => {
+  initTheme();
+  fillMapSelect();
+  bindFilters();
+  bindNav();
+  bindLeaderboardTabs();
+  renderArchive();
+  renderRules();
+  renderStats();
+  renderLeaderboard();
+});
