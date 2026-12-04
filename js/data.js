@@ -122,7 +122,7 @@ const DEMOS = [
       "hs": 6.25,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "-"
+      "alive": "03:17.90"
     }
   ],
   "stats": {
@@ -180,7 +180,7 @@ const DEMOS = [
       "full": "-",
       "trio": "-",
       "duo": "-",
-      "solo": "-"
+      "solo": "03:17.90"
     },
     "miscEvents": [],
     "clips": []
@@ -207,7 +207,7 @@ const DEMOS = [
       "hs": 0.0,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "-"
+      "alive": "01:50.56"
     }
   ],
   "stats": {
@@ -265,7 +265,7 @@ const DEMOS = [
       "full": "-",
       "trio": "-",
       "duo": "-",
-      "solo": "-"
+      "solo": "01:50.56"
     },
     "miscEvents": [],
     "clips": []
@@ -292,7 +292,7 @@ const DEMOS = [
       "hs": 0.0,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "-"
+      "alive": "00:50.30"
     }
   ],
   "stats": {
@@ -350,7 +350,7 @@ const DEMOS = [
       "full": "-",
       "trio": "-",
       "duo": "-",
-      "solo": "-"
+      "solo": "00:50.30"
     },
     "miscEvents": [],
     "clips": []
@@ -377,7 +377,7 @@ const DEMOS = [
       "hs": 7.14,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "-"
+      "alive": "05:00.46"
     }
   ],
   "stats": {
@@ -435,7 +435,7 @@ const DEMOS = [
       "full": "-",
       "trio": "-",
       "duo": "-",
-      "solo": "-"
+      "solo": "05:00.46"
     },
     "miscEvents": [],
     "clips": []
@@ -462,7 +462,7 @@ const DEMOS = [
       "hs": 8.16,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "-"
+      "alive": "06:25.26"
     }
   ],
   "stats": {
@@ -520,7 +520,7 @@ const DEMOS = [
       "full": "-",
       "trio": "-",
       "duo": "-",
-      "solo": "-"
+      "solo": "06:25.26"
     },
     "miscEvents": [],
     "clips": []
@@ -547,7 +547,7 @@ const DEMOS = [
       "hs": 5.31,
       "ffGiven": 83,
       "ffTaken": 9,
-      "alive": "-"
+      "alive": "34:13.60"
     },
     {
       "name": "Vanilla",
@@ -559,7 +559,7 @@ const DEMOS = [
       "hs": 3.51,
       "ffGiven": 0,
       "ffTaken": 13,
-      "alive": "-"
+      "alive": "34:13.60"
     },
     {
       "name": "ヰ世界情緒",
@@ -571,7 +571,7 @@ const DEMOS = [
       "hs": 5.96,
       "ffGiven": 0,
       "ffTaken": 64,
-      "alive": "-"
+      "alive": "34:13.60"
     },
     {
       "name": "小龙虾",
@@ -583,7 +583,7 @@ const DEMOS = [
       "hs": 7.66,
       "ffGiven": 9,
       "ffTaken": 6,
-      "alive": "-"
+      "alive": "34:13.60"
     }
   ],
   "stats": {
@@ -692,7 +692,7 @@ const DEMOS = [
       "ciMin": 61.355663
     },
     "timeAlive": {
-      "full": "-",
+      "full": "34:13.60",
       "trio": "-",
       "duo": "-",
       "solo": "-"
