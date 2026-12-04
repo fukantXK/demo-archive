@@ -184,7 +184,9 @@ const DEMOS = [
     },
     "miscEvents": [],
     "clips": []
-  }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203413-c2m5_concert/auto-20261204-203413-c2m5_concert.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203413-c2m5_concert/auto-20261204-203413-c2m5_concert.dem"
 },
 {
   "id": 2,
@@ -269,7 +271,9 @@ const DEMOS = [
     },
     "miscEvents": [],
     "clips": []
-  }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203826-c2m5_concert/auto-20261204-203826-c2m5_concert.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203826-c2m5_concert/auto-20261204-203826-c2m5_concert.dem"
 },
 {
   "id": 3,
@@ -354,7 +358,9 @@ const DEMOS = [
     },
     "miscEvents": [],
     "clips": []
-  }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204057-c2m5_concert/auto-20261204-204057-c2m5_concert.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204057-c2m5_concert/auto-20261204-204057-c2m5_concert.dem"
 },
 {
   "id": 4,
@@ -439,7 +445,9 @@ const DEMOS = [
     },
     "miscEvents": [],
     "clips": []
-  }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204431-c2m5_concert/auto-20261204-204431-c2m5_concert.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204431-c2m5_concert/auto-20261204-204431-c2m5_concert.dem"
 },
 {
   "id": 5,
@@ -524,7 +532,9 @@ const DEMOS = [
     },
     "miscEvents": [],
     "clips": []
-  }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205105-c2m5_concert/auto-20261204-205105-c2m5_concert.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205105-c2m5_concert/auto-20261204-205105-c2m5_concert.dem"
 },
 {
   "id": 6,
@@ -699,7 +709,9 @@ const DEMOS = [
     },
     "miscEvents": [],
     "clips": []
-  }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210708-c2m5_concert/auto-20261204-210708-c2m5_concert.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210708-c2m5_concert/auto-20261204-210708-c2m5_concert.dem"
 }
 ];
 
