@@ -13,7 +13,7 @@ function esc(s) {
 // 数字显示：整数显示整数（避免 100.0000），小数保留 4 位
 function fmtNum(v) {
   if (typeof v !== "number" || !isFinite(v)) return "-";
-  return Number.isInteger(v) ? String(v) : v.toFixed(4);
+  return Number.isInteger(v) ? String(v) : v.toFixed(2);
 }
 
 function mapById(id) {
