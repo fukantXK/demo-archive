@@ -4826,6 +4826,304 @@ const DEMOS = [
   "id": 48,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-192321-c1m4_atrium/auto-20261205-192321-c1m4_atrium.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-192321-c1m4_atrium/auto-20261205-192321-c1m4_atrium.dem"
+},
+{
+  "map": "c1m4_atrium",
+  "category": "full-team",
+  "bots": [
+    "Rochelle"
+  ],
+  "server": "[CSS] Nanjing 1",
+  "time": "19:00.46",
+  "siMin": 7.260185,
+  "date": "2026-12-05",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 21,
+      "ci": 31,
+      "tank": 36,
+      "acc": 58.88,
+      "hs": 7.48,
+      "ffGiven": 17,
+      "ffTaken": 43,
+      "alive": "16:32.50"
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 58,
+      "ci": 41,
+      "tank": 34,
+      "acc": 49.67,
+      "hs": 5.09,
+      "ffGiven": 6,
+      "ffTaken": 9,
+      "alive": "19:00.46"
+    }
+  ],
+  "stats": {
+    "si": [
+      21,
+      58
+    ],
+    "ci": [
+      31,
+      41
+    ],
+    "tank": [
+      36,
+      34
+    ],
+    "acc": [
+      58.88,
+      49.67
+    ],
+    "hs": [
+      7.48,
+      5.09
+    ],
+    "ffGiven": [
+      17,
+      6
+    ],
+    "ffTaken": [
+      43,
+      9
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 3,
+        "defibs": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 3,
+        "defibs": 0,
+        "adr": 2
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 15,
+      "smokers": 20,
+      "hunters": 30,
+      "jockeys": 26,
+      "chargers": 25,
+      "spitters": 22,
+      "totalSI": 138,
+      "siMin": 7.260185,
+      "tanks": 4,
+      "tankMin": 0.21044,
+      "commons": 555,
+      "ciMin": 29.19857
+    },
+    "timeAlive": {
+      "full": "19:00.46",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-193551-c1m4_atrium/auto-20261205-193551-c1m4_atrium.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-193551-c1m4_atrium/auto-20261205-193551-c1m4_atrium.dem",
+  "id": 49
+},
+{
+  "map": "c8m4_interior",
+  "category": "full-team",
+  "bots": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "33:02.36",
+  "siMin": 17.161304,
+  "date": "2026-12-05",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "CSShost",
+      "steam": "76561198369320985",
+      "si": 26,
+      "ci": 25,
+      "tank": 32,
+      "acc": 58.09,
+      "hs": 9.4,
+      "ffGiven": 46,
+      "ffTaken": 59,
+      "alive": "12:29.17"
+    },
+    {
+      "name": "仙人",
+      "steam": "76561198812422646",
+      "si": 29,
+      "ci": 20,
+      "tank": 21,
+      "acc": 30.3,
+      "hs": 2.87,
+      "ffGiven": 57,
+      "ffTaken": 44,
+      "alive": "32:31.33"
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 19,
+      "ci": 20,
+      "tank": 18,
+      "acc": 34.88,
+      "hs": 4.0,
+      "ffGiven": 21,
+      "ffTaken": 12,
+      "alive": "30:39.30"
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 27,
+      "ci": 35,
+      "tank": 29,
+      "acc": 39.06,
+      "hs": 3.28,
+      "ffGiven": 43,
+      "ffTaken": 52,
+      "alive": "33:02.36"
+    }
+  ],
+  "stats": {
+    "si": [
+      26,
+      29,
+      19,
+      27
+    ],
+    "ci": [
+      25,
+      20,
+      20,
+      35
+    ],
+    "tank": [
+      32,
+      21,
+      18,
+      29
+    ],
+    "acc": [
+      58.09,
+      30.3,
+      34.88,
+      39.06
+    ],
+    "hs": [
+      9.4,
+      2.87,
+      4.0,
+      3.28
+    ],
+    "ffGiven": [
+      46,
+      57,
+      21,
+      43
+    ],
+    "ffTaken": [
+      59,
+      44,
+      12,
+      52
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 9,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 4,
+        "defibs": 0,
+        "adr": 3
+      },
+      {
+        "kits": 3,
+        "pills": 2,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 11,
+        "p": 1,
+        "b": 16
+      },
+      {
+        "m": 3,
+        "p": 2,
+        "b": 4
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 3,
+        "p": 1,
+        "b": 3
+      }
+    ],
+    "teamKills": {
+      "boomers": 72,
+      "smokers": 86,
+      "hunters": 133,
+      "jockeys": 100,
+      "chargers": 100,
+      "spitters": 76,
+      "totalSI": 567,
+      "siMin": 17.161304,
+      "tanks": 76,
+      "tankMin": 2.30028,
+      "commons": 3645,
+      "ciMin": 110.322669
+    },
+    "timeAlive": {
+      "full": "33:02.36",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-195150-c8m4_interior/auto-20261205-195150-c8m4_interior.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-195150-c8m4_interior/auto-20261205-195150-c8m4_interior.dem",
+  "id": 50
 }
 ];
 
