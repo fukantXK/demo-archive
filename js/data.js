@@ -5480,6 +5480,184 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-211044-c5m1_waterfront/auto-20261205-211044-c5m1_waterfront.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-211044-c5m1_waterfront/auto-20261205-211044-c5m1_waterfront.dem",
   "id": 52
+},
+{
+  "map": "c12m2_traintunnel",
+  "category": "full-team",
+  "bots": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "73:22.66",
+  "siMin": 10.956995,
+  "date": "2026-12-05",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 24,
+      "ci": 23,
+      "tank": 17,
+      "acc": 31.1,
+      "hs": 2.5,
+      "ffGiven": 39,
+      "ffTaken": 9,
+      "alive": "72:08.23"
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 22,
+      "ci": 17,
+      "tank": 38,
+      "acc": 65.13,
+      "hs": 16.23,
+      "ffGiven": 14,
+      "ffTaken": 30,
+      "alive": "73:26.70"
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 22,
+      "ci": 43,
+      "tank": 11,
+      "acc": 36.9,
+      "hs": 2.51,
+      "ffGiven": 19,
+      "ffTaken": 17,
+      "alive": "73:18.50"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 32,
+      "ci": 17,
+      "tank": 34,
+      "acc": 41.89,
+      "hs": 4.6,
+      "ffGiven": 22,
+      "ffTaken": 38,
+      "alive": "73:17.10"
+    }
+  ],
+  "stats": {
+    "si": [
+      24,
+      22,
+      22,
+      32
+    ],
+    "ci": [
+      23,
+      17,
+      43,
+      17
+    ],
+    "tank": [
+      17,
+      38,
+      11,
+      34
+    ],
+    "acc": [
+      31.1,
+      65.13,
+      36.9,
+      41.89
+    ],
+    "hs": [
+      2.5,
+      16.23,
+      2.51,
+      4.6
+    ],
+    "ffGiven": [
+      39,
+      14,
+      19,
+      22
+    ],
+    "ffTaken": [
+      9,
+      30,
+      17,
+      38
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 4,
+        "pills": 4,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 1
+      },
+      {
+        "m": 4,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 105,
+      "smokers": 166,
+      "hunters": 165,
+      "jockeys": 149,
+      "chargers": 107,
+      "spitters": 112,
+      "totalSI": 804,
+      "siMin": 10.956995,
+      "tanks": 176,
+      "tankMin": 2.398546,
+      "commons": 4833,
+      "ciMin": 65.864624
+    },
+    "timeAlive": {
+      "full": "73:22.66",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-200622-c12m2_traintunnel/auto-20261205-200622-c12m2_traintunnel.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-200622-c12m2_traintunnel/auto-20261205-200622-c12m2_traintunnel.dem",
+  "id": 53
 }
 ];
 
