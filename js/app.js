@@ -265,7 +265,7 @@ function openDetail(id) {
   let html = "";
   html += `<div class="detail-head">`;
   html += `<div><div class="big-time">${esc(d.time)}</div>`;
-  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))} · SI/min ${fmtNum(d.siMin)} · ${formatDate(d.date)}</div>`;
+  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))}${d.bots && d.bots.length ? `（含 ${d.bots.length} BOT 补位）` : ""} · SI/min ${fmtNum(d.siMin)} · ${formatDate(d.date)}</div>`;
   html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
 
