@@ -67,6 +67,16 @@ const MAPS = [
       { id: "c8m4_interior", name: "医院" },
       { id: "c8m5_rooftop", name: "屋顶" }
     ]
+  },
+  {
+    campaign: "死亡丧钟",
+    maps: [
+      { id: "c10m1_caves", name: "洞穴" },
+      { id: "c10m2_drainage", name: "排水沟" },
+      { id: "c10m3_ranchhouse", name: "农舍" },
+      { id: "c10m4_mainstreet", name: "大街" },
+      { id: "c10m5_boat", name: "船" }
+    ]
   }
 ];
 
@@ -96,7 +106,12 @@ const SI_REQUIREMENTS = {
   "c8m2_subway": { full: 14, trio: 4, duo: 3, solo: 2 },
   "c8m3_sewers": { full: 9, trio: 4, duo: 3, solo: 2 },
   "c8m4_interior": { full: 16, trio: 4, duo: 3, solo: 2 },
-  "c8m5_rooftop": { full: 11, trio: 4, duo: 3, solo: 2 }
+  "c8m5_rooftop": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c10m1_caves": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c10m2_drainage": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c10m3_ranchhouse": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c10m4_mainstreet": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c10m5_boat": { full: 11, trio: 4, duo: 3, solo: 2 }
 };
 
 // 真实数据：2026-12-04 演唱会（满编）34:13.60
@@ -724,7 +739,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -811,7 +826,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -898,7 +913,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -985,7 +1000,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -1072,7 +1087,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -1159,7 +1174,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -1246,7 +1261,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -1333,7 +1348,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -1420,7 +1435,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -1507,7 +1522,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
@@ -1594,7 +1609,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "U:1:409055257",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
       "ci": 0,
