@@ -219,12 +219,12 @@ function openDetail(id) {
   html += `<div class="detail-head">`;
   html += `<div><div class="big-time">${esc(d.time)}</div>`;
   html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))} · SI/min ${d.siMin.toFixed(2)} · ${formatDate(d.date)}</div>`;
-  html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span></div></div>`;
+  html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoMirror)}" target="_blank" rel="noopener" title="国内加速镜像">镜像下载</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
 
   html += '<div class="detail-grid">';
   // 玩家统计
-  html += `<div class="panel"><h3>玩家统计（SI% / CI% / 坦克%）</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">SI%</th><th class="num">CI%</th><th class="num">坦克%</th></tr></thead><tbody>`;
+  html += `<div class="panel"><h3>玩家统计（SI% / CI% / Tank%）</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">SI%</th><th class="num">CI%</th><th class="num">Tank%</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
     html += `<tr><td>${esc(p.name)}</td><td class="num">${(s.si && s.si[i] !== undefined ? s.si[i].toFixed(2) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? s.ci[i].toFixed(2) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? s.tank[i].toFixed(2) : "-")}%</td></tr>`;
   });
