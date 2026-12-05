@@ -194,7 +194,6 @@ const SI_REQUIREMENTS = {
 // 真实数据：2026-12-04 演唱会（满编）34:13.60
 const DEMOS = [
 {
-  "id": 1,
   "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 2",
@@ -208,7 +207,7 @@ const DEMOS = [
       "name": "与小猫为伴",
       "steam": "76561199213385289",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 0,
       "acc": 72.92,
       "hs": 6.25,
@@ -222,7 +221,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       0
@@ -249,7 +248,7 @@ const DEMOS = [
     ],
     "throwables": [
       {
-        "m": 0,
+        "m": 1,
         "p": 0,
         "b": 0
       }
@@ -277,11 +276,11 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 1,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203413-c2m5_concert/auto-20261204-203413-c2m5_concert.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203413-c2m5_concert/auto-20261204-203413-c2m5_concert.dem"
 },
 {
-  "id": 2,
   "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 2",
@@ -295,7 +294,7 @@ const DEMOS = [
       "name": "与小猫为伴",
       "steam": "76561199213385289",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 0,
       "acc": 62.07,
       "hs": 0.0,
@@ -309,7 +308,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       0
@@ -364,11 +363,11 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 2,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203826-c2m5_concert/auto-20261204-203826-c2m5_concert.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203826-c2m5_concert/auto-20261204-203826-c2m5_concert.dem"
 },
 {
-  "id": 3,
   "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 2",
@@ -382,7 +381,7 @@ const DEMOS = [
       "name": "与小猫为伴",
       "steam": "76561199213385289",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 0,
       "acc": 79.17,
       "hs": 0.0,
@@ -396,7 +395,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       0
@@ -451,11 +450,11 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 3,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204057-c2m5_concert/auto-20261204-204057-c2m5_concert.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204057-c2m5_concert/auto-20261204-204057-c2m5_concert.dem"
 },
 {
-  "id": 4,
   "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 2",
@@ -469,7 +468,7 @@ const DEMOS = [
       "name": "与小猫为伴",
       "steam": "76561199213385289",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 78.57,
       "hs": 7.14,
@@ -483,7 +482,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -503,15 +502,15 @@ const DEMOS = [
     "med": [
       {
         "kits": 0,
-        "pills": 0,
+        "pills": 1,
         "defibs": 0,
         "adr": 0
       }
     ],
     "throwables": [
       {
-        "m": 0,
-        "p": 0,
+        "m": 3,
+        "p": 1,
         "b": 0
       }
     ],
@@ -538,11 +537,11 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 4,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204431-c2m5_concert/auto-20261204-204431-c2m5_concert.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204431-c2m5_concert/auto-20261204-204431-c2m5_concert.dem"
 },
 {
-  "id": 5,
   "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 2",
@@ -625,11 +624,11 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 5,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205105-c2m5_concert/auto-20261204-205105-c2m5_concert.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205105-c2m5_concert/auto-20261204-205105-c2m5_concert.dem"
 },
 {
-  "id": 6,
   "map": "c2m5_concert",
   "category": "full-team",
   "server": "[CSS] Nanjing 2",
@@ -664,7 +663,7 @@ const DEMOS = [
       "alive": "31:19.13"
     },
     {
-      "name": "ヰ世界情緒",
+      "name": "ヰ世?..",
       "steam": "76561199076925118",
       "si": 26,
       "ci": 44,
@@ -676,7 +675,7 @@ const DEMOS = [
       "alive": "33:36.53"
     },
     {
-      "name": "小龙虾",
+      "name": "灏忛緳铏?",
       "steam": "76561199802535334",
       "si": 33,
       "ci": 11,
@@ -802,6 +801,7 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 6,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210708-c2m5_concert/auto-20261204-210708-c2m5_concert.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210708-c2m5_concert/auto-20261204-210708-c2m5_concert.dem"
 },
