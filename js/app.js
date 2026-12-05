@@ -142,7 +142,16 @@ function renderArchive() {
       html += `<div class="map-block"><h3 class="map-title">${esc(map.name)}</h3>`;
       for (const cat of catOrder) {
         if (!cats.has(cat)) continue;
-        const rows = cats.get(cat).sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time));
+        const rows = cats.get(cat).sort((a, b) => {
+          // 跟随用户选择的排序方式（之前这里固定按时长倒序，把「最新提交」覆盖了）
+          if (archiveState.sort === "newest") {
+            return (new Date(b.date) - new Date(a.date)) || (b.id - a.id);
+          }
+          if (archiveState.sort === "oldest") {
+            return (new Date(a.date) - new Date(b.date)) || (a.id - b.id);
+          }
+          return timeToSeconds(b.time) - timeToSeconds(a.time);
+        });
         html += `<div class="cat-title">${esc(catLabel(cat))}</div>`;
         html += '<div class="table-wrap"><table><thead><tr>';
         html += '<th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th>';
