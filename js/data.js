@@ -806,12 +806,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210708-c2m5_concert/auto-20261204-210708-c2m5_concert.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "03:33.80",
   "siMin": 7.015902,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -819,7 +819,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 56.3,
       "hs": 5.13,
@@ -833,7 +833,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -861,7 +861,7 @@ const DEMOS = [
     "throwables": [
       {
         "m": 0,
-        "p": 0,
+        "p": 4,
         "b": 0
       }
     ],
@@ -888,17 +888,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 7,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-201924-c10m2_drainage/auto-20261204-201924-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-201924-c10m2_drainage/auto-20261204-201924-c10m2_drainage.dem",
-  "id": 7
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-201924-c10m2_drainage/auto-20261204-201924-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "03:14.43",
   "siMin": 7.714725,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -906,7 +906,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 60.04,
       "hs": 7.22,
@@ -920,7 +920,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -948,7 +948,7 @@ const DEMOS = [
     "throwables": [
       {
         "m": 0,
-        "p": 0,
+        "p": 3,
         "b": 0
       }
     ],
@@ -975,17 +975,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 8,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202354-c10m2_drainage/auto-20261204-202354-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202354-c10m2_drainage/auto-20261204-202354-c10m2_drainage.dem",
-  "id": 8
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202354-c10m2_drainage/auto-20261204-202354-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "03:57.33",
   "siMin": 7.331459,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -993,7 +993,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 56.14,
       "hs": 4.42,
@@ -1007,7 +1007,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -1035,7 +1035,7 @@ const DEMOS = [
     "throwables": [
       {
         "m": 0,
-        "p": 0,
+        "p": 4,
         "b": 0
       }
     ],
@@ -1062,17 +1062,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 9,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202808-c10m2_drainage/auto-20261204-202808-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202808-c10m2_drainage/auto-20261204-202808-c10m2_drainage.dem",
-  "id": 9
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202808-c10m2_drainage/auto-20261204-202808-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "02:43.03",
   "siMin": 6.624409,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1080,7 +1080,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 59.72,
       "hs": 6.01,
@@ -1094,7 +1094,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -1114,7 +1114,7 @@ const DEMOS = [
     "med": [
       {
         "kits": 0,
-        "pills": 0,
+        "pills": 1,
         "defibs": 0,
         "adr": 0
       }
@@ -1122,7 +1122,7 @@ const DEMOS = [
     "throwables": [
       {
         "m": 0,
-        "p": 0,
+        "p": 2,
         "b": 0
       }
     ],
@@ -1149,17 +1149,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 10,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203252-c10m2_drainage/auto-20261204-203252-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203252-c10m2_drainage/auto-20261204-203252-c10m2_drainage.dem",
-  "id": 10
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203252-c10m2_drainage/auto-20261204-203252-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "07:08.36",
   "siMin": 9.244416,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1167,7 +1167,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 54.6,
       "hs": 4.13,
@@ -1181,7 +1181,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -1201,16 +1201,16 @@ const DEMOS = [
     "med": [
       {
         "kits": 0,
-        "pills": 0,
+        "pills": 1,
         "defibs": 0,
-        "adr": 0
+        "adr": 1
       }
     ],
     "throwables": [
       {
-        "m": 0,
-        "p": 0,
-        "b": 0
+        "m": 1,
+        "p": 4,
+        "b": 2
       }
     ],
     "teamKills": {
@@ -1236,17 +1236,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 11,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203622-c10m2_drainage/auto-20261204-203622-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203622-c10m2_drainage/auto-20261204-203622-c10m2_drainage.dem",
-  "id": 11
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203622-c10m2_drainage/auto-20261204-203622-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "01:45.46",
   "siMin": 6.2579,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1254,7 +1254,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 51.94,
       "hs": 4.48,
@@ -1268,7 +1268,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -1296,7 +1296,7 @@ const DEMOS = [
     "throwables": [
       {
         "m": 0,
-        "p": 0,
+        "p": 1,
         "b": 0
       }
     ],
@@ -1323,17 +1323,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 12,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204447-c10m2_drainage/auto-20261204-204447-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204447-c10m2_drainage/auto-20261204-204447-c10m2_drainage.dem",
-  "id": 12
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204447-c10m2_drainage/auto-20261204-204447-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "05:59.66",
   "siMin": 7.840591,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1341,7 +1341,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 54.47,
       "hs": 5.51,
@@ -1355,7 +1355,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -1374,7 +1374,7 @@ const DEMOS = [
     ],
     "med": [
       {
-        "kits": 0,
+        "kits": 1,
         "pills": 0,
         "defibs": 0,
         "adr": 0
@@ -1382,9 +1382,9 @@ const DEMOS = [
     ],
     "throwables": [
       {
-        "m": 0,
-        "p": 0,
-        "b": 0
+        "m": 1,
+        "p": 5,
+        "b": 2
       }
     ],
     "teamKills": {
@@ -1410,17 +1410,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 13,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204727-c10m2_drainage/auto-20261204-204727-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204727-c10m2_drainage/auto-20261204-204727-c10m2_drainage.dem",
-  "id": 13
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204727-c10m2_drainage/auto-20261204-204727-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "01:24.33",
   "siMin": 4.268778,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1428,7 +1428,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 55.36,
       "hs": 2.5,
@@ -1442,7 +1442,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -1470,7 +1470,7 @@ const DEMOS = [
     "throwables": [
       {
         "m": 0,
-        "p": 0,
+        "p": 1,
         "b": 0
       }
     ],
@@ -1497,17 +1497,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 14,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205426-c10m2_drainage/auto-20261204-205426-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205426-c10m2_drainage/auto-20261204-205426-c10m2_drainage.dem",
-  "id": 14
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205426-c10m2_drainage/auto-20261204-205426-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "02:39.76",
   "siMin": 5.633217,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1515,7 +1515,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 53.03,
       "hs": 3.82,
@@ -1529,7 +1529,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -1549,7 +1549,7 @@ const DEMOS = [
     "med": [
       {
         "kits": 0,
-        "pills": 0,
+        "pills": 1,
         "defibs": 0,
         "adr": 0
       }
@@ -1557,7 +1557,7 @@ const DEMOS = [
     "throwables": [
       {
         "m": 0,
-        "p": 0,
+        "p": 3,
         "b": 0
       }
     ],
@@ -1584,17 +1584,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 15,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205633-c10m2_drainage/auto-20261204-205633-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205633-c10m2_drainage/auto-20261204-205633-c10m2_drainage.dem",
-  "id": 15
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205633-c10m2_drainage/auto-20261204-205633-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "01:43.96",
   "siMin": 5.771086,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1602,7 +1602,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 55.03,
       "hs": 4.4,
@@ -1616,7 +1616,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -1644,7 +1644,7 @@ const DEMOS = [
     "throwables": [
       {
         "m": 0,
-        "p": 0,
+        "p": 1,
         "b": 0
       }
     ],
@@ -1671,17 +1671,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 16,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205957-c10m2_drainage/auto-20261204-205957-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205957-c10m2_drainage/auto-20261204-205957-c10m2_drainage.dem",
-  "id": 16
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205957-c10m2_drainage/auto-20261204-205957-c10m2_drainage.dem"
 },
 {
-  "map": "c10m2_drainage",
+  "map": "c2m5_concert",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "01:21.96",
   "siMin": 6.588052,
-  "date": "2026-12-04",
+  "date": "2026-01-01",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1689,7 +1689,7 @@ const DEMOS = [
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 100,
-      "ci": 0,
+      "ci": 100,
       "tank": 100,
       "acc": 56.97,
       "hs": 5.58,
@@ -1703,7 +1703,7 @@ const DEMOS = [
       100
     ],
     "ci": [
-      0
+      100
     ],
     "tank": [
       100
@@ -1731,7 +1731,7 @@ const DEMOS = [
     "throwables": [
       {
         "m": 0,
-        "p": 0,
+        "p": 1,
         "b": 0
       }
     ],
@@ -1758,9 +1758,9 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 17,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210227-c10m2_drainage/auto-20261204-210227-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210227-c10m2_drainage/auto-20261204-210227-c10m2_drainage.dem",
-  "id": 17
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210227-c10m2_drainage/auto-20261204-210227-c10m2_drainage.dem"
 }
 ];
 
