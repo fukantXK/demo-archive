@@ -72,7 +72,7 @@ function showView(name, keepNav = false) {
 }
 
 /* ===================== Archive ===================== */
-const archiveState = { map: "", category: "", min: "", max: "", sort: "newest", player: "" };
+const archiveState = { map: "", category: "", min: "", max: "", sort: "newest", player: "", view: "grouped" };
 
 function fillMapSelect() {
   const sel = $("#filterMap");
@@ -111,17 +111,13 @@ function filteredDemos() {
   return list;
 }
 
-function renderArchive() {
-  const box = $("#archiveResults");
-  if (!DEMOS.length) {
-    box.innerHTML = '<div class="panel empty-state">暂无数据，等待第一份提交</div>';
-    return;
-  }
-  const list = filteredDemos();
-  if (!list.length) {
-    box.innerHTML = '<div class="panel empty-state">没有匹配的记录</div>';
-    return;
-  }
+function downloadCell(d) {
+  return d.demoUrl
+    ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>`
+    : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`;
+}
+
+function groupedHtml(list) {
   // 分组：campaign -> map -> category
   const byCampaign = new Map();
   for (const d of list) {
@@ -143,7 +139,6 @@ function renderArchive() {
       for (const cat of catOrder) {
         if (!cats.has(cat)) continue;
         const rows = cats.get(cat).sort((a, b) => {
-          // 跟随用户选择的排序方式（之前这里固定按时长倒序，把「最新提交」覆盖了）
           if (archiveState.sort === "newest") {
             return (new Date(b.date) - new Date(a.date)) || (b.id - a.id);
           }
@@ -163,7 +158,7 @@ function renderArchive() {
           html += `<td class="num time">${esc(d.time)}</td>`;
           html += `<td class="num">${fmtNum(d.siMin)}</td>`;
           html += `<td>${formatDate(d.date)}</td>`;
-          html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>` : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`}</td>`;
+          html += `<td>${downloadCell(d)}</td>`;
           html += "</tr>";
         });
         html += "</tbody></table></div>";
@@ -171,7 +166,42 @@ function renderArchive() {
       html += "</div>";
     }
   }
-  box.innerHTML = html;
+  return html;
+}
+
+function flatHtml(list) {
+  let html = '<div class="table-wrap"><table><thead><tr>';
+  html += '<th class="rank">#</th><th>地图</th><th>阵容</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th>';
+  html += "</tr></thead><tbody>";
+  list.forEach((d, i) => {
+    const m = mapById(d.map);
+    html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
+    html += `<td class="rank">${i + 1}</td>`;
+    html += `<td>${esc(m.name)}</td>`;
+    html += `<td>${esc(catLabel(d.category))}</td>`;
+    html += `<td>${playerLinks(d.players)}</td>`;
+    html += `<td class="num time">${esc(d.time)}</td>`;
+    html += `<td class="num">${fmtNum(d.siMin)}</td>`;
+    html += `<td>${formatDate(d.date)}</td>`;
+    html += `<td>${downloadCell(d)}</td>`;
+    html += "</tr>";
+  });
+  html += "</tbody></table></div>";
+  return html;
+}
+
+function renderArchive() {
+  const box = $("#archiveResults");
+  if (!DEMOS.length) {
+    box.innerHTML = '<div class="panel empty-state">暂无数据，等待第一份提交</div>';
+    return;
+  }
+  const list = filteredDemos();
+  if (!list.length) {
+    box.innerHTML = '<div class="panel empty-state">没有匹配的记录</div>';
+    return;
+  }
+  box.innerHTML = archiveState.view === "flat" ? flatHtml(list) : groupedHtml(list);
   $$(".demo-row").forEach((row) => {
     row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
   });
@@ -197,6 +227,7 @@ function bindFilters() {
   $("#filterMax").addEventListener("input", (e) => { archiveState.max = e.target.value; renderArchive(); });
   $("#filterSort").addEventListener("change", (e) => { archiveState.sort = e.target.value; renderArchive(); });
   $("#filterPlayer").addEventListener("input", (e) => { archiveState.player = e.target.value; renderArchive(); });
+  $("#filterView").addEventListener("change", (e) => { archiveState.view = e.target.value; renderArchive(); });
   $("#filterReset").addEventListener("click", () => {
     archiveState.map = "";
     archiveState.category = "";
