@@ -10,6 +10,12 @@ function esc(s) {
     .replace(/"/g, "&quot;");
 }
 
+// 数字显示：整数显示整数（避免 100.0000），小数保留 4 位
+function fmtNum(v) {
+  if (typeof v !== "number" || !isFinite(v)) return "-";
+  return Number.isInteger(v) ? String(v) : v.toFixed(4);
+}
+
 function mapById(id) {
   for (const c of MAPS) {
     const m = c.maps.find((x) => x.id === id);
@@ -146,7 +152,7 @@ function renderArchive() {
           html += `<td class="rank">${i + 1}</td>`;
           html += `<td>${playerLinks(d.players)}</td>`;
           html += `<td class="num time">${esc(d.time)}</td>`;
-          html += `<td class="num">${d.siMin.toFixed(4)}</td>`;
+          html += `<td class="num">${fmtNum(d.siMin)}</td>`;
           html += `<td>${formatDate(d.date)}</td>`;
           html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>` : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`}</td>`;
           html += "</tr>";
@@ -219,7 +225,7 @@ function openDetail(id) {
   let html = "";
   html += `<div class="detail-head">`;
   html += `<div><div class="big-time">${esc(d.time)}</div>`;
-  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))} · SI/min ${d.siMin.toFixed(4)} · ${formatDate(d.date)}</div>`;
+  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))} · SI/min ${fmtNum(d.siMin)} · ${formatDate(d.date)}</div>`;
   html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
 
@@ -227,15 +233,15 @@ function openDetail(id) {
   // 玩家统计
   html += `<div class="panel"><h3>玩家统计（SI% / CI% / Tank%）</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">SI%</th><th class="num">CI%</th><th class="num">Tank%</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
-    html += `<tr><td>${esc(p.name)}</td><td class="num">${(s.si && s.si[i] !== undefined ? s.si[i].toFixed(4) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? s.ci[i].toFixed(4) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? s.tank[i].toFixed(4) : "-")}%</td></tr>`;
+    html += `<tr><td>${esc(p.name)}</td><td class="num">${(s.si && s.si[i] !== undefined ? fmtNum(s.si[i]) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? fmtNum(s.ci[i]) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? fmtNum(s.tank[i]) : "-")}%</td></tr>`;
   });
   html += "</tbody></table></div></div>";
 
   // 武器统计
   html += `<div class="panel"><h3>武器统计</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">命中</th><th class="num">爆头</th><th class="num">友伤出</th><th class="num">友伤受</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
-    const acc = s.acc && s.acc[i] !== undefined ? s.acc[i].toFixed(4) + "%" : "-";
-    const hs = s.hs && s.hs[i] !== undefined ? s.hs[i].toFixed(4) + "%" : "-";
+    const acc = s.acc && s.acc[i] !== undefined ? fmtNum(s.acc[i]) + "%" : "-";
+    const hs = s.hs && s.hs[i] !== undefined ? fmtNum(s.hs[i]) + "%" : "-";
     const fg = s.ffGiven && s.ffGiven[i] !== undefined ? s.ffGiven[i] : "-";
     const ft = s.ffTaken && s.ffTaken[i] !== undefined ? s.ffTaken[i] : "-";
     html += `<tr><td>${esc(p.name)}</td><td class="num">${acc}</td><td class="num">${hs}</td><td class="num">${fg}</td><td class="num">${ft}</td></tr>`;
@@ -253,7 +259,7 @@ function openDetail(id) {
   ];
   for (const [k, v] of items) {
     if (v === undefined) continue;
-    html += `<div class="item">${k}: <b>${typeof v === "number" ? (Number.isInteger(v) ? v : v.toFixed(4)) : esc(v)}</b></div>`;
+    html += `<div class="item">${k}: <b>${typeof v === "number" ? (fmtNum(v)) : esc(v)}</b></div>`;
   }
   html += `</div></div>`;
 
@@ -332,7 +338,7 @@ function renderLeaderboard() {
       html += `<td class="rank">${i + 1}</td>`;
       html += `<td>${playerLinks(d.players)}</td>`;
       html += `<td class="num time">${esc(d.time)}</td>`;
-      html += `<td class="num">${d.siMin.toFixed(4)}</td>`;
+      html += `<td class="num">${fmtNum(d.siMin)}</td>`;
       html += `<td>${formatDate(d.date)}</td>`;
       html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>` : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`}</td>`;
       html += "</tr>";
@@ -408,7 +414,7 @@ function renderStats() {
   $("#siAverages").innerHTML = avg
     .map(
       (a) =>
-        `<div class="bar-row"><span>${esc(a.cat)} (${a.n})</span><div class="bar-track"><div class="bar-fill" style="width:${(a.val / maxAvg) * 100}%"></div></div><span class="bar-val">${a.val.toFixed(4)}</span></div>`
+        `<div class="bar-row"><span>${esc(a.cat)} (${a.n})</span><div class="bar-track"><div class="bar-fill" style="width:${(a.val / maxAvg) * 100}%"></div></div><span class="bar-val">${fmtNum(a.val)}</span></div>`
     )
     .join("");
 }
