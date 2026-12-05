@@ -806,12 +806,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210708-c2m5_concert/auto-20261204-210708-c2m5_concert.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "03:33.80",
   "siMin": 7.015902,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -893,12 +893,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-201924-c10m2_drainage/auto-20261204-201924-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "03:14.43",
   "siMin": 7.714725,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -980,12 +980,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202354-c10m2_drainage/auto-20261204-202354-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "03:57.33",
   "siMin": 7.331459,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1067,12 +1067,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202808-c10m2_drainage/auto-20261204-202808-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "02:43.03",
   "siMin": 6.624409,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1154,12 +1154,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203252-c10m2_drainage/auto-20261204-203252-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "07:08.36",
   "siMin": 9.244416,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1241,12 +1241,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203622-c10m2_drainage/auto-20261204-203622-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "01:45.46",
   "siMin": 6.2579,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1328,12 +1328,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204447-c10m2_drainage/auto-20261204-204447-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "05:59.66",
   "siMin": 7.840591,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1415,12 +1415,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204727-c10m2_drainage/auto-20261204-204727-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "01:24.33",
   "siMin": 4.268778,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1502,12 +1502,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205426-c10m2_drainage/auto-20261204-205426-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "02:39.76",
   "siMin": 5.633217,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1589,12 +1589,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205633-c10m2_drainage/auto-20261204-205633-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "01:43.96",
   "siMin": 5.771086,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
@@ -1676,12 +1676,12 @@ const DEMOS = [
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205957-c10m2_drainage/auto-20261204-205957-c10m2_drainage.dem"
 },
 {
-  "map": "c2m5_concert",
+  "map": "c10m2_drainage",
   "category": "solo",
   "server": "[CSS] Nanjing 1",
   "time": "01:21.96",
   "siMin": 6.588052,
-  "date": "2026-01-01",
+  "date": "2026-12-04",
   "region": "Asia & Oceania",
   "verified": true,
   "players": [
