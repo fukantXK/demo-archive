@@ -454,13 +454,22 @@ function bindNav() {
 
 /* ===================== 初始化 ===================== */
 document.addEventListener("DOMContentLoaded", () => {
-  initTheme();
-  fillMapSelect();
-  bindFilters();
-  bindNav();
-  bindLeaderboardTabs();
-  renderArchive();
-  renderRules();
-  renderStats();
-  renderLeaderboard();
+  // 分步执行：某一步（比如 data.js 加载慢/失败）报错也不影响其他功能，
+  // 尤其是筛选器绑定，避免手机端/慢网络下「筛选点不了」。
+  const safe = (fn, name) => {
+    try {
+      fn();
+    } catch (e) {
+      console.error("[CSS Demo Archive] " + name + " 失败:", e);
+    }
+  };
+  safe(initTheme, "initTheme");
+  safe(fillMapSelect, "fillMapSelect");
+  safe(bindFilters, "bindFilters");
+  safe(bindNav, "bindNav");
+  safe(bindLeaderboardTabs, "bindLeaderboardTabs");
+  safe(renderArchive, "renderArchive");
+  safe(renderRules, "renderRules");
+  safe(renderStats, "renderStats");
+  safe(renderLeaderboard, "renderLeaderboard");
 });
