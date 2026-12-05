@@ -1234,6 +1234,93 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204447-c10m2_drainage/auto-20261204-204447-c10m2_drainage.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204447-c10m2_drainage/auto-20261204-204447-c10m2_drainage.dem",
   "id": 12
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "server": "[CSS] Nanjing 1",
+  "time": "05:59.66",
+  "siMin": 7.840591,
+  "date": "2026-12-04",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "U:1:409055257",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 0,
+      "tank": 100,
+      "acc": 54.47,
+      "hs": 5.51,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "05:59.66"
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      0
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      54.47
+    ],
+    "hs": [
+      5.51
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 6,
+      "smokers": 8,
+      "hunters": 8,
+      "jockeys": 9,
+      "chargers": 9,
+      "spitters": 7,
+      "totalSI": 47,
+      "siMin": 7.840591,
+      "tanks": 4,
+      "tankMin": 0.667284,
+      "commons": 344,
+      "ciMin": 57.386455
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "05:59.66"
+    },
+    "miscEvents": [],
+    "clips": []
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204727-c10m2_drainage/auto-20261204-204727-c10m2_drainage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204727-c10m2_drainage/auto-20261204-204727-c10m2_drainage.dem",
+  "id": 13
 }
 ];
 
