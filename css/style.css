@@ -120,6 +120,12 @@ h2 { font-size: 16px; margin: 20px 0 10px; }
 }
 .filters input[type="number"] { width: 130px; }
 .filters input[type="text"] { width: 160px; }
+/* 移动端/触摸设备加固：确保原生下拉可点、触摸目标够大 */
+.filters select {
+  min-height: 36px; min-width: 110px; cursor: pointer;
+  touch-action: manipulation;
+  -webkit-appearance: menulist;
+}
 
 /* ===================== 表格 ===================== */
 .table-wrap { overflow-x: auto; }
@@ -231,4 +237,13 @@ td.time, .time { font-family: "SFMono-Regular", Consolas, "Liberation Mono", mon
   .main { padding: 16px 14px 40px; }
   th { position: static; }
   .bar-row { grid-template-columns: 120px 1fr 60px; }
+  /* 手机端：筛选器两列排布，触摸目标更大 */
+  .filters select, .filters input[type="number"], .filters input[type="text"] {
+    flex: 1 1 calc(50% - 6px);
+    min-width: 0;
+    min-height: 40px;
+    font-size: 14px;
+  }
+  .filters select { width: auto; }
+  .filters button { flex: 1 1 100%; min-height: 40px; }
 }
