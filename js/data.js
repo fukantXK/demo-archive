@@ -168,6 +168,11 @@ const DEMOS = [
 {
   "map": "c2m5_concert",
   "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "03:17.90",
   "siMin": 0.90955,
@@ -255,6 +260,11 @@ const DEMOS = [
 {
   "map": "c2m5_concert",
   "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "01:50.56",
   "siMin": 1.627977,
@@ -342,6 +352,11 @@ const DEMOS = [
 {
   "map": "c2m5_concert",
   "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "00:50.30",
   "siMin": 1.192841,
@@ -429,6 +444,10 @@ const DEMOS = [
 {
   "map": "c2m5_concert",
   "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "05:00.46",
   "siMin": 2.79565,
@@ -516,6 +535,7 @@ const DEMOS = [
 {
   "map": "c2m5_concert",
   "category": "solo",
+  "bots": [],
   "server": "[CSS] Nanjing 2",
   "time": "06:25.26",
   "siMin": 3.270462,
@@ -603,6 +623,7 @@ const DEMOS = [
 {
   "map": "c2m5_concert",
   "category": "full-team",
+  "bots": [],
   "server": "[CSS] Nanjing 2",
   "time": "34:13.60",
   "siMin": 18.056095,
@@ -780,6 +801,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "03:33.80",
   "siMin": 7.015902,
@@ -867,6 +893,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "03:14.43",
   "siMin": 7.714725,
@@ -954,6 +985,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "03:57.33",
   "siMin": 7.331459,
@@ -1041,6 +1077,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "02:43.03",
   "siMin": 6.624409,
@@ -1128,6 +1169,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "07:08.36",
   "siMin": 9.244416,
@@ -1215,6 +1261,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "01:45.46",
   "siMin": 6.2579,
@@ -1302,6 +1353,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "05:59.66",
   "siMin": 7.840591,
@@ -1389,6 +1445,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "01:24.33",
   "siMin": 4.268778,
@@ -1476,6 +1537,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "02:39.76",
   "siMin": 5.633217,
@@ -1563,6 +1629,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "01:43.96",
   "siMin": 5.771086,
@@ -1650,6 +1721,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Francis",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "01:21.96",
   "siMin": 6.588052,
@@ -1737,6 +1813,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "03:25.20",
   "siMin": 7.017543,
@@ -1824,6 +1905,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "12:11.10",
   "siMin": 11.407467,
@@ -1911,6 +1997,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "02:11.16",
   "siMin": 5.946632,
@@ -1998,6 +2089,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "03:50.33",
   "siMin": 7.554268,
@@ -2085,6 +2181,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "01:31.26",
   "siMin": 5.916727,
@@ -2172,6 +2273,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "06:01.06",
   "siMin": 8.641062,
@@ -2259,6 +2365,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "06:15.39",
   "siMin": 8.790625,
@@ -2346,6 +2457,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "01:34.33",
   "siMin": 6.360429,
@@ -2433,6 +2549,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Zoey",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "00:34.26",
   "siMin": 5.252919,
@@ -2520,6 +2641,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Zoey",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "01:50.46",
   "siMin": 7.060952,
@@ -2607,6 +2733,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Louis",
+    "Zoey",
+    "Francis"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "11:54.23",
   "siMin": 11.928872,
@@ -2694,6 +2825,7 @@ const DEMOS = [
 {
   "map": "c7m3_port",
   "category": "trio",
+  "bots": [],
   "server": "[CSS] Nanjing 2",
   "time": "03:02.76",
   "siMin": 7.878898,
@@ -2841,6 +2973,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Zoey",
+    "Louis",
+    "Francis"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "05:33.46",
   "siMin": 9.536183,
@@ -2928,6 +3065,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Louis",
+    "Zoey",
+    "Francis"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "02:59.50",
   "siMin": 6.350975,
@@ -3015,6 +3157,11 @@ const DEMOS = [
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Zoey",
+    "Louis"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "01:17.86",
   "siMin": 5.393835,
@@ -3095,13 +3242,14 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 32,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-132354-c10m2_drainage/auto-20261205-132354-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-132354-c10m2_drainage/auto-20261205-132354-c10m2_drainage.dem",
-  "id": 32
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-132354-c10m2_drainage/auto-20261205-132354-c10m2_drainage.dem"
 },
 {
   "map": "c7m3_port",
   "category": "full-team",
+  "bots": [],
   "server": "[CSS] Nanjing 2",
   "time": "41:53.70",
   "siMin": 8.831602,
@@ -3272,13 +3420,14 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 33,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-140448-c7m3_port/auto-20261205-140448-c7m3_port.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-140448-c7m3_port/auto-20261205-140448-c7m3_port.dem",
-  "id": 33
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-140448-c7m3_port/auto-20261205-140448-c7m3_port.dem"
 },
 {
   "map": "c7m3_port",
   "category": "full-team",
+  "bots": [],
   "server": "[CSS] Nanjing 2",
   "time": "49:13.13",
   "siMin": 9.020927,
@@ -3449,13 +3598,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 35,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-145208-c7m3_port/auto-20261205-145208-c7m3_port.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-145208-c7m3_port/auto-20261205-145208-c7m3_port.dem",
-  "id": 35
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-145208-c7m3_port/auto-20261205-145208-c7m3_port.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "01:27.23",
   "siMin": 4.126859,
@@ -3536,13 +3690,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 36,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131206-c10m2_drainage/auto-20261205-131206-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131206-c10m2_drainage/auto-20261205-131206-c10m2_drainage.dem",
-  "id": 36
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131206-c10m2_drainage/auto-20261205-131206-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "01:48.46",
   "siMin": 6.084811,
@@ -3623,13 +3782,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 37,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131436-c10m2_drainage/auto-20261205-131436-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131436-c10m2_drainage/auto-20261205-131436-c10m2_drainage.dem",
-  "id": 37
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131436-c10m2_drainage/auto-20261205-131436-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "02:31.96",
   "siMin": 6.317169,
@@ -3710,13 +3874,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 38,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130503-c10m2_drainage/auto-20261205-130503-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130503-c10m2_drainage/auto-20261205-130503-c10m2_drainage.dem",
-  "id": 38
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130503-c10m2_drainage/auto-20261205-130503-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "02:49.39",
   "siMin": 6.375446,
@@ -3797,13 +3966,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 39,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130832-c10m2_drainage/auto-20261205-130832-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130832-c10m2_drainage/auto-20261205-130832-c10m2_drainage.dem",
-  "id": 39
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130832-c10m2_drainage/auto-20261205-130832-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "04:39.26",
   "siMin": 7.734537,
@@ -3884,13 +4058,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 40,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124654-c10m2_drainage/auto-20261205-124654-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124654-c10m2_drainage/auto-20261205-124654-c10m2_drainage.dem",
-  "id": 40
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124654-c10m2_drainage/auto-20261205-124654-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "01:53.93",
   "siMin": 5.79286,
@@ -3971,13 +4150,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 41,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130216-c10m2_drainage/auto-20261205-130216-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130216-c10m2_drainage/auto-20261205-130216-c10m2_drainage.dem",
-  "id": 41
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130216-c10m2_drainage/auto-20261205-130216-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "03:51.73",
   "siMin": 6.990791,
@@ -4058,13 +4242,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 42,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124019-c10m2_drainage/auto-20261205-124019-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124019-c10m2_drainage/auto-20261205-124019-c10m2_drainage.dem",
-  "id": 42
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124019-c10m2_drainage/auto-20261205-124019-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "01:11.83",
   "siMin": 5.011606,
@@ -4145,13 +4334,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 43,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124456-c10m2_drainage/auto-20261205-124456-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124456-c10m2_drainage/auto-20261205-124456-c10m2_drainage.dem",
-  "id": 43
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124456-c10m2_drainage/auto-20261205-124456-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "05:28.00",
   "siMin": 9.329268,
@@ -4232,13 +4426,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 44,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123018-c10m2_drainage/auto-20261205-123018-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123018-c10m2_drainage/auto-20261205-123018-c10m2_drainage.dem",
-  "id": 44
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123018-c10m2_drainage/auto-20261205-123018-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "02:32.20",
   "siMin": 5.913269,
@@ -4319,13 +4518,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 45,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123656-c10m2_drainage/auto-20261205-123656-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123656-c10m2_drainage/auto-20261205-123656-c10m2_drainage.dem",
-  "id": 45
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123656-c10m2_drainage/auto-20261205-123656-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "02:43.23",
   "siMin": 6.616295,
@@ -4406,13 +4610,18 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 46,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-114359-c10m2_drainage/auto-20261205-114359-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-114359-c10m2_drainage/auto-20261205-114359-c10m2_drainage.dem",
-  "id": 46
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-114359-c10m2_drainage/auto-20261205-114359-c10m2_drainage.dem"
 },
 {
   "map": "c10m2_drainage",
   "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
   "server": "[CSS] Nanjing 2",
   "time": "04:49.76",
   "siMin": 8.69665,
@@ -4493,13 +4702,17 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 47,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-122427-c10m2_drainage/auto-20261205-122427-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-122427-c10m2_drainage/auto-20261205-122427-c10m2_drainage.dem",
-  "id": 47
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-122427-c10m2_drainage/auto-20261205-122427-c10m2_drainage.dem"
 },
 {
   "map": "c1m4_atrium",
   "category": "full-team",
+  "bots": [
+    "Coach",
+    "Rochelle"
+  ],
   "server": "[CSS] Nanjing 1",
   "time": "11:11.70",
   "siMin": 6.342114,
@@ -4610,9 +4823,9 @@ const DEMOS = [
     "miscEvents": [],
     "clips": []
   },
+  "id": 48,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-192321-c1m4_atrium/auto-20261205-192321-c1m4_atrium.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-192321-c1m4_atrium/auto-20261205-192321-c1m4_atrium.dem",
-  "id": 48
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-192321-c1m4_atrium/auto-20261205-192321-c1m4_atrium.dem"
 }
 ];
 
