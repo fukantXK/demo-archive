@@ -3011,6 +3011,270 @@ const DEMOS = [
   "id": 31,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-134306-c10m2_drainage/auto-20261205-134306-c10m2_drainage.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-134306-c10m2_drainage/auto-20261205-134306-c10m2_drainage.dem"
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "server": "[CSS] Nanjing 2",
+  "time": "01:17.86",
+  "siMin": 5.393835,
+  "date": "2026-12-05",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 61.5,
+      "hs": 7.96,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:17.86"
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      61.5
+    ],
+    "hs": [
+      7.96
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 1,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 7,
+      "siMin": 5.393835,
+      "tanks": 1,
+      "tankMin": 0.770547,
+      "commons": 54,
+      "ciMin": 41.609588
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:17.86"
+    },
+    "miscEvents": [],
+    "clips": []
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-132354-c10m2_drainage/auto-20261205-132354-c10m2_drainage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-132354-c10m2_drainage/auto-20261205-132354-c10m2_drainage.dem",
+  "id": 32
+},
+{
+  "map": "c7m3_port",
+  "category": "full-team",
+  "server": "[CSS] Nanjing 2",
+  "time": "41:53.70",
+  "siMin": 8.831602,
+  "date": "2026-12-05",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 24,
+      "ci": 37,
+      "tank": 32,
+      "acc": 31.6,
+      "hs": 2.17,
+      "ffGiven": 38,
+      "ffTaken": 16,
+      "alive": "40:14.27"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "si": 19,
+      "ci": 20,
+      "tank": 28,
+      "acc": 38.02,
+      "hs": 2.78,
+      "ffGiven": 13,
+      "ffTaken": 17,
+      "alive": "38:15.57"
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 21,
+      "ci": 21,
+      "tank": 21,
+      "acc": 31.87,
+      "hs": 2.77,
+      "ffGiven": 19,
+      "ffTaken": 13,
+      "alive": "39:24.63"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 36,
+      "ci": 23,
+      "tank": 19,
+      "acc": 44.22,
+      "hs": 3.9,
+      "ffGiven": 4,
+      "ffTaken": 28,
+      "alive": "41:53.70"
+    }
+  ],
+  "stats": {
+    "si": [
+      24,
+      19,
+      21,
+      36
+    ],
+    "ci": [
+      37,
+      20,
+      21,
+      23
+    ],
+    "tank": [
+      32,
+      28,
+      21,
+      19
+    ],
+    "acc": [
+      31.6,
+      38.02,
+      31.87,
+      44.22
+    ],
+    "hs": [
+      2.17,
+      2.78,
+      2.77,
+      3.9
+    ],
+    "ffGiven": [
+      38,
+      13,
+      19,
+      4
+    ],
+    "ffTaken": [
+      16,
+      17,
+      13,
+      28
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 4,
+        "defibs": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 2,
+        "b": 16
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 53,
+      "smokers": 60,
+      "hunters": 70,
+      "jockeys": 62,
+      "chargers": 68,
+      "spitters": 57,
+      "totalSI": 370,
+      "siMin": 8.831602,
+      "tanks": 25,
+      "tankMin": 0.596729,
+      "commons": 2844,
+      "ciMin": 67.883987
+    },
+    "timeAlive": {
+      "full": "41:53.70",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-140448-c7m3_port/auto-20261205-140448-c7m3_port.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-140448-c7m3_port/auto-20261205-140448-c7m3_port.dem",
+  "id": 33
 }
 ];
 
