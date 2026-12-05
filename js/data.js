@@ -5514,7 +5514,7 @@ const DEMOS = [
       "hs": 16.23,
       "ffGiven": 14,
       "ffTaken": 30,
-      "alive": "73:26.70"
+      "alive": "73:22.66"
     },
     {
       "name": "天蛙",
