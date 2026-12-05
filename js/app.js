@@ -146,9 +146,9 @@ function renderArchive() {
           html += `<td class="rank">${i + 1}</td>`;
           html += `<td>${playerLinks(d.players)}</td>`;
           html += `<td class="num time">${esc(d.time)}</td>`;
-          html += `<td class="num">${d.siMin.toFixed(2)}</td>`;
+          html += `<td class="num">${d.siMin.toFixed(4)}</td>`;
           html += `<td>${formatDate(d.date)}</td>`;
-          html += `<td><a class="download-link" href="#" data-id="${d.id}">下载</a></td>`;
+          html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>` : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`}</td>`;
           html += "</tr>";
         });
         html += "</tbody></table></div>";
@@ -162,9 +162,10 @@ function renderArchive() {
   });
   $$(".download-link").forEach((a) => {
     a.addEventListener("click", (e) => {
-      e.preventDefault();
       e.stopPropagation();
-      alert("演示站：下载 demo 需要接入后端文件存储。\n记录 ID: " + a.dataset.id);
+      if (!a.dataset.id) return;
+      e.preventDefault();
+      alert("该记录暂无 demo 文件。\n记录 ID: " + a.dataset.id);
     });
   });
 }
@@ -218,23 +219,23 @@ function openDetail(id) {
   let html = "";
   html += `<div class="detail-head">`;
   html += `<div><div class="big-time">${esc(d.time)}</div>`;
-  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))} · SI/min ${d.siMin.toFixed(2)} · ${formatDate(d.date)}</div>`;
-  html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoMirror)}" target="_blank" rel="noopener" title="国内加速镜像">镜像下载</a>` : ""}` : ""}</div></div>`;
+  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))} · SI/min ${d.siMin.toFixed(4)} · ${formatDate(d.date)}</div>`;
+  html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
 
   html += '<div class="detail-grid">';
   // 玩家统计
   html += `<div class="panel"><h3>玩家统计（SI% / CI% / Tank%）</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">SI%</th><th class="num">CI%</th><th class="num">Tank%</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
-    html += `<tr><td>${esc(p.name)}</td><td class="num">${(s.si && s.si[i] !== undefined ? s.si[i].toFixed(2) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? s.ci[i].toFixed(2) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? s.tank[i].toFixed(2) : "-")}%</td></tr>`;
+    html += `<tr><td>${esc(p.name)}</td><td class="num">${(s.si && s.si[i] !== undefined ? s.si[i].toFixed(4) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? s.ci[i].toFixed(4) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? s.tank[i].toFixed(4) : "-")}%</td></tr>`;
   });
   html += "</tbody></table></div></div>";
 
   // 武器统计
   html += `<div class="panel"><h3>武器统计</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">命中</th><th class="num">爆头</th><th class="num">友伤出</th><th class="num">友伤受</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
-    const acc = s.acc && s.acc[i] !== undefined ? s.acc[i].toFixed(2) + "%" : "-";
-    const hs = s.hs && s.hs[i] !== undefined ? s.hs[i].toFixed(2) + "%" : "-";
+    const acc = s.acc && s.acc[i] !== undefined ? s.acc[i].toFixed(4) + "%" : "-";
+    const hs = s.hs && s.hs[i] !== undefined ? s.hs[i].toFixed(4) + "%" : "-";
     const fg = s.ffGiven && s.ffGiven[i] !== undefined ? s.ffGiven[i] : "-";
     const ft = s.ffTaken && s.ffTaken[i] !== undefined ? s.ffTaken[i] : "-";
     html += `<tr><td>${esc(p.name)}</td><td class="num">${acc}</td><td class="num">${hs}</td><td class="num">${fg}</td><td class="num">${ft}</td></tr>`;
@@ -252,7 +253,7 @@ function openDetail(id) {
   ];
   for (const [k, v] of items) {
     if (v === undefined) continue;
-    html += `<div class="item">${k}: <b>${typeof v === "number" ? (Number.isInteger(v) ? v : v.toFixed(2)) : esc(v)}</b></div>`;
+    html += `<div class="item">${k}: <b>${typeof v === "number" ? (Number.isInteger(v) ? v : v.toFixed(4)) : esc(v)}</b></div>`;
   }
   html += `</div></div>`;
 
@@ -331,9 +332,9 @@ function renderLeaderboard() {
       html += `<td class="rank">${i + 1}</td>`;
       html += `<td>${playerLinks(d.players)}</td>`;
       html += `<td class="num time">${esc(d.time)}</td>`;
-      html += `<td class="num">${d.siMin.toFixed(2)}</td>`;
+      html += `<td class="num">${d.siMin.toFixed(4)}</td>`;
       html += `<td>${formatDate(d.date)}</td>`;
-      html += `<td><a class="download-link" href="#" data-id="${d.id}">下载</a></td>`;
+      html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>` : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`}</td>`;
       html += "</tr>";
     });
     html += "</tbody></table></div>";
@@ -344,9 +345,10 @@ function renderLeaderboard() {
   });
   $$("#lbContent .download-link").forEach((a) => {
     a.addEventListener("click", (e) => {
-      e.preventDefault();
       e.stopPropagation();
-      alert("演示站：下载 demo 需要接入后端文件存储。\n记录 ID: " + a.dataset.id);
+      if (!a.dataset.id) return;
+      e.preventDefault();
+      alert("该记录暂无 demo 文件。\n记录 ID: " + a.dataset.id);
     });
   });
 }
@@ -406,7 +408,7 @@ function renderStats() {
   $("#siAverages").innerHTML = avg
     .map(
       (a) =>
-        `<div class="bar-row"><span>${esc(a.cat)} (${a.n})</span><div class="bar-track"><div class="bar-fill" style="width:${(a.val / maxAvg) * 100}%"></div></div><span class="bar-val">${a.val.toFixed(2)}</span></div>`
+        `<div class="bar-row"><span>${esc(a.cat)} (${a.n})</span><div class="bar-track"><div class="bar-fill" style="width:${(a.val / maxAvg) * 100}%"></div></div><span class="bar-val">${a.val.toFixed(4)}</span></div>`
     )
     .join("");
 }
