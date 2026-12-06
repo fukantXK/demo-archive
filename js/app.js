@@ -281,9 +281,16 @@ function openDetail(id) {
   let html = "";
   html += `<div class="detail-head">`;
   html += `<div><div class="big-time">${esc(d.time)}</div>`;
-  // BOT 补位只对满编场有意义（该杀没杀、由 BOT 顶上）；
-  // 单人/双人/三人的 BOT 是规则要求（多余生还者必须处死），不标注。
-  const botNote = d.bots && d.bots.length && d.category === "full-team" ? `（含 ${d.bots.length} BOT 补位）` : "";
+  // 满编场的 BOT = 该杀没杀（补位）；单人/双人/三人的 BOT 正常应被处死，
+  // 但若 BOT 统计非零（botsAlive），说明它活着参战了（违规），要提示出来。
+  let botNote = "";
+  if (d.bots && d.bots.length) {
+    if (d.category === "full-team") {
+      botNote = `（含 ${d.bots.length} BOT 补位）`;
+    } else if (d.botsAlive && d.botsAlive.length) {
+      botNote = `（<span class="text-warn">⚠ BOT 未处死：${d.botsAlive.map((x) => esc(x)).join("、")}</span>）`;
+    }
+  }
   html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))}${botNote} · SI/min ${fmtNum(d.siMin)} · ${formatDate(d.date)}</div>`;
   html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
