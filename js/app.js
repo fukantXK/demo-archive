@@ -75,17 +75,19 @@ function showView(name, keepNav = false) {
 const archiveState = { map: "", category: "", min: "", max: "", sort: "newest", player: "", view: "grouped" };
 
 function fillMapSelect() {
-  const sel = $("#filterMap");
-  for (const c of MAPS) {
-    const og = document.createElement("optgroup");
-    og.label = c.campaign;
-    for (const m of c.maps) {
-      const o = document.createElement("option");
-      o.value = m.id;
-      o.textContent = m.name;
-      og.appendChild(o);
+  for (const sel of [$("#filterMap"), $("#historyMap")]) {
+    if (!sel) continue;
+    for (const c of MAPS) {
+      const og = document.createElement("optgroup");
+      og.label = c.campaign;
+      for (const m of c.maps) {
+        const o = document.createElement("option");
+        o.value = m.id;
+        o.textContent = m.name;
+        og.appendChild(o);
+      }
+      sel.appendChild(og);
     }
-    sel.appendChild(og);
   }
 }
 
@@ -509,6 +511,128 @@ function renderRules() {
   $("#siReqTable").innerHTML = html;
 }
 
+/* ===================== 记录历史 ===================== */
+function renderHistory() {
+  const mapId = $("#historyMap").value;
+  const cat = $("#historyCategory").value;
+  const box = $("#historyResults");
+  if (!mapId || !cat) {
+    box.innerHTML = '<div class="panel empty-state">请选择地图和阵容后点搜索</div>';
+    return;
+  }
+  const rows = DEMOS.filter((d) => d.map === mapId && d.category === cat).sort(
+    (a, b) => new Date(a.date) - new Date(b.date) || a.id - b.id
+  );
+  if (!rows.length) {
+    box.innerHTML = '<div class="panel empty-state">该地图 + 阵容暂无记录</div>';
+    return;
+  }
+  const map = mapById(mapId);
+  let html = `<div class="panel"><h2>${esc(map.name)} · ${esc(catLabel(cat))}（${rows.length} 条）</h2>`;
+  html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
+  rows.forEach((d, i) => {
+    html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
+    html += `<td class="rank">${i + 1}</td>`;
+    html += `<td>${playerLinks(d.players)}</td>`;
+    html += `<td class="num time">${esc(d.time)}</td>`;
+    html += `<td class="num">${fmtNum(d.siMin)}</td>`;
+    html += `<td>${formatDate(d.date)}</td>`;
+    html += `<td>${downloadCell(d)}</td>`;
+    html += "</tr>";
+  });
+  html += "</tbody></table></div></div>";
+  box.innerHTML = html;
+  $$("#historyResults .demo-row").forEach((row) => {
+    row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
+  });
+  $$("#historyResults .download-link").forEach((a) => {
+    a.addEventListener("click", (e) => e.stopPropagation());
+  });
+}
+
+/* ===================== 荣誉榜 ===================== */
+let honourCat = "full-team";
+
+function secondsToTimeStr(secs) {
+  const m = Math.floor(secs / 60);
+  const s = secs - m * 60;
+  return `${m}:${s.toFixed(2).padStart(5, "0")}`;
+}
+
+function renderHonours() {
+  // 玩家在该阵容下的最高参与成绩（按 steam 去重）
+  const best = new Map();
+  for (const d of DEMOS) {
+    if (d.category !== honourCat) continue;
+    const secs = timeToSeconds(d.time);
+    for (const p of d.players || []) {
+      if (!p.steam) continue;
+      const cur = best.get(p.steam);
+      if (!cur || secs > cur.secs) best.set(p.steam, { name: p.name, secs });
+    }
+  }
+  const box = $("#honourContent");
+  if (!best.size) {
+    box.innerHTML = '<div class="panel empty-state">暂无记录</div>';
+    return;
+  }
+  let maxSecs = 0;
+  for (const v of best.values()) maxSecs = Math.max(maxSecs, v.secs);
+  const top = Math.floor(maxSecs / 600) * 10;
+  const buckets = new Map();
+  for (const [steam, v] of best) {
+    const b = Math.floor(v.secs / 600) * 10;
+    if (!buckets.has(b)) buckets.set(b, []);
+    buckets.get(b).push({ steam, name: v.name, secs: v.secs });
+  }
+  let html = "";
+  for (let b = top; b >= 0; b -= 10) {
+    const list = buckets.get(b);
+    if (!list || !list.length) continue;
+    list.sort((a, z) => z.secs - a.secs);
+    const title = b === 0 ? "10 分钟以下" : `${b}s（${b}~${b + 9} 分钟）`;
+    html += `<div class="panel"><h3>${esc(title)}</h3><div class="kv">`;
+    for (const x of list) {
+      html += `<div class="item"><a class="player-link" href="https://steamcommunity.com/profiles/${x.steam}" target="_blank" rel="noopener">${esc(x.name)}</a> <span class="muted">最高 ${esc(secondsToTimeStr(x.secs))}</span></div>`;
+    }
+    html += `</div></div>`;
+  }
+  box.innerHTML = html;
+}
+
+function bindHonourTabs() {
+  $$("#honourTabs .tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $$("#honourTabs .tab").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      honourCat = btn.dataset.cat;
+      renderHonours();
+    });
+  });
+}
+
+/* ===================== 服务器 ===================== */
+const SERVERS = [
+  {
+    name: "CSS Nanjing 1",
+    region: "Asia & Oceania",
+    mode: "Campaign（战役）/ SourceTV 录制",
+    desc: "中文生存服务器，官方规则服。demo 由服务器自动录制并归档到本站。"
+  }
+];
+
+function renderServers() {
+  let html = "";
+  for (const s of SERVERS) {
+    html += `<div class="panel"><h2>${esc(s.name)}</h2><div class="kv">`;
+    html += `<div class="item">地区：<b>${esc(s.region)}</b></div>`;
+    html += `<div class="item">模式：<b>${esc(s.mode)}</b></div>`;
+    html += `<div class="item">说明：${esc(s.desc)}</div>`;
+    html += `</div></div>`;
+  }
+  $("#serverList").innerHTML = html || '<div class="panel empty-state">暂无服务器</div>';
+}
+
 /* ===================== 导航绑定 ===================== */
 function bindNav() {
   $$(".nav-item").forEach((item) => {
@@ -522,6 +646,9 @@ function bindNav() {
       }
       if (view === "stats") renderStats();
       if (view === "rules") renderRules();
+      if (view === "history") renderHistory();
+      if (view === "honours") renderHonours();
+      if (view === "servers") renderServers();
       showView(view, true);
     });
   });
@@ -544,6 +671,8 @@ document.addEventListener("DOMContentLoaded", () => {
   safe(bindFilters, "bindFilters");
   safe(bindNav, "bindNav");
   safe(bindLeaderboardTabs, "bindLeaderboardTabs");
+  safe(bindHonourTabs, "bindHonourTabs");
+  safe(() => $("#historySearch").addEventListener("click", renderHistory), "bindHistorySearch");
   safe(renderArchive, "renderArchive");
   safe(renderRules, "renderRules");
   safe(renderStats, "renderStats");
