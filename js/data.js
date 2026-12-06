@@ -5658,6 +5658,362 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-200622-c12m2_traintunnel/auto-20261205-200622-c12m2_traintunnel.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-200622-c12m2_traintunnel/auto-20261205-200622-c12m2_traintunnel.dem",
   "id": 53
+},
+{
+  "map": "c4m3_sugarmill_b",
+  "category": "full-team",
+  "bots": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "45:33.53",
+  "siMin": 13.103918,
+  "date": "2026-12-05",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 8,
+      "ci": 57,
+      "tank": 27,
+      "acc": 63.94,
+      "hs": 12.72,
+      "ffGiven": 107,
+      "ffTaken": 9,
+      "alive": "45:33.53"
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "si": 36,
+      "ci": 18,
+      "tank": 24,
+      "acc": 49.01,
+      "hs": 5.26,
+      "ffGiven": 33,
+      "ffTaken": 64,
+      "alive": "45:33.53"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "si": 30,
+      "ci": 16,
+      "tank": 27,
+      "acc": 64.25,
+      "hs": 6.58,
+      "ffGiven": 3,
+      "ffTaken": 61,
+      "alive": "45:33.53"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 26,
+      "ci": 9,
+      "tank": 21,
+      "acc": 50.61,
+      "hs": 4.02,
+      "ffGiven": 13,
+      "ffTaken": 22,
+      "alive": "45:33.53"
+    }
+  ],
+  "stats": {
+    "si": [
+      8,
+      36,
+      30,
+      26
+    ],
+    "ci": [
+      57,
+      18,
+      16,
+      9
+    ],
+    "tank": [
+      27,
+      24,
+      27,
+      21
+    ],
+    "acc": [
+      63.94,
+      49.01,
+      64.25,
+      50.61
+    ],
+    "hs": [
+      12.72,
+      5.26,
+      6.58,
+      4.02
+    ],
+    "ffGiven": [
+      107,
+      33,
+      3,
+      13
+    ],
+    "ffTaken": [
+      9,
+      64,
+      61,
+      22
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 11,
+        "defibs": 0,
+        "adr": 3
+      },
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 3,
+        "pills": 4,
+        "defibs": 0,
+        "adr": 1
+      },
+      {
+        "kits": 3,
+        "pills": 1,
+        "defibs": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 6,
+        "p": 7,
+        "b": 1
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 3,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 82,
+      "smokers": 108,
+      "hunters": 139,
+      "jockeys": 103,
+      "chargers": 77,
+      "spitters": 88,
+      "totalSI": 597,
+      "siMin": 13.103918,
+      "tanks": 97,
+      "tankMin": 2.129112,
+      "commons": 3569,
+      "ciMin": 78.338165
+    },
+    "timeAlive": {
+      "full": "45:33.53",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-222633-c4m3_sugarmill_b/auto-20261205-222633-c4m3_sugarmill_b.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-222633-c4m3_sugarmill_b/auto-20261205-222633-c4m3_sugarmill_b.dem",
+  "id": 54
+},
+{
+  "map": "c5m2_park",
+  "category": "full-team",
+  "bots": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "209:00.46",
+  "siMin": 16.367811,
+  "date": "2026-12-05",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "si": 22,
+      "ci": 22,
+      "tank": 28,
+      "acc": 56.02,
+      "hs": 4.79,
+      "ffGiven": 26,
+      "ffTaken": 31,
+      "alive": "209:00.46"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "si": 14,
+      "ci": 35,
+      "tank": 22,
+      "acc": 66.66,
+      "hs": 5.77,
+      "ffGiven": 10,
+      "ffTaken": 15,
+      "alive": "208:16.63"
+    },
+    {
+      "name": "蹇借€屼...",
+      "steam": "76561199001434815",
+      "si": 29,
+      "ci": 11,
+      "tank": 22,
+      "acc": 46.19,
+      "hs": 3.07,
+      "ffGiven": 31,
+      "ffTaken": 45,
+      "alive": "125:56.33"
+    },
+    {
+      "name": "Seriva",
+      "steam": "76561199479179038",
+      "si": 36,
+      "ci": 33,
+      "tank": 28,
+      "acc": 48.11,
+      "hs": 3.92,
+      "ffGiven": 48,
+      "ffTaken": 24,
+      "alive": "209:00.47"
+    }
+  ],
+  "stats": {
+    "si": [
+      22,
+      14,
+      29,
+      36
+    ],
+    "ci": [
+      22,
+      35,
+      11,
+      33
+    ],
+    "tank": [
+      28,
+      22,
+      22,
+      28
+    ],
+    "acc": [
+      56.02,
+      66.66,
+      46.19,
+      48.11
+    ],
+    "hs": [
+      4.79,
+      5.77,
+      3.07,
+      3.92
+    ],
+    "ffGiven": [
+      26,
+      10,
+      31,
+      48
+    ],
+    "ffTaken": [
+      31,
+      15,
+      45,
+      24
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 6,
+        "pills": 3,
+        "defibs": 0,
+        "adr": 3
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 4,
+        "p": 2,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 456,
+      "smokers": 476,
+      "hunters": 727,
+      "jockeys": 637,
+      "chargers": 627,
+      "spitters": 498,
+      "totalSI": 3421,
+      "siMin": 16.367811,
+      "tanks": 606,
+      "tankMin": 2.899413,
+      "commons": 15062,
+      "ciMin": 72.0643
+    },
+    "timeAlive": {
+      "full": "209:00.46",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": []
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-232821-c5m2_park/auto-20261205-232821-c5m2_park.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-232821-c5m2_park/auto-20261205-232821-c5m2_park.dem",
+  "id": 55
 }
 ];
 
