@@ -617,7 +617,17 @@ const SERVERS = [
     name: "CSS Nanjing 1",
     region: "Asia & Oceania",
     mode: "Campaign（战役）/ SourceTV 录制",
-    desc: "中文生存服务器，官方规则服。demo 由服务器自动录制并归档到本站。"
+    desc: "中文生存服务器，官方规则服。demo 由服务器自动录制并归档到本站。",
+    archive: "https://pan.baidu.com/s/1EnM_bTsLyXhV2burmiPs0w",
+    archivePwd: "1111"
+  },
+  {
+    name: "CSS Nanjing 2",
+    region: "Asia & Oceania",
+    mode: "Campaign（战役）/ SourceTV 录制",
+    desc: "中文生存服务器。demo 由服务器自动录制并归档到本站。",
+    archive: "https://pan.baidu.com/s/1EDePdJ88vcOPUKezfhO38A",
+    archivePwd: "1111"
   }
 ];
 
@@ -628,6 +638,9 @@ function renderServers() {
     html += `<div class="item">地区：<b>${esc(s.region)}</b></div>`;
     html += `<div class="item">模式：<b>${esc(s.mode)}</b></div>`;
     html += `<div class="item">说明：${esc(s.desc)}</div>`;
+    if (s.archive) {
+      html += `<div class="item">网盘存档：<a href="${esc(s.archive)}" target="_blank" rel="noopener">${esc(s.archive)}</a>（提取码 ${esc(s.archivePwd || "")}）</div>`;
+    }
     html += `</div></div>`;
   }
   $("#serverList").innerHTML = html || '<div class="panel empty-state">暂无服务器</div>';
