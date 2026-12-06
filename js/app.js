@@ -292,11 +292,11 @@ function openDetail(id) {
   const medArr = s.med || [];
   const thrArr = s.throwables || [];
   const cell = (v) => (v === undefined || v === null ? "-" : v);
-  html += `<div class="panel"><h3>物品统计</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">医疗包</th><th class="num">药丸</th><th class="num">肾上腺素</th><th class="num">燃烧瓶</th><th class="num">土雷</th><th class="num">胆汁</th></tr></thead><tbody>`;
+  html += `<div class="panel"><h3>物品统计</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">医疗包</th><th class="num">药丸</th><th class="num">肾上腺素</th><th class="num">除颤仪<br><small>用/救</small></th><th class="num">燃烧瓶</th><th class="num">土雷</th><th class="num">胆汁</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
     const m = medArr[i] || {};
     const t = thrArr[i] || {};
-    html += `<tr><td>${esc(p.name)}</td><td class="num">${cell(m.kits)}</td><td class="num">${cell(m.pills)}</td><td class="num">${cell(m.adr)}</td><td class="num">${cell(t.m)}</td><td class="num">${cell(t.p)}</td><td class="num">${cell(t.b)}</td></tr>`;
+    html += `<tr><td>${esc(p.name)}</td><td class="num">${cell(m.kits)}</td><td class="num">${cell(m.pills)}</td><td class="num">${cell(m.adr)}</td><td class="num">${cell(m.defibUsed)}/${cell(m.defibs)}</td><td class="num">${cell(t.m)}</td><td class="num">${cell(t.p)}</td><td class="num">${cell(t.b)}</td></tr>`;
   });
   html += "</tbody></table></div></div>";
 
