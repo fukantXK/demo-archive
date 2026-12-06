@@ -33,6 +33,11 @@
         <a class="nav-item" data-view="leaderboard" data-region="South America">南美</a>
         <a class="nav-item" data-view="leaderboard" data-region="Europe">欧洲</a>
         <a class="nav-item" data-view="leaderboard" data-region="Asia &amp; Oceania">亚洲及大洋洲</a>
+        <a class="nav-item" data-view="history">记录历史</a>
+      </div>
+      <div class="nav-group">
+        <div class="nav-group-title">荣誉</div>
+        <a class="nav-item" data-view="honours">荣誉榜</a>
       </div>
       <div class="nav-group">
         <div class="nav-group-title">个人</div>
@@ -45,6 +50,7 @@
         <a class="nav-item" data-view="rules">常见问题</a>
         <a class="nav-item" data-view="stats">统计</a>
         <a class="nav-item" data-view="personal">提交录像</a>
+        <a class="nav-item" data-view="servers">服务器</a>
       </div>
     </nav>
 
@@ -139,6 +145,41 @@
           <h2>最低 SI 要求</h2>
           <div id="siReqTable" class="table-wrap"></div>
         </div>
+      </section>
+
+      <!-- 记录历史 -->
+      <section class="view hidden" id="view-history">
+        <h1 class="page-title">记录历史</h1>
+        <div class="filters">
+          <select id="historyMap"><option value="">选择地图</option></select>
+          <select id="historyCategory">
+            <option value="">选择阵容</option>
+            <option value="full-team">满编（full-team）</option>
+            <option value="trio">三人（trio）</option>
+            <option value="duo">双人（duo）</option>
+            <option value="solo">单人（solo）</option>
+          </select>
+          <button class="btn" id="historySearch">搜索</button>
+        </div>
+        <div id="historyResults" class="archive-results"></div>
+      </section>
+
+      <!-- 荣誉榜 -->
+      <section class="view hidden" id="view-honours">
+        <h1 class="page-title">荣誉榜</h1>
+        <div class="lb-tabs" id="honourTabs">
+          <button class="tab active" data-cat="full-team">满编</button>
+          <button class="tab" data-cat="trio">三人</button>
+          <button class="tab" data-cat="duo">双人</button>
+          <button class="tab" data-cat="solo">单人</button>
+        </div>
+        <div id="honourContent"></div>
+      </section>
+
+      <!-- 服务器 -->
+      <section class="view hidden" id="view-servers">
+        <h1 class="page-title">服务器</h1>
+        <div id="serverList"></div>
       </section>
 
       <!-- 个人（占位） -->
