@@ -10732,6 +10732,574 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-194243-c11m3_garage/auto-20261206-194243-c11m3_garage.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-194243-c11m3_garage/auto-20261206-194243-c11m3_garage.dem",
   "id": 81
+},
+{
+  "map": "c12m3_bridge",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "57:05.96",
+  "siMin": 12.259313,
+  "date": "2026-12-06",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 26,
+      "ci": 23,
+      "tank": 35,
+      "acc": 46.1,
+      "hs": 2.79,
+      "ffGiven": 6,
+      "ffTaken": 5,
+      "alive": "57:05.96",
+      "deaths": 0
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 24,
+      "ci": 30,
+      "tank": 21,
+      "acc": 44.65,
+      "hs": 3.16,
+      "ffGiven": 4,
+      "ffTaken": 7,
+      "alive": "57:05.96",
+      "deaths": 0
+    },
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "si": 17,
+      "ci": 12,
+      "tank": 23,
+      "acc": 35.12,
+      "hs": 2.22,
+      "ffGiven": 10,
+      "ffTaken": 4,
+      "alive": "56:55.97",
+      "deaths": 1
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "si": 33,
+      "ci": 35,
+      "tank": 21,
+      "acc": 60.4,
+      "hs": 4.09,
+      "ffGiven": 2,
+      "ffTaken": 6,
+      "alive": "57:05.96",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      26,
+      24,
+      17,
+      33
+    ],
+    "ci": [
+      23,
+      30,
+      12,
+      35
+    ],
+    "tank": [
+      35,
+      21,
+      23,
+      21
+    ],
+    "acc": [
+      46.1,
+      44.65,
+      35.12,
+      60.4
+    ],
+    "hs": [
+      2.79,
+      3.16,
+      2.22,
+      4.09
+    ],
+    "ffGiven": [
+      6,
+      4,
+      10,
+      2
+    ],
+    "ffTaken": [
+      5,
+      7,
+      4,
+      6
+    ],
+    "med": [
+      {
+        "kits": 4,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 2
+      },
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 90,
+      "smokers": 136,
+      "hunters": 115,
+      "jockeys": 143,
+      "chargers": 119,
+      "spitters": 97,
+      "totalSI": 700,
+      "siMin": 12.259313,
+      "tanks": 136,
+      "tankMin": 2.381809,
+      "commons": 4679,
+      "ciMin": 81.944755
+    },
+    "timeAlive": {
+      "full": "57:05.96",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 4,
+      "reconnects": 1,
+      "joins": 6,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:13.70",
+          "steam": "U:1:383159959",
+          "name": "墨魉",
+          "action": "join"
+        },
+        {
+          "time": "3:24.27",
+          "steam": "U:1:383159959",
+          "name": "墨魉",
+          "action": "leave"
+        },
+        {
+          "time": "6:52.13",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join"
+        },
+        {
+          "time": "10:32.70",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "leave"
+        },
+        {
+          "time": "16:57.83",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "join"
+        },
+        {
+          "time": "19:03.83",
+          "steam": "U:1:337925014",
+          "name": "Phoenix",
+          "action": "join"
+        },
+        {
+          "time": "22:48.13",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "leave"
+        },
+        {
+          "time": "42:26.43",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join"
+        },
+        {
+          "time": "49:22.67",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "leave"
+        },
+        {
+          "time": "54:21.40",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join"
+        },
+        {
+          "time": "57:05.97",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "57:05.97",
+          "steam": "U:1:337925014",
+          "name": "Phoenix",
+          "action": "switch"
+        },
+        {
+          "time": "57:08.00",
+          "steam": "U:1:337925014",
+          "name": "Phoenix",
+          "action": "switch"
+        },
+        {
+          "time": "57:08.00",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-222020-c12m3_bridge/auto-20261206-222020-c12m3_bridge.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-222020-c12m3_bridge/auto-20261206-222020-c12m3_bridge.dem",
+  "id": 82
+},
+{
+  "map": "c8m2_subway",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "53:40.66",
+  "siMin": 17.642309,
+  "date": "2026-12-06",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 8,
+      "ci": 21,
+      "tank": 22,
+      "acc": 42.08,
+      "hs": 2.33,
+      "ffGiven": 23,
+      "ffTaken": 62,
+      "alive": "53:40.66",
+      "deaths": 0
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "si": 5,
+      "ci": 36,
+      "tank": 25,
+      "acc": 49.94,
+      "hs": 2.82,
+      "ffGiven": 4,
+      "ffTaken": 3,
+      "alive": "49:38.17",
+      "deaths": 1
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "si": 26,
+      "ci": 26,
+      "tank": 38,
+      "acc": 65.83,
+      "hs": 5.32,
+      "ffGiven": 63,
+      "ffTaken": 21,
+      "alive": "53:40.66",
+      "deaths": 0
+    },
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "si": 61,
+      "ci": 17,
+      "tank": 15,
+      "acc": 43.81,
+      "hs": 3.09,
+      "ffGiven": 13,
+      "ffTaken": 17,
+      "alive": "53:40.66",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      8,
+      5,
+      26,
+      61
+    ],
+    "ci": [
+      21,
+      36,
+      26,
+      17
+    ],
+    "tank": [
+      22,
+      25,
+      38,
+      15
+    ],
+    "acc": [
+      42.08,
+      49.94,
+      65.83,
+      43.81
+    ],
+    "hs": [
+      2.33,
+      2.82,
+      5.32,
+      3.09
+    ],
+    "ffGiven": [
+      23,
+      4,
+      63,
+      13
+    ],
+    "ffTaken": [
+      62,
+      3,
+      21,
+      17
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 119,
+      "smokers": 176,
+      "hunters": 207,
+      "jockeys": 147,
+      "chargers": 174,
+      "spitters": 124,
+      "totalSI": 947,
+      "siMin": 17.642309,
+      "tanks": 133,
+      "tankMin": 2.477747,
+      "commons": 4679,
+      "ciMin": 87.168281
+    },
+    "timeAlive": {
+      "full": "53:40.66",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 5,
+      "reconnects": 0,
+      "joins": 4,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:31.30",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave"
+        },
+        {
+          "time": "6:16.23",
+          "steam": "U:1:1280911098",
+          "name": "闪光橘子皮",
+          "action": "leave"
+        },
+        {
+          "time": "15:55.23",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "join"
+        },
+        {
+          "time": "16:35.80",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "leave"
+        },
+        {
+          "time": "26:33.80",
+          "steam": "U:1:303404394",
+          "name": "Myr",
+          "action": "join"
+        },
+        {
+          "time": "27:45.37",
+          "steam": "U:1:303404394",
+          "name": "Myr",
+          "action": "leave"
+        },
+        {
+          "time": "27:46.17",
+          "steam": "U:1:810043509",
+          "name": "幸福人生",
+          "action": "join"
+        },
+        {
+          "time": "32:56.03",
+          "steam": "U:1:810043509",
+          "name": "幸福人生",
+          "action": "leave"
+        },
+        {
+          "time": "37:51.13",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join"
+        },
+        {
+          "time": "53:40.67",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "53:40.67",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "53:40.67",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "53:42.77",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "53:42.77",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "53:42.77",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-232419-c8m2_subway/auto-20261206-232419-c8m2_subway.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-232419-c8m2_subway/auto-20261206-232419-c8m2_subway.dem",
+  "id": 83
 }
 ];
 
