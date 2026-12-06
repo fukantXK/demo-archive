@@ -5882,7 +5882,8 @@ const DEMOS = [
       "hs": 3.07,
       "ffGiven": 31,
       "ffTaken": 45,
-      "alive": "125:56.33"
+      "alive": "125:56.33",
+      "aliveFinal": "209:00.46"
     },
     {
       "name": "Seriva",
@@ -5945,29 +5946,29 @@ const DEMOS = [
         "kits": 1,
         "pills": 1,
         "defibs": 0,
-        "adr": 0,
-        "defibUsed": 0
+        "defibUsed": 0,
+        "adr": 0
       },
       {
         "kits": 6,
         "pills": 3,
         "defibs": 0,
-        "adr": 3,
-        "defibUsed": 0
+        "defibUsed": 0,
+        "adr": 3
       },
       {
         "kits": 1,
         "pills": 1,
         "defibs": 1,
-        "adr": 0,
-        "defibUsed": 0
+        "defibUsed": 0,
+        "adr": 0
       },
       {
         "kits": 2,
         "pills": 3,
         "defibs": 0,
-        "adr": 0,
-        "defibUsed": 1
+        "defibUsed": 1,
+        "adr": 0
       }
     ],
     "throwables": [
@@ -6013,7 +6014,15 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 9,
+      "reconnects": 3,
+      "joins": 11,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null
+    }
   },
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-232821-c5m2_park/auto-20261205-232821-c5m2_park.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-232821-c5m2_park/auto-20261205-232821-c5m2_park.dem",
