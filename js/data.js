@@ -9553,6 +9553,356 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-201232-c5m1_waterfront/auto-20261206-201232-c5m1_waterfront.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-201232-c5m1_waterfront/auto-20261206-201232-c5m1_waterfront.dem",
   "id": 73
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "00:19.16",
+  "siMin": 3.130421,
+  "date": "2026-12-06",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 65.0,
+      "hs": 5.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:19.16",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      65.0
+    ],
+    "hs": [
+      5.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 1,
+      "siMin": 3.130421,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 20,
+      "ciMin": 62.608432
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:19.16"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-200406-c10m2_drainage/auto-20261206-200406-c10m2_drainage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-200406-c10m2_drainage/auto-20261206-200406-c10m2_drainage.dem",
+  "id": 74
+},
+{
+  "map": "c10m3_ranchhouse",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "37:59.56",
+  "siMin": 13.634168,
+  "date": "2026-12-06",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 17,
+      "ci": 33,
+      "tank": 32,
+      "acc": 38.56,
+      "hs": 2.64,
+      "ffGiven": 16,
+      "ffTaken": 14,
+      "alive": "37:46.03",
+      "deaths": 1
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 58,
+      "ci": 13,
+      "tank": 18,
+      "acc": 49.59,
+      "hs": 4.31,
+      "ffGiven": 3,
+      "ffTaken": 12,
+      "alive": "37:59.56",
+      "deaths": 0
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 18,
+      "ci": 37,
+      "tank": 32,
+      "acc": 40.27,
+      "hs": 2.55,
+      "ffGiven": 6,
+      "ffTaken": 2,
+      "alive": "37:59.56",
+      "deaths": 0
+    },
+    {
+      "name": "圆蛤镇突击手皮特",
+      "steam": "76561199007992814",
+      "si": 7,
+      "ci": 16,
+      "tank": 18,
+      "acc": 29.54,
+      "hs": 2.69,
+      "ffGiven": 19,
+      "ffTaken": 16,
+      "alive": "36:15.87",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      17,
+      58,
+      18,
+      7
+    ],
+    "ci": [
+      33,
+      13,
+      37,
+      16
+    ],
+    "tank": [
+      32,
+      18,
+      32,
+      18
+    ],
+    "acc": [
+      38.56,
+      49.59,
+      40.27,
+      29.54
+    ],
+    "hs": [
+      2.64,
+      4.31,
+      2.55,
+      2.69
+    ],
+    "ffGiven": [
+      16,
+      3,
+      6,
+      19
+    ],
+    "ffTaken": [
+      14,
+      12,
+      2,
+      16
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 65,
+      "smokers": 113,
+      "hunters": 94,
+      "jockeys": 88,
+      "chargers": 83,
+      "spitters": 75,
+      "totalSI": 518,
+      "siMin": 13.634168,
+      "tanks": 84,
+      "tankMin": 2.210946,
+      "commons": 2893,
+      "ciMin": 76.146041
+    },
+    "timeAlive": {
+      "full": "37:59.56",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:01.77",
+          "steam": "U:1:1122134108",
+          "name": "天蛙",
+          "action": "switch"
+        },
+        {
+          "time": "1:45.97",
+          "steam": "U:1:1122134108",
+          "name": "天蛙",
+          "action": "switch"
+        },
+        {
+          "time": "19:43.60",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "join"
+        },
+        {
+          "time": "20:03.90",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave"
+        },
+        {
+          "time": "36:54.83",
+          "steam": "U:1:1060918078",
+          "name": "ccccc",
+          "action": "join"
+        },
+        {
+          "time": "37:59.57",
+          "steam": "U:1:1060918078",
+          "name": "ccccc",
+          "action": "switch"
+        },
+        {
+          "time": "38:01.63",
+          "steam": "U:1:1060918078",
+          "name": "ccccc",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-200711-c10m3_ranchhouse/auto-20261206-200711-c10m3_ranchhouse.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-200711-c10m3_ranchhouse/auto-20261206-200711-c10m3_ranchhouse.dem",
+  "id": 75
 }
 ];
 
