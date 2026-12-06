@@ -447,11 +447,23 @@ function renderStats() {
     $("#siAverages").innerHTML = '<div class="empty-state">暂无数据</div>';
     return;
   }
+  // 从全部记录动态聚合（原来读 data.js 里写死的 SITE_STATS 示例值）
+  const playerSet = new Set();
+  let totalTanks = 0, totalCommons = 0, totalSI = 0;
+  for (const d of DEMOS) {
+    for (const p of d.players || []) {
+      if (p.steam) playerSet.add(p.steam);
+    }
+    const tk = (d.stats && d.stats.teamKills) || {};
+    totalTanks += tk.tanks || 0;
+    totalCommons += tk.commons || 0;
+    totalSI += tk.totalSI || 0;
+  }
   const cards = [
-    { label: "总玩家数", value: SITE_STATS.totalPlayers.toLocaleString() },
-    { label: "坦克击杀", value: SITE_STATS.tanksKilled.toLocaleString() },
-    { label: "普通感染者击杀", value: SITE_STATS.commonsKilled.toLocaleString() },
-    { label: "特感击杀", value: SITE_STATS.siKilled.toLocaleString() }
+    { label: "总玩家数", value: playerSet.size.toLocaleString() },
+    { label: "坦克击杀", value: totalTanks.toLocaleString() },
+    { label: "普通感染者击杀", value: totalCommons.toLocaleString() },
+    { label: "特感击杀", value: totalSI.toLocaleString() }
   ];
   $("#statCards").innerHTML = cards
     .map((c) => `<div class="stat-card"><div class="value">${c.value}</div><div class="label">${c.label}</div></div>`)
