@@ -190,7 +190,8 @@ const DEMOS = [
       "hs": 6.25,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "03:17.90"
+      "alive": "03:17.90",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -220,6 +221,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -251,7 +253,41 @@ const DEMOS = [
       "solo": "03:17.90"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 3,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:01.03",
+          "steam": "U:1:309171220",
+          "name": "rd",
+          "action": "switch"
+        },
+        {
+          "time": "3:17.90",
+          "steam": "U:1:309171220",
+          "name": "rd",
+          "action": "switch"
+        },
+        {
+          "time": "3:19.93",
+          "steam": "U:1:309171220",
+          "name": "rd",
+          "action": "switch"
+        },
+        {
+          "time": "3:21.77",
+          "steam": "U:1:309171220",
+          "name": "rd",
+          "action": "leave"
+        }
+      ]
+    }
   },
   "id": 1,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203413-c2m5_concert/auto-20261204-203413-c2m5_concert.dem",
@@ -282,7 +318,8 @@ const DEMOS = [
       "hs": 0.0,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:50.56"
+      "alive": "01:50.56",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -312,6 +349,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -343,7 +381,16 @@ const DEMOS = [
       "solo": "01:50.56"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 2,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203826-c2m5_concert/auto-20261204-203826-c2m5_concert.dem",
@@ -374,7 +421,8 @@ const DEMOS = [
       "hs": 0.0,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "00:50.30"
+      "alive": "00:50.30",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -404,6 +452,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -435,7 +484,16 @@ const DEMOS = [
       "solo": "00:50.30"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 3,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204057-c2m5_concert/auto-20261204-204057-c2m5_concert.dem",
@@ -465,7 +523,8 @@ const DEMOS = [
       "hs": 7.14,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "05:00.46"
+      "alive": "05:00.46",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -495,6 +554,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -526,7 +586,29 @@ const DEMOS = [
       "solo": "05:00.46"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:20.63",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "join"
+        },
+        {
+          "time": "1:20.63",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 4,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204431-c2m5_concert/auto-20261204-204431-c2m5_concert.dem",
@@ -553,7 +635,8 @@ const DEMOS = [
       "hs": 8.16,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "06:25.26"
+      "alive": "06:25.26",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -583,6 +666,7 @@ const DEMOS = [
         "kits": 2,
         "pills": 3,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -614,7 +698,29 @@ const DEMOS = [
       "solo": "06:25.26"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:33.00",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join"
+        },
+        {
+          "time": "0:33.00",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 5,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205105-c2m5_concert/auto-20261204-205105-c2m5_concert.dem",
@@ -641,7 +747,8 @@ const DEMOS = [
       "hs": 5.31,
       "ffGiven": 83,
       "ffTaken": 9,
-      "alive": "34:13.60"
+      "alive": "34:13.60",
+      "deaths": 0
     },
     {
       "name": "Vanilla",
@@ -653,7 +760,8 @@ const DEMOS = [
       "hs": 3.51,
       "ffGiven": 0,
       "ffTaken": 13,
-      "alive": "31:19.13"
+      "alive": "31:19.13",
+      "deaths": 1
     },
     {
       "name": "ヰ世界情緒",
@@ -665,7 +773,8 @@ const DEMOS = [
       "hs": 5.96,
       "ffGiven": 0,
       "ffTaken": 64,
-      "alive": "33:36.53"
+      "alive": "33:36.53",
+      "deaths": 1
     },
     {
       "name": "小龙虾",
@@ -677,7 +786,8 @@ const DEMOS = [
       "hs": 7.66,
       "ffGiven": 9,
       "ffTaken": 6,
-      "alive": "33:16.60"
+      "alive": "33:16.60",
+      "deaths": 1
     }
   ],
   "stats": {
@@ -728,24 +838,28 @@ const DEMOS = [
         "kits": 1,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 1
       },
       {
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 0,
         "pills": 3,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 0,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -792,7 +906,131 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 6,
+      "teamSwitches": 11,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:53.67",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join"
+        },
+        {
+          "time": "8:57.57",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "leave"
+        },
+        {
+          "time": "9:08.57",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join"
+        },
+        {
+          "time": "9:09.67",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        },
+        {
+          "time": "9:37.80",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join"
+        },
+        {
+          "time": "19:19.50",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "join"
+        },
+        {
+          "time": "23:42.70",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "join"
+        },
+        {
+          "time": "24:48.77",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "leave"
+        },
+        {
+          "time": "29:05.30",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join"
+        },
+        {
+          "time": "34:13.60",
+          "steam": "U:1:1414961663",
+          "name": "moY",
+          "action": "switch"
+        },
+        {
+          "time": "34:13.60",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "34:13.60",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "34:13.60",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "34:13.60",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "34:15.60",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "34:15.60",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "34:15.60",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "34:15.60",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "34:15.60",
+          "steam": "U:1:1414961663",
+          "name": "moY",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 6,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210708-c2m5_concert/auto-20261204-210708-c2m5_concert.dem",
@@ -823,7 +1061,8 @@ const DEMOS = [
       "hs": 5.13,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "03:33.80"
+      "alive": "03:33.80",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -853,6 +1092,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -884,7 +1124,16 @@ const DEMOS = [
       "solo": "03:33.80"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 7,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-201924-c10m2_drainage/auto-20261204-201924-c10m2_drainage.dem",
@@ -915,7 +1164,8 @@ const DEMOS = [
       "hs": 7.22,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "03:14.43"
+      "alive": "03:14.43",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -945,6 +1195,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -976,7 +1227,16 @@ const DEMOS = [
       "solo": "03:14.43"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 8,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202354-c10m2_drainage/auto-20261204-202354-c10m2_drainage.dem",
@@ -1007,7 +1267,8 @@ const DEMOS = [
       "hs": 4.42,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "03:57.33"
+      "alive": "03:57.33",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1037,6 +1298,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -1068,7 +1330,16 @@ const DEMOS = [
       "solo": "03:57.33"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 9,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202808-c10m2_drainage/auto-20261204-202808-c10m2_drainage.dem",
@@ -1099,7 +1370,8 @@ const DEMOS = [
       "hs": 6.01,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "02:43.03"
+      "alive": "02:43.03",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1129,6 +1401,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -1160,7 +1433,16 @@ const DEMOS = [
       "solo": "02:43.03"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 10,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203252-c10m2_drainage/auto-20261204-203252-c10m2_drainage.dem",
@@ -1191,7 +1473,8 @@ const DEMOS = [
       "hs": 4.13,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "07:08.36"
+      "alive": "07:08.36",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1221,6 +1504,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 1
       }
     ],
@@ -1252,7 +1536,16 @@ const DEMOS = [
       "solo": "07:08.36"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 11,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203622-c10m2_drainage/auto-20261204-203622-c10m2_drainage.dem",
@@ -1283,7 +1576,8 @@ const DEMOS = [
       "hs": 4.48,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:45.46"
+      "alive": "01:45.46",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1313,6 +1607,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -1344,7 +1639,16 @@ const DEMOS = [
       "solo": "01:45.46"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 12,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204447-c10m2_drainage/auto-20261204-204447-c10m2_drainage.dem",
@@ -1375,7 +1679,8 @@ const DEMOS = [
       "hs": 5.51,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "05:59.66"
+      "alive": "05:59.66",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1405,6 +1710,7 @@ const DEMOS = [
         "kits": 1,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -1436,7 +1742,16 @@ const DEMOS = [
       "solo": "05:59.66"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 13,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204727-c10m2_drainage/auto-20261204-204727-c10m2_drainage.dem",
@@ -1467,7 +1782,8 @@ const DEMOS = [
       "hs": 2.5,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:24.33"
+      "alive": "01:24.33",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1497,6 +1813,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -1528,7 +1845,16 @@ const DEMOS = [
       "solo": "01:24.33"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 14,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205426-c10m2_drainage/auto-20261204-205426-c10m2_drainage.dem",
@@ -1559,7 +1885,8 @@ const DEMOS = [
       "hs": 3.82,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "02:39.76"
+      "alive": "02:39.76",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1589,6 +1916,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -1620,7 +1948,16 @@ const DEMOS = [
       "solo": "02:39.76"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 15,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205633-c10m2_drainage/auto-20261204-205633-c10m2_drainage.dem",
@@ -1651,7 +1988,8 @@ const DEMOS = [
       "hs": 4.4,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:43.96"
+      "alive": "01:43.96",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1681,6 +2019,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -1712,7 +2051,16 @@ const DEMOS = [
       "solo": "01:43.96"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 16,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205957-c10m2_drainage/auto-20261204-205957-c10m2_drainage.dem",
@@ -1743,7 +2091,8 @@ const DEMOS = [
       "hs": 5.58,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:21.96"
+      "alive": "01:21.96",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1773,6 +2122,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -1804,7 +2154,16 @@ const DEMOS = [
       "solo": "01:21.96"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 17,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210227-c10m2_drainage/auto-20261204-210227-c10m2_drainage.dem",
@@ -1835,7 +2194,8 @@ const DEMOS = [
       "hs": 5.43,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "03:25.20"
+      "alive": "03:25.20",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1865,6 +2225,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -1896,7 +2257,16 @@ const DEMOS = [
       "solo": "03:25.20"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 18,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-114755-c10m2_drainage/auto-20261205-114755-c10m2_drainage.dem",
@@ -1927,7 +2297,8 @@ const DEMOS = [
       "hs": 3.16,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "12:11.10"
+      "alive": "12:11.10",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -1957,6 +2328,7 @@ const DEMOS = [
         "kits": 2,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 2
       }
     ],
@@ -1988,7 +2360,47 @@ const DEMOS = [
       "solo": "12:11.10"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "4:34.57",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join"
+        },
+        {
+          "time": "4:34.57",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "4:35.07",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "12:11.10",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "12:13.17",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 19,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-115251-c10m2_drainage/auto-20261205-115251-c10m2_drainage.dem",
@@ -2019,7 +2431,8 @@ const DEMOS = [
       "hs": 4.51,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "2:10.70"
+      "alive": "02:11.16",
+      "deaths": 1
     }
   ],
   "stats": {
@@ -2049,6 +2462,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -2080,7 +2494,29 @@ const DEMOS = [
       "solo": "02:11.16"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:11.17",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "2:13.23",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 20,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-120843-c10m2_drainage/auto-20261205-120843-c10m2_drainage.dem",
@@ -2111,7 +2547,8 @@ const DEMOS = [
       "hs": 5.59,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "3:50.27"
+      "alive": "03:50.33",
+      "deaths": 1
     }
   ],
   "stats": {
@@ -2141,6 +2578,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -2172,7 +2610,29 @@ const DEMOS = [
       "solo": "03:50.33"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:50.33",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "3:52.37",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 21,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-121151-c10m2_drainage/auto-20261205-121151-c10m2_drainage.dem",
@@ -2203,7 +2663,8 @@ const DEMOS = [
       "hs": 5.15,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:31.26"
+      "alive": "01:31.26",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -2233,6 +2694,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -2264,7 +2726,29 @@ const DEMOS = [
       "solo": "01:31.26"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:31.27",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "1:33.27",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 22,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-120618-c10m2_drainage/auto-20261205-120618-c10m2_drainage.dem",
@@ -2295,7 +2779,8 @@ const DEMOS = [
       "hs": 4.3,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "06:01.06"
+      "alive": "06:01.06",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -2325,6 +2810,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -2356,7 +2842,29 @@ const DEMOS = [
       "solo": "06:01.06"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "6:01.07",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "6:03.17",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 23,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-121635-c10m2_drainage/auto-20261205-121635-c10m2_drainage.dem",
@@ -2387,7 +2895,8 @@ const DEMOS = [
       "hs": 4.83,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "06:15.39"
+      "alive": "06:15.39",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -2417,6 +2926,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 3,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -2448,7 +2958,16 @@ const DEMOS = [
       "solo": "06:15.39"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 24,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-125231-c10m2_drainage/auto-20261205-125231-c10m2_drainage.dem",
@@ -2479,7 +2998,8 @@ const DEMOS = [
       "hs": 6.47,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:34.33"
+      "alive": "01:34.33",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -2509,6 +3029,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -2540,7 +3061,16 @@ const DEMOS = [
       "solo": "01:34.33"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 25,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-125949-c10m2_drainage/auto-20261205-125949-c10m2_drainage.dem",
@@ -2571,7 +3101,8 @@ const DEMOS = [
       "hs": 2.68,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "00:34.26"
+      "alive": "00:34.26",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -2601,6 +3132,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -2632,7 +3164,16 @@ const DEMOS = [
       "solo": "00:34.26"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 26,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-133224-c10m2_drainage/auto-20261205-133224-c10m2_drainage.dem",
@@ -2663,7 +3204,8 @@ const DEMOS = [
       "hs": 4.74,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:50.46"
+      "alive": "01:50.46",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -2693,6 +3235,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -2724,7 +3267,16 @@ const DEMOS = [
       "solo": "01:50.46"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 27,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-133359-c10m2_drainage/auto-20261205-133359-c10m2_drainage.dem",
@@ -2755,7 +3307,8 @@ const DEMOS = [
       "hs": 3.91,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "11:54.23"
+      "alive": "11:54.23",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -2785,6 +3338,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 5,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 2
       }
     ],
@@ -2816,7 +3370,41 @@ const DEMOS = [
       "solo": "11:54.23"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "11:54.23",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "11:54.23",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "11:56.33",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "11:56.33",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 28,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-134644-c10m2_drainage/auto-20261205-134644-c10m2_drainage.dem",
@@ -2843,7 +3431,8 @@ const DEMOS = [
       "hs": 2.73,
       "ffGiven": 6,
       "ffTaken": 0,
-      "alive": "03:02.76"
+      "alive": "03:02.76",
+      "deaths": 0
     },
     {
       "name": "No_Name_NoNa",
@@ -2855,7 +3444,8 @@ const DEMOS = [
       "hs": 2.19,
       "ffGiven": 0,
       "ffTaken": 4,
-      "alive": "03:02.76"
+      "alive": "03:02.76",
+      "deaths": 0
     },
     {
       "name": "无云",
@@ -2867,7 +3457,8 @@ const DEMOS = [
       "hs": 9.79,
       "ffGiven": 0,
       "ffTaken": 2,
-      "alive": "03:02.76"
+      "alive": "03:02.76",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -2911,18 +3502,21 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -2964,7 +3558,29 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:00.00",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join"
+        },
+        {
+          "time": "0:00.00",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 29,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-140048-c7m3_port/auto-20261205-140048-c7m3_port.dem",
@@ -2995,7 +3611,8 @@ const DEMOS = [
       "hs": 5.13,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "5:33.30"
+      "alive": "05:33.46",
+      "deaths": 1
     }
   ],
   "stats": {
@@ -3025,6 +3642,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -3056,7 +3674,47 @@ const DEMOS = [
       "solo": "05:33.46"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "5:10.87",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "join"
+        },
+        {
+          "time": "5:10.87",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "5:15.40",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "5:33.47",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "5:35.47",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 30,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-133635-c10m2_drainage/auto-20261205-133635-c10m2_drainage.dem",
@@ -3087,7 +3745,8 @@ const DEMOS = [
       "hs": 3.94,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "02:59.50"
+      "alive": "02:59.50",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -3117,6 +3776,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -3148,7 +3808,59 @@ const DEMOS = [
       "solo": "02:59.50"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join"
+        },
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "0:00.00",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "0:01.03",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "0:01.03",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 31,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-134306-c10m2_drainage/auto-20261205-134306-c10m2_drainage.dem",
@@ -3179,7 +3891,8 @@ const DEMOS = [
       "hs": 7.96,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:17.86"
+      "alive": "01:17.86",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -3209,6 +3922,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -3240,7 +3954,16 @@ const DEMOS = [
       "solo": "01:17.86"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 32,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-132354-c10m2_drainage/auto-20261205-132354-c10m2_drainage.dem",
@@ -3267,7 +3990,8 @@ const DEMOS = [
       "hs": 2.17,
       "ffGiven": 38,
       "ffTaken": 16,
-      "alive": "40:14.27"
+      "alive": "40:14.27",
+      "deaths": 1
     },
     {
       "name": "Eternity",
@@ -3279,7 +4003,8 @@ const DEMOS = [
       "hs": 2.78,
       "ffGiven": 13,
       "ffTaken": 17,
-      "alive": "38:15.57"
+      "alive": "38:15.57",
+      "deaths": 1
     },
     {
       "name": "No_Name_NoNa",
@@ -3291,7 +4016,8 @@ const DEMOS = [
       "hs": 2.77,
       "ffGiven": 19,
       "ffTaken": 13,
-      "alive": "39:24.63"
+      "alive": "39:24.63",
+      "deaths": 1
     },
     {
       "name": "无云",
@@ -3303,7 +4029,8 @@ const DEMOS = [
       "hs": 3.9,
       "ffGiven": 4,
       "ffTaken": 28,
-      "alive": "41:53.70"
+      "alive": "41:53.70",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -3354,24 +4081,28 @@ const DEMOS = [
         "kits": 2,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 1,
         "pills": 4,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 1
       },
       {
         "kits": 1,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -3418,7 +4149,53 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "6:06.03",
+          "steam": "U:1:852156918",
+          "name": "仙人",
+          "action": "join"
+        },
+        {
+          "time": "40:34.87",
+          "steam": "U:1:1044843567",
+          "name": "Sugar Maple",
+          "action": "join"
+        },
+        {
+          "time": "41:53.70",
+          "steam": "U:1:852156918",
+          "name": "仙人",
+          "action": "switch"
+        },
+        {
+          "time": "41:53.70",
+          "steam": "U:1:1044843567",
+          "name": "Sugar Maple",
+          "action": "switch"
+        },
+        {
+          "time": "41:55.77",
+          "steam": "U:1:1044843567",
+          "name": "Sugar Maple",
+          "action": "switch"
+        },
+        {
+          "time": "41:55.77",
+          "steam": "U:1:852156918",
+          "name": "仙人",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 33,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-140448-c7m3_port/auto-20261205-140448-c7m3_port.dem",
@@ -3445,7 +4222,8 @@ const DEMOS = [
       "hs": 2.12,
       "ffGiven": 29,
       "ffTaken": 13,
-      "alive": "49:13.13"
+      "alive": "49:13.13",
+      "deaths": 0
     },
     {
       "name": "Eternity",
@@ -3457,7 +4235,8 @@ const DEMOS = [
       "hs": 2.97,
       "ffGiven": 10,
       "ffTaken": 10,
-      "alive": "45:03.40"
+      "alive": "45:03.40",
+      "deaths": 1
     },
     {
       "name": "No_Name_NoNa",
@@ -3469,7 +4248,8 @@ const DEMOS = [
       "hs": 2.55,
       "ffGiven": 10,
       "ffTaken": 14,
-      "alive": "46:06.10"
+      "alive": "46:06.10",
+      "deaths": 1
     },
     {
       "name": "无云",
@@ -3481,7 +4261,8 @@ const DEMOS = [
       "hs": 3.46,
       "ffGiven": 6,
       "ffTaken": 18,
-      "alive": "47:35.60"
+      "alive": "47:35.60",
+      "deaths": 1
     }
   ],
   "stats": {
@@ -3532,24 +4313,28 @@ const DEMOS = [
         "kits": 0,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 1
       },
       {
         "kits": 3,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 1,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 0,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -3596,7 +4381,71 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 3,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "14:42.63",
+          "steam": "U:1:852156918",
+          "name": "仙人",
+          "action": "leave"
+        },
+        {
+          "time": "16:33.50",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join"
+        },
+        {
+          "time": "16:45.13",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "leave"
+        },
+        {
+          "time": "33:40.60",
+          "steam": "U:1:344582814",
+          "name": "海源Ockun",
+          "action": "join"
+        },
+        {
+          "time": "34:16.50",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join"
+        },
+        {
+          "time": "49:13.13",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "49:13.13",
+          "steam": "U:1:344582814",
+          "name": "海源Ockun",
+          "action": "switch"
+        },
+        {
+          "time": "49:15.17",
+          "steam": "U:1:344582814",
+          "name": "海源Ockun",
+          "action": "switch"
+        },
+        {
+          "time": "49:15.17",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 35,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-145208-c7m3_port/auto-20261205-145208-c7m3_port.dem",
@@ -3627,7 +4476,8 @@ const DEMOS = [
       "hs": 3.07,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:27.23"
+      "alive": "01:27.23",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -3657,6 +4507,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -3688,7 +4539,16 @@ const DEMOS = [
       "solo": "01:27.23"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 36,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131206-c10m2_drainage/auto-20261205-131206-c10m2_drainage.dem",
@@ -3719,7 +4579,8 @@ const DEMOS = [
       "hs": 6.19,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:48.46"
+      "alive": "01:48.46",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -3749,6 +4610,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -3780,7 +4642,16 @@ const DEMOS = [
       "solo": "01:48.46"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 37,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131436-c10m2_drainage/auto-20261205-131436-c10m2_drainage.dem",
@@ -3811,7 +4682,8 @@ const DEMOS = [
       "hs": 4.68,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "02:31.96"
+      "alive": "02:31.96",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -3841,6 +4713,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -3872,7 +4745,16 @@ const DEMOS = [
       "solo": "02:31.96"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 38,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130503-c10m2_drainage/auto-20261205-130503-c10m2_drainage.dem",
@@ -3903,7 +4785,8 @@ const DEMOS = [
       "hs": 4.77,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "02:49.39"
+      "alive": "02:49.39",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -3933,6 +4816,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -3964,7 +4848,16 @@ const DEMOS = [
       "solo": "02:49.39"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 39,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130832-c10m2_drainage/auto-20261205-130832-c10m2_drainage.dem",
@@ -3995,7 +4888,8 @@ const DEMOS = [
       "hs": 4.19,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "04:39.26"
+      "alive": "04:39.26",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -4025,6 +4919,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -4056,7 +4951,16 @@ const DEMOS = [
       "solo": "04:39.26"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 40,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124654-c10m2_drainage/auto-20261205-124654-c10m2_drainage.dem",
@@ -4087,7 +4991,8 @@ const DEMOS = [
       "hs": 6.21,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:53.93"
+      "alive": "01:53.93",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -4117,6 +5022,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -4148,7 +5054,16 @@ const DEMOS = [
       "solo": "01:53.93"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 41,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130216-c10m2_drainage/auto-20261205-130216-c10m2_drainage.dem",
@@ -4179,7 +5094,8 @@ const DEMOS = [
       "hs": 4.23,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "03:51.73"
+      "alive": "03:51.73",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -4209,6 +5125,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -4240,7 +5157,16 @@ const DEMOS = [
       "solo": "03:51.73"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 42,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124019-c10m2_drainage/auto-20261205-124019-c10m2_drainage.dem",
@@ -4271,7 +5197,8 @@ const DEMOS = [
       "hs": 5.78,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "01:11.83"
+      "alive": "01:11.83",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -4301,6 +5228,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -4332,7 +5260,16 @@ const DEMOS = [
       "solo": "01:11.83"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 43,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124456-c10m2_drainage/auto-20261205-124456-c10m2_drainage.dem",
@@ -4363,7 +5300,8 @@ const DEMOS = [
       "hs": 5.13,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "05:28.00"
+      "alive": "05:28.00",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -4393,6 +5331,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -4424,7 +5363,16 @@ const DEMOS = [
       "solo": "05:28.00"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 44,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123018-c10m2_drainage/auto-20261205-123018-c10m2_drainage.dem",
@@ -4455,7 +5403,8 @@ const DEMOS = [
       "hs": 6.13,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "02:32.20"
+      "alive": "02:32.20",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -4485,6 +5434,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -4516,7 +5466,16 @@ const DEMOS = [
       "solo": "02:32.20"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
   },
   "id": 45,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123656-c10m2_drainage/auto-20261205-123656-c10m2_drainage.dem",
@@ -4547,7 +5506,8 @@ const DEMOS = [
       "hs": 5.74,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "2:48.13"
+      "alive": "02:43.23",
+      "deaths": 1
     }
   ],
   "stats": {
@@ -4577,6 +5537,7 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -4608,7 +5569,47 @@ const DEMOS = [
       "solo": "02:43.23"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:27.63",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join"
+        },
+        {
+          "time": "2:27.63",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        },
+        {
+          "time": "2:28.17",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        },
+        {
+          "time": "2:43.23",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        },
+        {
+          "time": "2:45.27",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 46,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-114359-c10m2_drainage/auto-20261205-114359-c10m2_drainage.dem",
@@ -4639,7 +5640,8 @@ const DEMOS = [
       "hs": 5.34,
       "ffGiven": 0,
       "ffTaken": 0,
-      "alive": "04:49.76"
+      "alive": "04:49.76",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -4669,6 +5671,7 @@ const DEMOS = [
         "kits": 1,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -4700,7 +5703,23 @@ const DEMOS = [
       "solo": "04:49.76"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:47.53",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave"
+        }
+      ]
+    }
   },
   "id": 47,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-122427-c10m2_drainage/auto-20261205-122427-c10m2_drainage.dem",
@@ -4730,7 +5749,8 @@ const DEMOS = [
       "hs": 5.86,
       "ffGiven": 1,
       "ffTaken": 9,
-      "alive": "8:45.77"
+      "alive": "8:45.77",
+      "deaths": 1
     },
     {
       "name": "天蛙",
@@ -4742,7 +5762,8 @@ const DEMOS = [
       "hs": 7.05,
       "ffGiven": 9,
       "ffTaken": 0,
-      "alive": "11:11.70"
+      "alive": "11:11.70",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -4779,12 +5800,14 @@ const DEMOS = [
         "kits": 0,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 1,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -4821,7 +5844,47 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:57.20",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "join"
+        },
+        {
+          "time": "4:08.23",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "4:12.73",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "11:11.70",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "11:13.77",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "id": 48,
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-192321-c1m4_atrium/auto-20261205-192321-c1m4_atrium.dem",
@@ -4850,7 +5913,8 @@ const DEMOS = [
       "hs": 7.48,
       "ffGiven": 17,
       "ffTaken": 43,
-      "alive": "16:32.50"
+      "alive": "16:32.50",
+      "deaths": 1
     },
     {
       "name": "天蛙",
@@ -4862,7 +5926,8 @@ const DEMOS = [
       "hs": 5.09,
       "ffGiven": 6,
       "ffTaken": 9,
-      "alive": "19:00.46"
+      "alive": "19:00.46",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -4899,12 +5964,14 @@ const DEMOS = [
         "kits": 1,
         "pills": 3,
         "defibs": 0,
+        "defibUsed": 1,
         "adr": 1
       },
       {
         "kits": 1,
         "pills": 3,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 2
       }
     ],
@@ -4941,7 +6008,35 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "4:01.73",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "leave"
+        },
+        {
+          "time": "5:28.70",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join"
+        },
+        {
+          "time": "5:28.70",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-193551-c1m4_atrium/auto-20261205-193551-c1m4_atrium.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-193551-c1m4_atrium/auto-20261205-193551-c1m4_atrium.dem",
@@ -4968,7 +6063,8 @@ const DEMOS = [
       "hs": 9.4,
       "ffGiven": 46,
       "ffTaken": 59,
-      "alive": "12:29.17"
+      "alive": "12:29.17",
+      "deaths": 1
     },
     {
       "name": "仙人",
@@ -4980,7 +6076,8 @@ const DEMOS = [
       "hs": 2.87,
       "ffGiven": 57,
       "ffTaken": 44,
-      "alive": "32:31.33"
+      "alive": "32:31.33",
+      "deaths": 1
     },
     {
       "name": "爆刘继芬",
@@ -4992,7 +6089,8 @@ const DEMOS = [
       "hs": 4.0,
       "ffGiven": 21,
       "ffTaken": 12,
-      "alive": "30:39.30"
+      "alive": "30:39.30",
+      "deaths": 1
     },
     {
       "name": "No_Name_NoNa",
@@ -5004,7 +6102,8 @@ const DEMOS = [
       "hs": 3.28,
       "ffGiven": 43,
       "ffTaken": 52,
-      "alive": "33:02.36"
+      "alive": "33:02.36",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -5054,25 +6153,29 @@ const DEMOS = [
       {
         "kits": 2,
         "pills": 9,
-        "defibs": 0,
+        "defibs": 1,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 2,
         "pills": 4,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 3
       },
       {
         "kits": 3,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 2,
         "pills": 3,
         "defibs": 0,
+        "defibUsed": 1,
         "adr": 0
       }
     ],
@@ -5119,7 +6222,29 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "33:02.37",
+          "steam": "U:1:1060918078",
+          "name": "ccccc",
+          "action": "switch"
+        },
+        {
+          "time": "33:04.37",
+          "steam": "U:1:1060918078",
+          "name": "ccccc",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-195150-c8m4_interior/auto-20261205-195150-c8m4_interior.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-195150-c8m4_interior/auto-20261205-195150-c8m4_interior.dem",
@@ -5146,7 +6271,8 @@ const DEMOS = [
       "hs": 9.92,
       "ffGiven": 18,
       "ffTaken": 39,
-      "alive": "38:00.43"
+      "alive": "38:00.43",
+      "deaths": 1
     },
     {
       "name": "仙人",
@@ -5158,7 +6284,8 @@ const DEMOS = [
       "hs": 2.81,
       "ffGiven": 36,
       "ffTaken": 20,
-      "alive": "35:03.50"
+      "alive": "35:03.50",
+      "deaths": 1
     },
     {
       "name": "爆刘继芬",
@@ -5170,7 +6297,8 @@ const DEMOS = [
       "hs": 3.54,
       "ffGiven": 33,
       "ffTaken": 29,
-      "alive": "38:01.17"
+      "alive": "38:01.17",
+      "deaths": 1
     },
     {
       "name": "No_Name_NoNa",
@@ -5182,7 +6310,8 @@ const DEMOS = [
       "hs": 3.2,
       "ffGiven": 25,
       "ffTaken": 24,
-      "alive": "38:15.70"
+      "alive": "38:15.70",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -5233,24 +6362,28 @@ const DEMOS = [
         "kits": 1,
         "pills": 12,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 1
       },
       {
         "kits": 2,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 2,
         "pills": 3,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 3,
         "pills": 6,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 1
       }
     ],
@@ -5297,7 +6430,71 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 3,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:36.10",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "18:33.70",
+          "steam": "U:1:1060918078",
+          "name": "ccccc",
+          "action": "leave"
+        },
+        {
+          "time": "24:38.73",
+          "steam": "U:1:107212815",
+          "name": "cholula",
+          "action": "join"
+        },
+        {
+          "time": "25:58.90",
+          "steam": "U:1:107212815",
+          "name": "cholula",
+          "action": "leave"
+        },
+        {
+          "time": "28:00.27",
+          "steam": "U:1:1803110748",
+          "name": "猪猪猫",
+          "action": "join"
+        },
+        {
+          "time": "38:15.70",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        },
+        {
+          "time": "38:15.70",
+          "steam": "U:1:1803110748",
+          "name": "猪猪猫",
+          "action": "switch"
+        },
+        {
+          "time": "38:17.77",
+          "steam": "U:1:1803110748",
+          "name": "猪猪猫",
+          "action": "switch"
+        },
+        {
+          "time": "38:17.77",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-202638-c8m4_interior/auto-20261205-202638-c8m4_interior.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-202638-c8m4_interior/auto-20261205-202638-c8m4_interior.dem",
@@ -5324,7 +6521,8 @@ const DEMOS = [
       "hs": 2.02,
       "ffGiven": 11,
       "ffTaken": 11,
-      "alive": "22:19.90"
+      "alive": "22:14.86",
+      "deaths": 1
     },
     {
       "name": "求生小小生",
@@ -5336,7 +6534,8 @@ const DEMOS = [
       "hs": 3.94,
       "ffGiven": 10,
       "ffTaken": 2,
-      "alive": "21:45.07"
+      "alive": "21:45.07",
+      "deaths": 1
     },
     {
       "name": "爆刘继芬",
@@ -5348,7 +6547,9 @@ const DEMOS = [
       "hs": 2.68,
       "ffGiven": 8,
       "ffTaken": 9,
-      "alive": "19:31.30"
+      "alive": "19:31.30",
+      "aliveFinal": "21:46.83",
+      "deaths": 2
     },
     {
       "name": "No_Name_NoNa",
@@ -5360,7 +6561,8 @@ const DEMOS = [
       "hs": 3.25,
       "ffGiven": 0,
       "ffTaken": 7,
-      "alive": "22:14.86"
+      "alive": "22:14.86",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -5411,24 +6613,28 @@ const DEMOS = [
         "kits": 0,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 1,
         "adr": 0
       },
       {
         "kits": 1,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 0,
         "pills": 1,
-        "defibs": 0,
+        "defibs": 1,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 1,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -5475,7 +6681,29 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "15:25.60",
+          "steam": "U:1:112124528",
+          "name": "罗斯福10",
+          "action": "join"
+        },
+        {
+          "time": "16:33.37",
+          "steam": "U:1:112124528",
+          "name": "罗斯福10",
+          "action": "leave"
+        }
+      ]
+    }
   },
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-211044-c5m1_waterfront/auto-20261205-211044-c5m1_waterfront.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-211044-c5m1_waterfront/auto-20261205-211044-c5m1_waterfront.dem",
@@ -5502,7 +6730,8 @@ const DEMOS = [
       "hs": 2.5,
       "ffGiven": 39,
       "ffTaken": 9,
-      "alive": "72:08.23"
+      "alive": "72:08.23",
+      "deaths": 1
     },
     {
       "name": "Cxzstar",
@@ -5514,7 +6743,8 @@ const DEMOS = [
       "hs": 16.23,
       "ffGiven": 14,
       "ffTaken": 30,
-      "alive": "73:22.66"
+      "alive": "73:22.66",
+      "deaths": 1
     },
     {
       "name": "天蛙",
@@ -5526,7 +6756,8 @@ const DEMOS = [
       "hs": 2.51,
       "ffGiven": 19,
       "ffTaken": 17,
-      "alive": "73:18.50"
+      "alive": "73:18.50",
+      "deaths": 1
     },
     {
       "name": "符炫",
@@ -5538,7 +6769,8 @@ const DEMOS = [
       "hs": 4.6,
       "ffGiven": 22,
       "ffTaken": 38,
-      "alive": "73:17.10"
+      "alive": "73:17.10",
+      "deaths": 1
     }
   ],
   "stats": {
@@ -5588,25 +6820,29 @@ const DEMOS = [
       {
         "kits": 1,
         "pills": 0,
-        "defibs": 0,
+        "defibs": 1,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 2,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 4,
         "pills": 4,
         "defibs": 0,
+        "defibUsed": 1,
         "adr": 0
       },
       {
         "kits": 1,
         "pills": 0,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       }
     ],
@@ -5653,7 +6889,41 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:08.60",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "20:44.33",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "leave"
+        },
+        {
+          "time": "32:58.03",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "join"
+        },
+        {
+          "time": "34:22.50",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave"
+        }
+      ]
+    }
   },
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-200622-c12m2_traintunnel/auto-20261205-200622-c12m2_traintunnel.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-200622-c12m2_traintunnel/auto-20261205-200622-c12m2_traintunnel.dem",
@@ -5680,7 +6950,8 @@ const DEMOS = [
       "hs": 12.72,
       "ffGiven": 107,
       "ffTaken": 9,
-      "alive": "45:33.53"
+      "alive": "45:33.53",
+      "deaths": 1
     },
     {
       "name": "小龙虾",
@@ -5692,7 +6963,8 @@ const DEMOS = [
       "hs": 5.26,
       "ffGiven": 33,
       "ffTaken": 64,
-      "alive": "45:33.53"
+      "alive": "45:33.53",
+      "deaths": 0
     },
     {
       "name": "Eternity",
@@ -5704,7 +6976,8 @@ const DEMOS = [
       "hs": 6.58,
       "ffGiven": 3,
       "ffTaken": 61,
-      "alive": "45:33.53"
+      "alive": "45:33.53",
+      "deaths": 0
     },
     {
       "name": "Vanilla",
@@ -5716,7 +6989,8 @@ const DEMOS = [
       "hs": 4.02,
       "ffGiven": 13,
       "ffTaken": 22,
-      "alive": "45:33.53"
+      "alive": "45:33.53",
+      "deaths": 0
     }
   ],
   "stats": {
@@ -5767,24 +7041,28 @@ const DEMOS = [
         "kits": 2,
         "pills": 11,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 3
       },
       {
         "kits": 2,
         "pills": 2,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 0
       },
       {
         "kits": 3,
         "pills": 4,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 1
       },
       {
         "kits": 3,
         "pills": 1,
         "defibs": 0,
+        "defibUsed": 0,
         "adr": 1
       }
     ],
@@ -5831,7 +7109,53 @@ const DEMOS = [
       "solo": "-"
     },
     "miscEvents": [],
-    "clips": []
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 1,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "10:44.60",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "leave"
+        },
+        {
+          "time": "11:24.53",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "join"
+        },
+        {
+          "time": "11:26.10",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "switch"
+        },
+        {
+          "time": "12:41.13",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "leave"
+        },
+        {
+          "time": "14:14.27",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "join"
+        },
+        {
+          "time": "14:15.03",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "switch"
+        }
+      ]
+    }
   },
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-222633-c4m3_sugarmill_b/auto-20261205-222633-c4m3_sugarmill_b.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-222633-c4m3_sugarmill_b/auto-20261205-222633-c4m3_sugarmill_b.dem",
@@ -6138,13 +7462,13 @@ const DEMOS = [
         {
           "time": "205:31.93",
           "steam": "U:1:1412271925",
-          "name": "鉁azaT鉁?",
+          "name": "✧MazaT✧",
           "action": "join"
         },
         {
           "time": "205:37.20",
           "steam": "U:1:1412271925",
-          "name": "鉁azaT鉁?",
+          "name": "✧MazaT✧",
           "action": "leave"
         },
         {
