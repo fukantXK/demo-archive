@@ -616,16 +616,16 @@ const SERVERS = [
   {
     name: "CSS Nanjing 1",
     region: "Asia & Oceania",
-    mode: "Campaign（战役）/ SourceTV 录制",
-    desc: "中文生存服务器，官方规则服。demo 由服务器自动录制并归档到本站。",
+    mode: "Survival（生还者）/ SourceTV 录制",
+    desc: "中文生还者服务器，官方规则服。demo 由服务器自动录制并归档到本站。",
     archive: "https://pan.baidu.com/s/1EnM_bTsLyXhV2burmiPs0w",
     archivePwd: "1111"
   },
   {
     name: "CSS Nanjing 2",
     region: "Asia & Oceania",
-    mode: "Campaign（战役）/ SourceTV 录制",
-    desc: "中文生存服务器。demo 由服务器自动录制并归档到本站。",
+    mode: "Survival（生还者）/ SourceTV 录制",
+    desc: "中文生还者服务器。demo 由服务器自动录制并归档到本站。",
     archive: "https://pan.baidu.com/s/1EDePdJ88vcOPUKezfhO38A",
     archivePwd: "1111"
   }
