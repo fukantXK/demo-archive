@@ -29,6 +29,20 @@ function timeToSeconds(t) {
   return m ? parseInt(m[1], 10) * 60 + parseFloat(m[2]) : 0;
 }
 
+// 记录的真实时间点：优先用 demo 文件名里的录制时间戳（auto-YYYYMMDD-HHMMSS-map.dem），
+// 只有日期没有时刻时回退到 date + id，保证同一天内的前后顺序也正确。
+function demoInstant(d) {
+  const m = (d.demoUrl || "").match(/auto-(\d{8})-(\d{6})/);
+  if (m) {
+    const iso = `${m[1].slice(0, 4)}-${m[1].slice(4, 6)}-${m[1].slice(6, 8)}T` +
+      `${m[2].slice(0, 2)}:${m[2].slice(2, 4)}:${m[2].slice(4, 6)}`;
+    const t = new Date(iso).getTime();
+    if (!isNaN(t)) return t;
+  }
+  const base = new Date((d.date || "1970-01-01") + "T00:00:00").getTime();
+  return isNaN(base) ? 0 : base + (d.id || 0) * 1000;
+}
+
 function catLabel(c) {
   return { "full-team": "满编", trio: "三人", duo: "双人", solo: "单人" }[c] || c;
 }
@@ -107,8 +121,8 @@ function filteredDemos() {
     const max = parseFloat(archiveState.max) * 60;
     list = list.filter((d) => timeToSeconds(d.time) <= max);
   }
-  if (archiveState.sort === "newest") list.sort((a, b) => new Date(b.date) - new Date(a.date));
-  else if (archiveState.sort === "oldest") list.sort((a, b) => new Date(a.date) - new Date(b.date));
+  if (archiveState.sort === "newest") list.sort((a, b) => demoInstant(b) - demoInstant(a) || b.id - a.id);
+  else if (archiveState.sort === "oldest") list.sort((a, b) => demoInstant(a) - demoInstant(b) || a.id - b.id);
   else if (archiveState.sort === "highest") list.sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time));
   return list;
 }
@@ -142,10 +156,10 @@ function groupedHtml(list) {
         if (!cats.has(cat)) continue;
         const rows = cats.get(cat).sort((a, b) => {
           if (archiveState.sort === "newest") {
-            return (new Date(b.date) - new Date(a.date)) || (b.id - a.id);
+            return (demoInstant(b) - demoInstant(a)) || (b.id - a.id);
           }
           if (archiveState.sort === "oldest") {
-            return (new Date(a.date) - new Date(b.date)) || (a.id - b.id);
+            return (demoInstant(a) - demoInstant(b)) || (a.id - b.id);
           }
           return timeToSeconds(b.time) - timeToSeconds(a.time);
         });
