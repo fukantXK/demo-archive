@@ -247,3 +247,6 @@ td.time, .time { font-family: "SFMono-Regular", Consolas, "Liberation Mono", mon
   .filters select { width: auto; }
   .filters button { flex: 1 1 100%; min-height: 40px; }
 }
+
+/* 详情页警告文字（如 BOT 未处死） */
+.text-warn { color: #e5484d; font-weight: 600; }
