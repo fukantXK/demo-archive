@@ -5858,7 +5858,8 @@ const DEMOS = [
       "hs": 4.79,
       "ffGiven": 26,
       "ffTaken": 31,
-      "alive": "209:00.46"
+      "alive": "209:00.46",
+      "deaths": 0
     },
     {
       "name": "Eternity",
@@ -5870,7 +5871,8 @@ const DEMOS = [
       "hs": 5.77,
       "ffGiven": 10,
       "ffTaken": 15,
-      "alive": "208:16.63"
+      "alive": "208:16.63",
+      "deaths": 1
     },
     {
       "name": "忽而今夏",
@@ -5883,7 +5885,8 @@ const DEMOS = [
       "ffGiven": 31,
       "ffTaken": 45,
       "alive": "125:56.33",
-      "aliveFinal": "209:00.46"
+      "aliveFinal": "209:00.46",
+      "deaths": 2
     },
     {
       "name": "Seriva",
@@ -5895,7 +5898,8 @@ const DEMOS = [
       "hs": 3.92,
       "ffGiven": 48,
       "ffTaken": 24,
-      "alive": "209:00.46"
+      "alive": "209:00.46",
+      "deaths": 1
     }
   ],
   "stats": {
@@ -6021,7 +6025,153 @@ const DEMOS = [
       "joins": 11,
       "teamSwitches": 4,
       "subs": null,
-      "charSwitches": null
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "32:12.03",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "join"
+        },
+        {
+          "time": "37:31.20",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "join"
+        },
+        {
+          "time": "43:08.03",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "join"
+        },
+        {
+          "time": "50:50.80",
+          "steam": "U:1:1044843567",
+          "name": "Sugar Maple",
+          "action": "join"
+        },
+        {
+          "time": "51:23.50",
+          "steam": "U:1:1044843567",
+          "name": "Sugar Maple",
+          "action": "leave"
+        },
+        {
+          "time": "68:03.53",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "leave"
+        },
+        {
+          "time": "72:28.40",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "leave"
+        },
+        {
+          "time": "97:45.87",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "leave"
+        },
+        {
+          "time": "100:28.93",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "join"
+        },
+        {
+          "time": "110:45.77",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join"
+        },
+        {
+          "time": "111:19.47",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "join"
+        },
+        {
+          "time": "116:39.27",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "leave"
+        },
+        {
+          "time": "128:07.20",
+          "steam": "U:1:1262029370",
+          "name": "3cwater",
+          "action": "join"
+        },
+        {
+          "time": "141:33.70",
+          "steam": "U:1:1528920060",
+          "name": "RAY",
+          "action": "join"
+        },
+        {
+          "time": "143:12.60",
+          "steam": "U:1:1528920060",
+          "name": "RAY",
+          "action": "leave"
+        },
+        {
+          "time": "161:55.17",
+          "steam": "U:1:1262029370",
+          "name": "3cwater",
+          "action": "leave"
+        },
+        {
+          "time": "199:29.30",
+          "steam": "U:1:1262029370",
+          "name": "3cwater",
+          "action": "join"
+        },
+        {
+          "time": "201:22.57",
+          "steam": "U:1:1262029370",
+          "name": "3cwater",
+          "action": "leave"
+        },
+        {
+          "time": "205:31.93",
+          "steam": "U:1:1412271925",
+          "name": "鉁azaT鉁?",
+          "action": "join"
+        },
+        {
+          "time": "205:37.20",
+          "steam": "U:1:1412271925",
+          "name": "鉁azaT鉁?",
+          "action": "leave"
+        },
+        {
+          "time": "209:00.47",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "209:00.47",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "209:02.57",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "209:02.57",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        }
+      ]
     }
   },
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-232821-c5m2_park/auto-20261205-232821-c5m2_park.dem",
