@@ -322,22 +322,32 @@ function openDetail(id) {
   html += `<div class="item">三人：<b>${esc(ta.trio || "-")}</b></div>`;
   html += `<div class="item">双人：<b>${esc(ta.duo || "-")}</b></div>`;
   html += `<div class="item">单人：<b>${esc(ta.solo || "-")}</b></div>`;
-  html += `</div><div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>玩家</th><th class="num">存活时间</th></tr></thead><tbody>`;
+  html += `</div><div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>玩家</th><th class="num">存活时间</th><th class="num">阵亡</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
     const alive = (p && p.alive) || (s.alive && s.alive[i]) || "-";
     const finalAlive = p && p.aliveFinal && p.aliveFinal !== alive ? p.aliveFinal : null;
     const val = finalAlive ? `${alive} → ${finalAlive}` : alive;
-    html += `<tr><td>${esc(p.name)}</td><td class="num time">${esc(val)}</td></tr>`;
+    const deathsN = p && p.deaths !== undefined ? p.deaths : "-";
+    html += `<tr><td>${esc(p.name)}</td><td class="num time">${esc(val)}</td><td class="num">${deathsN}</td></tr>`;
   });
   html += "</tbody></table></div></div>";
 
   // 连接摘要
   const cn = s.connections || {};
   html += `<div class="panel"><h3>连接摘要</h3><div class="kv">`;
-  for (const [k, label] of [["disconnects", "断线"], ["reconnects", "重连"], ["subs", "替补"], ["charSwitches", "换角色"], ["teamSwitches", "换队"]]) {
-    html += `<div class="item">${label}: <b>${cn[k] !== undefined ? cn[k] : "-"}</b></div>`;
+  for (const [k, label] of [["joins", "加入"], ["disconnects", "断线"], ["reconnects", "重连"], ["subs", "替补"], ["charSwitches", "换角色"], ["teamSwitches", "换队"]]) {
+    html += `<div class="item">${label}: <b>${cn[k] !== undefined && cn[k] !== null ? cn[k] : "-"}</b></div>`;
   }
-  html += `</div></div>`;
+  html += `</div>`;
+  const timeline = cn.timeline || [];
+  if (timeline.length) {
+    html += `<div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>时间</th><th>玩家</th><th>事件</th></tr></thead><tbody>`;
+    for (const ev of timeline) {
+      html += `<tr><td class="num">${esc(ev.time || "-")}</td><td>${esc(ev.name || "-")}</td><td>${ev.action === "leave" ? "离开" : ev.action === "switch" ? "换队" : "加入"}</td></tr>`;
+    }
+    html += `</tbody></table></div>`;
+  }
+  html += `</div>`;
 
   // Misc Events
   if (s.miscEvents && s.miscEvents.length) {
