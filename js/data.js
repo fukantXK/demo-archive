@@ -5945,25 +5945,29 @@ const DEMOS = [
         "kits": 1,
         "pills": 1,
         "defibs": 0,
-        "adr": 0
+        "adr": 0,
+        "defibUsed": 0
       },
       {
         "kits": 6,
         "pills": 3,
         "defibs": 0,
-        "adr": 3
+        "adr": 3,
+        "defibUsed": 0
       },
       {
         "kits": 1,
         "pills": 1,
-        "defibs": 0,
-        "adr": 0
+        "defibs": 1,
+        "adr": 0,
+        "defibUsed": 0
       },
       {
         "kits": 2,
         "pills": 3,
         "defibs": 0,
-        "adr": 0
+        "adr": 0,
+        "defibUsed": 1
       }
     ],
     "throwables": [
