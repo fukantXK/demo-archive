@@ -17009,6 +17009,342 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-121723-c10m2_drainage/auto-20261207-121723-c10m2_drainage.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-121723-c10m2_drainage/auto-20261207-121723-c10m2_drainage.dem",
   "id": 130
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "02:27.29",
+  "siMin": 6.517312,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 56.43,
+      "hs": 5.45,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:27.29",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      56.43
+    ],
+    "hs": [
+      5.45
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 2,
+      "hunters": 4,
+      "jockeys": 2,
+      "chargers": 3,
+      "spitters": 3,
+      "totalSI": 16,
+      "siMin": 6.517312,
+      "tanks": 1,
+      "tankMin": 0.407332,
+      "commons": 128,
+      "ciMin": 52.1385
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:27.29"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 131
+},
+{
+  "map": "c5m4_quarter",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "103:06.30",
+  "siMin": 12.366034,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "酸黄瓜",
+      "steam": "76561198654955702",
+      "si": 21,
+      "ci": 29,
+      "tank": 25,
+      "acc": 42.08,
+      "hs": 2.7,
+      "ffGiven": 18,
+      "ffTaken": 13,
+      "alive": "103:06.30",
+      "deaths": 0
+    },
+    {
+      "name": "zhizhu",
+      "steam": "76561199284158924",
+      "si": 22,
+      "ci": 30,
+      "tank": 35,
+      "acc": 53.13,
+      "hs": 2.99,
+      "ffGiven": 4,
+      "ffTaken": 12,
+      "alive": "102:41.93",
+      "deaths": 1
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "si": 41,
+      "ci": 25,
+      "tank": 25,
+      "acc": 51.74,
+      "hs": 4.18,
+      "ffGiven": 9,
+      "ffTaken": 34,
+      "alive": "89:14.73",
+      "deaths": 2,
+      "aliveFinal": "100:02.73"
+    },
+    {
+      "name": "夜晚的星空",
+      "steam": "76561198735231780",
+      "si": 16,
+      "ci": 16,
+      "tank": 15,
+      "acc": 24.12,
+      "hs": 1.5,
+      "ffGiven": 37,
+      "ffTaken": 9,
+      "alive": "102:59.87",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      21,
+      22,
+      41,
+      16
+    ],
+    "ci": [
+      29,
+      30,
+      25,
+      16
+    ],
+    "tank": [
+      25,
+      35,
+      25,
+      15
+    ],
+    "acc": [
+      42.08,
+      53.13,
+      51.74,
+      24.12
+    ],
+    "hs": [
+      2.7,
+      2.99,
+      4.18,
+      1.5
+    ],
+    "ffGiven": [
+      18,
+      4,
+      9,
+      37
+    ],
+    "ffTaken": [
+      13,
+      12,
+      34,
+      9
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 2
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 1
+      },
+      {
+        "kits": 5,
+        "pills": 1,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 4,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 2,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 140,
+      "smokers": 274,
+      "hunters": 201,
+      "jockeys": 268,
+      "chargers": 208,
+      "spitters": 184,
+      "totalSI": 1275,
+      "siMin": 12.366034,
+      "tanks": 304,
+      "tankMin": 2.94845,
+      "commons": 8921,
+      "ciMin": 86.523445
+    },
+    "timeAlive": {
+      "full": "103:06.30",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 4,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "13:59.67",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave"
+        },
+        {
+          "time": "16:04.93",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join"
+        },
+        {
+          "time": "22:39.67",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "leave"
+        },
+        {
+          "time": "42:13.47",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave"
+        },
+        {
+          "time": "83:54.93",
+          "steam": "U:1:303404394",
+          "name": "Myr",
+          "action": "join"
+        },
+        {
+          "time": "86:23.57",
+          "steam": "U:1:303404394",
+          "name": "Myr",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-223839-c5m4_quarter/auto-20261207-223839-c5m4_quarter.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-223839-c5m4_quarter/auto-20261207-223839-c5m4_quarter.dem",
+  "id": 132
 }
 ];
 
