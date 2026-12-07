@@ -12582,6 +12582,214 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184536-c10m2_drainage/auto-20261206-184536-c10m2_drainage.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184536-c10m2_drainage/auto-20261206-184536-c10m2_drainage.dem",
   "id": 93
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "03:03.56",
+  "siMin": 7.190847,
+  "date": "2026-12-06",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 55.77,
+      "hs": 4.65,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:03.56",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      55.77
+    ],
+    "hs": [
+      4.65
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 3,
+      "hunters": 6,
+      "jockeys": 1,
+      "chargers": 6,
+      "spitters": 3,
+      "totalSI": 22,
+      "siMin": 7.190847,
+      "tanks": 2,
+      "tankMin": 0.653713,
+      "commons": 150,
+      "ciMin": 49.028507
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:03.56"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-183653-c10m2_drainage/auto-20261206-183653-c10m2_drainage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-183653-c10m2_drainage/auto-20261206-183653-c10m2_drainage.dem",
+  "id": 94
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "00:39.73",
+  "siMin": 6.040267,
+  "date": "2026-12-06",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 49.18,
+      "hs": 5.74,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:39.73",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      49.18
+    ],
+    "hs": [
+      5.74
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 4,
+      "siMin": 6.040267,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 48,
+      "ciMin": 72.483215
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:39.73"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184045-c10m2_drainage/auto-20261206-184045-c10m2_drainage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184045-c10m2_drainage/auto-20261206-184045-c10m2_drainage.dem",
+  "id": 95
 }
 ];
 
