@@ -1,2 +1,2 @@
 # demo-archive
-empty
+A demo archive website provided for players in survival of L4D2
