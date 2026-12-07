@@ -13094,6 +13094,217 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-121040-c10m2_drainage/auto-20261207-121040-c10m2_drainage.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-121040-c10m2_drainage/auto-20261207-121040-c10m2_drainage.dem",
   "id": 99
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "01:55.80",
+  "siMin": 5.699479,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 59.41,
+      "hs": 5.28,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:55.80",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      59.41
+    ],
+    "hs": [
+      5.28
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 3,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 11,
+      "siMin": 5.699479,
+      "tanks": 1,
+      "tankMin": 0.518134,
+      "commons": 99,
+      "ciMin": 51.295314
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:55.80"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:01.47",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "id": 100
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "01:29.43",
+  "siMin": 5.367126,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 57.29,
+      "hs": 4.86,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:29.43",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      57.29
+    ],
+    "hs": [
+      4.86
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 1,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 8,
+      "siMin": 5.367126,
+      "tanks": 1,
+      "tankMin": 0.67089,
+      "commons": 100,
+      "ciMin": 67.08908
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:29.43"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 101
 }
 ];
 
