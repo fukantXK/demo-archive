@@ -14392,6 +14392,439 @@ const DEMOS = [
     }
   },
   "id": 109
+},
+{
+  "map": "c4m3_sugarmill_b",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "17:45.63",
+  "siMin": 10.697862,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 24,
+      "ci": 63,
+      "tank": 35,
+      "acc": 61.33,
+      "hs": 9.1,
+      "ffGiven": 136,
+      "ffTaken": 1,
+      "alive": "17:45.63",
+      "deaths": 0
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 14,
+      "ci": 8,
+      "tank": 8,
+      "acc": 40.37,
+      "hs": 5.43,
+      "ffGiven": 2,
+      "ffTaken": 6,
+      "alive": "14:26.43",
+      "deaths": 1
+    },
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 12,
+      "ci": 11,
+      "tank": 14,
+      "acc": 24.71,
+      "hs": 2.01,
+      "ffGiven": 9,
+      "ffTaken": 110,
+      "alive": "11:46.57",
+      "deaths": 2,
+      "aliveFinal": "15:21.07"
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 51,
+      "ci": 18,
+      "tank": 44,
+      "acc": 48.84,
+      "hs": 4.96,
+      "ffGiven": 7,
+      "ffTaken": 37,
+      "alive": "16:55.40",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      24,
+      14,
+      12,
+      51
+    ],
+    "ci": [
+      63,
+      8,
+      11,
+      18
+    ],
+    "tank": [
+      35,
+      8,
+      14,
+      44
+    ],
+    "acc": [
+      61.33,
+      40.37,
+      24.71,
+      48.84
+    ],
+    "hs": [
+      9.1,
+      5.43,
+      2.01,
+      4.96
+    ],
+    "ffGiven": [
+      136,
+      2,
+      9,
+      7
+    ],
+    "ffTaken": [
+      1,
+      6,
+      110,
+      37
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 2
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 4,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 8,
+        "p": 3,
+        "b": 3
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 2,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 23,
+      "smokers": 33,
+      "hunters": 42,
+      "jockeys": 44,
+      "chargers": 27,
+      "spitters": 21,
+      "totalSI": 190,
+      "siMin": 10.697862,
+      "tanks": 20,
+      "tankMin": 1.12609,
+      "commons": 1061,
+      "ciMin": 59.739116
+    },
+    "timeAlive": {
+      "full": "17:45.63",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "17:12.00",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join"
+        },
+        {
+          "time": "17:45.63",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "17:47.70",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 110
+},
+{
+  "map": "c9m2_lots",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "17:50.00",
+  "siMin": 13.514017,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 36,
+      "ci": 57,
+      "tank": 29,
+      "acc": 45.1,
+      "hs": 2.87,
+      "ffGiven": 45,
+      "ffTaken": 9,
+      "alive": "17:50.00",
+      "deaths": 0
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 7,
+      "ci": 8,
+      "tank": 18,
+      "acc": 45.72,
+      "hs": 6.42,
+      "ffGiven": 18,
+      "ffTaken": 45,
+      "alive": "17:20.73",
+      "deaths": 1
+    },
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 22,
+      "ci": 14,
+      "tank": 18,
+      "acc": 29.34,
+      "hs": 2.44,
+      "ffGiven": 13,
+      "ffTaken": 5,
+      "alive": "16:50.63",
+      "deaths": 1
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 35,
+      "ci": 20,
+      "tank": 35,
+      "acc": 44.4,
+      "hs": 2.66,
+      "ffGiven": 0,
+      "ffTaken": 17,
+      "alive": "17:19.97",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      36,
+      7,
+      22,
+      35
+    ],
+    "ci": [
+      57,
+      8,
+      14,
+      20
+    ],
+    "tank": [
+      29,
+      18,
+      18,
+      35
+    ],
+    "acc": [
+      45.1,
+      45.72,
+      29.34,
+      44.4
+    ],
+    "hs": [
+      2.87,
+      6.42,
+      2.44,
+      2.66
+    ],
+    "ffGiven": [
+      45,
+      18,
+      13,
+      0
+    ],
+    "ffTaken": [
+      9,
+      45,
+      5,
+      17
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 6,
+        "p": 2,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 32,
+      "smokers": 43,
+      "hunters": 50,
+      "jockeys": 45,
+      "chargers": 42,
+      "spitters": 29,
+      "totalSI": 241,
+      "siMin": 13.514017,
+      "tanks": 22,
+      "tankMin": 1.233644,
+      "commons": 1208,
+      "ciMin": 67.738311
+    },
+    "timeAlive": {
+      "full": "17:50.00",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "17:50.00",
+          "steam": "U:1:344582814",
+          "name": "海源Ockun",
+          "action": "switch"
+        },
+        {
+          "time": "17:50.00",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "17:52.07",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "17:52.07",
+          "steam": "U:1:344582814",
+          "name": "海源Ockun",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 111
 }
 ];
 
