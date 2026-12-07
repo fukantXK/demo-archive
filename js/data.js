@@ -12790,6 +12790,218 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184045-c10m2_drainage/auto-20261206-184045-c10m2_drainage.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184045-c10m2_drainage/auto-20261206-184045-c10m2_drainage.dem",
   "id": 95
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "01:20.26",
+  "siMin": 5.232562,
+  "date": "2026-12-06",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 62.6,
+      "hs": 7.63,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:20.26",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      62.6
+    ],
+    "hs": [
+      7.63
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 2,
+      "chargers": 2,
+      "spitters": 1,
+      "totalSI": 7,
+      "siMin": 5.232562,
+      "tanks": 1,
+      "tankMin": 0.747508,
+      "commons": 64,
+      "ciMin": 47.840572
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:20.26"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-162254-c10m2_drainage/auto-20261206-162254-c10m2_drainage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-162254-c10m2_drainage/auto-20261206-162254-c10m2_drainage.dem",
+  "id": 96
+},
+{
+  "map": "c1m4_atrium",
+  "category": "full-team",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "server": "[CSS] Nanjing 1",
+  "time": "05:33.86",
+  "siMin": 3.773955,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Wing.",
+      "steam": "76561198065688292",
+      "si": 57,
+      "ci": 46,
+      "tank": 56,
+      "acc": 73.61,
+      "hs": 15.97,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "05:33.86",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      57
+    ],
+    "ci": [
+      46
+    ],
+    "tank": [
+      56
+    ],
+    "acc": [
+      73.61
+    ],
+    "hs": [
+      15.97
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 2,
+      "hunters": 5,
+      "jockeys": 4,
+      "chargers": 4,
+      "spitters": 4,
+      "totalSI": 21,
+      "siMin": 3.773955,
+      "tanks": 3,
+      "tankMin": 0.539136,
+      "commons": 145,
+      "ciMin": 26.058265
+    },
+    "timeAlive": {
+      "full": "05:33.86",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-111625-c1m4_atrium/auto-20261207-111625-c1m4_atrium.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-111625-c1m4_atrium/auto-20261207-111625-c1m4_atrium.dem",
+  "id": 97
 }
 ];
 
