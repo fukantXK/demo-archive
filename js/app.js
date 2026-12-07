@@ -128,9 +128,8 @@ function filteredDemos() {
 }
 
 function downloadCell(d) {
-  return d.demoUrl
-    ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>`
-    : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`;
+  if (!d.demoUrl) return '<span class="muted">未存档</span>';
+  return `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>`;
 }
 
 function groupedHtml(list) {
