@@ -13713,6 +13713,319 @@ const DEMOS = [
     }
   },
   "id": 105
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "06:22.00",
+  "siMin": 3.455497,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 64.89,
+      "hs": 10.69,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "06:22.00",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      64.89
+    ],
+    "hs": [
+      10.69
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 4,
+      "hunters": 3,
+      "jockeys": 5,
+      "chargers": 6,
+      "spitters": 3,
+      "totalSI": 22,
+      "siMin": 3.455497,
+      "tanks": 2,
+      "tankMin": 0.314136,
+      "commons": 112,
+      "ciMin": 17.591621
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "06:22.00"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-135948-c1m4_atrium/auto-20261207-135948-c1m4_atrium.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-135948-c1m4_atrium/auto-20261207-135948-c1m4_atrium.dem",
+  "id": 106
+},
+{
+  "map": "c1m4_atrium",
+  "category": "trio",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "17:23.83",
+  "siMin": 5.690562,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 72,
+      "ci": 50,
+      "tank": 87,
+      "acc": 46.14,
+      "hs": 4.47,
+      "ffGiven": 10,
+      "ffTaken": 12,
+      "alive": "17:23.83",
+      "deaths": 0
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 18,
+      "ci": 16,
+      "tank": 8,
+      "acc": 42.32,
+      "hs": 3.75,
+      "ffGiven": 23,
+      "ffTaken": 26,
+      "alive": "17:06.83",
+      "deaths": 1
+    },
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 10,
+      "ci": 34,
+      "tank": 5,
+      "acc": 52.36,
+      "hs": 4.71,
+      "ffGiven": 22,
+      "ffTaken": 17,
+      "alive": "17:23.83",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      72,
+      18,
+      10
+    ],
+    "ci": [
+      50,
+      16,
+      34
+    ],
+    "tank": [
+      87,
+      8,
+      5
+    ],
+    "acc": [
+      46.14,
+      42.32,
+      52.36
+    ],
+    "hs": [
+      4.47,
+      3.75,
+      4.71
+    ],
+    "ffGiven": [
+      10,
+      23,
+      22
+    ],
+    "ffTaken": [
+      12,
+      26,
+      17
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 2
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 3,
+        "pills": 4,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 1,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 4,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 15,
+      "smokers": 22,
+      "hunters": 14,
+      "jockeys": 15,
+      "chargers": 15,
+      "spitters": 18,
+      "totalSI": 99,
+      "siMin": 5.690562,
+      "tanks": 5,
+      "tankMin": 0.287402,
+      "commons": 420,
+      "ciMin": 24.141782
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "17:23.83",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "7:00.00",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "join"
+        },
+        {
+          "time": "7:00.00",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "7:15.23",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "17:23.83",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "switch"
+        },
+        {
+          "time": "17:23.83",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "17:25.90",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "17:25.90",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-141528-c1m4_atrium/auto-20261207-141528-c1m4_atrium.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-141528-c1m4_atrium/auto-20261207-141528-c1m4_atrium.dem",
+  "id": 107
 }
 ];
 
