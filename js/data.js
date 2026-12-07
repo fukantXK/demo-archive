@@ -14026,6 +14026,372 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-141528-c1m4_atrium/auto-20261207-141528-c1m4_atrium.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-141528-c1m4_atrium/auto-20261207-141528-c1m4_atrium.dem",
   "id": 107
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "12:39.76",
+  "siMin": 10.582193,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 54.08,
+      "hs": 3.51,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "12:39.76",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      54.08
+    ],
+    "hs": [
+      3.51
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 6,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 7,
+        "p": 6,
+        "b": 2
+      }
+    ],
+    "teamKills": {
+      "boomers": 17,
+      "smokers": 27,
+      "hunters": 23,
+      "jockeys": 29,
+      "chargers": 20,
+      "spitters": 18,
+      "totalSI": 134,
+      "siMin": 10.582193,
+      "tanks": 12,
+      "tankMin": 0.947659,
+      "commons": 683,
+      "ciMin": 53.937599
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "12:39.76"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 8,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "10:25.30",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "10:25.30",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "switch"
+        },
+        {
+          "time": "10:25.87",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "switch"
+        },
+        {
+          "time": "10:52.60",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "join"
+        },
+        {
+          "time": "10:52.60",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "switch"
+        },
+        {
+          "time": "10:53.17",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "switch"
+        },
+        {
+          "time": "12:39.77",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "switch"
+        },
+        {
+          "time": "12:39.77",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "switch"
+        },
+        {
+          "time": "12:41.77",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "switch"
+        },
+        {
+          "time": "12:41.77",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-135619-c10m2_drainage/auto-20261207-135619-c10m2_drainage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-135619-c10m2_drainage/auto-20261207-135619-c10m2_drainage.dem",
+  "id": 108
+},
+{
+  "map": "c1m4_atrium",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "18:39.13",
+  "siMin": 10.240064,
+  "date": "2026-12-07",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 39,
+      "ci": 49,
+      "tank": 35,
+      "acc": 52.33,
+      "hs": 4.74,
+      "ffGiven": 5,
+      "ffTaken": 7,
+      "alive": "18:39.13",
+      "deaths": 1
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 9,
+      "ci": 18,
+      "tank": 8,
+      "acc": 43.74,
+      "hs": 4.83,
+      "ffGiven": 19,
+      "ffTaken": 6,
+      "alive": "17:49.00",
+      "deaths": 1
+    },
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 18,
+      "ci": 17,
+      "tank": 15,
+      "acc": 35.14,
+      "hs": 1.65,
+      "ffGiven": 6,
+      "ffTaken": 14,
+      "alive": "18:39.13",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 35,
+      "ci": 15,
+      "tank": 41,
+      "acc": 50.49,
+      "hs": 5.4,
+      "ffGiven": 9,
+      "ffTaken": 12,
+      "alive": "18:34.30",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      39,
+      9,
+      18,
+      35
+    ],
+    "ci": [
+      49,
+      18,
+      17,
+      15
+    ],
+    "tank": [
+      35,
+      8,
+      15,
+      41
+    ],
+    "acc": [
+      52.33,
+      43.74,
+      35.14,
+      50.49
+    ],
+    "hs": [
+      4.74,
+      4.83,
+      1.65,
+      5.4
+    ],
+    "ffGiven": [
+      5,
+      19,
+      6,
+      9
+    ],
+    "ffTaken": [
+      7,
+      6,
+      14,
+      12
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 26,
+      "smokers": 51,
+      "hunters": 28,
+      "jockeys": 30,
+      "chargers": 30,
+      "spitters": 26,
+      "totalSI": 191,
+      "siMin": 10.240064,
+      "tanks": 15,
+      "tankMin": 0.804193,
+      "commons": 671,
+      "ciMin": 35.974258
+    },
+    "timeAlive": {
+      "full": "18:39.13",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "11:04.20",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "id": 109
 }
 ];
 
