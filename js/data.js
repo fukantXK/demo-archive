@@ -290,8 +290,6 @@ const DEMOS = [
     }
   },
   "id": 1,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203413-c2m5_concert/auto-20261204-203413-c2m5_concert.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203413-c2m5_concert/auto-20261204-203413-c2m5_concert.dem",
   "botsAlive": []
 },
 {
@@ -394,8 +392,6 @@ const DEMOS = [
     }
   },
   "id": 2,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203826-c2m5_concert/auto-20261204-203826-c2m5_concert.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203826-c2m5_concert/auto-20261204-203826-c2m5_concert.dem",
   "botsAlive": []
 },
 {
@@ -498,8 +494,6 @@ const DEMOS = [
     }
   },
   "id": 3,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204057-c2m5_concert/auto-20261204-204057-c2m5_concert.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204057-c2m5_concert/auto-20261204-204057-c2m5_concert.dem",
   "botsAlive": []
 },
 {
@@ -1142,8 +1136,6 @@ const DEMOS = [
     }
   },
   "id": 7,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-201924-c10m2_drainage/auto-20261204-201924-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-201924-c10m2_drainage/auto-20261204-201924-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -1246,8 +1238,6 @@ const DEMOS = [
     }
   },
   "id": 8,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202354-c10m2_drainage/auto-20261204-202354-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202354-c10m2_drainage/auto-20261204-202354-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -1350,8 +1340,6 @@ const DEMOS = [
     }
   },
   "id": 9,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202808-c10m2_drainage/auto-20261204-202808-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-202808-c10m2_drainage/auto-20261204-202808-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -1454,8 +1442,6 @@ const DEMOS = [
     }
   },
   "id": 10,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203252-c10m2_drainage/auto-20261204-203252-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-203252-c10m2_drainage/auto-20261204-203252-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -1662,8 +1648,6 @@ const DEMOS = [
     }
   },
   "id": 12,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204447-c10m2_drainage/auto-20261204-204447-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204447-c10m2_drainage/auto-20261204-204447-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -1870,8 +1854,6 @@ const DEMOS = [
     }
   },
   "id": 14,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205426-c10m2_drainage/auto-20261204-205426-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205426-c10m2_drainage/auto-20261204-205426-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -1974,8 +1956,6 @@ const DEMOS = [
     }
   },
   "id": 15,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205633-c10m2_drainage/auto-20261204-205633-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205633-c10m2_drainage/auto-20261204-205633-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -2078,8 +2058,6 @@ const DEMOS = [
     }
   },
   "id": 16,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205957-c10m2_drainage/auto-20261204-205957-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-205957-c10m2_drainage/auto-20261204-205957-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -2182,8 +2160,6 @@ const DEMOS = [
     }
   },
   "id": 17,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210227-c10m2_drainage/auto-20261204-210227-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-210227-c10m2_drainage/auto-20261204-210227-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -2286,8 +2262,6 @@ const DEMOS = [
     }
   },
   "id": 18,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-114755-c10m2_drainage/auto-20261205-114755-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-114755-c10m2_drainage/auto-20261205-114755-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -2538,8 +2512,6 @@ const DEMOS = [
     }
   },
   "id": 20,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-120843-c10m2_drainage/auto-20261205-120843-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-120843-c10m2_drainage/auto-20261205-120843-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -2655,8 +2627,6 @@ const DEMOS = [
     }
   },
   "id": 21,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-121151-c10m2_drainage/auto-20261205-121151-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-121151-c10m2_drainage/auto-20261205-121151-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -2772,8 +2742,6 @@ const DEMOS = [
     }
   },
   "id": 22,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-120618-c10m2_drainage/auto-20261205-120618-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-120618-c10m2_drainage/auto-20261205-120618-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -3097,8 +3065,6 @@ const DEMOS = [
     }
   },
   "id": 25,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-125949-c10m2_drainage/auto-20261205-125949-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-125949-c10m2_drainage/auto-20261205-125949-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -3201,8 +3167,6 @@ const DEMOS = [
     }
   },
   "id": 26,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-133224-c10m2_drainage/auto-20261205-133224-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-133224-c10m2_drainage/auto-20261205-133224-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -3305,8 +3269,6 @@ const DEMOS = [
     }
   },
   "id": 27,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-133359-c10m2_drainage/auto-20261205-133359-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-133359-c10m2_drainage/auto-20261205-133359-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -3611,8 +3573,6 @@ const DEMOS = [
     }
   },
   "id": 29,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-140048-c7m3_port/auto-20261205-140048-c7m3_port.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-140048-c7m3_port/auto-20261205-140048-c7m3_port.dem",
   "botsAlive": []
 },
 {
@@ -3893,8 +3853,6 @@ const DEMOS = [
     }
   },
   "id": 31,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-134306-c10m2_drainage/auto-20261205-134306-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-134306-c10m2_drainage/auto-20261205-134306-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -3997,8 +3955,6 @@ const DEMOS = [
     }
   },
   "id": 32,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-132354-c10m2_drainage/auto-20261205-132354-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-132354-c10m2_drainage/auto-20261205-132354-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -4585,8 +4541,6 @@ const DEMOS = [
     }
   },
   "id": 36,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131206-c10m2_drainage/auto-20261205-131206-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131206-c10m2_drainage/auto-20261205-131206-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -4689,8 +4643,6 @@ const DEMOS = [
     }
   },
   "id": 37,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131436-c10m2_drainage/auto-20261205-131436-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-131436-c10m2_drainage/auto-20261205-131436-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -4793,8 +4745,6 @@ const DEMOS = [
     }
   },
   "id": 38,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130503-c10m2_drainage/auto-20261205-130503-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130503-c10m2_drainage/auto-20261205-130503-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -4897,8 +4847,6 @@ const DEMOS = [
     }
   },
   "id": 39,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130832-c10m2_drainage/auto-20261205-130832-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130832-c10m2_drainage/auto-20261205-130832-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -5105,8 +5053,6 @@ const DEMOS = [
     }
   },
   "id": 41,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130216-c10m2_drainage/auto-20261205-130216-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-130216-c10m2_drainage/auto-20261205-130216-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -5209,8 +5155,6 @@ const DEMOS = [
     }
   },
   "id": 42,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124019-c10m2_drainage/auto-20261205-124019-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124019-c10m2_drainage/auto-20261205-124019-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -5313,8 +5257,6 @@ const DEMOS = [
     }
   },
   "id": 43,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124456-c10m2_drainage/auto-20261205-124456-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-124456-c10m2_drainage/auto-20261205-124456-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -5521,8 +5463,6 @@ const DEMOS = [
     }
   },
   "id": 45,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123656-c10m2_drainage/auto-20261205-123656-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-123656-c10m2_drainage/auto-20261205-123656-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -5656,8 +5596,6 @@ const DEMOS = [
     }
   },
   "id": 46,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-114359-c10m2_drainage/auto-20261205-114359-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-114359-c10m2_drainage/auto-20261205-114359-c10m2_drainage.dem",
   "botsAlive": []
 },
 {
@@ -5933,8 +5871,6 @@ const DEMOS = [
     }
   },
   "id": 48,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-192321-c1m4_atrium/auto-20261205-192321-c1m4_atrium.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-192321-c1m4_atrium/auto-20261205-192321-c1m4_atrium.dem",
   "botsAlive": [
     "Coach",
     "Rochelle"
@@ -6088,8 +6024,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-193551-c1m4_atrium/auto-20261205-193551-c1m4_atrium.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261205-193551-c1m4_atrium/auto-20261205-193551-c1m4_atrium.dem",
   "id": 49,
   "botsAlive": [
     "Rochelle"
@@ -7659,8 +7593,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-150438-c1m4_atrium/auto-20261206-150438-c1m4_atrium.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-150438-c1m4_atrium/auto-20261206-150438-c1m4_atrium.dem",
   "id": 56,
   "botsAlive": []
 },
@@ -7763,8 +7695,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-151003-c10m2_drainage/auto-20261206-151003-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-151003-c10m2_drainage/auto-20261206-151003-c10m2_drainage.dem",
   "id": 57,
   "botsAlive": []
 },
@@ -7880,8 +7810,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-153251-c10m2_drainage/auto-20261206-153251-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-153251-c10m2_drainage/auto-20261206-153251-c10m2_drainage.dem",
   "id": 58,
   "botsAlive": []
 },
@@ -8101,8 +8029,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-161503-c10m2_drainage/auto-20261206-161503-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-161503-c10m2_drainage/auto-20261206-161503-c10m2_drainage.dem",
   "id": 60,
   "botsAlive": []
 },
@@ -8205,8 +8131,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-161831-c10m2_drainage/auto-20261206-161831-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-161831-c10m2_drainage/auto-20261206-161831-c10m2_drainage.dem",
   "id": 61,
   "botsAlive": []
 },
@@ -8322,8 +8246,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-164518-c10m2_drainage/auto-20261206-164518-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-164518-c10m2_drainage/auto-20261206-164518-c10m2_drainage.dem",
   "id": 62,
   "botsAlive": []
 },
@@ -8556,8 +8478,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-165515-c10m2_drainage/auto-20261206-165515-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-165515-c10m2_drainage/auto-20261206-165515-c10m2_drainage.dem",
   "id": 64,
   "botsAlive": []
 },
@@ -8777,8 +8697,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-163952-c10m2_drainage/auto-20261206-163952-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-163952-c10m2_drainage/auto-20261206-163952-c10m2_drainage.dem",
   "id": 66,
   "botsAlive": []
 },
@@ -8894,8 +8812,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-164227-c10m2_drainage/auto-20261206-164227-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-164227-c10m2_drainage/auto-20261206-164227-c10m2_drainage.dem",
   "id": 67,
   "botsAlive": []
 },
@@ -9446,8 +9362,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-200505-c10m2_drainage/auto-20261206-200505-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-200505-c10m2_drainage/auto-20261206-200505-c10m2_drainage.dem",
   "id": 72
 },
 {
@@ -9550,8 +9464,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-201232-c5m1_waterfront/auto-20261206-201232-c5m1_waterfront.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-201232-c5m1_waterfront/auto-20261206-201232-c5m1_waterfront.dem",
   "id": 73
 },
 {
@@ -9661,8 +9573,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-200406-c10m2_drainage/auto-20261206-200406-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-200406-c10m2_drainage/auto-20261206-200406-c10m2_drainage.dem",
   "id": 74
 },
 {
@@ -10256,8 +10166,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-214016-c1m4_atrium/auto-20261206-214016-c1m4_atrium.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-214016-c1m4_atrium/auto-20261206-214016-c1m4_atrium.dem",
   "id": 78
 },
 {
@@ -10729,8 +10637,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-194243-c11m3_garage/auto-20261206-194243-c11m3_garage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-194243-c11m3_garage/auto-20261206-194243-c11m3_garage.dem",
   "id": 81
 },
 {
@@ -11401,8 +11307,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-191344-c10m2_drainage/auto-20261206-191344-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-191344-c10m2_drainage/auto-20261206-191344-c10m2_drainage.dem",
   "id": 84
 },
 {
@@ -11640,8 +11544,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-191001-c10m2_drainage/auto-20261206-191001-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-191001-c10m2_drainage/auto-20261206-191001-c10m2_drainage.dem",
   "id": 86
 },
 {
@@ -11744,8 +11646,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-191236-c10m2_drainage/auto-20261206-191236-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-191236-c10m2_drainage/auto-20261206-191236-c10m2_drainage.dem",
   "id": 87
 },
 {
@@ -12327,8 +12227,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-185406-c10m2_drainage/auto-20261206-185406-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-185406-c10m2_drainage/auto-20261206-185406-c10m2_drainage.dem",
   "id": 91
 },
 {
@@ -12462,8 +12360,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184207-c10m2_drainage/auto-20261206-184207-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184207-c10m2_drainage/auto-20261206-184207-c10m2_drainage.dem",
   "id": 92
 },
 {
@@ -12579,8 +12475,6 @@ const DEMOS = [
       ]
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184536-c10m2_drainage/auto-20261206-184536-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184536-c10m2_drainage/auto-20261206-184536-c10m2_drainage.dem",
   "id": 93
 },
 {
@@ -12683,8 +12577,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-183653-c10m2_drainage/auto-20261206-183653-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-183653-c10m2_drainage/auto-20261206-183653-c10m2_drainage.dem",
   "id": 94
 },
 {
@@ -12787,8 +12679,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184045-c10m2_drainage/auto-20261206-184045-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184045-c10m2_drainage/auto-20261206-184045-c10m2_drainage.dem",
   "id": 95
 },
 {
@@ -12891,8 +12781,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-162254-c10m2_drainage/auto-20261206-162254-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-162254-c10m2_drainage/auto-20261206-162254-c10m2_drainage.dem",
   "id": 96
 },
 {
@@ -12999,8 +12887,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-111625-c1m4_atrium/auto-20261207-111625-c1m4_atrium.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-111625-c1m4_atrium/auto-20261207-111625-c1m4_atrium.dem",
   "id": 97
 },
 {
@@ -13103,8 +12989,6 @@ const DEMOS = [
       "timeline": []
     }
   },
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-120554-c10m2_drainage/auto-20261207-120554-c10m2_drainage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261207-120554-c10m2_drainage/auto-20261207-120554-c10m2_drainage.dem",
   "id": 98
 },
 {
