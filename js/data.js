@@ -12072,6 +12072,264 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-190659-c1m4_atrium/auto-20261206-190659-c1m4_atrium.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-190659-c1m4_atrium/auto-20261206-190659-c1m4_atrium.dem",
   "id": 89
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "06:36.90",
+  "siMin": 8.465606,
+  "date": "2026-12-06",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 51.87,
+      "hs": 3.66,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "06:36.90",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      51.87
+    ],
+    "hs": [
+      3.66
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 5,
+        "b": 2
+      }
+    ],
+    "teamKills": {
+      "boomers": 9,
+      "smokers": 12,
+      "hunters": 11,
+      "jockeys": 9,
+      "chargers": 8,
+      "spitters": 7,
+      "totalSI": 56,
+      "siMin": 8.465606,
+      "tanks": 4,
+      "tankMin": 0.604686,
+      "commons": 335,
+      "ciMin": 50.642471
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "06:36.90"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:33.40",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "leave"
+        },
+        {
+          "time": "1:58.57",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "join"
+        },
+        {
+          "time": "1:58.57",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        },
+        {
+          "time": "1:59.10",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        },
+        {
+          "time": "6:36.90",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        },
+        {
+          "time": "6:39.00",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184634-c10m2_drainage/auto-20261206-184634-c10m2_drainage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-184634-c10m2_drainage/auto-20261206-184634-c10m2_drainage.dem",
+  "id": 90
+},
+{
+  "map": "c10m2_drainage",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "02:43.00",
+  "siMin": 6.625766,
+  "date": "2026-12-06",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 55.42,
+      "hs": 4.73,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:43.00",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      55.42
+    ],
+    "hs": [
+      4.73
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 3,
+      "hunters": 2,
+      "jockeys": 4,
+      "chargers": 3,
+      "spitters": 3,
+      "totalSI": 18,
+      "siMin": 6.625766,
+      "tanks": 1,
+      "tankMin": 0.368098,
+      "commons": 145,
+      "ciMin": 53.374233
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:43.00"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:43.00",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        },
+        {
+          "time": "2:45.07",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-185406-c10m2_drainage/auto-20261206-185406-c10m2_drainage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261206-185406-c10m2_drainage/auto-20261206-185406-c10m2_drainage.dem",
+  "id": 91
 }
 ];
 
