@@ -22296,6 +22296,511 @@ const DEMOS = [
     }
   },
   "id": 173
+},
+{
+  "map": "c14m1_junkyard",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "15:45.50",
+  "siMin": 6.726598,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 23,
+      "ci": 31,
+      "tank": 23,
+      "acc": 28.3,
+      "hs": 2.04,
+      "ffGiven": 30,
+      "ffTaken": 38,
+      "alive": "15:45.50",
+      "deaths": 0
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 22,
+      "ci": 14,
+      "tank": 14,
+      "acc": 43.52,
+      "hs": 6.48,
+      "ffGiven": 26,
+      "ffTaken": 21,
+      "alive": "13:02.40",
+      "deaths": 2,
+      "aliveFinal": "14:30.80"
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 25,
+      "ci": 29,
+      "tank": 38,
+      "acc": 40.39,
+      "hs": 3.98,
+      "ffGiven": 9,
+      "ffTaken": 29,
+      "alive": "15:45.50",
+      "deaths": 0
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 31,
+      "ci": 26,
+      "tank": 25,
+      "acc": 41.12,
+      "hs": 3.67,
+      "ffGiven": 54,
+      "ffTaken": 31,
+      "alive": "14:16.97",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      23,
+      22,
+      25,
+      31
+    ],
+    "ci": [
+      31,
+      14,
+      29,
+      26
+    ],
+    "tank": [
+      23,
+      14,
+      38,
+      25
+    ],
+    "acc": [
+      28.3,
+      43.52,
+      40.39,
+      41.12
+    ],
+    "hs": [
+      2.04,
+      6.48,
+      3.98,
+      3.67
+    ],
+    "ffGiven": [
+      30,
+      26,
+      9,
+      54
+    ],
+    "ffTaken": [
+      38,
+      21,
+      29,
+      31
+    ],
+    "med": [
+      {
+        "kits": 3,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 16,
+      "smokers": 17,
+      "hunters": 20,
+      "jockeys": 18,
+      "chargers": 17,
+      "spitters": 18,
+      "totalSI": 106,
+      "siMin": 6.726598,
+      "tanks": 17,
+      "tankMin": 1.078794,
+      "commons": 828,
+      "ciMin": 52.543621
+    },
+    "timeAlive": {
+      "full": "15:45.50",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 3,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:26.87",
+          "steam": "U:1:1122134108",
+          "name": "天蛙",
+          "action": "leave"
+        },
+        {
+          "time": "1:41.57",
+          "steam": "U:1:1122134108",
+          "name": "天蛙",
+          "action": "join"
+        },
+        {
+          "time": "1:42.47",
+          "steam": "U:1:1122134108",
+          "name": "天蛙",
+          "action": "switch"
+        },
+        {
+          "time": "15:45.50",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "15:47.60",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 174
+},
+{
+  "map": "c9m1_alleys",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "17:11.63",
+  "siMin": 11.86468,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 24,
+      "ci": 20,
+      "tank": 33,
+      "acc": 51.32,
+      "hs": 3.84,
+      "ffGiven": 6,
+      "ffTaken": 0,
+      "alive": "17:11.63",
+      "deaths": 1
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 23,
+      "ci": 32,
+      "tank": 19,
+      "acc": 33.95,
+      "hs": 2.03,
+      "ffGiven": 4,
+      "ffTaken": 3,
+      "alive": "17:11.63",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 24,
+      "ci": 36,
+      "tank": 22,
+      "acc": 35.48,
+      "hs": 2.07,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "16:51.80",
+      "deaths": 1
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 30,
+      "ci": 12,
+      "tank": 26,
+      "acc": 35.03,
+      "hs": 3.52,
+      "ffGiven": 3,
+      "ffTaken": 7,
+      "alive": "17:04.33",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      24,
+      23,
+      24,
+      30
+    ],
+    "ci": [
+      20,
+      32,
+      36,
+      12
+    ],
+    "tank": [
+      33,
+      19,
+      22,
+      26
+    ],
+    "acc": [
+      51.32,
+      33.95,
+      35.48,
+      35.03
+    ],
+    "hs": [
+      3.84,
+      2.03,
+      2.07,
+      3.52
+    ],
+    "ffGiven": [
+      6,
+      4,
+      0,
+      3
+    ],
+    "ffTaken": [
+      0,
+      3,
+      3,
+      7
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 23,
+      "smokers": 48,
+      "hunters": 39,
+      "jockeys": 41,
+      "chargers": 28,
+      "spitters": 25,
+      "totalSI": 204,
+      "siMin": 11.86468,
+      "tanks": 23,
+      "tankMin": 1.337684,
+      "commons": 1052,
+      "ciMin": 61.184528
+    },
+    "timeAlive": {
+      "full": "17:11.63",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 4,
+      "reconnects": 0,
+      "joins": 4,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:07.13",
+          "steam": "U:1:303404394",
+          "name": "Myr",
+          "action": "join"
+        },
+        {
+          "time": "1:51.00",
+          "steam": "U:1:857437884",
+          "name": "Hamutaro",
+          "action": "leave"
+        },
+        {
+          "time": "2:12.47",
+          "steam": "U:1:915114231",
+          "name": "Ittōsai",
+          "action": "join"
+        },
+        {
+          "time": "2:22.77",
+          "steam": "U:1:303404394",
+          "name": "Myr",
+          "action": "leave"
+        },
+        {
+          "time": "2:25.40",
+          "steam": "U:1:915114231",
+          "name": "Ittōsai",
+          "action": "leave"
+        },
+        {
+          "time": "4:17.27",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "join"
+        },
+        {
+          "time": "16:41.93",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "leave"
+        },
+        {
+          "time": "17:03.13",
+          "steam": "U:1:1280911098",
+          "name": "闪光橘子皮",
+          "action": "join"
+        },
+        {
+          "time": "17:11.63",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "17:11.63",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "17:11.63",
+          "steam": "U:1:1280911098",
+          "name": "闪光橘子皮",
+          "action": "switch"
+        },
+        {
+          "time": "17:13.70",
+          "steam": "U:1:1280911098",
+          "name": "闪光橘子皮",
+          "action": "switch"
+        },
+        {
+          "time": "17:13.70",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "17:13.70",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 175
 }
 ];
 
