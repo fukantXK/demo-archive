@@ -23737,6 +23737,308 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-222201-c9m1_alleys/auto-20261208-222201-c9m1_alleys.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-222201-c9m1_alleys/auto-20261208-222201-c9m1_alleys.dem",
   "id": 179
+},
+{
+  "map": "c9m2_lots",
+  "category": "solo",
+  "bots": [
+    "Zoey",
+    "Louis",
+    "Francis"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "02:35.46",
+  "siMin": 5.789017,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 54.45,
+      "hs": 8.56,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:35.46",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      54.45
+    ],
+    "hs": [
+      8.56
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 3,
+      "chargers": 2,
+      "spitters": 3,
+      "totalSI": 15,
+      "siMin": 5.789017,
+      "tanks": 2,
+      "tankMin": 0.771869,
+      "commons": 147,
+      "ciMin": 56.732368
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:35.46"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:35.47",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "2:35.47",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "2:37.47",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "2:37.47",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 180
+},
+{
+  "map": "c1m4_atrium",
+  "category": "trio",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "12:27.20",
+  "siMin": 7.467877,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 11,
+      "ci": 35,
+      "tank": 36,
+      "acc": 54.48,
+      "hs": 6.28,
+      "ffGiven": 9,
+      "ffTaken": 5,
+      "alive": "12:27.20",
+      "deaths": 0
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 52,
+      "ci": 29,
+      "tank": 57,
+      "acc": 31.81,
+      "hs": 3.35,
+      "ffGiven": 10,
+      "ffTaken": 1,
+      "alive": "12:22.13",
+      "deaths": 1
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 38,
+      "ci": 36,
+      "tank": 7,
+      "acc": 50.0,
+      "hs": 5.38,
+      "ffGiven": 0,
+      "ffTaken": 13,
+      "alive": "11:05.23",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      11,
+      52,
+      38
+    ],
+    "ci": [
+      35,
+      29,
+      36
+    ],
+    "tank": [
+      36,
+      57,
+      7
+    ],
+    "acc": [
+      54.48,
+      31.81,
+      50.0
+    ],
+    "hs": [
+      6.28,
+      3.35,
+      5.38
+    ],
+    "ffGiven": [
+      9,
+      10,
+      0
+    ],
+    "ffTaken": [
+      5,
+      1,
+      13
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 11,
+      "smokers": 21,
+      "hunters": 11,
+      "jockeys": 15,
+      "chargers": 20,
+      "spitters": 15,
+      "totalSI": 93,
+      "siMin": 7.467877,
+      "tanks": 3,
+      "tankMin": 0.240899,
+      "commons": 367,
+      "ciMin": 29.470012
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "12:27.20",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:29.10",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "join"
+        },
+        {
+          "time": "3:29.10",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 181
 }
 ];
 
