@@ -19479,6 +19479,272 @@ const DEMOS = [
     }
   },
   "id": 152
+},
+{
+  "map": "c5m4_quarter",
+  "category": "duo",
+  "bots": [
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "01:34.66",
+  "siMin": 5.070421,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 75,
+      "ci": 44,
+      "tank": 87,
+      "acc": 46.21,
+      "hs": 3.79,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:34.66",
+      "deaths": 0
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "si": 25,
+      "ci": 56,
+      "tank": 13,
+      "acc": 36.82,
+      "hs": 3.64,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:34.66",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      75,
+      25
+    ],
+    "ci": [
+      44,
+      56
+    ],
+    "tank": [
+      87,
+      13
+    ],
+    "acc": [
+      46.21,
+      36.82
+    ],
+    "hs": [
+      3.79,
+      3.64
+    ],
+    "ffGiven": [
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 2,
+      "hunters": 1,
+      "jockeys": 1,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 8,
+      "siMin": 5.070421,
+      "tanks": 1,
+      "tankMin": 0.633802,
+      "commons": 79,
+      "ciMin": 50.070411
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "01:34.66",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 153
+},
+{
+  "map": "c5m4_quarter",
+  "category": "duo",
+  "bots": [
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "05:33.80",
+  "siMin": 7.729178,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 35,
+      "ci": 55,
+      "tank": 43,
+      "acc": 43.47,
+      "hs": 3.78,
+      "ffGiven": 1,
+      "ffTaken": 0,
+      "alive": "05:33.80",
+      "deaths": 0
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "si": 65,
+      "ci": 45,
+      "tank": 57,
+      "acc": 42.08,
+      "hs": 3.28,
+      "ffGiven": 0,
+      "ffTaken": 1,
+      "alive": "5:28.23",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      35,
+      65
+    ],
+    "ci": [
+      55,
+      45
+    ],
+    "tank": [
+      43,
+      57
+    ],
+    "acc": [
+      43.47,
+      42.08
+    ],
+    "hs": [
+      3.78,
+      3.28
+    ],
+    "ffGiven": [
+      1,
+      0
+    ],
+    "ffTaken": [
+      0,
+      1
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 7,
+      "hunters": 13,
+      "jockeys": 7,
+      "chargers": 7,
+      "spitters": 6,
+      "totalSI": 43,
+      "siMin": 7.729178,
+      "tanks": 4,
+      "tankMin": 0.718993,
+      "commons": 295,
+      "ciMin": 53.025756
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "05:33.80",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 154
 }
 ];
 
