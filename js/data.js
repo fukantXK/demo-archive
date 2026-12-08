@@ -19745,6 +19745,139 @@ const DEMOS = [
     }
   },
   "id": 154
+},
+{
+  "map": "c8m2_subway",
+  "category": "duo",
+  "bots": [
+    "Francis",
+    "Louis"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "07:01.50",
+  "siMin": 9.395017,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 53,
+      "ci": 45,
+      "tank": 48,
+      "acc": 38.76,
+      "hs": 3.73,
+      "ffGiven": 1,
+      "ffTaken": 0,
+      "alive": "07:01.50",
+      "deaths": 0
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "si": 47,
+      "ci": 54,
+      "tank": 52,
+      "acc": 52.44,
+      "hs": 3.15,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "6:24.37",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      53,
+      47
+    ],
+    "ci": [
+      45,
+      54
+    ],
+    "tank": [
+      48,
+      52
+    ],
+    "acc": [
+      38.76,
+      52.44
+    ],
+    "hs": [
+      3.73,
+      3.15
+    ],
+    "ffGiven": [
+      1,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 9,
+      "smokers": 13,
+      "hunters": 8,
+      "jockeys": 15,
+      "chargers": 12,
+      "spitters": 9,
+      "totalSI": 66,
+      "siMin": 9.395017,
+      "tanks": 5,
+      "tankMin": 0.711743,
+      "commons": 347,
+      "ciMin": 49.395015
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "07:01.50",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 155
 }
 ];
 
