@@ -21802,6 +21802,500 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-200707-c14m1_junkyard/auto-20261208-200707-c14m1_junkyard.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-200707-c14m1_junkyard/auto-20261208-200707-c14m1_junkyard.dem",
   "id": 171
+},
+{
+  "map": "c8m4_interior",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "32:58.16",
+  "siMin": 18.623304,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "CSShost",
+      "steam": "76561198369320985",
+      "si": 19,
+      "ci": 27,
+      "tank": 30,
+      "acc": 60.35,
+      "hs": 12.01,
+      "ffGiven": 7,
+      "ffTaken": 18,
+      "alive": "32:58.16",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 25,
+      "ci": 30,
+      "tank": 24,
+      "acc": 36.0,
+      "hs": 2.39,
+      "ffGiven": 7,
+      "ffTaken": 8,
+      "alive": "32:28.17",
+      "deaths": 1
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 38,
+      "ci": 23,
+      "tank": 26,
+      "acc": 47.38,
+      "hs": 4.98,
+      "ffGiven": 13,
+      "ffTaken": 7,
+      "alive": "31:53.33",
+      "deaths": 1
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 18,
+      "ci": 21,
+      "tank": 20,
+      "acc": 34.38,
+      "hs": 3.79,
+      "ffGiven": 14,
+      "ffTaken": 8,
+      "alive": "32:58.16",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      19,
+      25,
+      38,
+      18
+    ],
+    "ci": [
+      27,
+      30,
+      23,
+      21
+    ],
+    "tank": [
+      30,
+      24,
+      26,
+      20
+    ],
+    "acc": [
+      60.35,
+      36.0,
+      47.38,
+      34.38
+    ],
+    "hs": [
+      12.01,
+      2.39,
+      4.98,
+      3.79
+    ],
+    "ffGiven": [
+      7,
+      7,
+      13,
+      14
+    ],
+    "ffTaken": [
+      18,
+      8,
+      7,
+      8
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 6,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 8,
+        "p": 0,
+        "b": 22
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 71,
+      "smokers": 128,
+      "hunters": 93,
+      "jockeys": 147,
+      "chargers": 100,
+      "spitters": 75,
+      "totalSI": 614,
+      "siMin": 18.623304,
+      "tanks": 77,
+      "tankMin": 2.335495,
+      "commons": 3812,
+      "ciMin": 115.622207
+    },
+    "timeAlive": {
+      "full": "32:58.16",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 3,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "18:16.47",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "join"
+        },
+        {
+          "time": "22:17.80",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join"
+        },
+        {
+          "time": "23:45.10",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "leave"
+        },
+        {
+          "time": "28:04.37",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "32:58.17",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        },
+        {
+          "time": "32:58.17",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "switch"
+        },
+        {
+          "time": "33:00.20",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "switch"
+        },
+        {
+          "time": "33:00.20",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-202632-c8m4_interior/auto-20261208-202632-c8m4_interior.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-202632-c8m4_interior/auto-20261208-202632-c8m4_interior.dem",
+  "id": 172
+},
+{
+  "map": "c12m3_bridge",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "12:33.96",
+  "siMin": 9.469912,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 39,
+      "ci": 24,
+      "tank": 34,
+      "acc": 50.0,
+      "hs": 2.67,
+      "ffGiven": 3,
+      "ffTaken": 12,
+      "alive": "12:33.96",
+      "deaths": 1
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 6,
+      "ci": 21,
+      "tank": 20,
+      "acc": 29.17,
+      "hs": 1.75,
+      "ffGiven": 8,
+      "ffTaken": 0,
+      "alive": "12:28.80",
+      "deaths": 1
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 38,
+      "ci": 27,
+      "tank": 36,
+      "acc": 42.35,
+      "hs": 3.17,
+      "ffGiven": 4,
+      "ffTaken": 3,
+      "alive": "12:33.96",
+      "deaths": 0
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 18,
+      "ci": 28,
+      "tank": 10,
+      "acc": 37.66,
+      "hs": 1.92,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "10:32.23",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      39,
+      6,
+      38,
+      18
+    ],
+    "ci": [
+      24,
+      21,
+      27,
+      28
+    ],
+    "tank": [
+      34,
+      20,
+      36,
+      10
+    ],
+    "acc": [
+      50.0,
+      29.17,
+      42.35,
+      37.66
+    ],
+    "hs": [
+      2.67,
+      1.75,
+      3.17,
+      1.92
+    ],
+    "ffGiven": [
+      3,
+      8,
+      4,
+      0
+    ],
+    "ffTaken": [
+      12,
+      0,
+      3,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 16,
+      "smokers": 26,
+      "hunters": 21,
+      "jockeys": 21,
+      "chargers": 17,
+      "spitters": 18,
+      "totalSI": 119,
+      "siMin": 9.469912,
+      "tanks": 12,
+      "tankMin": 0.954949,
+      "commons": 688,
+      "ciMin": 54.750419
+    },
+    "timeAlive": {
+      "full": "12:33.96",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 3,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:45.37",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join"
+        },
+        {
+          "time": "3:38.20",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "leave"
+        },
+        {
+          "time": "4:05.57",
+          "steam": "U:1:489980887",
+          "name": "Help! Smoker got me!",
+          "action": "join"
+        },
+        {
+          "time": "4:24.00",
+          "steam": "U:1:489980887",
+          "name": "Help! Smoker got me!",
+          "action": "leave"
+        },
+        {
+          "time": "11:27.30",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "12:33.97",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        },
+        {
+          "time": "12:33.97",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "12:36.07",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        },
+        {
+          "time": "12:36.07",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 173
 }
 ];
 
