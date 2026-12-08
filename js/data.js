@@ -23253,6 +23253,490 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-215141-c9m1_alleys/auto-20261208-215141-c9m1_alleys.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-215141-c9m1_alleys/auto-20261208-215141-c9m1_alleys.dem",
   "id": 177
+},
+{
+  "map": "c12m3_bridge",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "28:57.33",
+  "siMin": 11.880274,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 11,
+      "ci": 30,
+      "tank": 28,
+      "acc": 36.64,
+      "hs": 1.98,
+      "ffGiven": 5,
+      "ffTaken": 6,
+      "alive": "28:57.33",
+      "deaths": 0
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 39,
+      "ci": 18,
+      "tank": 22,
+      "acc": 52.12,
+      "hs": 4.69,
+      "ffGiven": 15,
+      "ffTaken": 2,
+      "alive": "28:57.33",
+      "deaths": 0
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 24,
+      "ci": 25,
+      "tank": 37,
+      "acc": 47.57,
+      "hs": 3.53,
+      "ffGiven": 0,
+      "ffTaken": 10,
+      "alive": "28:57.33",
+      "deaths": 0
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 26,
+      "ci": 27,
+      "tank": 14,
+      "acc": 42.33,
+      "hs": 2.77,
+      "ffGiven": 0,
+      "ffTaken": 2,
+      "alive": "28:57.33",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      11,
+      39,
+      24,
+      26
+    ],
+    "ci": [
+      30,
+      18,
+      25,
+      27
+    ],
+    "tank": [
+      28,
+      22,
+      37,
+      14
+    ],
+    "acc": [
+      36.64,
+      52.12,
+      47.57,
+      42.33
+    ],
+    "hs": [
+      1.98,
+      4.69,
+      3.53,
+      2.77
+    ],
+    "ffGiven": [
+      5,
+      15,
+      0,
+      0
+    ],
+    "ffTaken": [
+      6,
+      2,
+      10,
+      2
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 2,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 48,
+      "smokers": 74,
+      "hunters": 53,
+      "jockeys": 47,
+      "chargers": 73,
+      "spitters": 49,
+      "totalSI": 344,
+      "siMin": 11.880274,
+      "tanks": 57,
+      "tankMin": 1.968533,
+      "commons": 2162,
+      "ciMin": 74.666145
+    },
+    "timeAlive": {
+      "full": "28:57.33",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 4,
+      "reconnects": 2,
+      "joins": 5,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:48.70",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join"
+        },
+        {
+          "time": "1:40.67",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "join"
+        },
+        {
+          "time": "3:11.43",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "leave"
+        },
+        {
+          "time": "6:28.67",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join"
+        },
+        {
+          "time": "6:52.00",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "leave"
+        },
+        {
+          "time": "7:02.70",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join"
+        },
+        {
+          "time": "25:43.47",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "join"
+        },
+        {
+          "time": "26:06.77",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "leave"
+        },
+        {
+          "time": "26:31.60",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "leave"
+        },
+        {
+          "time": "28:57.33",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "28:57.33",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "switch"
+        },
+        {
+          "time": "28:59.37",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "switch"
+        },
+        {
+          "time": "28:59.37",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-201229-c12m3_bridge/auto-20261208-201229-c12m3_bridge.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-201229-c12m3_bridge/auto-20261208-201229-c12m3_bridge.dem",
+  "id": 178
+},
+{
+  "map": "c9m1_alleys",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "43:32.00",
+  "siMin": 12.771822,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 22,
+      "ci": 34,
+      "tank": 22,
+      "acc": 43.24,
+      "hs": 2.48,
+      "ffGiven": 4,
+      "ffTaken": 47,
+      "alive": "43:19.30",
+      "deaths": 1
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 21,
+      "ci": 20,
+      "tank": 28,
+      "acc": 47.24,
+      "hs": 3.5,
+      "ffGiven": 49,
+      "ffTaken": 3,
+      "alive": "43:01.17",
+      "deaths": 1
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 25,
+      "ci": 15,
+      "tank": 32,
+      "acc": 45.77,
+      "hs": 3.7,
+      "ffGiven": 18,
+      "ffTaken": 12,
+      "alive": "43:32.00",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 32,
+      "ci": 32,
+      "tank": 18,
+      "acc": 36.64,
+      "hs": 2.44,
+      "ffGiven": 4,
+      "ffTaken": 13,
+      "alive": "43:23.97",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      22,
+      21,
+      25,
+      32
+    ],
+    "ci": [
+      34,
+      20,
+      15,
+      32
+    ],
+    "tank": [
+      22,
+      28,
+      32,
+      18
+    ],
+    "acc": [
+      43.24,
+      47.24,
+      45.77,
+      36.64
+    ],
+    "hs": [
+      2.48,
+      3.5,
+      3.7,
+      2.44
+    ],
+    "ffGiven": [
+      4,
+      49,
+      18,
+      4
+    ],
+    "ffTaken": [
+      47,
+      3,
+      12,
+      13
+    ],
+    "med": [
+      {
+        "kits": 4,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 2
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 72,
+      "smokers": 110,
+      "hunters": 119,
+      "jockeys": 108,
+      "chargers": 75,
+      "spitters": 72,
+      "totalSI": 556,
+      "siMin": 12.771822,
+      "tanks": 108,
+      "tankMin": 2.480857,
+      "commons": 3514,
+      "ciMin": 80.719757
+    },
+    "timeAlive": {
+      "full": "43:32.00",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "43:32.00",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "43:34.10",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-222201-c9m1_alleys/auto-20261208-222201-c9m1_alleys.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-222201-c9m1_alleys/auto-20261208-222201-c9m1_alleys.dem",
+  "id": 179
 }
 ];
 
