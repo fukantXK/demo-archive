@@ -72,7 +72,7 @@ const MAPS = [
     campaign: "坠机险途",
     maps: [
       { id: "c9m1_alleys", name: "桥" },
-      { id: "c9m2_truckstop", name: "卡车停车场" }
+      { id: "c9m2_lots", name: "卡车停车场" }
     ]
   },
   {
@@ -145,7 +145,7 @@ const SI_REQUIREMENTS = {
   "c8m4_interior": { full: 16, trio: 4, duo: 3, solo: 2 },
   "c8m5_rooftop": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c9m1_alleys": { full: 11, trio: 4, duo: 3, solo: 2 },
-  "c9m2_truckstop": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c9m2_lots": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c10m2_drainage": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c10m3_ranchhouse": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c10m4_mainstreet": { full: 11, trio: 4, duo: 3, solo: 2 },
