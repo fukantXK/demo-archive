@@ -21502,6 +21502,306 @@ const DEMOS = [
     }
   },
   "id": 169
+},
+{
+  "map": "c14m1_junkyard",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "04:46.86",
+  "siMin": 5.438066,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 58.23,
+      "hs": 10.98,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:46.86",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      58.23
+    ],
+    "hs": [
+      10.98
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 6,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 6,
+      "hunters": 4,
+      "jockeys": 5,
+      "chargers": 5,
+      "spitters": 3,
+      "totalSI": 26,
+      "siMin": 5.438066,
+      "tanks": 3,
+      "tankMin": 0.627469,
+      "commons": 277,
+      "ciMin": 57.936321
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:46.86"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 8,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:42.13",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "join"
+        },
+        {
+          "time": "3:42.13",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        },
+        {
+          "time": "3:54.87",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        },
+        {
+          "time": "4:46.87",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "4:46.87",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "4:46.87",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        },
+        {
+          "time": "4:48.90",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        },
+        {
+          "time": "4:48.90",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "4:48.90",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-200144-c14m1_junkyard/auto-20261208-200144-c14m1_junkyard.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-200144-c14m1_junkyard/auto-20261208-200144-c14m1_junkyard.dem",
+  "id": 170
+},
+{
+  "map": "c14m1_junkyard",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "11:28.86",
+  "siMin": 5.574373,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 65.79,
+      "hs": 11.71,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "11:28.86",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      65.79
+    ],
+    "hs": [
+      11.71
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 5,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 8,
+        "p": 5,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 10,
+      "smokers": 11,
+      "hunters": 13,
+      "jockeys": 12,
+      "chargers": 9,
+      "spitters": 9,
+      "totalSI": 64,
+      "siMin": 5.574373,
+      "tanks": 9,
+      "tankMin": 0.783896,
+      "commons": 522,
+      "ciMin": 45.46598
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "11:28.86"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "11:28.87",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "11:28.87",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "11:28.87",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        },
+        {
+          "time": "11:30.87",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        },
+        {
+          "time": "11:30.87",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "11:30.87",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-200707-c14m1_junkyard/auto-20261208-200707-c14m1_junkyard.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-200707-c14m1_junkyard/auto-20261208-200707-c14m1_junkyard.dem",
+  "id": 171
 }
 ];
 
