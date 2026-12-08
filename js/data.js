@@ -19878,6 +19878,277 @@ const DEMOS = [
     }
   },
   "id": 155
+},
+{
+  "map": "c5m4_quarter",
+  "category": "full-team",
+  "bots": [
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [
+    "Ellis",
+    "Coach"
+  ],
+  "server": "[CSS] Nanjing 1",
+  "time": "08:53.20",
+  "siMin": 8.88972,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 42,
+      "ci": 30,
+      "tank": 43,
+      "acc": 36.13,
+      "hs": 2.91,
+      "ffGiven": 4,
+      "ffTaken": 1,
+      "alive": "08:53.20",
+      "deaths": 0
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "si": 48,
+      "ci": 50,
+      "tank": 47,
+      "acc": 39.83,
+      "hs": 3.5,
+      "ffGiven": 5,
+      "ffTaken": 2,
+      "alive": "08:53.20",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      42,
+      48
+    ],
+    "ci": [
+      30,
+      50
+    ],
+    "tank": [
+      43,
+      47
+    ],
+    "acc": [
+      36.13,
+      39.83
+    ],
+    "hs": [
+      2.91,
+      3.5
+    ],
+    "ffGiven": [
+      4,
+      5
+    ],
+    "ffTaken": [
+      1,
+      2
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 11,
+      "smokers": 15,
+      "hunters": 17,
+      "jockeys": 14,
+      "chargers": 11,
+      "spitters": 11,
+      "totalSI": 79,
+      "siMin": 8.88972,
+      "tanks": 8,
+      "tankMin": 0.900224,
+      "commons": 478,
+      "ciMin": 53.788436
+    },
+    "timeAlive": {
+      "full": "08:53.20",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 156
+},
+{
+  "map": "c5m4_quarter",
+  "category": "duo",
+  "bots": [
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "14:21.63",
+  "siMin": 11.211266,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 53,
+      "ci": 34,
+      "tank": 49,
+      "acc": 35.25,
+      "hs": 2.22,
+      "ffGiven": 0,
+      "ffTaken": 4,
+      "alive": "14:21.63",
+      "deaths": 0
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "si": 47,
+      "ci": 66,
+      "tank": 51,
+      "acc": 40.18,
+      "hs": 4.86,
+      "ffGiven": 4,
+      "ffTaken": 0,
+      "alive": "14:21.63",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      53,
+      47
+    ],
+    "ci": [
+      34,
+      66
+    ],
+    "tank": [
+      49,
+      51
+    ],
+    "acc": [
+      35.25,
+      40.18
+    ],
+    "hs": [
+      2.22,
+      4.86
+    ],
+    "ffGiven": [
+      0,
+      4
+    ],
+    "ffTaken": [
+      4,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 17,
+      "smokers": 43,
+      "hunters": 24,
+      "jockeys": 31,
+      "chargers": 26,
+      "spitters": 20,
+      "totalSI": 161,
+      "siMin": 11.211266,
+      "tanks": 15,
+      "tankMin": 1.044527,
+      "commons": 828,
+      "ciMin": 57.657939
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "14:21.63",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-152750-c5m4_quarter/auto-20261208-152750-c5m4_quarter.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-152750-c5m4_quarter/auto-20261208-152750-c5m4_quarter.dem",
+  "id": 157
 }
 ];
 
