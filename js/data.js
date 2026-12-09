@@ -28182,6 +28182,269 @@ const DEMOS = [
     }
   },
   "id": 213
+},
+{
+  "map": "c13m4_cutthroatcreek",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "62:24.10",
+  "siMin": 16.602119,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 24,
+      "ci": 7,
+      "tank": 23,
+      "acc": 49.77,
+      "hs": 4.23,
+      "ffGiven": 8,
+      "ffTaken": 16,
+      "alive": "62:16.03",
+      "deaths": 1
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 22,
+      "ci": 46,
+      "tank": 30,
+      "acc": 52.39,
+      "hs": 9.17,
+      "ffGiven": 8,
+      "ffTaken": 27,
+      "alive": "62:24.10",
+      "deaths": 0
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 22,
+      "ci": 13,
+      "tank": 20,
+      "acc": 45.44,
+      "hs": 4.05,
+      "ffGiven": 24,
+      "ffTaken": 25,
+      "alive": "62:20.63",
+      "deaths": 1
+    },
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "si": 33,
+      "ci": 34,
+      "tank": 27,
+      "acc": 59.4,
+      "hs": 10.58,
+      "ffGiven": 45,
+      "ffTaken": 17,
+      "alive": "61:37.30",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      24,
+      22,
+      22,
+      33
+    ],
+    "ci": [
+      7,
+      46,
+      13,
+      34
+    ],
+    "tank": [
+      23,
+      30,
+      20,
+      27
+    ],
+    "acc": [
+      49.77,
+      52.39,
+      45.44,
+      59.4
+    ],
+    "hs": [
+      4.23,
+      9.17,
+      4.05,
+      10.58
+    ],
+    "ffGiven": [
+      8,
+      8,
+      24,
+      45
+    ],
+    "ffTaken": [
+      16,
+      27,
+      25,
+      17
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 3,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 143,
+      "smokers": 216,
+      "hunters": 183,
+      "jockeys": 185,
+      "chargers": 170,
+      "spitters": 139,
+      "totalSI": 1036,
+      "siMin": 16.602119,
+      "tanks": 157,
+      "tankMin": 2.515958,
+      "commons": 4265,
+      "ciMin": 68.347534
+    },
+    "timeAlive": {
+      "full": "62:24.10",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 6,
+      "reconnects": 1,
+      "joins": 5,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "13:01.63",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "13:02.80",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        },
+        {
+          "time": "13:10.53",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "21:49.57",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "join"
+        },
+        {
+          "time": "21:57.37",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "24:59.83",
+          "steam": "U:1:847445173",
+          "name": "Overlord_Error",
+          "action": "leave"
+        },
+        {
+          "time": "28:20.40",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "leave"
+        },
+        {
+          "time": "38:38.27",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        },
+        {
+          "time": "40:47.77",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "leave"
+        },
+        {
+          "time": "46:18.63",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "join"
+        },
+        {
+          "time": "60:14.73",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-194424-c13m4_cutthroatcreek/auto-20261209-194424-c13m4_cutthroatcreek.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-194424-c13m4_cutthroatcreek/auto-20261209-194424-c13m4_cutthroatcreek.dem",
+  "id": 214
 }
 ];
 
