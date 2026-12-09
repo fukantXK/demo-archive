@@ -27755,6 +27755,257 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-174031-c6m2_bedlam/auto-20261209-174031-c6m2_bedlam.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-174031-c6m2_bedlam/auto-20261209-174031-c6m2_bedlam.dem",
   "id": 211
+},
+{
+  "map": "c9m1_alleys",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "23:32.96",
+  "siMin": 12.441905,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 37,
+      "ci": 45,
+      "tank": 14,
+      "acc": 36.54,
+      "hs": 2.55,
+      "ffGiven": 0,
+      "ffTaken": 9,
+      "alive": "23:32.96",
+      "deaths": 0
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 10,
+      "ci": 12,
+      "tank": 30,
+      "acc": 35.29,
+      "hs": 2.55,
+      "ffGiven": 27,
+      "ffTaken": 3,
+      "alive": "23:32.96",
+      "deaths": 1
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 29,
+      "ci": 16,
+      "tank": 32,
+      "acc": 49.91,
+      "hs": 3.69,
+      "ffGiven": 15,
+      "ffTaken": 21,
+      "alive": "23:32.96",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 24,
+      "ci": 27,
+      "tank": 25,
+      "acc": 35.15,
+      "hs": 1.96,
+      "ffGiven": 0,
+      "ffTaken": 9,
+      "alive": "23:32.96",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      37,
+      10,
+      29,
+      24
+    ],
+    "ci": [
+      45,
+      12,
+      16,
+      27
+    ],
+    "tank": [
+      14,
+      30,
+      32,
+      25
+    ],
+    "acc": [
+      36.54,
+      35.29,
+      49.91,
+      35.15
+    ],
+    "hs": [
+      2.55,
+      2.55,
+      3.69,
+      1.96
+    ],
+    "ffGiven": [
+      0,
+      27,
+      15,
+      0
+    ],
+    "ffTaken": [
+      9,
+      3,
+      21,
+      9
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 33,
+      "smokers": 64,
+      "hunters": 67,
+      "jockeys": 42,
+      "chargers": 44,
+      "spitters": 43,
+      "totalSI": 293,
+      "siMin": 12.441905,
+      "tanks": 43,
+      "tankMin": 1.825945,
+      "commons": 1678,
+      "ciMin": 71.254333
+    },
+    "timeAlive": {
+      "full": "23:32.96",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:29.20",
+          "steam": "U:1:337925014",
+          "name": "Phoenix",
+          "action": "leave"
+        },
+        {
+          "time": "5:18.60",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "join"
+        },
+        {
+          "time": "6:46.80",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "join"
+        },
+        {
+          "time": "23:32.97",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "23:32.97",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        },
+        {
+          "time": "23:32.97",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "23:35.03",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "23:35.03",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        },
+        {
+          "time": "23:35.03",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-185640-c9m1_alleys/auto-20261209-185640-c9m1_alleys.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-185640-c9m1_alleys/auto-20261209-185640-c9m1_alleys.dem",
+  "id": 212
 }
 ];
 
