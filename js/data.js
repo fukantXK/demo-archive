@@ -29497,6 +29497,515 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-213150-c9m2_lots/auto-20261209-213150-c9m2_lots.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-213150-c9m2_lots/auto-20261209-213150-c9m2_lots.dem",
   "id": 218
+},
+{
+  "map": "c11m2_offices",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "91:15.83",
+  "siMin": 9.379393,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "si": 22,
+      "ci": 31,
+      "tank": 21,
+      "acc": 47.54,
+      "hs": 3.4,
+      "ffGiven": 25,
+      "ffTaken": 19,
+      "alive": "89:02.87",
+      "deaths": 1
+    },
+    {
+      "name": "鲨鱼搅拌机",
+      "steam": "76561199442123532",
+      "si": 55,
+      "ci": 25,
+      "tank": 33,
+      "acc": 48.76,
+      "hs": 2.77,
+      "ffGiven": 21,
+      "ffTaken": 9,
+      "alive": "91:15.83",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 15,
+      "ci": 16,
+      "tank": 13,
+      "acc": 35.95,
+      "hs": 1.89,
+      "ffGiven": 26,
+      "ffTaken": 13,
+      "alive": "89:29.07",
+      "deaths": 1
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 8,
+      "ci": 28,
+      "tank": 32,
+      "acc": 52.22,
+      "hs": 2.37,
+      "ffGiven": 7,
+      "ffTaken": 38,
+      "alive": "90:51.73",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      22,
+      55,
+      15,
+      8
+    ],
+    "ci": [
+      31,
+      25,
+      16,
+      28
+    ],
+    "tank": [
+      21,
+      33,
+      13,
+      32
+    ],
+    "acc": [
+      47.54,
+      48.76,
+      35.95,
+      52.22
+    ],
+    "hs": [
+      3.4,
+      2.77,
+      1.89,
+      2.37
+    ],
+    "ffGiven": [
+      25,
+      21,
+      26,
+      7
+    ],
+    "ffTaken": [
+      19,
+      9,
+      13,
+      38
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 5,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 3,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 1
+      },
+      {
+        "m": 3,
+        "p": 4,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 72,
+      "smokers": 258,
+      "hunters": 148,
+      "jockeys": 150,
+      "chargers": 86,
+      "spitters": 142,
+      "totalSI": 856,
+      "siMin": 9.379393,
+      "tanks": 250,
+      "tankMin": 2.739309,
+      "commons": 8173,
+      "ciMin": 89.553489
+    },
+    "timeAlive": {
+      "full": "91:15.83",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 10,
+      "reconnects": 2,
+      "joins": 8,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:10.73",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave"
+        },
+        {
+          "time": "18:14.37",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "join"
+        },
+        {
+          "time": "21:00.43",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave"
+        },
+        {
+          "time": "21:41.30",
+          "steam": "U:1:1834936217",
+          "name": "Rosexi",
+          "action": "join"
+        },
+        {
+          "time": "28:11.40",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "join"
+        },
+        {
+          "time": "34:07.33",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "join"
+        },
+        {
+          "time": "36:15.53",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "leave"
+        },
+        {
+          "time": "37:08.33",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join"
+        },
+        {
+          "time": "40:20.20",
+          "steam": "U:1:152998314",
+          "name": "21 SKAVAGE",
+          "action": "join"
+        },
+        {
+          "time": "43:43.23",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave"
+        },
+        {
+          "time": "44:58.63",
+          "steam": "U:1:152998314",
+          "name": "21 SKAVAGE",
+          "action": "leave"
+        },
+        {
+          "time": "52:38.63",
+          "steam": "U:1:1834936217",
+          "name": "Rosexi",
+          "action": "leave"
+        },
+        {
+          "time": "53:08.80",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave"
+        },
+        {
+          "time": "55:30.20",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "join"
+        },
+        {
+          "time": "61:05.60",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave"
+        },
+        {
+          "time": "66:00.17",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "switch"
+        },
+        {
+          "time": "66:11.73",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "switch"
+        },
+        {
+          "time": "75:18.33",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "leave"
+        },
+        {
+          "time": "83:27.73",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "leave"
+        },
+        {
+          "time": "88:12.77",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "join"
+        },
+        {
+          "time": "91:15.83",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "switch"
+        },
+        {
+          "time": "91:17.93",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-224607-c11m2_offices/auto-20261209-224607-c11m2_offices.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-224607-c11m2_offices/auto-20261209-224607-c11m2_offices.dem",
+  "id": 219
+},
+{
+  "map": "c11m2_offices",
+  "category": "full-team",
+  "bots": [
+    "Zoey",
+    "Bill",
+    "Louis"
+  ],
+  "botsAlive": [
+    "Zoey"
+  ],
+  "substitution": {
+    "left": [
+      "小龙虾"
+    ],
+    "joined": []
+  },
+  "server": "[CSS] Nanjing 1",
+  "time": "00:22.23",
+  "siMin": 0.0,
+  "date": "2026-12-10",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:22.23",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 0,
+      "ci": 55,
+      "tank": 0,
+      "acc": 0.0,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "0:16.77",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      0,
+      0
+    ],
+    "ci": [
+      0,
+      55
+    ],
+    "tank": [
+      0,
+      0
+    ],
+    "acc": [
+      0,
+      0.0
+    ],
+    "hs": [
+      0,
+      0.0
+    ],
+    "ffGiven": [
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 0,
+      "siMin": 0.0,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 22,
+      "ciMin": 59.37014
+    },
+    "timeAlive": {
+      "full": "00:22.23",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 4,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:09.43",
+          "steam": "U:1:1481857804",
+          "name": "鲨鱼搅拌机",
+          "action": "leave"
+        },
+        {
+          "time": "0:18.40",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "leave"
+        },
+        {
+          "time": "0:21.50",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "leave"
+        },
+        {
+          "time": "0:22.23",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "switch"
+        },
+        {
+          "time": "0:24.30",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "switch"
+        },
+        {
+          "time": "0:26.97",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "id": 220
 }
 ];
 
