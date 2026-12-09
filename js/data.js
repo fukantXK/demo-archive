@@ -26422,6 +26422,217 @@ const DEMOS = [
     }
   },
   "id": 201
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "01:14.93",
+  "siMin": 2.402126,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 40.82,
+      "hs": 8.16,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:14.93",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      40.82
+    ],
+    "hs": [
+      8.16
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 3,
+      "siMin": 2.402126,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 27,
+      "ciMin": 21.61914
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:14.93"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 202
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "01:41.60",
+  "siMin": 2.95271,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 76.19,
+      "hs": 6.35,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:41.60",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      76.19
+    ],
+    "hs": [
+      6.35
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 2,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 5,
+      "siMin": 2.95271,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 32,
+      "ciMin": 18.897346
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:41.60"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:44.47",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "id": 203
 }
 ];
 
