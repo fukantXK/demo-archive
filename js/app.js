@@ -290,7 +290,16 @@ function openDetail(id) {
       botNote = `（<span class="text-warn">⚠ BOT 未处死：${d.botsAlive.map((x) => esc(x)).join("、")}</span>）`;
     }
   }
-  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))}${botNote} · SI/min ${fmtNum(d.siMin)} · ${formatDate(d.date)}</div>`;
+  // 中途换人：Survivor(s) 名单与统计报告实际参与者不一致
+  const sub = d.substitution || {};
+  let subNote = "";
+  if ((sub.left && sub.left.length) || (sub.joined && sub.joined.length)) {
+    const parts = [];
+    if (sub.left && sub.left.length) parts.push(`${sub.left.map((x) => esc(x)).join("、")} 离开`);
+    if (sub.joined && sub.joined.length) parts.push(`${sub.joined.map((x) => esc(x)).join("、")} 加入`);
+    subNote = `（<span class="text-warn">⚠ 中途换人：${parts.join("，")}（按规则本局无效）</span>）`;
+  }
+  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · ${formatDate(d.date)}</div>`;
   html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
 
