@@ -27498,6 +27498,263 @@ const DEMOS = [
     }
   },
   "id": 210
+},
+{
+  "map": "c6m2_bedlam",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "33:12.66",
+  "siMin": 11.110738,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 6,
+      "ci": 17,
+      "tank": 17,
+      "acc": 34.1,
+      "hs": 1.54,
+      "ffGiven": 26,
+      "ffTaken": 21,
+      "alive": "29:44.13",
+      "deaths": 1
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 4,
+      "ci": 12,
+      "tank": 16,
+      "acc": 36.69,
+      "hs": 2.78,
+      "ffGiven": 27,
+      "ffTaken": 9,
+      "alive": "33:12.66",
+      "deaths": 0
+    },
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "si": 66,
+      "ci": 37,
+      "tank": 33,
+      "acc": 63.59,
+      "hs": 7.88,
+      "ffGiven": 9,
+      "ffTaken": 9,
+      "alive": "33:12.66",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 25,
+      "ci": 35,
+      "tank": 34,
+      "acc": 49.74,
+      "hs": 3.67,
+      "ffGiven": 15,
+      "ffTaken": 38,
+      "alive": "33:12.66",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      6,
+      4,
+      66,
+      25
+    ],
+    "ci": [
+      17,
+      12,
+      37,
+      35
+    ],
+    "tank": [
+      17,
+      16,
+      33,
+      34
+    ],
+    "acc": [
+      34.1,
+      36.69,
+      63.59,
+      49.74
+    ],
+    "hs": [
+      1.54,
+      2.78,
+      7.88,
+      3.67
+    ],
+    "ffGiven": [
+      26,
+      27,
+      9,
+      15
+    ],
+    "ffTaken": [
+      21,
+      9,
+      9,
+      38
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 4,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 45,
+      "smokers": 89,
+      "hunters": 65,
+      "jockeys": 67,
+      "chargers": 53,
+      "spitters": 50,
+      "totalSI": 369,
+      "siMin": 11.110738,
+      "tanks": 63,
+      "tankMin": 1.896955,
+      "commons": 1704,
+      "ciMin": 51.308128
+    },
+    "timeAlive": {
+      "full": "33:12.66",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 4,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "4:46.73",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join"
+        },
+        {
+          "time": "8:52.23",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "leave"
+        },
+        {
+          "time": "15:03.30",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "join"
+        },
+        {
+          "time": "18:49.07",
+          "steam": "U:1:384822849",
+          "name": "wen125",
+          "action": "join"
+        },
+        {
+          "time": "19:39.27",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join"
+        },
+        {
+          "time": "28:15.87",
+          "steam": "U:1:384822849",
+          "name": "wen125",
+          "action": "leave"
+        },
+        {
+          "time": "33:12.67",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "33:12.67",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "33:14.70",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "33:14.70",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-174031-c6m2_bedlam/auto-20261209-174031-c6m2_bedlam.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-174031-c6m2_bedlam/auto-20261209-174031-c6m2_bedlam.dem",
+  "id": 211
 }
 ];
 
