@@ -28445,6 +28445,251 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-194424-c13m4_cutthroatcreek/auto-20261209-194424-c13m4_cutthroatcreek.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-194424-c13m4_cutthroatcreek/auto-20261209-194424-c13m4_cutthroatcreek.dem",
   "id": 214
+},
+{
+  "map": "c2m4_barns",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "25:12.33",
+  "siMin": 11.188008,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 11,
+      "ci": 17,
+      "tank": 20,
+      "acc": 27.26,
+      "hs": 2.04,
+      "ffGiven": 6,
+      "ffTaken": 3,
+      "alive": "24:09.03",
+      "deaths": 1
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 18,
+      "ci": 33,
+      "tank": 25,
+      "acc": 38.49,
+      "hs": 2.84,
+      "ffGiven": 5,
+      "ffTaken": 5,
+      "alive": "25:12.33",
+      "deaths": 0
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 35,
+      "ci": 33,
+      "tank": 25,
+      "acc": 43.72,
+      "hs": 3.44,
+      "ffGiven": 4,
+      "ffTaken": 4,
+      "alive": "24:17.33",
+      "deaths": 1
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 35,
+      "ci": 17,
+      "tank": 30,
+      "acc": 49.25,
+      "hs": 3.05,
+      "ffGiven": 6,
+      "ffTaken": 9,
+      "alive": "25:01.57",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      11,
+      18,
+      35,
+      35
+    ],
+    "ci": [
+      17,
+      33,
+      33,
+      17
+    ],
+    "tank": [
+      20,
+      25,
+      25,
+      30
+    ],
+    "acc": [
+      27.26,
+      38.49,
+      43.72,
+      49.25
+    ],
+    "hs": [
+      2.04,
+      2.84,
+      3.44,
+      3.05
+    ],
+    "ffGiven": [
+      6,
+      5,
+      4,
+      6
+    ],
+    "ffTaken": [
+      3,
+      5,
+      4,
+      9
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 2
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 3,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 3,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 35,
+      "smokers": 59,
+      "hunters": 61,
+      "jockeys": 44,
+      "chargers": 50,
+      "spitters": 33,
+      "totalSI": 282,
+      "siMin": 11.188008,
+      "tanks": 41,
+      "tankMin": 1.626625,
+      "commons": 1529,
+      "ciMin": 60.66122
+    },
+    "timeAlive": {
+      "full": "25:12.33",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 1,
+      "joins": 3,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:13.97",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "join"
+        },
+        {
+          "time": "9:09.23",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "13:37.97",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "leave"
+        },
+        {
+          "time": "14:34.33",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "25:12.33",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        },
+        {
+          "time": "25:12.33",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "25:14.33",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "25:14.33",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-205930-c2m4_barns/auto-20261209-205930-c2m4_barns.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-205930-c2m4_barns/auto-20261209-205930-c2m4_barns.dem",
+  "id": 215
 }
 ];
 
