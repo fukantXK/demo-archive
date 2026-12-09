@@ -24526,6 +24526,320 @@ const DEMOS = [
     }
   },
   "id": 185
+},
+{
+  "map": "c1m4_atrium",
+  "category": "full-team",
+  "bots": [
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Rochelle"
+  ],
+  "server": "[CSS] Nanjing 1",
+  "time": "35:12.40",
+  "siMin": 9.2028,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 17,
+      "ci": 31,
+      "tank": 63,
+      "acc": 69.26,
+      "hs": 10.5,
+      "ffGiven": 41,
+      "ffTaken": 18,
+      "alive": "35:12.40",
+      "deaths": 0
+    },
+    {
+      "name": "无限",
+      "steam": "76561199471080415",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "35:12.40",
+      "deaths": 0
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 43,
+      "ci": 31,
+      "tank": 19,
+      "acc": 48.59,
+      "hs": 5.03,
+      "ffGiven": 23,
+      "ffTaken": 22,
+      "alive": "33:47.07",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      17,
+      0,
+      43
+    ],
+    "ci": [
+      31,
+      0,
+      31
+    ],
+    "tank": [
+      63,
+      0,
+      19
+    ],
+    "acc": [
+      69.26,
+      0,
+      48.59
+    ],
+    "hs": [
+      10.5,
+      0,
+      5.03
+    ],
+    "ffGiven": [
+      41,
+      0,
+      23
+    ],
+    "ffTaken": [
+      18,
+      0,
+      22
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 3,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 3
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 3,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 47,
+      "smokers": 61,
+      "hunters": 49,
+      "jockeys": 61,
+      "chargers": 57,
+      "spitters": 49,
+      "totalSI": 324,
+      "siMin": 9.2028,
+      "tanks": 17,
+      "tankMin": 0.482863,
+      "commons": 1080,
+      "ciMin": 30.676002
+    },
+    "timeAlive": {
+      "full": "35:12.40",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "6:39.83",
+          "steam": "U:1:1038977261",
+          "name": "Cxzstar",
+          "action": "join"
+        },
+        {
+          "time": "6:39.83",
+          "steam": "U:1:1038977261",
+          "name": "Cxzstar",
+          "action": "switch"
+        },
+        {
+          "time": "12:17.40",
+          "steam": "U:1:1427814486",
+          "name": "SHOOTER",
+          "action": "join"
+        },
+        {
+          "time": "13:31.63",
+          "steam": "U:1:1427814486",
+          "name": "SHOOTER",
+          "action": "leave"
+        },
+        {
+          "time": "15:56.93",
+          "steam": "U:1:1510814687",
+          "name": "无限",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-191802-c1m4_atrium/auto-20261208-191802-c1m4_atrium.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261208-191802-c1m4_atrium/auto-20261208-191802-c1m4_atrium.dem",
+  "id": 186
+},
+{
+  "map": "c9m2_lots",
+  "category": "solo",
+  "bots": [
+    "Zoey",
+    "Louis",
+    "Francis"
+  ],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "02:20.63",
+  "siMin": 5.97298,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 48.3,
+      "hs": 8.68,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:20.63",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      48.3
+    ],
+    "hs": [
+      8.68
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 1,
+      "hunters": 2,
+      "jockeys": 4,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 14,
+      "siMin": 5.97298,
+      "tanks": 1,
+      "tankMin": 0.426641,
+      "commons": 136,
+      "ciMin": 58.023242
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:20.63"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:20.63",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "2:22.67",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 187
 }
 ];
 
