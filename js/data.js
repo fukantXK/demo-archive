@@ -26740,6 +26740,111 @@ const DEMOS = [
   "id": 207
 },
 {
+  "map": "c5m4_quarter",
+  "category": "full-team",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [
+    "Coach",
+    "Ellis"
+  ],
+  "server": "[CSS] Nanjing 1",
+  "time": "00:13.66",
+  "siMin": 8.780484,
+  "date": "2026-12-08",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 50,
+      "ci": 0,
+      "tank": 0,
+      "acc": 33.33,
+      "hs": 0.0,
+      "ffGiven": 3,
+      "ffTaken": 0,
+      "alive": "00:13.66",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      50
+    ],
+    "ci": [
+      0
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      33.33
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      3
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 2,
+      "siMin": 8.780484,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 2,
+      "ciMin": 8.780484
+    },
+    "timeAlive": {
+      "full": "00:13.66",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 208
+},
+{
   "map": "c1m4_atrium",
   "category": "solo",
   "bots": [
@@ -27053,6 +27158,346 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-130008-c1m4_atrium/auto-20261209-130008-c1m4_atrium.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-130008-c1m4_atrium/auto-20261209-130008-c1m4_atrium.dem",
   "id": 205
+},
+{
+  "map": "c1m2_streets",
+  "category": "full-team",
+  "bots": [
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Rochelle"
+  ],
+  "server": "[CSS] Nanjing 1",
+  "time": "12:21.03",
+  "siMin": 10.849713,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 22,
+      "ci": 18,
+      "tank": 22,
+      "acc": 19.85,
+      "hs": 1.5,
+      "ffGiven": 7,
+      "ffTaken": 5,
+      "alive": "12:21.03",
+      "deaths": 0
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 24,
+      "ci": 24,
+      "tank": 25,
+      "acc": 27.04,
+      "hs": 1.82,
+      "ffGiven": 4,
+      "ffTaken": 6,
+      "alive": "12:21.03",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      22,
+      24
+    ],
+    "ci": [
+      18,
+      24
+    ],
+    "tank": [
+      22,
+      25
+    ],
+    "acc": [
+      19.85,
+      27.04
+    ],
+    "hs": [
+      1.5,
+      1.82
+    ],
+    "ffGiven": [
+      7,
+      4
+    ],
+    "ffTaken": [
+      5,
+      6
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 17,
+      "smokers": 18,
+      "hunters": 30,
+      "jockeys": 23,
+      "chargers": 28,
+      "spitters": 18,
+      "totalSI": 134,
+      "siMin": 10.849713,
+      "tanks": 13,
+      "tankMin": 1.052584,
+      "commons": 680,
+      "ciMin": 55.058246
+    },
+    "timeAlive": {
+      "full": "12:21.03",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:37.70",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "join"
+        },
+        {
+          "time": "3:40.33",
+          "steam": "U:1:451105207",
+          "name": "No_Name_NoNa",
+          "action": "switch"
+        },
+        {
+          "time": "8:12.10",
+          "steam": "U:1:337925014",
+          "name": "Phoenix",
+          "action": "join"
+        },
+        {
+          "time": "8:16.13",
+          "steam": "U:1:337925014",
+          "name": "Phoenix",
+          "action": "switch"
+        },
+        {
+          "time": "8:26.10",
+          "steam": "U:1:337925014",
+          "name": "Phoenix",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "id": 209
+},
+{
+  "map": "c6m1_riverbank",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 1",
+  "time": "17:07.26",
+  "siMin": 11.564668,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 18,
+      "ci": 26,
+      "tank": 17,
+      "acc": 33.46,
+      "hs": 1.22,
+      "ffGiven": 12,
+      "ffTaken": 20,
+      "alive": "15:26.87",
+      "deaths": 1
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 6,
+      "ci": 13,
+      "tank": 12,
+      "acc": 48.23,
+      "hs": 6.78,
+      "ffGiven": 12,
+      "ffTaken": 17,
+      "alive": "15:27.67",
+      "deaths": 1
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 42,
+      "ci": 32,
+      "tank": 43,
+      "acc": 51.61,
+      "hs": 3.7,
+      "ffGiven": 5,
+      "ffTaken": 6,
+      "alive": "17:07.26",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      18,
+      6,
+      42
+    ],
+    "ci": [
+      26,
+      13,
+      32
+    ],
+    "tank": [
+      17,
+      12,
+      43
+    ],
+    "acc": [
+      33.46,
+      48.23,
+      51.61
+    ],
+    "hs": [
+      1.22,
+      6.78,
+      3.7
+    ],
+    "ffGiven": [
+      12,
+      12,
+      5
+    ],
+    "ffTaken": [
+      20,
+      17,
+      6
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 22,
+      "smokers": 39,
+      "hunters": 36,
+      "jockeys": 40,
+      "chargers": 35,
+      "spitters": 26,
+      "totalSI": 198,
+      "siMin": 11.564668,
+      "tanks": 19,
+      "tankMin": 1.10974,
+      "commons": 953,
+      "ciMin": 55.662269
+    },
+    "timeAlive": {
+      "full": "17:07.26",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:48.87",
+          "steam": "U:1:337925014",
+          "name": "Phoenix",
+          "action": "join"
+        },
+        {
+          "time": "1:50.70",
+          "steam": "U:1:337925014",
+          "name": "Phoenix",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 210
 }
 ];
 
