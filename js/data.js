@@ -81,7 +81,7 @@ const MAPS = [
       { id: "c10m2_drainage", name: "水沟" },
       { id: "c10m3_ranchhouse", name: "教堂" },
       { id: "c10m4_mainstreet", name: "街道" },
-      { id: "c10m5_boat", name: "码头" }
+      { id: "c10m5_houseboat", name: "码头" }
     ]
   },
   {
@@ -149,7 +149,7 @@ const SI_REQUIREMENTS = {
   "c10m2_drainage": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c10m3_ranchhouse": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c10m4_mainstreet": { full: 11, trio: 4, duo: 3, solo: 2 },
-  "c10m5_boat": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c10m5_houseboat": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c11m2_tunnel": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c11m3_garage": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c11m4_terminal": { full: 11, trio: 4, duo: 3, solo: 2 },
