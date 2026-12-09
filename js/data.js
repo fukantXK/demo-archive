@@ -28006,6 +28006,182 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-185640-c9m1_alleys/auto-20261209-185640-c9m1_alleys.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-185640-c9m1_alleys/auto-20261209-185640-c9m1_alleys.dem",
   "id": 212
+},
+{
+  "map": "c1m4_atrium",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "server": "[CSS] Nanjing 2",
+  "time": "13:52.60",
+  "siMin": 6.485695,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 31,
+      "ci": 38,
+      "tank": 52,
+      "acc": 66.35,
+      "hs": 8.65,
+      "ffGiven": 1,
+      "ffTaken": 5,
+      "alive": "13:52.60",
+      "deaths": 0
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 57,
+      "ci": 47,
+      "tank": 48,
+      "acc": 51.98,
+      "hs": 7.71,
+      "ffGiven": 5,
+      "ffTaken": 0,
+      "alive": "13:52.60",
+      "deaths": 0
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 0,
+      "ci": 2,
+      "tank": 0,
+      "acc": 13.64,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "1:06.50",
+      "deaths": 2,
+      "aliveFinal": "2:20.63"
+    }
+  ],
+  "stats": {
+    "si": [
+      31,
+      57,
+      0
+    ],
+    "ci": [
+      38,
+      47,
+      2
+    ],
+    "tank": [
+      52,
+      48,
+      0
+    ],
+    "acc": [
+      66.35,
+      51.98,
+      13.64
+    ],
+    "hs": [
+      8.65,
+      7.71,
+      0.0
+    ],
+    "ffGiven": [
+      1,
+      5,
+      0
+    ],
+    "ffTaken": [
+      5,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 2,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 3,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 13,
+      "smokers": 13,
+      "hunters": 18,
+      "jockeys": 22,
+      "chargers": 14,
+      "spitters": 10,
+      "totalSI": 90,
+      "siMin": 6.485695,
+      "tanks": 1,
+      "tankMin": 0.072063,
+      "commons": 356,
+      "ciMin": 25.654527
+    },
+    "timeAlive": {
+      "full": "13:52.60",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:33.63",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "join"
+        },
+        {
+          "time": "3:33.63",
+          "steam": "U:1:1163919725",
+          "name": "金毛",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 213
 }
 ];
 
