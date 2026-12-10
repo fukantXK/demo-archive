@@ -30969,6 +30969,281 @@ const DEMOS = [
     }
   },
   "id": 224
+},
+{
+  "map": "c2m1_highway",
+  "category": "trio",
+  "bots": [
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": {
+    "left": [
+      "符炫 (idle survivor)"
+    ],
+    "joined": []
+  },
+  "server": "[CSS] Nanjing 1",
+  "time": "12:09.40",
+  "siMin": 10.200162,
+  "date": "2026-12-10",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 56,
+      "ci": 30,
+      "tank": 51,
+      "acc": 56.58,
+      "hs": 5.88,
+      "ffGiven": 3,
+      "ffTaken": 6,
+      "alive": "12:09.40",
+      "deaths": 0
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 9,
+      "ci": 19,
+      "tank": 1,
+      "acc": 37.15,
+      "hs": 1.53,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "8:27.67",
+      "deaths": 1
+    },
+    {
+      "name": "符炫 (idle survivor)",
+      "steam": "76561199757657404",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "12:09.40",
+      "deaths": 0
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 35,
+      "ci": 52,
+      "tank": 48,
+      "acc": 61.72,
+      "hs": 6.46,
+      "ffGiven": 6,
+      "ffTaken": 3,
+      "alive": "12:09.40",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      56,
+      9,
+      0,
+      35
+    ],
+    "ci": [
+      30,
+      19,
+      0,
+      52
+    ],
+    "tank": [
+      51,
+      1,
+      0,
+      48
+    ],
+    "acc": [
+      56.58,
+      37.15,
+      0,
+      61.72
+    ],
+    "hs": [
+      5.88,
+      1.53,
+      0,
+      6.46
+    ],
+    "ffGiven": [
+      3,
+      0,
+      0,
+      6
+    ],
+    "ffTaken": [
+      6,
+      0,
+      0,
+      3
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 15,
+      "smokers": 27,
+      "hunters": 20,
+      "jockeys": 26,
+      "chargers": 19,
+      "spitters": 17,
+      "totalSI": 124,
+      "siMin": 10.200162,
+      "tanks": 9,
+      "tankMin": 0.740334,
+      "commons": 654,
+      "ciMin": 53.797634
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "12:09.40",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 10,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:26.60",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "leave"
+        },
+        {
+          "time": "9:07.73",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "join"
+        },
+        {
+          "time": "9:07.73",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "9:41.57",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "12:09.40",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        },
+        {
+          "time": "12:09.40",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "12:09.40",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "12:09.40",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "12:11.40",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "12:11.40",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "12:11.40",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "12:11.40",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 225
 }
 ];
 
