@@ -29829,6 +29829,216 @@ const DEMOS = [
   "id": 219
 },
 {
+  "map": "c6m3_port",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "23:14.23",
+  "siMin": 13.900112,
+  "date": "2026-12-09",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 34,
+      "ci": 38,
+      "tank": 21,
+      "acc": 44.22,
+      "hs": 3.98,
+      "ffGiven": 8,
+      "ffTaken": 59,
+      "alive": "22:26.27",
+      "deaths": 1
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 22,
+      "ci": 26,
+      "tank": 23,
+      "acc": 42.33,
+      "hs": 2.33,
+      "ffGiven": 7,
+      "ffTaken": 56,
+      "alive": "22:42.67",
+      "deaths": 1
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 20,
+      "ci": 14,
+      "tank": 33,
+      "acc": 47.98,
+      "hs": 2.8,
+      "ffGiven": 16,
+      "ffTaken": 4,
+      "alive": "23:00.77",
+      "deaths": 1
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "si": 24,
+      "ci": 21,
+      "tank": 24,
+      "acc": 57.54,
+      "hs": 4.34,
+      "ffGiven": 97,
+      "ffTaken": 9,
+      "alive": "23:14.23",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      34,
+      22,
+      20,
+      24
+    ],
+    "ci": [
+      38,
+      26,
+      14,
+      21
+    ],
+    "tank": [
+      21,
+      23,
+      33,
+      24
+    ],
+    "acc": [
+      44.22,
+      42.33,
+      47.98,
+      57.54
+    ],
+    "hs": [
+      3.98,
+      2.33,
+      2.8,
+      4.34
+    ],
+    "ffGiven": [
+      8,
+      7,
+      16,
+      97
+    ],
+    "ffTaken": [
+      59,
+      56,
+      4,
+      9
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 3,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 44,
+      "smokers": 63,
+      "hunters": 57,
+      "jockeys": 50,
+      "chargers": 64,
+      "spitters": 45,
+      "totalSI": 323,
+      "siMin": 13.900112,
+      "tanks": 43,
+      "tankMin": 1.850479,
+      "commons": 1661,
+      "ciMin": 71.48014
+    },
+    "timeAlive": {
+      "full": "23:14.23",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "12:33.77",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "join"
+        },
+        {
+          "time": "16:46.10",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-220425-c6m3_port/auto-20261209-220425-c6m3_port.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261209-220425-c6m3_port/auto-20261209-220425-c6m3_port.dem",
+  "id": 221
+},
+{
   "map": "c11m2_offices",
   "category": "full-team",
   "bots": [
