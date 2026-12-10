@@ -30216,6 +30216,252 @@ const DEMOS = [
     }
   },
   "id": 220
+},
+{
+  "map": "c5m5_bridge",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "26:06.89",
+  "siMin": 7.811603,
+  "date": "2026-12-10",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 23,
+      "ci": 28,
+      "tank": 27,
+      "acc": 28.28,
+      "hs": 1.73,
+      "ffGiven": 2,
+      "ffTaken": 14,
+      "alive": "26:06.89",
+      "deaths": 0
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 24,
+      "ci": 20,
+      "tank": 17,
+      "acc": 28.51,
+      "hs": 2.08,
+      "ffGiven": 8,
+      "ffTaken": 3,
+      "alive": "26:06.89",
+      "deaths": 0
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 25,
+      "ci": 14,
+      "tank": 29,
+      "acc": 37.68,
+      "hs": 2.87,
+      "ffGiven": 11,
+      "ffTaken": 7,
+      "alive": "25:45.57",
+      "deaths": 1
+    },
+    {
+      "name": "符炫 (idle survivor)",
+      "steam": "76561199757657404",
+      "si": 27,
+      "ci": 37,
+      "tank": 26,
+      "acc": 38.72,
+      "hs": 2.7,
+      "ffGiven": 6,
+      "ffTaken": 3,
+      "alive": "26:06.89",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      23,
+      24,
+      25,
+      27
+    ],
+    "ci": [
+      28,
+      20,
+      14,
+      37
+    ],
+    "tank": [
+      27,
+      17,
+      29,
+      26
+    ],
+    "acc": [
+      28.28,
+      28.51,
+      37.68,
+      38.72
+    ],
+    "hs": [
+      1.73,
+      2.08,
+      2.87,
+      2.7
+    ],
+    "ffGiven": [
+      2,
+      8,
+      11,
+      6
+    ],
+    "ffTaken": [
+      14,
+      3,
+      7,
+      3
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 26,
+      "smokers": 35,
+      "hunters": 42,
+      "jockeys": 35,
+      "chargers": 36,
+      "spitters": 30,
+      "totalSI": 204,
+      "siMin": 7.811603,
+      "tanks": 45,
+      "tankMin": 1.723147,
+      "commons": 1602,
+      "ciMin": 61.344058
+    },
+    "timeAlive": {
+      "full": "26:06.89",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 1,
+      "joins": 2,
+      "teamSwitches": 5,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:02.73",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch"
+        },
+        {
+          "time": "19:46.10",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "21:03.87",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        },
+        {
+          "time": "25:39.93",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "26:06.90",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "26:06.90",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "switch"
+        },
+        {
+          "time": "26:08.97",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "switch"
+        },
+        {
+          "time": "26:08.97",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261210-200307-c5m5_bridge/auto-20261210-200307-c5m5_bridge.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261210-200307-c5m5_bridge/auto-20261210-200307-c5m5_bridge.dem",
+  "id": 222
 }
 ];
 
