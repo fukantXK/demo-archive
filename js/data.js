@@ -87,7 +87,7 @@ const MAPS = [
   {
     campaign: "静寂时分",
     maps: [
-      { id: "c11m2_tunnel", name: "起重机" },
+      { id: "c11m2_offices", name: "起重机" },
       { id: "c11m3_garage", name: "建筑工地" },
       { id: "c11m4_terminal", name: "航空机场" },
       { id: "c11m5_runway", name: "飞机跑道" }
@@ -150,7 +150,7 @@ const SI_REQUIREMENTS = {
   "c10m3_ranchhouse": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c10m4_mainstreet": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c10m5_houseboat": { full: 11, trio: 4, duo: 3, solo: 2 },
-  "c11m2_tunnel": { full: 11, trio: 4, duo: 3, solo: 2 },
+  "c11m2_offices": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c11m3_garage": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c11m4_terminal": { full: 11, trio: 4, duo: 3, solo: 2 },
   "c11m5_runway": { full: 11, trio: 4, duo: 3, solo: 2 },
