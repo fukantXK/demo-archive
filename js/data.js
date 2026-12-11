@@ -33250,6 +33250,466 @@ const DEMOS = [
     }
   },
   "id": 234
+},
+{
+  "map": "c6m3_port",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "18:03.10",
+  "siMin": 13.793739,
+  "date": "2026-12-11",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 35,
+      "ci": 38,
+      "tank": 29,
+      "acc": 47.55,
+      "hs": 3.23,
+      "ffGiven": 1,
+      "ffTaken": 2,
+      "alive": "18:03.10",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 30,
+      "ci": 23,
+      "tank": 14,
+      "acc": 52.11,
+      "hs": 6.03,
+      "ffGiven": 9,
+      "ffTaken": 2,
+      "alive": "17:56.03",
+      "deaths": 1
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 12,
+      "ci": 13,
+      "tank": 32,
+      "acc": 46.58,
+      "hs": 2.47,
+      "ffGiven": 2,
+      "ffTaken": 1,
+      "alive": "17:44.33",
+      "deaths": 1
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 22,
+      "ci": 27,
+      "tank": 25,
+      "acc": 40.33,
+      "hs": 2.12,
+      "ffGiven": 2,
+      "ffTaken": 9,
+      "alive": "17:00.07",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      35,
+      30,
+      12,
+      22
+    ],
+    "ci": [
+      38,
+      23,
+      13,
+      27
+    ],
+    "tank": [
+      29,
+      14,
+      32,
+      25
+    ],
+    "acc": [
+      47.55,
+      52.11,
+      46.58,
+      40.33
+    ],
+    "hs": [
+      3.23,
+      6.03,
+      2.47,
+      2.12
+    ],
+    "ffGiven": [
+      1,
+      9,
+      2,
+      2
+    ],
+    "ffTaken": [
+      2,
+      2,
+      1,
+      9
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 28,
+      "smokers": 41,
+      "hunters": 52,
+      "jockeys": 52,
+      "chargers": 42,
+      "spitters": 34,
+      "totalSI": 249,
+      "siMin": 13.793739,
+      "tanks": 24,
+      "tankMin": 1.329517,
+      "commons": 1093,
+      "ciMin": 60.548419
+    },
+    "timeAlive": {
+      "full": "18:03.10",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 235
+},
+{
+  "map": "c6m3_port",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "25:46.06",
+  "siMin": 12.767883,
+  "date": "2026-12-11",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 37,
+      "ci": 33,
+      "tank": 28,
+      "acc": 49.61,
+      "hs": 3.91,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "22:25.83",
+      "deaths": 1
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 25,
+      "ci": 26,
+      "tank": 19,
+      "acc": 53.88,
+      "hs": 5.59,
+      "ffGiven": 41,
+      "ffTaken": 15,
+      "alive": "25:46.06",
+      "deaths": 0
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 13,
+      "ci": 12,
+      "tank": 29,
+      "acc": 47.74,
+      "hs": 2.8,
+      "ffGiven": 1,
+      "ffTaken": 13,
+      "alive": "21:29.03",
+      "deaths": 2,
+      "aliveFinal": "25:28.60"
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 25,
+      "ci": 29,
+      "tank": 25,
+      "acc": 41.12,
+      "hs": 2.85,
+      "ffGiven": 15,
+      "ffTaken": 29,
+      "alive": "25:46.06",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      37,
+      25,
+      13,
+      25
+    ],
+    "ci": [
+      33,
+      26,
+      12,
+      29
+    ],
+    "tank": [
+      28,
+      19,
+      29,
+      25
+    ],
+    "acc": [
+      49.61,
+      53.88,
+      47.74,
+      41.12
+    ],
+    "hs": [
+      3.91,
+      5.59,
+      2.8,
+      2.85
+    ],
+    "ffGiven": [
+      0,
+      41,
+      1,
+      15
+    ],
+    "ffTaken": [
+      0,
+      15,
+      13,
+      29
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 3,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 43,
+      "smokers": 57,
+      "hunters": 87,
+      "jockeys": 54,
+      "chargers": 43,
+      "spitters": 45,
+      "totalSI": 329,
+      "siMin": 12.767883,
+      "tanks": 41,
+      "tankMin": 1.591134,
+      "commons": 1804,
+      "ciMin": 70.00991
+    },
+    "timeAlive": {
+      "full": "25:46.06",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 4,
+      "teamSwitches": 5,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:17.30",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "join"
+        },
+        {
+          "time": "5:05.57",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join"
+        },
+        {
+          "time": "6:29.20",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "7:49.00",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        },
+        {
+          "time": "11:47.47",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "leave"
+        },
+        {
+          "time": "12:11.67",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "12:12.20",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        },
+        {
+          "time": "25:46.07",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "25:46.07",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "25:48.10",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "25:48.10",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-231205-c6m3_port/auto-20261211-231205-c6m3_port.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-231205-c6m3_port/auto-20261211-231205-c6m3_port.dem",
+  "id": 236
 }
 ];
 
