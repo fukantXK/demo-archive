@@ -31244,6 +31244,234 @@ const DEMOS = [
     }
   },
   "id": 225
+},
+{
+  "map": "c10m3_ranchhouse",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "20:27.86",
+  "siMin": 12.509501,
+  "date": "2026-12-11",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 39,
+      "ci": 13,
+      "tank": 21,
+      "acc": 39.55,
+      "hs": 4.93,
+      "ffGiven": 3,
+      "ffTaken": 4,
+      "alive": "19:43.43",
+      "deaths": 1
+    },
+    {
+      "name": "BOOMER",
+      "steam": "76561198349423029",
+      "si": 16,
+      "ci": 24,
+      "tank": 27,
+      "acc": 26.26,
+      "hs": 1.64,
+      "ffGiven": 6,
+      "ffTaken": 3,
+      "alive": "20:27.86",
+      "deaths": 0
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 32,
+      "ci": 38,
+      "tank": 26,
+      "acc": 46.38,
+      "hs": 3.33,
+      "ffGiven": 17,
+      "ffTaken": 3,
+      "alive": "20:27.86",
+      "deaths": 0
+    },
+    {
+      "name": "Rosexi",
+      "steam": "76561199795201945",
+      "si": 14,
+      "ci": 25,
+      "tank": 26,
+      "acc": 36.83,
+      "hs": 1.71,
+      "ffGiven": 3,
+      "ffTaken": 19,
+      "alive": "20:22.40",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      39,
+      16,
+      32,
+      14
+    ],
+    "ci": [
+      13,
+      24,
+      38,
+      25
+    ],
+    "tank": [
+      21,
+      27,
+      26,
+      26
+    ],
+    "acc": [
+      39.55,
+      26.26,
+      46.38,
+      36.83
+    ],
+    "hs": [
+      4.93,
+      1.64,
+      3.33,
+      1.71
+    ],
+    "ffGiven": [
+      3,
+      6,
+      17,
+      3
+    ],
+    "ffTaken": [
+      4,
+      3,
+      3,
+      19
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 29,
+      "smokers": 58,
+      "hunters": 45,
+      "jockeys": 45,
+      "chargers": 44,
+      "spitters": 35,
+      "totalSI": 256,
+      "siMin": 12.509501,
+      "tanks": 29,
+      "tankMin": 1.417091,
+      "commons": 1306,
+      "ciMin": 63.818
+    },
+    "timeAlive": {
+      "full": "20:27.86",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "6:55.37",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "join"
+        },
+        {
+          "time": "20:27.87",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        },
+        {
+          "time": "20:27.87",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "20:29.90",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "20:29.90",
+          "steam": "U:1:913377566",
+          "name": "远洋 钻石湾",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-193401-c10m3_ranchhouse/auto-20261211-193401-c10m3_ranchhouse.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-193401-c10m3_ranchhouse/auto-20261211-193401-c10m3_ranchhouse.dem",
+  "id": 226
 }
 ];
 
