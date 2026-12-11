@@ -32383,6 +32383,444 @@ const DEMOS = [
     }
   },
   "id": 230
+},
+{
+  "map": "c5m1_waterfront",
+  "category": "full-team",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [
+    "Coach"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "07:08.40",
+  "siMin": 5.742296,
+  "date": "2026-12-11",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 27,
+      "ci": 23,
+      "tank": 59,
+      "acc": 32.19,
+      "hs": 3.42,
+      "ffGiven": 2,
+      "ffTaken": 0,
+      "alive": "07:08.40",
+      "deaths": 1
+    },
+    {
+      "name": "BOOMER",
+      "steam": "76561198349423029",
+      "si": 39,
+      "ci": 38,
+      "tank": 5,
+      "acc": 26.57,
+      "hs": 2.09,
+      "ffGiven": 2,
+      "ffTaken": 0,
+      "alive": "07:08.40",
+      "deaths": 1
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 22,
+      "ci": 16,
+      "tank": 27,
+      "acc": 40.0,
+      "hs": 3.78,
+      "ffGiven": 3,
+      "ffTaken": 0,
+      "alive": "07:08.40",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      27,
+      39,
+      22
+    ],
+    "ci": [
+      23,
+      38,
+      16
+    ],
+    "tank": [
+      59,
+      5,
+      27
+    ],
+    "acc": [
+      32.19,
+      26.57,
+      40.0
+    ],
+    "hs": [
+      3.42,
+      2.09,
+      3.78
+    ],
+    "ffGiven": [
+      2,
+      2,
+      3
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 4,
+      "smokers": 11,
+      "hunters": 8,
+      "jockeys": 7,
+      "chargers": 5,
+      "spitters": 6,
+      "totalSI": 41,
+      "siMin": 5.742296,
+      "tanks": 6,
+      "tankMin": 0.840336,
+      "commons": 380,
+      "ciMin": 53.221286
+    },
+    "timeAlive": {
+      "full": "07:08.40",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "7:08.40",
+          "steam": "U:1:1834936217",
+          "name": "Rosexi",
+          "action": "switch"
+        },
+        {
+          "time": "7:10.47",
+          "steam": "U:1:1834936217",
+          "name": "Rosexi",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 231
+},
+{
+  "map": "c10m5_houseboat",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "46:54.10",
+  "siMin": 14.306527,
+  "date": "2026-12-11",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 15,
+      "ci": 31,
+      "tank": 18,
+      "acc": 31.09,
+      "hs": 1.49,
+      "ffGiven": 10,
+      "ffTaken": 25,
+      "alive": "46:37.23",
+      "deaths": 1
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 43,
+      "ci": 26,
+      "tank": 26,
+      "acc": 46.98,
+      "hs": 3.36,
+      "ffGiven": 3,
+      "ffTaken": 12,
+      "alive": "46:54.10",
+      "deaths": 0
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 21,
+      "ci": 26,
+      "tank": 29,
+      "acc": 47.74,
+      "hs": 3.27,
+      "ffGiven": 7,
+      "ffTaken": 9,
+      "alive": "46:23.83",
+      "deaths": 1
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 21,
+      "ci": 17,
+      "tank": 27,
+      "acc": 45.05,
+      "hs": 2.53,
+      "ffGiven": 33,
+      "ffTaken": 7,
+      "alive": "46:15.23",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      15,
+      43,
+      21,
+      21
+    ],
+    "ci": [
+      31,
+      26,
+      26,
+      17
+    ],
+    "tank": [
+      18,
+      26,
+      29,
+      27
+    ],
+    "acc": [
+      31.09,
+      46.98,
+      47.74,
+      45.05
+    ],
+    "hs": [
+      1.49,
+      3.36,
+      3.27,
+      2.53
+    ],
+    "ffGiven": [
+      10,
+      3,
+      7,
+      33
+    ],
+    "ffTaken": [
+      25,
+      12,
+      9,
+      7
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 3,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 88,
+      "smokers": 138,
+      "hunters": 116,
+      "jockeys": 134,
+      "chargers": 91,
+      "spitters": 104,
+      "totalSI": 671,
+      "siMin": 14.306527,
+      "tanks": 119,
+      "tankMin": 2.537223,
+      "commons": 4063,
+      "ciMin": 86.628051
+    },
+    "timeAlive": {
+      "full": "46:54.10",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 4,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "21:20.87",
+          "steam": "U:1:1047727086",
+          "name": "圆蛤镇突击手皮特",
+          "action": "join"
+        },
+        {
+          "time": "22:03.33",
+          "steam": "U:1:1047727086",
+          "name": "圆蛤镇突击手皮特",
+          "action": "leave"
+        },
+        {
+          "time": "22:25.10",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join"
+        },
+        {
+          "time": "26:58.93",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "leave"
+        },
+        {
+          "time": "32:10.03",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "32:16.53",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "join"
+        },
+        {
+          "time": "46:54.10",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        },
+        {
+          "time": "46:54.10",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        },
+        {
+          "time": "46:56.10",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch"
+        },
+        {
+          "time": "46:56.10",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-210711-c10m5_houseboat/auto-20261211-210711-c10m5_houseboat.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-210711-c10m5_houseboat/auto-20261211-210711-c10m5_houseboat.dem",
+  "id": 232
 }
 ];
 
