@@ -32821,6 +32821,435 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-210711-c10m5_houseboat/auto-20261211-210711-c10m5_houseboat.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-210711-c10m5_houseboat/auto-20261211-210711-c10m5_houseboat.dem",
   "id": 232
+},
+{
+  "map": "c9m2_lots",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "24:45.56",
+  "siMin": 15.993895,
+  "date": "2026-12-11",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 17,
+      "ci": 41,
+      "tank": 29,
+      "acc": 53.57,
+      "hs": 4.28,
+      "ffGiven": 0,
+      "ffTaken": 5,
+      "alive": "24:37.37",
+      "deaths": 1
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 24,
+      "ci": 19,
+      "tank": 31,
+      "acc": 30.58,
+      "hs": 3.77,
+      "ffGiven": 15,
+      "ffTaken": 4,
+      "alive": "24:45.56",
+      "deaths": 0
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 31,
+      "ci": 19,
+      "tank": 23,
+      "acc": 46.12,
+      "hs": 4.67,
+      "ffGiven": 12,
+      "ffTaken": 9,
+      "alive": "24:43.43",
+      "deaths": 1
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 28,
+      "ci": 21,
+      "tank": 17,
+      "acc": 36.24,
+      "hs": 3.11,
+      "ffGiven": 4,
+      "ffTaken": 13,
+      "alive": "24:45.56",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      17,
+      24,
+      31,
+      28
+    ],
+    "ci": [
+      41,
+      19,
+      19,
+      21
+    ],
+    "tank": [
+      29,
+      31,
+      23,
+      17
+    ],
+    "acc": [
+      53.57,
+      30.58,
+      46.12,
+      36.24
+    ],
+    "hs": [
+      4.28,
+      3.77,
+      4.67,
+      3.11
+    ],
+    "ffGiven": [
+      0,
+      15,
+      12,
+      4
+    ],
+    "ffTaken": [
+      5,
+      4,
+      9,
+      13
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 53,
+      "smokers": 83,
+      "hunters": 65,
+      "jockeys": 78,
+      "chargers": 61,
+      "spitters": 56,
+      "totalSI": 396,
+      "siMin": 15.993895,
+      "tanks": 49,
+      "tankMin": 1.979042,
+      "commons": 1997,
+      "ciMin": 80.656082
+    },
+    "timeAlive": {
+      "full": "24:45.56",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-222104-c9m2_lots/auto-20261211-222104-c9m2_lots.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-222104-c9m2_lots/auto-20261211-222104-c9m2_lots.dem",
+  "id": 233
+},
+{
+  "map": "c11m3_garage",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "18:31.83",
+  "siMin": 11.548494,
+  "date": "2026-12-11",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 26,
+      "ci": 9,
+      "tank": 24,
+      "acc": 56.62,
+      "hs": 4.8,
+      "ffGiven": 10,
+      "ffTaken": 4,
+      "alive": "18:17.20",
+      "deaths": 1
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 25,
+      "ci": 35,
+      "tank": 18,
+      "acc": 41.18,
+      "hs": 2.47,
+      "ffGiven": 6,
+      "ffTaken": 12,
+      "alive": "17:18.87",
+      "deaths": 1
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "si": 26,
+      "ci": 34,
+      "tank": 26,
+      "acc": 46.69,
+      "hs": 4.01,
+      "ffGiven": 0,
+      "ffTaken": 12,
+      "alive": "18:31.83",
+      "deaths": 1
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "si": 23,
+      "ci": 22,
+      "tank": 32,
+      "acc": 48.62,
+      "hs": 2.55,
+      "ffGiven": 20,
+      "ffTaken": 8,
+      "alive": "18:31.83",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      26,
+      25,
+      26,
+      23
+    ],
+    "ci": [
+      9,
+      35,
+      34,
+      22
+    ],
+    "tank": [
+      24,
+      18,
+      26,
+      32
+    ],
+    "acc": [
+      56.62,
+      41.18,
+      46.69,
+      48.62
+    ],
+    "hs": [
+      4.8,
+      2.47,
+      4.01,
+      2.55
+    ],
+    "ffGiven": [
+      10,
+      6,
+      0,
+      20
+    ],
+    "ffTaken": [
+      4,
+      12,
+      12,
+      8
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 29,
+      "smokers": 36,
+      "hunters": 43,
+      "jockeys": 34,
+      "chargers": 40,
+      "spitters": 32,
+      "totalSI": 214,
+      "siMin": 11.548494,
+      "tanks": 27,
+      "tankMin": 1.457053,
+      "commons": 1280,
+      "ciMin": 69.075111
+    },
+    "timeAlive": {
+      "full": "18:31.83",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "18:31.83",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "18:31.83",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "18:31.83",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "18:33.83",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "18:33.83",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "18:33.83",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 234
 }
 ];
 
