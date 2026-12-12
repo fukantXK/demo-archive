@@ -64,10 +64,8 @@ function catLabel(c) {
 function playerLinks(players) {
   return players
     .map((p) => {
-      const steam = p.steam
-        ? `<a class="player-link" href="https://steamcommunity.com/profiles/${p.steam}" target="_blank" rel="noopener">${esc(p.name)}</a>`
-        : esc(p.name);
-      return steam;
+      if (!p.steam) return esc(p.name);
+      return `<a class="player-link" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a>`;
     })
     .join(", ");
 }
@@ -164,7 +162,7 @@ function groupedHtml(list) {
     html += `<h2 class="campaign-title">${esc(campaign)}</h2>`;
     for (const [mapId, cats] of maps) {
       const map = mapById(mapId);
-      html += `<div class="map-block"><h3 class="map-title">${esc(map.name)}</h3>`;
+      html += `<div class="map-block"><h3 class="map-title" data-map="${esc(mapId)}" style="cursor:pointer" title="查看地图页">${esc(map.name)}</h3>`;
       for (const cat of catOrder) {
         if (!cats.has(cat)) continue;
         const rows = cats.get(cat).sort((a, b) => {
@@ -206,7 +204,7 @@ function flatHtml(list) {
     const m = mapById(d.map);
     html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
     html += `<td class="rank">${i + 1}</td>`;
-    html += `<td>${esc(m.name)}</td>`;
+    html += `<td data-map="${esc(d.map)}" style="cursor:pointer" title="查看地图页">${esc(m.name)}</td>`;
     html += `<td>${esc(catLabel(d.category))}</td>`;
     html += `<td>${playerLinks(d.players)}</td>`;
     html += `<td class="num time">${esc(d.time)}</td>`;
@@ -231,10 +229,10 @@ function renderArchive() {
     return;
   }
   box.innerHTML = archiveState.view === "flat" ? flatHtml(list) : groupedHtml(list);
-  $$(".demo-row").forEach((row) => {
+  $$("#archiveResults .demo-row").forEach((row) => {
     row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
   });
-  $$(".download-link").forEach((a) => {
+  $$("#archiveResults .download-link").forEach((a) => {
     a.addEventListener("click", (e) => {
       e.stopPropagation();
       if (!a.dataset.id) return;
@@ -313,7 +311,7 @@ function openDetail(id) {
     if (sub.joined && sub.joined.length) parts.push(`${sub.joined.map((x) => esc(x)).join("、")} 加入`);
     subNote = `（<span class="text-warn">⚠ 中途换人：${parts.join("，")}（按规则本局无效）</span>）`;
   }
-  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · 录制时间 ${formatDateTime(d)}</div>`;
+  html += `<div class="detail-meta"><span class="map-link" data-map="${esc(d.map)}" style="cursor:pointer" title="查看地图页">${esc(map.campaign)} / ${esc(map.name)}</span> · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · 录制时间 ${formatDateTime(d)}</div>`;
   html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
 
@@ -639,7 +637,7 @@ function renderHonours() {
     const title = b === 0 ? "10 分钟以下" : `${b}s（${b}~${b + 9} 分钟）`;
     html += `<div class="panel"><h3>${esc(title)}</h3><div class="kv">`;
     for (const x of list) {
-      html += `<div class="item"><a class="player-link" href="https://steamcommunity.com/profiles/${x.steam}" target="_blank" rel="noopener">${esc(x.name)}</a> <span class="muted">最高 ${esc(secondsToTimeStr(x.secs))}</span></div>`;
+      html += `<div class="item"><a class="player-link" href="#player=${encodeURIComponent(x.steam)}" data-player="${esc(x.steam)}">${esc(x.name)}</a> <span class="muted">最高 ${esc(secondsToTimeStr(x.secs))}</span></div>`;
     }
     html += `</div></div>`;
   }
@@ -692,6 +690,169 @@ function renderServers() {
   $("#serverList").innerHTML = html || '<div class="panel empty-state">暂无服务器</div>';
 }
 
+/* ===================== 玩家页 ===================== */
+function renderPlayer(steam64) {
+  const box = $("#playerContent");
+  const recs = DEMOS.filter((d) => (d.players || []).some((p) => p.steam === steam64))
+    .sort((a, b) => demoInstant(b) - demoInstant(a) || b.id - a.id);
+  if (!recs.length) {
+    box.innerHTML = '<div class="panel empty-state">没有该玩家的记录（链接可能已失效）</div>';
+    return;
+  }
+  const latest = recs[0].players.find((p) => p.steam === steam64) || {};
+  const name = latest.name || steam64;
+  const catOrder = ["full-team", "trio", "duo", "solo"];
+  const bestByCat = {};
+  const bestByMap = new Map();
+  let bestSecs = 0;
+  let bestRec = null;
+  for (const d of recs) {
+    const secs = timeToSeconds(d.time);
+    if (secs > bestSecs) { bestSecs = secs; bestRec = d; }
+    if (!bestByCat[d.category] || secs > bestByCat[d.category].secs) bestByCat[d.category] = { secs, d };
+    const cur = bestByMap.get(d.map);
+    if (!cur || secs > cur.secs) bestByMap.set(d.map, { secs, d });
+  }
+  const maps = [...bestByMap.entries()].sort((a, b) => b[1].secs - a[1].secs);
+
+  let html = "";
+  html += `<div class="page-title" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span>${esc(name)}</span>`;
+  html += `<a class="btn ghost" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">Steam 主页</a></div>`;
+  html += `<div class="panel"><h2>概要</h2><div class="kv">`;
+  html += `<div class="item">参与记录：<b>${recs.length}</b> 条</div>`;
+  html += `<div class="item">参与地图：<b>${bestByMap.size}</b> 张</div>`;
+  if (bestRec) html += `<div class="item">最高成绩：<b class="time">${esc(bestRec.time)}</b>（${esc(catLabel(bestRec.category))} · ${esc(mapById(bestRec.map).name)}）</div>`;
+  html += `<div class="item">最近一场：<b>${esc(formatDateTime(recs[0]))}</b></div>`;
+  html += `</div></div>`;
+
+  html += `<div class="panel"><h2>各阵容最佳</h2><div class="kv">`;
+  let anyCat = false;
+  for (const cat of catOrder) {
+    const b = bestByCat[cat];
+    if (!b) continue;
+    anyCat = true;
+    html += `<div class="item">${esc(catLabel(cat))}：<b class="time">${esc(b.d.time)}</b> <span class="muted">（${esc(mapById(b.d.map).name)} · ${esc(formatDate(b.d.date))}）</span></div>`;
+  }
+  if (!anyCat) html += '<div class="item muted">暂无</div>';
+  html += `</div></div>`;
+
+  html += `<div class="panel"><h2>各地图最佳</h2><div class="table-wrap"><table><thead><tr><th>地图</th><th class="num">最佳时间</th><th>阵容</th><th>日期</th></tr></thead><tbody>`;
+  for (const [mapId, b] of maps) {
+    const m = mapById(mapId);
+    html += `<tr><td><a class="map-link" href="#map=${encodeURIComponent(mapId)}" data-map="${esc(mapId)}">${esc(m.name)}</a></td><td class="num time">${esc(b.d.time)}</td><td>${esc(catLabel(b.d.category))}</td><td>${formatDate(b.d.date)}</td></tr>`;
+  }
+  html += `</tbody></table></div></div>`;
+
+  html += `<div class="panel"><h2>全部记录（${recs.length}）</h2><div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>日期</th><th>地图</th><th>阵容</th><th class="num">最终时间</th><th class="num">SI/min</th><th>下载</th></tr></thead><tbody>`;
+  recs.forEach((d, i) => {
+    const m = mapById(d.map);
+    html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer"><td class="rank">${i + 1}</td><td>${formatDate(d.date)}</td><td>${esc(m.name)}</td><td>${esc(catLabel(d.category))}</td><td class="num time">${esc(d.time)}</td><td class="num">${fmtNum(d.siMin)}</td><td>${downloadCell(d)}</td></tr>`;
+  });
+  html += `</tbody></table></div></div>`;
+  box.innerHTML = html;
+  $$("#playerContent .demo-row").forEach((row) => {
+    row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
+  });
+  $$("#playerContent .download-link").forEach((a) => {
+    a.addEventListener("click", (e) => e.stopPropagation());
+  });
+}
+
+/* ===================== 地图页 ===================== */
+function renderMap(mapId) {
+  const box = $("#mapContent");
+  const m = mapById(mapId);
+  const recs = DEMOS.filter((d) => d.map === mapId)
+    .sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time) || demoInstant(b) - demoInstant(a) || b.id - a.id);
+  if (!recs.length) {
+    box.innerHTML = '<div class="panel empty-state">该地图暂无记录</div>';
+    return;
+  }
+  const catOrder = ["full-team", "trio", "duo", "solo"];
+  let html = "";
+  html += `<div class="page-title" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span>${esc(m.name)}</span>`;
+  html += `<button class="btn ghost" data-archive-map="${esc(mapId)}">在存档中筛选此地图</button></div>`;
+  html += `<div class="panel"><div class="kv"><div class="item">战役：<b>${esc(m.campaign)}</b></div><div class="item">记录数：<b>${recs.length}</b> 条</div></div></div>`;
+  for (const cat of catOrder) {
+    const rows = recs.filter((d) => d.category === cat);
+    if (!rows.length) continue;
+    html += `<div class="panel"><h2>${esc(catLabel(cat))} · 最佳 ${Math.min(rows.length, 10)}</h2>`;
+    html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
+    rows.slice(0, 10).forEach((d, i) => {
+      html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer"><td class="rank">${i + 1}</td><td>${playerLinks(d.players)}</td><td class="num time">${esc(d.time)}</td><td class="num">${fmtNum(d.siMin)}</td><td>${formatDate(d.date)}</td><td>${downloadCell(d)}</td></tr>`;
+    });
+    html += "</tbody></table></div>";
+    if (rows.length > 10) html += `<p class="muted">共 ${rows.length} 条，这里只列最佳 10 条。</p>`;
+    html += "</div>";
+  }
+  box.innerHTML = html;
+  $$("#mapContent .demo-row").forEach((row) => {
+    row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
+  });
+  $$("#mapContent .download-link").forEach((a) => {
+    a.addEventListener("click", (e) => e.stopPropagation());
+  });
+}
+
+/* ===================== 玩家/地图路由 ===================== */
+function applyRoute() {
+  const h = (location.hash || "").replace(/^#/, "");
+  if (h.startsWith("player=")) {
+    const s = decodeURIComponent(h.slice(7));
+    if (!s) return false;
+    renderPlayer(s);
+    showView("player");
+    return true;
+  }
+  if (h.startsWith("map=")) {
+    const s = decodeURIComponent(h.slice(4));
+    if (!s) return false;
+    renderMap(s);
+    showView("map");
+    return true;
+  }
+  return false;
+}
+
+function openPlayer(steam64) {
+  location.hash = "player=" + encodeURIComponent(steam64);
+  applyRoute();
+}
+
+function openMap(mapId) {
+  location.hash = "map=" + encodeURIComponent(mapId);
+  applyRoute();
+}
+
+// 全局委托：玩家名/地图名的点击（避免每处重复绑定）
+document.addEventListener("click", (e) => {
+  const pa = e.target.closest("a[data-player]");
+  if (pa) {
+    e.preventDefault();
+    e.stopPropagation();
+    openPlayer(pa.dataset.player);
+    return;
+  }
+  const mp = e.target.closest("[data-map]");
+  if (mp) {
+    e.preventDefault();
+    e.stopPropagation();
+    openMap(mp.dataset.map);
+    return;
+  }
+  const am = e.target.closest("[data-archive-map]");
+  if (am) {
+    e.preventDefault();
+    e.stopPropagation();
+    archiveState.map = am.dataset.archiveMap;
+    const sel = $("#filterMap");
+    if (sel) sel.value = archiveState.map;
+    renderArchive();
+    showView("archive");
+    return;
+  }
+});
+
 /* ===================== 导航绑定 ===================== */
 function bindNav() {
   $$(".nav-item").forEach((item) => {
@@ -736,4 +897,9 @@ document.addEventListener("DOMContentLoaded", () => {
   safe(renderRules, "renderRules");
   safe(renderStats, "renderStats");
   safe(renderLeaderboard, "renderLeaderboard");
+  // 玩家页/地图页：hash 路由 + 返回按钮
+  safe(() => window.addEventListener("hashchange", applyRoute), "bindHashRoute");
+  safe(() => $("#backFromPlayer").addEventListener("click", () => { location.hash = ""; showView("archive"); }), "bindBackPlayer");
+  safe(() => $("#backFromMap").addEventListener("click", () => { location.hash = ""; showView("archive"); }), "bindBackMap");
+  safe(applyRoute, "applyRoute");
 });
