@@ -35369,6 +35369,398 @@ const DEMOS = [
   },
   "id": 244,
   "recorded": "2026-12-12 00:50:26"
+},
+{
+  "map": "c2m1_highway",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "05:49.76",
+  "siMin": 5.31783,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 39,
+      "ci": 23,
+      "tank": 39,
+      "acc": 40.95,
+      "hs": 1.78,
+      "ffGiven": 4,
+      "ffTaken": 3,
+      "alive": "05:49.76",
+      "deaths": 0
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 19,
+      "ci": 30,
+      "tank": 16,
+      "acc": 27.92,
+      "hs": 1.68,
+      "ffGiven": 7,
+      "ffTaken": 18,
+      "alive": "5:27.63",
+      "deaths": 1
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 23,
+      "ci": 26,
+      "tank": 29,
+      "acc": 26.47,
+      "hs": 1.61,
+      "ffGiven": 7,
+      "ffTaken": 6,
+      "alive": "05:49.76",
+      "deaths": 0
+    },
+    {
+      "name": "宝哥1980",
+      "steam": "76561198822630140",
+      "si": 19,
+      "ci": 21,
+      "tank": 17,
+      "acc": 39.88,
+      "hs": 1.16,
+      "ffGiven": 16,
+      "ffTaken": 7,
+      "alive": "5:41.83",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      39,
+      19,
+      23,
+      19
+    ],
+    "ci": [
+      23,
+      30,
+      26,
+      21
+    ],
+    "tank": [
+      39,
+      16,
+      29,
+      17
+    ],
+    "acc": [
+      40.95,
+      27.92,
+      26.47,
+      39.88
+    ],
+    "hs": [
+      1.78,
+      1.68,
+      1.61,
+      1.16
+    ],
+    "ffGiven": [
+      4,
+      7,
+      7,
+      16
+    ],
+    "ffTaken": [
+      3,
+      18,
+      6,
+      7
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 6,
+      "smokers": 5,
+      "hunters": 5,
+      "jockeys": 5,
+      "chargers": 6,
+      "spitters": 4,
+      "totalSI": 31,
+      "siMin": 5.31783,
+      "tanks": 3,
+      "tankMin": 0.514628,
+      "commons": 306,
+      "ciMin": 52.492134
+    },
+    "timeAlive": {
+      "full": "05:49.76",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "recorded": "2026-12-12 00:27:33",
+  "id": 245
+},
+{
+  "map": "c2m4_barns",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:40.40",
+  "siMin": 4.355716,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 31,
+      "ci": 27,
+      "tank": 38,
+      "acc": 31.72,
+      "hs": 1.51,
+      "ffGiven": 14,
+      "ffTaken": 9,
+      "alive": "03:40.40",
+      "deaths": 0
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 6,
+      "ci": 5,
+      "tank": 9,
+      "acc": 32.02,
+      "hs": 2.96,
+      "ffGiven": 0,
+      "ffTaken": 1,
+      "alive": "1:03.30",
+      "deaths": 1
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 31,
+      "ci": 28,
+      "tank": 32,
+      "acc": 26.45,
+      "hs": 1.37,
+      "ffGiven": 0,
+      "ffTaken": 16,
+      "alive": "3:38.13",
+      "deaths": 1
+    },
+    {
+      "name": "宝哥1980",
+      "steam": "76561198822630140",
+      "si": 31,
+      "ci": 40,
+      "tank": 21,
+      "acc": 73.33,
+      "hs": 2.22,
+      "ffGiven": 18,
+      "ffTaken": 6,
+      "alive": "03:40.40",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      31,
+      6,
+      31,
+      31
+    ],
+    "ci": [
+      27,
+      5,
+      28,
+      40
+    ],
+    "tank": [
+      38,
+      9,
+      32,
+      21
+    ],
+    "acc": [
+      31.72,
+      32.02,
+      26.45,
+      73.33
+    ],
+    "hs": [
+      1.51,
+      2.96,
+      1.37,
+      2.22
+    ],
+    "ffGiven": [
+      14,
+      0,
+      0,
+      18
+    ],
+    "ffTaken": [
+      9,
+      1,
+      16,
+      6
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 4,
+      "hunters": 2,
+      "jockeys": 5,
+      "chargers": 3,
+      "spitters": 1,
+      "totalSI": 16,
+      "siMin": 4.355716,
+      "tanks": 2,
+      "tankMin": 0.544464,
+      "commons": 176,
+      "ciMin": 47.912883
+    },
+    "timeAlive": {
+      "full": "03:40.40",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "recorded": "2026-12-12 00:36:27",
+  "id": 246
 }
 ];
 
