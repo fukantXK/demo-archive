@@ -83,7 +83,54 @@ function initTheme() {
 
 /* ===================== 视图切换 ===================== */
 let currentView = "archive";
+
+/* 导航历史：记录来路，返回按钮按原路返回（详情→玩家页→存档 而不是一律回存档） */
+let navStack = [];
+let navSuppress = false;
+
+function navSnapshot() {
+  if (currentView === "detail" && currentDetailId != null) {
+    return { view: "detail", detailId: currentDetailId };
+  }
+  if (currentView === "player" || currentView === "map") {
+    return { view: currentView, hash: location.hash || "" };
+  }
+  return { view: currentView };
+}
+
+function navPush() {
+  if (navSuppress) return;
+  const st = navSnapshot();
+  const top = navStack[navStack.length - 1];
+  if (top && top.view === st.view && top.detailId === st.detailId && top.hash === st.hash) return;
+  navStack.push(st);
+  if (navStack.length > 80) navStack.shift();
+}
+
+function goBack() {
+  if (!navStack.length) { showView("archive"); return; }
+  const st = navStack.pop();
+  navSuppress = true;
+  try {
+    if (st.view === "detail" && st.detailId != null) {
+      openDetail(st.detailId);
+    } else if (st.view === "player" || st.view === "map") {
+      if (st.hash) {
+        if (location.hash !== st.hash) location.hash = st.hash;
+        applyRoute();
+      } else {
+        showView(st.view);
+      }
+    } else {
+      showView(st.view);
+    }
+  } finally {
+    navSuppress = false;
+  }
+}
+
 function showView(name, keepNav = false) {
+  if (currentView !== name) navPush();
   currentView = name;
   $$(".view").forEach((v) => v.classList.add("hidden"));
   $("#view-" + name).classList.remove("hidden");
@@ -1041,7 +1088,7 @@ function bindNav() {
       showView(view, true);
     });
   });
-  $("#backToArchive").addEventListener("click", () => showView("archive"));
+  $("#backToArchive").addEventListener("click", () => goBack());
 }
 
 /* ===================== 初始化 ===================== */
@@ -1068,8 +1115,8 @@ document.addEventListener("DOMContentLoaded", () => {
   safe(renderLeaderboard, "renderLeaderboard");
   // 玩家页/地图页：hash 路由 + 返回按钮
   safe(() => window.addEventListener("hashchange", applyRoute), "bindHashRoute");
-  safe(() => $("#backFromPlayer").addEventListener("click", () => { location.hash = ""; showView("archive"); }), "bindBackPlayer");
-  safe(() => $("#backFromMap").addEventListener("click", () => { location.hash = ""; showView("archive"); }), "bindBackMap");
+  safe(() => $("#backFromPlayer").addEventListener("click", () => goBack()), "bindBackPlayer");
+  safe(() => $("#backFromMap").addEventListener("click", () => goBack()), "bindBackMap");
   safe(applyRoute, "applyRoute");
   // 玩家查询（最佳时间/玩家统计）
   safe(() => bindPlayerQuery("bestTimesInput", "bestTimesSearch", "bestTimesResults", renderBestTimesFor), "bindBestTimes");
