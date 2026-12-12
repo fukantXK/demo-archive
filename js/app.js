@@ -825,7 +825,7 @@ function globalRankOf(steam64) {
 function playerAbilityRaw(steam64) {
   const p = playerIndex().find((x) => x.steam === steam64);
   if (!p) return null;
-  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, healMate = 0, util = 0, form = 0, medUse = 0, hit = 0, hitN = 0;
+  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, supportActs = 0, util = 0, form = 0, hit = 0, hitN = 0, dmgPerMin = 0, dmgN = 0;
   for (const d of p.recs) {
     const idx = (d.players || []).findIndex((x) => x.steam === steam64);
     if (idx < 0) continue;
@@ -836,12 +836,19 @@ function playerAbilityRaw(steam64) {
     if (pl.hs) { hs += pl.hs; hsN++; }
     if (pl.hitPerMin) { hit += pl.hitPerMin; hitN++; }
     alive += timeToSeconds(pl.alive);
-    const m = (d.stats && d.stats.med && d.stats.med[idx]) || {};
-    medUse += (m.kits || 0) + (m.pills || 0) + (m.adr || 0) + (m.defibUsed || 0);
     const ev = d.events || {};
+    // 支援行为：给队友治疗/给药/电击复活 + 解控救援
     for (const it of ev.items || []) {
-      if (it.userSteam === steam64 && it.targetSteam && it.targetSteam !== steam64) healMate++;
+      if (it.userSteam === steam64 && it.targetSteam && it.targetSteam !== steam64
+          && ["kit", "pill", "adrenaline", "defibrillator"].includes(it.item)) supportActs++;
     }
+    for (const c of ev.control || []) {
+      if (c.rescuer === steam64) supportActs++;
+    }
+    // 稳健：平均每分钟掉血量（越低越好）
+    const dmg = (ev.damage || {})[steam64];
+    const tm = timeToSeconds(d.time);
+    if (dmg != null && tm) { dmgPerMin += dmg / (tm / 60); dmgN++; }
     const th = (d.stats && d.stats.throwables && d.stats.throwables[idx]) || {};
     util += (th.m || 0) + (th.p || 0) + (th.b || 0);
     form += d.siMin || 0;
@@ -849,7 +856,8 @@ function playerAbilityRaw(steam64) {
   const avg = (x) => (n ? x / n : 0);
   return {
     firepower: hitN ? hit / hitN : avg(si), precision: accN ? acc / accN : 0, headshot: hsN ? hs / hsN : 0,
-    survival: avg(alive), support: avg(healMate), utility: avg(util), form: avg(form), steady: avg(medUse),
+    survival: avg(alive), support: avg(supportActs), utility: avg(util), form: avg(form),
+    steady: dmgN ? dmgPerMin / dmgN : 9999,
   };
 }
 
@@ -858,10 +866,10 @@ const ABILITY_META = [
   ["precision", "精准", "平均命中率"],
   ["headshot", "爆头", "平均爆头率"],
   ["survival", "生存", "平均存活时长"],
-  ["support", "支援", "给队友治疗次数（每场）"],
+  ["support", "支援", "给队友治疗/药/电击 + 解控救援（每场次数）"],
   ["utility", "投掷", "投掷物使用量"],
   ["form", "状态", "平均 SI/min"],
-  ["steady", "稳健", "医疗物品使用数（越少越好）"],
+  ["steady", "稳健", "平均每分钟掉血量（越少越好）"],
 ];
 
 // 能力百分位（跨全站玩家）
@@ -1069,14 +1077,31 @@ function playerStatsHtml(steam64, recs) {
     html += `</div></div>`;
   }
 
-  // 事件统计（治疗/倒地/死亡/BOT）
-  const evStat = { healMate: 0, healed: 0, incap: 0, revive: 0, thirdstrike: 0, death: 0, botTakeover: 0 };
+  // 事件统计（支援行为 + 状态）
+  const evStat = { rescueMate: 0, controlled: 0, rescued: 0, healMate: 0, healed: 0, givePill: 0, gotPill: 0, defib: 0, gotDefib: 0, incap: 0, revive: 0, thirdstrike: 0, death: 0, botTakeover: 0 };
   for (const d of recs) {
     const ev = d.events;
     if (!ev) continue;
     for (const it of ev.items || []) {
-      if (it.userSteam === steam64 && it.targetSteam && it.targetSteam !== steam64) evStat.healMate++;
-      if (it.targetSteam === steam64 && it.userSteam !== steam64) evStat.healed++;
+      const isMate = it.userSteam === steam64 && it.targetSteam && it.targetSteam !== steam64;
+      const isTarget = it.targetSteam === steam64 && it.userSteam !== steam64;
+      if (isMate) {
+        if (it.item === "kit") evStat.healMate++;
+        else if (it.item === "pill" || it.item === "adrenaline") evStat.givePill++;
+        else if (it.item === "defibrillator") evStat.defib++;
+      }
+      if (isTarget) {
+        if (it.item === "kit") evStat.healed++;
+        else if (it.item === "pill" || it.item === "adrenaline") evStat.gotPill++;
+        else if (it.item === "defibrillator") evStat.gotDefib++;
+      }
+    }
+    for (const c of ev.control || []) {
+      if (c.rescuer === steam64) evStat.rescueMate++;
+      if (c.steam === steam64) {
+        evStat.controlled++;
+        if (c.rescuer) evStat.rescued++;
+      }
     }
     for (const s of ev.states || []) {
       if (s.steam !== steam64) continue;
@@ -1089,9 +1114,12 @@ function playerStatsHtml(steam64, recs) {
       if ((b.ownerSteam || "") === steam64 && b.takeover) evStat.botTakeover++;
     }
   }
-  if (evStat.healMate || evStat.healed || evStat.incap || evStat.revive || evStat.thirdstrike || evStat.death) {
-    html += `<div class="panel"><h3>事件统计</h3><div class="kv">`;
+  if (evStat.healMate || evStat.healed || evStat.incap || evStat.revive || evStat.thirdstrike || evStat.death || evStat.rescueMate || evStat.controlled) {
+    html += `<div class="panel"><h3>事件统计（累计）</h3><div class="kv">`;
+    html += `<div class="item">解控救援：<b>${evStat.rescueMate}</b> 次　被控制：<b>${evStat.controlled}</b> 次（被救出 ${evStat.rescued}）</div>`;
     html += `<div class="item">治疗队友：<b>${evStat.healMate}</b> 次　被队友治疗：<b>${evStat.healed}</b> 次</div>`;
+    html += `<div class="item">给队友药：<b>${evStat.givePill}</b> 次　被给药：<b>${evStat.gotPill}</b> 次</div>`;
+    html += `<div class="item">电击复活队友：<b>${evStat.defib}</b> 次　被电击复活：<b>${evStat.gotDefib}</b> 次</div>`;
     html += `<div class="item">倒地：<b>${evStat.incap}</b> 次　被救起：<b>${evStat.revive}</b> 次　三倒：<b>${evStat.thirdstrike}</b> 次</div>`;
     html += `<div class="item">死亡：<b>${evStat.death}</b> 次${evStat.botTakeover ? `　BOT 接管：<b>${evStat.botTakeover}</b> 次` : ""}</div>`;
     html += `</div></div>`;
