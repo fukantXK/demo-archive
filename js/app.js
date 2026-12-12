@@ -923,6 +923,65 @@ function abilityAvg() {
   return avg;
 }
 
+// 能力 0-100 分（按全站最大值线性归一化；稳健反向）
+function abilityScore(key, v, max) {
+  if (!max || !(max > 0)) return 0;
+  const r = key === "steady" ? 100 * (1 - v / max) : (100 * v) / max;
+  return Math.max(0, Math.min(100, Math.round(r)));
+}
+
+// 雷达图（8 轴 SVG）
+function abilityRadarSvg(steam64) {
+  const ab = playerAbilityRaw(steam64);
+  const max = abilityMax();
+  const items = ABILITY_META.map(([key, label]) => {
+    const v = ab ? ab[key] || 0 : 0;
+    return { key, label, score: abilityScore(key, v, max[key]) };
+  });
+  const n = items.length;
+  const cx = 180, cy = 160, R = 118;
+  let s = `<svg viewBox="0 0 360 330" class="radar-svg" role="img" aria-label="能力雷达图">`;
+  for (let ring = 1; ring <= 4; ring++) {
+    const r = (R * ring) / 4;
+    const pts = [];
+    for (let i = 0; i < n; i++) {
+      const ang = -Math.PI / 2 + (2 * Math.PI * i) / n;
+      pts.push(`${(cx + Math.cos(ang) * r).toFixed(1)},${(cy + Math.sin(ang) * r).toFixed(1)}`);
+    }
+    s += `<polygon points="${pts.join(" ")}" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>`;
+  }
+  for (let i = 0; i < n; i++) {
+    const ang = -Math.PI / 2 + (2 * Math.PI * i) / n;
+    const x = cx + Math.cos(ang) * R, y = cy + Math.sin(ang) * R;
+    s += `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>`;
+    const lx = cx + Math.cos(ang) * (R + 22), ly = cy + Math.sin(ang) * (R + 22);
+    s += `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" dominant-baseline="middle" class="radar-label">${esc(items[i].label)}</text>`;
+  }
+  const dpts = items.map((it, i) => {
+    const ang = -Math.PI / 2 + (2 * Math.PI * i) / n;
+    const r = (R * it.score) / 100;
+    return { x: cx + Math.cos(ang) * r, y: cy + Math.sin(ang) * r };
+  });
+  s += `<polygon points="${dpts.map((pt) => `${pt.x.toFixed(1)},${pt.y.toFixed(1)}`).join(" ")}" fill="rgba(108,182,255,0.22)" stroke="#6cb6ff" stroke-width="2"/>`;
+  for (const pt of dpts) s += `<circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="3.5" fill="#6cb6ff"/>`;
+  return s + `</svg>`;
+}
+
+// 能力卡片（图标 + 名称 + 说明 + 0-100 分）
+const ABILITY_ICONS = { firepower: "🔫", precision: "🎯", headshot: "💥", survival: "🛡️", support: "🤝", utility: "🧨", form: "📊", steady: "❤️" };
+function abilityCardsHtml(steam64) {
+  const ab = playerAbilityRaw(steam64);
+  const max = abilityMax();
+  let html = `<div class="ability-cards">`;
+  for (const [key, label, desc] of ABILITY_META) {
+    const v = ab ? ab[key] || 0 : 0;
+    const score = abilityScore(key, v, max[key]);
+    const cls = score >= 70 ? "good" : score >= 40 ? "mid" : "bad";
+    html += `<div class="ability-card"><span class="ac-icon">${ABILITY_ICONS[key] || "•"}</span><div class="ac-body"><div class="ac-title">${esc(label)}<span class="ac-real">${esc(fmtAbility(key, v))}</span></div><div class="ac-sub">${esc(desc)}</div><div class="ac-bar"><i class="${cls}" style="width:${score}%"></i></div></div><span class="ac-score">${score}<small>/100</small></span></div>`;
+  }
+  return html + `</div>`;
+}
+
 // 能力百分位（跨全站玩家）
 function abilityPercentile(steam64) {
   if (!_abilityPctCache) {
@@ -1073,6 +1132,11 @@ function playerStatsHtml(steam64, recs) {
     html += `<div class="ability-row" title="${esc(desc)}　全站平均：${esc(fmtAbility(key, avg))}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${ratio}%"></div><i class="ability-avg" style="left:${avgRatio}%"></i></div><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
   }
   html += `</div><div class="ability-legend">竖线 = 全站玩家平均值（对照标准）</div></div>`;
+
+  // 能力雷达图（参考对战资料五边形/多边形）
+  html += `<div class="panel"><h3>能力雷达图</h3><div class="radar-wrap">${abilityRadarSvg(steam64)}</div><div class="ability-legend">各轴 0-100 分（按全站最高值归一化）</div></div>`;
+  // 能力卡片（参考统计卡：图标 + 名称 + 分数/100）
+  html += `<div class="panel"><h3>能力卡片（0-100 分）</h3>${abilityCardsHtml(steam64)}</div>`;
 
   let nValid = 0, totalAlive = 0, siMinSum = 0, siMinMax = 0, accSum = 0, accCnt = 0, hsSum = 0, hsCnt = 0;
   let ffGiven = 0, ffTaken = 0;
