@@ -41,8 +41,8 @@
       </div>
       <div class="nav-group">
         <div class="nav-group-title">个人</div>
-        <a class="nav-item" data-view="personal">最佳时间</a>
-        <a class="nav-item" data-view="personal">玩家统计</a>
+        <a class="nav-item" data-view="besttimes">最佳时间</a>
+        <a class="nav-item" data-view="playerstats">玩家统计</a>
       </div>
       <div class="nav-group">
         <div class="nav-group-title">链接</div>
@@ -570,6 +570,30 @@
           <p>请联系服务器管理员反馈，附上记录 ID（详情页 URL 里的数字）以便核对原始 demo。</p>
           <h2>规则里的 GM 是什么？</h2>
           <p>GM = Gold Miners 社区，本站规则参考其 <a href="https://www.goldminersl4d.com/home/community-guidelines" target="_blank" rel="noopener">Community Guidelines</a>，完整内容见「规则」页。</p>
+        </div>
+      </section>
+
+      <!-- 最佳时间（玩家查询） -->
+      <section class="view hidden" id="view-besttimes">
+        <h1 class="page-title">最佳时间</h1>
+        <div class="filters">
+          <input type="text" id="bestTimesInput" placeholder="Steam 昵称 / SteamID64 / Steam 个人资料链接" style="flex:1;min-width:260px" autocomplete="off">
+          <button class="btn primary" id="bestTimesSearch">查询</button>
+        </div>
+        <div id="bestTimesResults">
+          <div class="panel empty-state"><p>输入玩家的 Steam 昵称、SteamID64 或 Steam 个人资料链接，查询他的各阵容/各地图最佳成绩。</p></div>
+        </div>
+      </section>
+
+      <!-- 玩家统计（玩家查询） -->
+      <section class="view hidden" id="view-playerstats">
+        <h1 class="page-title">玩家统计</h1>
+        <div class="filters">
+          <input type="text" id="playerStatsInput" placeholder="Steam 昵称 / SteamID64 / Steam 个人资料链接" style="flex:1;min-width:260px" autocomplete="off">
+          <button class="btn primary" id="playerStatsSearch">查询</button>
+        </div>
+        <div id="playerStatsResults">
+          <div class="panel empty-state"><p>输入玩家的 Steam 昵称、SteamID64 或 Steam 个人资料链接，查看综合统计（场次、存活时长、SI/min、物品使用等）。</p></div>
         </div>
       </section>
 
