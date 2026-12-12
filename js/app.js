@@ -377,12 +377,12 @@ function openDetail(id) {
   });
   html += "</tbody></table></div></div>";
 
-  // 特感击杀（每玩家 kill stats）
+  // 敌怪击杀（特感细分 + 普通感染者 + 坦克）
   if (d.players.some((p) => p.kills && p.kills.total)) {
-    html += `<div class="panel"><h3>特感击杀</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">Hunter</th><th class="num">Smoker</th><th class="num">Boomer</th><th class="num">Charger</th><th class="num">Jockey</th><th class="num">Spitter</th><th class="num">合计</th></tr></thead><tbody>`;
+    html += `<div class="panel"><h3>敌怪击杀</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">Hunter</th><th class="num">Smoker</th><th class="num">Boomer</th><th class="num">Charger</th><th class="num">Jockey</th><th class="num">Spitter</th><th class="num">特感</th><th class="num">小僵尸</th><th class="num">坦克</th><th class="num">合计</th></tr></thead><tbody>`;
     d.players.forEach((p) => {
       const k = p.kills || {};
-      html += `<tr><td>${esc(p.name)}</td><td class="num">${k.hunter || 0}</td><td class="num">${k.smoker || 0}</td><td class="num">${k.boomer || 0}</td><td class="num">${k.charger || 0}</td><td class="num">${k.jockey || 0}</td><td class="num">${k.spitter || 0}</td><td class="num"><b>${k.total || 0}</b></td></tr>`;
+      html += `<tr><td>${esc(p.name)}</td><td class="num">${k.hunter || 0}</td><td class="num">${k.smoker || 0}</td><td class="num">${k.boomer || 0}</td><td class="num">${k.charger || 0}</td><td class="num">${k.jockey || 0}</td><td class="num">${k.spitter || 0}</td><td class="num">${k.si || 0}</td><td class="num">${k.common || 0}</td><td class="num">${k.tank || 0}</td><td class="num"><b>${k.total || 0}</b></td></tr>`;
     });
     html += `</tbody></table></div></div>`;
   }
@@ -1014,7 +1014,7 @@ function playerStatsHtml(steam64, recs) {
   html += `</div></div>`;
 
   // 敌怪击杀（有 kills 数据的场次）
-  const killTotals = { hunter: 0, smoker: 0, boomer: 0, charger: 0, jockey: 0, spitter: 0, total: 0 };
+  const killTotals = { hunter: 0, smoker: 0, boomer: 0, charger: 0, jockey: 0, spitter: 0, si: 0, common: 0, tank: 0, total: 0 };
   let killRecs = 0;
   for (const d of recs) {
     const idx = (d.players || []).findIndex((x) => x.steam === steam64);
@@ -1022,11 +1022,12 @@ function playerStatsHtml(steam64, recs) {
     const k = d.players[idx].kills;
     if (!k) continue;
     killRecs++;
-    for (const key of ["hunter", "smoker", "boomer", "charger", "jockey", "spitter", "total"]) killTotals[key] += k[key] || 0;
+    for (const key of ["hunter", "smoker", "boomer", "charger", "jockey", "spitter", "si", "common", "tank", "total"]) killTotals[key] += k[key] || 0;
   }
   if (killRecs) {
     html += `<div class="panel"><h3>敌怪击杀（${killRecs} 场有数据）</h3><div class="kv">`;
-    html += `<div class="item">特感击杀：<b>${killTotals.total}</b>　平均每场 <b>${fmtNum(killTotals.total / killRecs)}</b></div>`;
+    html += `<div class="item">特感击杀：<b>${killTotals.si}</b>　小僵尸击杀：<b>${killTotals.common}</b>　坦克击杀：<b>${killTotals.tank}</b></div>`;
+    html += `<div class="item">总击杀：<b>${killTotals.total}</b>　平均每场 <b>${fmtNum(killTotals.total / killRecs)}</b></div>`;
     html += `<div class="item">Hunter <b>${killTotals.hunter}</b>　Smoker <b>${killTotals.smoker}</b>　Boomer <b>${killTotals.boomer}</b></div>`;
     html += `<div class="item">Charger <b>${killTotals.charger}</b>　Jockey <b>${killTotals.jockey}</b>　Spitter <b>${killTotals.spitter}</b></div>`;
     html += `</div></div>`;
