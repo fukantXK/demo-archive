@@ -34061,6 +34061,398 @@ const DEMOS = [
     }
   },
   "id": 238
+},
+{
+  "map": "c2m5_concert",
+  "category": "trio",
+  "bots": [
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [
+    "Ellis"
+  ],
+  "substitution": {
+    "left": [
+      "ZeYan:D"
+    ],
+    "joined": []
+  },
+  "server": "[CSS] Nanjing 1",
+  "time": "02:37.16",
+  "siMin": 4.581125,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 67,
+      "ci": 51,
+      "tank": 10,
+      "acc": 41.67,
+      "hs": 5.77,
+      "ffGiven": 12,
+      "ffTaken": 6,
+      "alive": "02:37.16",
+      "deaths": 0
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 17,
+      "ci": 22,
+      "tank": 61,
+      "acc": 58.5,
+      "hs": 7.48,
+      "ffGiven": 15,
+      "ffTaken": 6,
+      "alive": "2:35.03",
+      "deaths": 1
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:37.16",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      67,
+      17,
+      0
+    ],
+    "ci": [
+      51,
+      22,
+      0
+    ],
+    "tank": [
+      10,
+      61,
+      0
+    ],
+    "acc": [
+      41.67,
+      58.5,
+      0
+    ],
+    "hs": [
+      5.77,
+      7.48,
+      0
+    ],
+    "ffGiven": [
+      12,
+      15,
+      0
+    ],
+    "ffTaken": [
+      6,
+      6,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 3,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 12,
+      "siMin": 4.581125,
+      "tanks": 1,
+      "tankMin": 0.38176,
+      "commons": 94,
+      "ciMin": 35.885482
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "02:37.16",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 3,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:22.97",
+          "steam": "U:1:1596564226",
+          "name": "ZeYan:D",
+          "action": "switch"
+        },
+        {
+          "time": "2:37.17",
+          "steam": "U:1:1596564226",
+          "name": "ZeYan:D",
+          "action": "switch"
+        },
+        {
+          "time": "2:39.23",
+          "steam": "U:1:1596564226",
+          "name": "ZeYan:D",
+          "action": "switch"
+        },
+        {
+          "time": "2:41.90",
+          "steam": "U:1:1596564226",
+          "name": "ZeYan:D",
+          "action": "leave"
+        }
+      ]
+    }
+  },
+  "id": 239
+},
+{
+  "map": "c2m5_concert",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "05:42.09",
+  "siMin": 7.541655,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 37,
+      "ci": 25,
+      "tank": 44,
+      "acc": 42.96,
+      "hs": 3.95,
+      "ffGiven": 5,
+      "ffTaken": 18,
+      "alive": "05:42.09",
+      "deaths": 0
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 14,
+      "ci": 10,
+      "tank": 23,
+      "acc": 34.93,
+      "hs": 4.37,
+      "ffGiven": 3,
+      "ffTaken": 2,
+      "alive": "5:21.90",
+      "deaths": 1
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 14,
+      "ci": 3,
+      "tank": 10,
+      "acc": 31.79,
+      "hs": 1.99,
+      "ffGiven": 6,
+      "ffTaken": 0,
+      "alive": "05:42.09",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      37,
+      14,
+      14
+    ],
+    "ci": [
+      25,
+      10,
+      3
+    ],
+    "tank": [
+      44,
+      23,
+      10
+    ],
+    "acc": [
+      42.96,
+      34.93,
+      31.79
+    ],
+    "hs": [
+      3.95,
+      4.37,
+      1.99
+    ],
+    "ffGiven": [
+      5,
+      3,
+      6
+    ],
+    "ffTaken": [
+      18,
+      2,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 10,
+      "hunters": 4,
+      "jockeys": 7,
+      "chargers": 9,
+      "spitters": 8,
+      "totalSI": 43,
+      "siMin": 7.541655,
+      "tanks": 4,
+      "tankMin": 0.701549,
+      "commons": 298,
+      "ciMin": 52.265422
+    },
+    "timeAlive": {
+      "full": "05:42.09",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:51.13",
+          "steam": "U:1:1596564226",
+          "name": "ZeYan:D",
+          "action": "leave"
+        },
+        {
+          "time": "1:27.43",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join"
+        },
+        {
+          "time": "1:49.77",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "2:39.13",
+          "steam": "U:1:1596564226",
+          "name": "ZeYan:D",
+          "action": "join"
+        },
+        {
+          "time": "2:40.70",
+          "steam": "U:1:1596564226",
+          "name": "ZeYan:D",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "id": 240
 }
 ];
 
