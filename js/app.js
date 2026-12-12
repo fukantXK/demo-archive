@@ -403,6 +403,16 @@ function openDetail(id) {
     for (const s of ev.states || []) {
       rows.push({ t: s.t, desc: `<b>${esc(s.player)}</b> ${STATE_LABEL[s.event] || s.event}`, cls: "ev-state" });
     }
+    const KIND_LABEL = { smoker: "被 Smoker 缠住", hunter: "被 Hunter 扑倒", charger: "被 Charger 抓住", jockey: "被 Jockey 骑住" };
+    for (const c of ev.control || []) {
+      let desc = `<b>${esc(c.player)}</b> ${KIND_LABEL[c.kind] || c.kind}`;
+      if (c.rescuer) desc += ` → <b>${esc(c.rescuer)}</b> 救出`;
+      else desc += "（自行脱困/未记录）";
+      rows.push({ t: c.t, desc, cls: "ev-control" });
+    }
+    for (const r of ev.revives || []) {
+      rows.push({ t: r.t, desc: `<b>${esc(r.rescuer)}</b> ${r.success ? "救起" : "尝试救起（中断）"} <b>${esc(r.target)}</b>`, cls: "ev-revive" });
+    }
     for (const x of ev.deaths || []) {
       rows.push({ t: x.t, desc: `<b>${esc(x.player)}</b> 死亡（${WEAPON_LABEL[x.weapon] || x.weapon}${x.headshot ? "，爆头" : ""}）`, cls: "ev-death" });
     }
@@ -845,6 +855,9 @@ function playerAbilityRaw(steam64) {
     for (const c of ev.control || []) {
       if (c.rescuer === steam64) supportActs++;
     }
+    for (const r of ev.revives || []) {
+      if (r.rescuerSteam === steam64 && r.success) supportActs++;
+    }
     // 稳健：平均每分钟掉血量（越低越好）
     const dmg = (ev.damage || {})[steam64];
     const tm = timeToSeconds(d.time);
@@ -1078,7 +1091,7 @@ function playerStatsHtml(steam64, recs) {
   }
 
   // 事件统计（支援行为 + 状态）
-  const evStat = { rescueMate: 0, controlled: 0, rescued: 0, healMate: 0, healed: 0, givePill: 0, gotPill: 0, defib: 0, gotDefib: 0, incap: 0, revive: 0, thirdstrike: 0, death: 0, botTakeover: 0 };
+  const evStat = { rescueMate: 0, controlled: 0, rescued: 0, healMate: 0, healed: 0, givePill: 0, gotPill: 0, defib: 0, gotDefib: 0, incap: 0, revive: 0, thirdstrike: 0, death: 0, botTakeover: 0, reviveRescue: 0, reviveGot: 0 };
   for (const d of recs) {
     const ev = d.events;
     if (!ev) continue;
@@ -1103,6 +1116,10 @@ function playerStatsHtml(steam64, recs) {
         if (c.rescuer) evStat.rescued++;
       }
     }
+    for (const r of ev.revives || []) {
+      if (r.rescuerSteam === steam64 && r.success) evStat.reviveRescue++;
+      if (r.targetSteam === steam64 && r.success) evStat.reviveGot++;
+    }
     for (const s of ev.states || []) {
       if (s.steam !== steam64) continue;
       if (s.event === "incap") evStat.incap++;
@@ -1116,6 +1133,7 @@ function playerStatsHtml(steam64, recs) {
   }
   if (evStat.healMate || evStat.healed || evStat.incap || evStat.revive || evStat.thirdstrike || evStat.death || evStat.rescueMate || evStat.controlled) {
     html += `<div class="panel"><h3>事件统计（累计）</h3><div class="kv">`;
+    html += `<div class="item">救起队友：<b>${evStat.reviveRescue}</b> 次　被队友救起：<b>${evStat.reviveGot}</b> 次</div>`;
     html += `<div class="item">解控救援：<b>${evStat.rescueMate}</b> 次　被控制：<b>${evStat.controlled}</b> 次（被救出 ${evStat.rescued}）</div>`;
     html += `<div class="item">治疗队友：<b>${evStat.healMate}</b> 次　被队友治疗：<b>${evStat.healed}</b> 次</div>`;
     html += `<div class="item">给队友药：<b>${evStat.givePill}</b> 次　被给药：<b>${evStat.gotPill}</b> 次</div>`;
