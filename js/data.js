@@ -533,7 +533,8 @@ const DEMOS = [
         "common": 134,
         "tank": 1,
         "total": 149
-      }
+      },
+      "tankDmg": 7304
     }
   ],
   "stats": {
@@ -659,7 +660,8 @@ const DEMOS = [
         "common": 193,
         "tank": 2,
         "total": 216
-      }
+      },
+      "tankDmg": 7307
     }
   ],
   "stats": {
@@ -785,7 +787,8 @@ const DEMOS = [
         "common": 853,
         "tank": 26,
         "total": 1041
-      }
+      },
+      "tankDmg": 96458
     },
     {
       "name": "Vanilla",
@@ -810,7 +813,8 @@ const DEMOS = [
         "common": 95,
         "tank": 23,
         "total": 207
-      }
+      },
+      "tankDmg": 71660
     },
     {
       "name": "ヰ世界情緒",
@@ -835,7 +839,8 @@ const DEMOS = [
         "common": 929,
         "tank": 16,
         "total": 1107
-      }
+      },
+      "tankDmg": 79042
     },
     {
       "name": "小龙虾",
@@ -860,7 +865,8 @@ const DEMOS = [
         "common": 223,
         "tank": 8,
         "total": 435
-      }
+      },
+      "tankDmg": 44930
     }
   ],
   "stats": {
@@ -1561,7 +1567,8 @@ const DEMOS = [
         "common": 351,
         "tank": 6,
         "total": 423
-      }
+      },
+      "tankDmg": 21220
     }
   ],
   "stats": {
@@ -1781,7 +1788,8 @@ const DEMOS = [
         "common": 344,
         "tank": 4,
         "total": 395
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -2413,7 +2421,8 @@ const DEMOS = [
         "common": 688,
         "tank": 10,
         "total": 837
-      }
+      },
+      "tankDmg": 45437
     }
   ],
   "stats": {
@@ -2909,7 +2918,8 @@ const DEMOS = [
         "common": 357,
         "tank": 4,
         "total": 413
-      }
+      },
+      "tankDmg": 16112
     }
   ],
   "stats": {
@@ -3039,7 +3049,8 @@ const DEMOS = [
         "common": 326,
         "tank": 4,
         "total": 385
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -3465,7 +3476,8 @@ const DEMOS = [
         "common": 668,
         "tank": 11,
         "total": 821
-      }
+      },
+      "tankDmg": 45767
     }
   ],
   "stats": {
@@ -3783,7 +3795,8 @@ const DEMOS = [
         "common": 341,
         "tank": 4,
         "total": 398
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -4176,7 +4189,8 @@ const DEMOS = [
         "common": 1054,
         "tank": 9,
         "total": 1153
-      }
+      },
+      "tankDmg": 32011
     },
     {
       "name": "Eternity",
@@ -4201,7 +4215,8 @@ const DEMOS = [
         "common": 555,
         "tank": 6,
         "total": 633
-      }
+      },
+      "tankDmg": 27992
     },
     {
       "name": "No_Name_NoNa",
@@ -4226,7 +4241,8 @@ const DEMOS = [
         "common": 593,
         "tank": 7,
         "total": 676
-      }
+      },
+      "tankDmg": 21348
     },
     {
       "name": "无云",
@@ -4251,7 +4267,8 @@ const DEMOS = [
         "common": 642,
         "tank": 3,
         "total": 777
-      }
+      },
+      "tankDmg": 19511
     }
   ],
   "stats": {
@@ -4458,7 +4475,8 @@ const DEMOS = [
         "common": 1061,
         "tank": 9,
         "total": 1165
-      }
+      },
+      "tankDmg": 36578
     },
     {
       "name": "Eternity",
@@ -4483,7 +4501,8 @@ const DEMOS = [
         "common": 752,
         "tank": 10,
         "total": 859
-      }
+      },
+      "tankDmg": 33366
     },
     {
       "name": "No_Name_NoNa",
@@ -4508,7 +4527,8 @@ const DEMOS = [
         "common": 694,
         "tank": 11,
         "total": 791
-      }
+      },
+      "tankDmg": 28424
     },
     {
       "name": "无云",
@@ -4533,7 +4553,8 @@ const DEMOS = [
         "common": 657,
         "tank": 0,
         "total": 823
-      }
+      },
+      "tankDmg": 26120
     }
   ],
   "stats": {
@@ -5174,7 +5195,8 @@ const DEMOS = [
         "common": 273,
         "tank": 3,
         "total": 312
-      }
+      },
+      "tankDmg": 12304
     }
   ],
   "stats": {
@@ -5600,7 +5622,8 @@ const DEMOS = [
         "common": 303,
         "tank": 4,
         "total": 358
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -5954,7 +5977,8 @@ const DEMOS = [
         "common": 290,
         "tank": 3,
         "total": 335
-      }
+      },
+      "tankDmg": 12922
     }
   ],
   "stats": {
@@ -6396,7 +6420,8 @@ const DEMOS = [
         "common": 928,
         "tank": 25,
         "total": 1098
-      }
+      },
+      "tankDmg": 98290
     },
     {
       "name": "仙人",
@@ -6421,7 +6446,8 @@ const DEMOS = [
         "common": 717,
         "tank": 20,
         "total": 902
-      }
+      },
+      "tankDmg": 64584
     },
     {
       "name": "爆刘继芬",
@@ -6446,7 +6472,8 @@ const DEMOS = [
         "common": 739,
         "tank": 7,
         "total": 852
-      }
+      },
+      "tankDmg": 56099
     },
     {
       "name": "No_Name_NoNa",
@@ -6471,7 +6498,8 @@ const DEMOS = [
         "common": 1261,
         "tank": 24,
         "total": 1436
-      }
+      },
+      "tankDmg": 88086
     }
   ],
   "stats": {
@@ -6654,7 +6682,8 @@ const DEMOS = [
         "common": 1257,
         "tank": 40,
         "total": 1465
-      }
+      },
+      "tankDmg": 119916
     },
     {
       "name": "仙人",
@@ -6679,7 +6708,8 @@ const DEMOS = [
         "common": 926,
         "tank": 20,
         "total": 1163
-      }
+      },
+      "tankDmg": 74336
     },
     {
       "name": "爆刘继芬",
@@ -6704,7 +6734,8 @@ const DEMOS = [
         "common": 900,
         "tank": 13,
         "total": 1040
-      }
+      },
+      "tankDmg": 69806
     },
     {
       "name": "No_Name_NoNa",
@@ -6729,7 +6760,8 @@ const DEMOS = [
         "common": 1345,
         "tank": 19,
         "total": 1518
-      }
+      },
+      "tankDmg": 103355
     }
   ],
   "stats": {
@@ -6954,7 +6986,8 @@ const DEMOS = [
         "common": 353,
         "tank": 9,
         "total": 395
-      }
+      },
+      "tankDmg": 43510
     },
     {
       "name": "求生小小生",
@@ -6979,7 +7012,8 @@ const DEMOS = [
         "common": 479,
         "tank": 10,
         "total": 519
-      }
+      },
+      "tankDmg": 51026
     },
     {
       "name": "爆刘继芬",
@@ -7005,7 +7039,8 @@ const DEMOS = [
         "common": 163,
         "tank": 12,
         "total": 201
-      }
+      },
+      "tankDmg": 38883
     },
     {
       "name": "No_Name_NoNa",
@@ -7030,7 +7065,8 @@ const DEMOS = [
         "common": 296,
         "tank": 5,
         "total": 405
-      }
+      },
+      "tankDmg": 14829
     }
   ],
   "stats": {
@@ -7213,7 +7249,8 @@ const DEMOS = [
         "common": 1134,
         "tank": 19,
         "total": 1345
-      }
+      },
+      "tankDmg": 123270
     },
     {
       "name": "Cxzstar",
@@ -7238,7 +7275,8 @@ const DEMOS = [
         "common": 804,
         "tank": 53,
         "total": 1035
-      }
+      },
+      "tankDmg": 271263
     },
     {
       "name": "天蛙",
@@ -7263,7 +7301,8 @@ const DEMOS = [
         "common": 2058,
         "tank": 21,
         "total": 2252
-      }
+      },
+      "tankDmg": 76676
     },
     {
       "name": "符炫",
@@ -7288,7 +7327,8 @@ const DEMOS = [
         "common": 837,
         "tank": 83,
         "total": 1181
-      }
+      },
+      "tankDmg": 238011
     }
   ],
   "stats": {
@@ -7483,7 +7523,8 @@ const DEMOS = [
         "common": 2046,
         "tank": 33,
         "total": 2125
-      }
+      },
+      "tankDmg": 104082
     },
     {
       "name": "小龙虾",
@@ -7508,7 +7549,8 @@ const DEMOS = [
         "common": 654,
         "tank": 15,
         "total": 884
-      }
+      },
+      "tankDmg": 94094
     },
     {
       "name": "Eternity",
@@ -7533,7 +7575,8 @@ const DEMOS = [
         "common": 554,
         "tank": 26,
         "total": 758
-      }
+      },
+      "tankDmg": 105005
     },
     {
       "name": "Vanilla",
@@ -7558,7 +7601,8 @@ const DEMOS = [
         "common": 307,
         "tank": 23,
         "total": 485
-      }
+      },
+      "tankDmg": 83033
     }
   ],
   "stats": {
@@ -7765,7 +7809,8 @@ const DEMOS = [
         "common": 3281,
         "tank": 169,
         "total": 4193
-      }
+      },
+      "tankDmg": 670890
     },
     {
       "name": "Eternity",
@@ -7790,7 +7835,8 @@ const DEMOS = [
         "common": 5231,
         "tank": 176,
         "total": 5876
-      }
+      },
+      "tankDmg": 544500
     },
     {
       "name": "忽而今夏",
@@ -7816,7 +7862,8 @@ const DEMOS = [
         "common": 1651,
         "tank": 115,
         "total": 2756
-      }
+      },
+      "tankDmg": 542772
     },
     {
       "name": "Seriva",
@@ -7841,7 +7888,8 @@ const DEMOS = [
         "common": 4899,
         "tank": 146,
         "total": 6264
-      }
+      },
+      "tankDmg": 668498
     }
   ],
   "stats": {
@@ -8481,7 +8529,8 @@ const DEMOS = [
         "common": 347,
         "tank": 4,
         "total": 407
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -8933,7 +8982,8 @@ const DEMOS = [
         "common": 340,
         "tank": 4,
         "total": 399
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -9179,7 +9229,8 @@ const DEMOS = [
         "common": 251,
         "tank": 3,
         "total": 287
-      }
+      },
+      "tankDmg": 12000
     }
   ],
   "stats": {
@@ -9529,7 +9580,8 @@ const DEMOS = [
         "common": 290,
         "tank": 4,
         "total": 337
-      }
+      },
+      "tankDmg": 15998
     }
   ],
   "stats": {
@@ -9646,7 +9698,8 @@ const DEMOS = [
         "common": 396,
         "tank": 5,
         "total": 472
-      }
+      },
+      "tankDmg": 22736
     }
   ],
   "stats": {
@@ -9794,7 +9847,8 @@ const DEMOS = [
         "common": 339,
         "tank": 4,
         "total": 389
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -9911,7 +9965,8 @@ const DEMOS = [
         "common": 340,
         "tank": 4,
         "total": 397
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -10340,7 +10395,8 @@ const DEMOS = [
         "common": 967,
         "tank": 32,
         "total": 1085
-      }
+      },
+      "tankDmg": 108089
     },
     {
       "name": "天蛙",
@@ -10365,7 +10421,8 @@ const DEMOS = [
         "common": 365,
         "tank": 9,
         "total": 675
-      }
+      },
+      "tankDmg": 62331
     },
     {
       "name": "Cxzstar",
@@ -10390,7 +10447,8 @@ const DEMOS = [
         "common": 1084,
         "tank": 21,
         "total": 1198
-      }
+      },
+      "tankDmg": 107016
     },
     {
       "name": "圆蛤镇突击手皮特",
@@ -10415,7 +10473,8 @@ const DEMOS = [
         "common": 465,
         "tank": 21,
         "total": 523
-      }
+      },
+      "tankDmg": 60321
     }
   ],
   "stats": {
@@ -10632,7 +10691,8 @@ const DEMOS = [
         "common": 449,
         "tank": 8,
         "total": 532
-      }
+      },
+      "tankDmg": 31098
     }
   ],
   "stats": {
@@ -10780,7 +10840,8 @@ const DEMOS = [
         "common": 322,
         "tank": 4,
         "total": 380
-      }
+      },
+      "tankDmg": 16001
     }
   ],
   "stats": {
@@ -11013,7 +11074,8 @@ const DEMOS = [
         "common": 119,
         "tank": 0,
         "total": 145
-      }
+      },
+      "tankDmg": 810
     }
   ],
   "stats": {
@@ -11161,7 +11223,8 @@ const DEMOS = [
         "common": 437,
         "tank": 5,
         "total": 516
-      }
+      },
+      "tankDmg": 25693
     }
   ],
   "stats": {
@@ -11507,7 +11570,8 @@ const DEMOS = [
         "common": 1066,
         "tank": 42,
         "total": 1289
-      }
+      },
+      "tankDmg": 188903
     },
     {
       "name": "Vanilla",
@@ -11532,7 +11596,8 @@ const DEMOS = [
         "common": 1404,
         "tank": 36,
         "total": 1608
-      }
+      },
+      "tankDmg": 116447
     },
     {
       "name": "闪光橘子皮",
@@ -11557,7 +11622,8 @@ const DEMOS = [
         "common": 551,
         "tank": 29,
         "total": 697
-      }
+      },
+      "tankDmg": 124287
     },
     {
       "name": "海源Ockun",
@@ -11582,7 +11648,8 @@ const DEMOS = [
         "common": 1658,
         "tank": 29,
         "total": 1921
-      }
+      },
+      "tankDmg": 116111
     }
   ],
   "stats": {
@@ -11837,7 +11904,8 @@ const DEMOS = [
         "common": 994,
         "tank": 34,
         "total": 1106
-      }
+      },
+      "tankDmg": 116842
     },
     {
       "name": "ヰ世界情緒",
@@ -11862,7 +11930,8 @@ const DEMOS = [
         "common": 1689,
         "tank": 26,
         "total": 1765
-      }
+      },
+      "tankDmg": 134925
     },
     {
       "name": "海源Ockun",
@@ -11887,7 +11956,8 @@ const DEMOS = [
         "common": 1207,
         "tank": 56,
         "total": 1505
-      }
+      },
+      "tankDmg": 206520
     },
     {
       "name": "Phoenix",
@@ -11912,7 +11982,8 @@ const DEMOS = [
         "common": 789,
         "tank": 17,
         "total": 1383
-      }
+      },
+      "tankDmg": 79785
     }
   ],
   "stats": {
@@ -12280,7 +12351,8 @@ const DEMOS = [
         "common": 276,
         "tank": 3,
         "total": 320
-      }
+      },
+      "tankDmg": 12380
     }
   ],
   "stats": {
@@ -12634,7 +12706,8 @@ const DEMOS = [
         "common": 641,
         "tank": 10,
         "total": 774
-      }
+      },
+      "tankDmg": 38486
     }
   ],
   "stats": {
@@ -12754,7 +12827,8 @@ const DEMOS = [
         "common": 278,
         "tank": 1,
         "total": 339
-      }
+      },
+      "tankDmg": 8874
     },
     {
       "name": "天蛙",
@@ -12780,7 +12854,8 @@ const DEMOS = [
         "common": 287,
         "tank": 6,
         "total": 413
-      }
+      },
+      "tankDmg": 21903
     },
     {
       "name": "Cxzstar",
@@ -12805,7 +12880,8 @@ const DEMOS = [
         "common": 374,
         "tank": 1,
         "total": 468
-      }
+      },
+      "tankDmg": 6626
     }
   ],
   "stats": {
@@ -13009,7 +13085,8 @@ const DEMOS = [
         "common": 335,
         "tank": 4,
         "total": 395
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -13838,7 +13915,8 @@ const DEMOS = [
         "common": 294,
         "tank": 3,
         "total": 341
-      }
+      },
+      "tankDmg": 13435
     }
   ],
   "stats": {
@@ -14161,7 +14239,8 @@ const DEMOS = [
         "common": 336,
         "tank": 4,
         "total": 389
-      }
+      },
+      "tankDmg": 16110
     }
   ],
   "stats": {
@@ -14278,7 +14357,8 @@ const DEMOS = [
         "common": 451,
         "tank": 7,
         "total": 533
-      }
+      },
+      "tankDmg": 27950
     }
   ],
   "stats": {
@@ -14614,7 +14694,8 @@ const DEMOS = [
         "common": 342,
         "tank": 4,
         "total": 398
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -14968,7 +15049,8 @@ const DEMOS = [
         "common": 328,
         "tank": 4,
         "total": 383
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -15213,7 +15295,8 @@ const DEMOS = [
         "common": 303,
         "tank": 4,
         "total": 354
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -15547,7 +15630,8 @@ const DEMOS = [
         "common": 296,
         "tank": 3,
         "total": 342
-      }
+      },
+      "tankDmg": 13634
     }
   ],
   "stats": {
@@ -16289,7 +16373,8 @@ const DEMOS = [
         "common": 112,
         "tank": 2,
         "total": 136
-      }
+      },
+      "tankDmg": 13563
     }
   ],
   "stats": {
@@ -16404,7 +16489,8 @@ const DEMOS = [
         "common": 210,
         "tank": 5,
         "total": 286
-      }
+      },
+      "tankDmg": 20640
     },
     {
       "name": "ZeYan:D",
@@ -16429,7 +16515,8 @@ const DEMOS = [
         "common": 69,
         "tank": 0,
         "total": 87
-      }
+      },
+      "tankDmg": 1992
     },
     {
       "name": "y星程",
@@ -16454,7 +16541,8 @@ const DEMOS = [
         "common": 141,
         "tank": 0,
         "total": 151
-      }
+      },
+      "tankDmg": 1094
     }
   ],
   "stats": {
@@ -16652,7 +16740,8 @@ const DEMOS = [
         "common": 683,
         "tank": 12,
         "total": 829
-      }
+      },
+      "tankDmg": 48516
     }
   ],
   "stats": {
@@ -17683,7 +17772,8 @@ const DEMOS = [
         "common": 727,
         "tank": 19,
         "total": 854
-      }
+      },
+      "tankDmg": 101125
     },
     {
       "name": "ZeYan:D",
@@ -17708,7 +17798,8 @@ const DEMOS = [
         "common": 291,
         "tank": 10,
         "total": 326
-      }
+      },
+      "tankDmg": 28378
     },
     {
       "name": "y星程",
@@ -17733,7 +17824,8 @@ const DEMOS = [
         "common": 209,
         "tank": 11,
         "total": 260
-      }
+      },
+      "tankDmg": 21051
     },
     {
       "name": "No_Name_NoNa",
@@ -17758,7 +17850,8 @@ const DEMOS = [
         "common": 542,
         "tank": 4,
         "total": 621
-      }
+      },
+      "tankDmg": 32265
     }
   ],
   "stats": {
@@ -18054,7 +18147,8 @@ const DEMOS = [
         "common": 391,
         "tank": 5,
         "total": 464
-      }
+      },
+      "tankDmg": 19780
     }
   ],
   "stats": {
@@ -18171,7 +18265,8 @@ const DEMOS = [
         "common": 329,
         "tank": 5,
         "total": 392
-      }
+      },
+      "tankDmg": 22993
     }
   ],
   "stats": {
@@ -18288,7 +18383,8 @@ const DEMOS = [
         "common": 348,
         "tank": 4,
         "total": 403
-      }
+      },
+      "tankDmg": 18948
     }
   ],
   "stats": {
@@ -18508,7 +18604,8 @@ const DEMOS = [
         "common": 495,
         "tank": 7,
         "total": 593
-      }
+      },
+      "tankDmg": 30804
     }
   ],
   "stats": {
@@ -18831,7 +18928,8 @@ const DEMOS = [
         "common": 285,
         "tank": 3,
         "total": 329
-      }
+      },
+      "tankDmg": 14727
     }
   ],
   "stats": {
@@ -18948,7 +19046,8 @@ const DEMOS = [
         "common": 337,
         "tank": 4,
         "total": 389
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -19477,7 +19576,8 @@ const DEMOS = [
         "common": 333,
         "tank": 4,
         "total": 389
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -19697,7 +19797,8 @@ const DEMOS = [
         "common": 343,
         "tank": 4,
         "total": 401
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -19913,7 +20014,8 @@ const DEMOS = [
         "common": 2617,
         "tank": 93,
         "total": 2980
-      }
+      },
+      "tankDmg": 299290
     },
     {
       "name": "zhizhu",
@@ -19938,7 +20040,8 @@ const DEMOS = [
         "common": 2666,
         "tank": 122,
         "total": 3068
-      }
+      },
+      "tankDmg": 430106
     },
     {
       "name": "Eternity",
@@ -19964,7 +20067,8 @@ const DEMOS = [
         "common": 2238,
         "tank": 54,
         "total": 2815
-      }
+      },
+      "tankDmg": 302967
     },
     {
       "name": "夜晚的星空",
@@ -19989,7 +20093,8 @@ const DEMOS = [
         "common": 1400,
         "tank": 35,
         "total": 1637
-      }
+      },
+      "tankDmg": 179366
     }
   ],
   "stats": {
@@ -20303,7 +20408,8 @@ const DEMOS = [
         "common": 298,
         "tank": 4,
         "total": 350
-      }
+      },
+      "tankDmg": 16000
     }
   ],
   "stats": {
@@ -21477,7 +21583,8 @@ const DEMOS = [
         "common": 278,
         "tank": 4,
         "total": 368
-      }
+      },
+      "tankDmg": 30445
     },
     {
       "name": "ff victim",
@@ -21502,7 +21609,8 @@ const DEMOS = [
         "common": 550,
         "tank": 11,
         "total": 636
-      }
+      },
+      "tankDmg": 31150
     }
   ],
   "stats": {
@@ -22627,7 +22735,8 @@ const DEMOS = [
         "common": 406,
         "tank": 5,
         "total": 475
-      }
+      },
+      "tankDmg": 24588
     }
   ],
   "stats": {
@@ -22757,7 +22866,8 @@ const DEMOS = [
         "common": 218,
         "tank": 3,
         "total": 240
-      }
+      },
+      "tankDmg": 11900
     }
   ],
   "stats": {
@@ -23027,7 +23137,8 @@ const DEMOS = [
         "common": 277,
         "tank": 3,
         "total": 306
-      }
+      },
+      "tankDmg": 12000
     }
   ],
   "stats": {
@@ -23199,7 +23310,8 @@ const DEMOS = [
         "common": 522,
         "tank": 9,
         "total": 595
-      }
+      },
+      "tankDmg": 33991
     }
   ],
   "stats": {
@@ -23349,7 +23461,8 @@ const DEMOS = [
         "common": 1021,
         "tank": 22,
         "total": 1162
-      }
+      },
+      "tankDmg": 93827
     },
     {
       "name": "No_Name_NoNa",
@@ -23374,7 +23487,8 @@ const DEMOS = [
         "common": 1126,
         "tank": 27,
         "total": 1304
-      }
+      },
+      "tankDmg": 75386
     },
     {
       "name": "无云",
@@ -23399,7 +23513,8 @@ const DEMOS = [
         "common": 863,
         "tank": 20,
         "total": 1114
-      }
+      },
+      "tankDmg": 80142
     },
     {
       "name": "爆刘继芬",
@@ -23424,7 +23539,8 @@ const DEMOS = [
         "common": 802,
         "tank": 8,
         "total": 923
-      }
+      },
+      "tankDmg": 61348
     }
   ],
   "stats": {
@@ -24608,7 +24724,8 @@ const DEMOS = [
         "common": 423,
         "tank": 16,
         "total": 552
-      }
+      },
+      "tankDmg": 77825
     },
     {
       "name": "符炫",
@@ -24633,7 +24750,8 @@ const DEMOS = [
         "common": 289,
         "tank": 14,
         "total": 381
-      }
+      },
+      "tankDmg": 77063
     },
     {
       "name": "求生小小生",
@@ -24658,7 +24776,8 @@ const DEMOS = [
         "common": 677,
         "tank": 15,
         "total": 746
-      }
+      },
+      "tankDmg": 41702
     },
     {
       "name": "No_Name_NoNa",
@@ -24683,7 +24802,8 @@ const DEMOS = [
         "common": 796,
         "tank": 13,
         "total": 906
-      }
+      },
+      "tankDmg": 36966
     }
   ],
   "stats": {
@@ -24902,7 +25022,8 @@ const DEMOS = [
         "common": 646,
         "tank": 15,
         "total": 698
-      }
+      },
+      "tankDmg": 64900
     },
     {
       "name": "天蛙",
@@ -24927,7 +25048,8 @@ const DEMOS = [
         "common": 394,
         "tank": 14,
         "total": 542
-      }
+      },
+      "tankDmg": 49599
     },
     {
       "name": "Cxzstar",
@@ -24952,7 +25074,8 @@ const DEMOS = [
         "common": 536,
         "tank": 17,
         "total": 636
-      }
+      },
+      "tankDmg": 84160
     },
     {
       "name": "符炫",
@@ -24977,7 +25100,8 @@ const DEMOS = [
         "common": 586,
         "tank": 11,
         "total": 687
-      }
+      },
+      "tankDmg": 31654
     }
   ],
   "stats": {
@@ -25226,7 +25350,8 @@ const DEMOS = [
         "common": 1189,
         "tank": 30,
         "total": 1342
-      }
+      },
+      "tankDmg": 96236
     },
     {
       "name": "符炫",
@@ -25251,7 +25376,8 @@ const DEMOS = [
         "common": 700,
         "tank": 24,
         "total": 840
-      }
+      },
+      "tankDmg": 120486
     },
     {
       "name": "求生小小生",
@@ -25276,7 +25402,8 @@ const DEMOS = [
         "common": 515,
         "tank": 35,
         "total": 688
-      }
+      },
+      "tankDmg": 137344
     },
     {
       "name": "No_Name_NoNa",
@@ -25301,7 +25428,8 @@ const DEMOS = [
         "common": 1110,
         "tank": 19,
         "total": 1308
-      }
+      },
+      "tankDmg": 75757
     }
   ],
   "stats": {
@@ -25791,7 +25919,8 @@ const DEMOS = [
         "common": 314,
         "tank": 4,
         "total": 368
-      }
+      },
+      "tankDmg": 16779
     }
   ],
   "stats": {
@@ -25933,7 +26062,8 @@ const DEMOS = [
         "common": 268,
         "tank": 3,
         "total": 304
-      }
+      },
+      "tankDmg": 12000
     }
   ],
   "stats": {
@@ -26307,7 +26437,8 @@ const DEMOS = [
         "common": 334,
         "tank": 9,
         "total": 399
-      }
+      },
+      "tankDmg": 44563
     },
     {
       "name": "无限",
@@ -26332,7 +26463,8 @@ const DEMOS = [
         "common": 0,
         "tank": 1,
         "total": 1
-      }
+      },
+      "tankDmg": 0
     },
     {
       "name": "天蛙",
@@ -26357,7 +26489,8 @@ const DEMOS = [
         "common": 334,
         "tank": 4,
         "total": 478
-      }
+      },
+      "tankDmg": 13804
     }
   ],
   "stats": {
@@ -27036,7 +27169,8 @@ const DEMOS = [
         "common": 329,
         "tank": 4,
         "total": 379
-      }
+      },
+      "tankDmg": 16736
     }
   ],
   "stats": {
@@ -28905,7 +29039,8 @@ const DEMOS = [
         "common": 105,
         "tank": 2,
         "total": 127
-      }
+      },
+      "tankDmg": 14078
     }
   ],
   "stats": {
@@ -29360,7 +29495,8 @@ const DEMOS = [
         "common": 293,
         "tank": 13,
         "total": 327
-      }
+      },
+      "tankDmg": 41594
     },
     {
       "name": "没睡醒",
@@ -29385,7 +29521,8 @@ const DEMOS = [
         "common": 198,
         "tank": 11,
         "total": 223
-      }
+      },
+      "tankDmg": 40488
     },
     {
       "name": "Phoenix",
@@ -29410,7 +29547,8 @@ const DEMOS = [
         "common": 624,
         "tank": 17,
         "total": 884
-      }
+      },
+      "tankDmg": 84273
     },
     {
       "name": "No_Name_NoNa",
@@ -29435,7 +29573,8 @@ const DEMOS = [
         "common": 589,
         "tank": 22,
         "total": 702
-      }
+      },
+      "tankDmg": 85645
     }
   ],
   "stats": {
@@ -29666,7 +29805,8 @@ const DEMOS = [
         "common": 761,
         "tank": 4,
         "total": 873
-      }
+      },
+      "tankDmg": 24019
     },
     {
       "name": "Celester",
@@ -29691,7 +29831,8 @@ const DEMOS = [
         "common": 198,
         "tank": 12,
         "total": 238
-      }
+      },
+      "tankDmg": 52676
     },
     {
       "name": "符炫",
@@ -29716,7 +29857,8 @@ const DEMOS = [
         "common": 266,
         "tank": 15,
         "total": 367
-      }
+      },
+      "tankDmg": 55511
     },
     {
       "name": "No_Name_NoNa",
@@ -29741,7 +29883,8 @@ const DEMOS = [
         "common": 453,
         "tank": 12,
         "total": 536
-      }
+      },
+      "tankDmg": 43957
     }
   ],
   "stats": {
@@ -30143,7 +30286,8 @@ const DEMOS = [
         "common": 305,
         "tank": 20,
         "total": 573
-      }
+      },
+      "tankDmg": 147783
     },
     {
       "name": "Cxzstar",
@@ -30168,7 +30312,8 @@ const DEMOS = [
         "common": 1956,
         "tank": 53,
         "total": 2233
-      }
+      },
+      "tankDmg": 187809
     },
     {
       "name": "符炫",
@@ -30193,7 +30338,8 @@ const DEMOS = [
         "common": 558,
         "tank": 37,
         "total": 820
-      }
+      },
+      "tankDmg": 126147
     },
     {
       "name": "金毛",
@@ -30218,7 +30364,8 @@ const DEMOS = [
         "common": 1446,
         "tank": 47,
         "total": 1832
-      }
+      },
+      "tankDmg": 170654
     }
   ],
   "stats": {
@@ -30455,7 +30602,8 @@ const DEMOS = [
         "common": 258,
         "tank": 10,
         "total": 299
-      }
+      },
+      "tankDmg": 33517
     },
     {
       "name": "Cxzstar",
@@ -30480,7 +30628,8 @@ const DEMOS = [
         "common": 506,
         "tank": 10,
         "total": 568
-      }
+      },
+      "tankDmg": 41419
     },
     {
       "name": "符炫",
@@ -30505,7 +30654,8 @@ const DEMOS = [
         "common": 505,
         "tank": 11,
         "total": 616
-      }
+      },
+      "tankDmg": 40216
     },
     {
       "name": "天蛙",
@@ -30530,7 +30680,8 @@ const DEMOS = [
         "common": 260,
         "tank": 10,
         "total": 369
-      }
+      },
+      "tankDmg": 48880
     }
   ],
   "stats": {
@@ -30749,7 +30900,8 @@ const DEMOS = [
         "common": 247,
         "tank": 17,
         "total": 361
-      }
+      },
+      "tankDmg": 59619
     },
     {
       "name": "ヰ世界情緒",
@@ -30774,7 +30926,8 @@ const DEMOS = [
         "common": 602,
         "tank": 14,
         "total": 711
-      }
+      },
+      "tankDmg": 47893
     },
     {
       "name": "与小猫为伴",
@@ -30799,7 +30952,8 @@ const DEMOS = [
         "common": 461,
         "tank": 7,
         "total": 591
-      }
+      },
+      "tankDmg": 58072
     },
     {
       "name": "No_Name_NoNa",
@@ -30824,7 +30978,8 @@ const DEMOS = [
         "common": 674,
         "tank": 10,
         "total": 745
-      }
+      },
+      "tankDmg": 30244
     }
   ],
   "stats": {
@@ -31055,7 +31210,8 @@ const DEMOS = [
         "common": 1398,
         "tank": 38,
         "total": 1627
-      }
+      },
+      "tankDmg": 122643
     },
     {
       "name": "ヰ世界情緒",
@@ -31080,7 +31236,8 @@ const DEMOS = [
         "common": 0,
         "tank": 33,
         "total": 33
-      }
+      },
+      "tankDmg": 0
     },
     {
       "name": "与小猫为伴",
@@ -31105,7 +31262,8 @@ const DEMOS = [
         "common": 615,
         "tank": 23,
         "total": 836
-      }
+      },
+      "tankDmg": 181936
     },
     {
       "name": "No_Name_NoNa",
@@ -31130,7 +31288,8 @@ const DEMOS = [
         "common": 1530,
         "tank": 33,
         "total": 1693
-      }
+      },
+      "tankDmg": 82592
     }
   ],
   "stats": {
@@ -31439,7 +31598,8 @@ const DEMOS = [
         "common": 523,
         "tank": 5,
         "total": 652
-      }
+      },
+      "tankDmg": 44601
     },
     {
       "name": "求生小小生",
@@ -31464,7 +31624,8 @@ const DEMOS = [
         "common": 687,
         "tank": 7,
         "total": 768
-      }
+      },
+      "tankDmg": 47880
     },
     {
       "name": "符炫",
@@ -31489,7 +31650,8 @@ const DEMOS = [
         "common": 385,
         "tank": 13,
         "total": 503
-      }
+      },
+      "tankDmg": 42067
     },
     {
       "name": "天蛙",
@@ -31514,7 +31676,8 @@ const DEMOS = [
         "common": 319,
         "tank": 19,
         "total": 408
-      }
+      },
+      "tankDmg": 46284
     }
   ],
   "stats": {
@@ -31704,7 +31867,8 @@ const DEMOS = [
         "common": 2502,
         "tank": 62,
         "total": 2753
-      }
+      },
+      "tankDmg": 213168
     },
     {
       "name": "鲨鱼搅拌机",
@@ -31729,7 +31893,8 @@ const DEMOS = [
         "common": 2061,
         "tank": 78,
         "total": 2611
-      }
+      },
+      "tankDmg": 334909
     },
     {
       "name": "No_Name_NoNa",
@@ -31754,7 +31919,8 @@ const DEMOS = [
         "common": 1336,
         "tank": 37,
         "total": 1499
-      }
+      },
+      "tankDmg": 127561
     },
     {
       "name": "Vanilla",
@@ -31779,7 +31945,8 @@ const DEMOS = [
         "common": 2274,
         "tank": 73,
         "total": 2416
-      }
+      },
+      "tankDmg": 325270
     }
   ],
   "stats": {
@@ -32083,7 +32250,8 @@ const DEMOS = [
         "common": 631,
         "tank": 9,
         "total": 749
-      }
+      },
+      "tankDmg": 35368
     },
     {
       "name": "求生小小生",
@@ -32108,7 +32276,8 @@ const DEMOS = [
         "common": 439,
         "tank": 8,
         "total": 519
-      }
+      },
+      "tankDmg": 39253
     },
     {
       "name": "符炫",
@@ -32133,7 +32302,8 @@ const DEMOS = [
         "common": 236,
         "tank": 12,
         "total": 312
-      }
+      },
+      "tankDmg": 56399
     },
     {
       "name": "天蛙",
@@ -32158,7 +32328,8 @@ const DEMOS = [
         "common": 355,
         "tank": 14,
         "total": 447
-      }
+      },
+      "tankDmg": 40630
     }
   ],
   "stats": {
@@ -32522,7 +32693,8 @@ const DEMOS = [
         "common": 448,
         "tank": 15,
         "total": 510
-      }
+      },
+      "tankDmg": 49201
     },
     {
       "name": "爆刘继芬",
@@ -32547,7 +32719,8 @@ const DEMOS = [
         "common": 322,
         "tank": 10,
         "total": 380
-      }
+      },
+      "tankDmg": 31317
     },
     {
       "name": "Celester",
@@ -32572,7 +32745,8 @@ const DEMOS = [
         "common": 228,
         "tank": 6,
         "total": 286
-      }
+      },
+      "tankDmg": 52498
     },
     {
       "name": "符炫",
@@ -32597,7 +32771,8 @@ const DEMOS = [
         "common": 588,
         "tank": 14,
         "total": 658
-      }
+      },
+      "tankDmg": 47485
     }
   ],
   "stats": {
@@ -33528,7 +33703,8 @@ const DEMOS = [
         "common": 173,
         "tank": 6,
         "total": 278
-      }
+      },
+      "tankDmg": 25818
     },
     {
       "name": "BOOMER",
@@ -33553,7 +33729,8 @@ const DEMOS = [
         "common": 311,
         "tank": 3,
         "total": 354
-      }
+      },
+      "tankDmg": 32886
     },
     {
       "name": "符炫",
@@ -33578,7 +33755,8 @@ const DEMOS = [
         "common": 502,
         "tank": 15,
         "total": 598
-      }
+      },
+      "tankDmg": 31742
     },
     {
       "name": "Rosexi",
@@ -33603,7 +33781,8 @@ const DEMOS = [
         "common": 320,
         "tank": 5,
         "total": 361
-      }
+      },
+      "tankDmg": 31813
     }
   ],
   "stats": {
@@ -33805,7 +33984,8 @@ const DEMOS = [
         "common": 378,
         "tank": 10,
         "total": 442
-      }
+      },
+      "tankDmg": 35337
     },
     {
       "name": "Eternity",
@@ -33831,7 +34011,8 @@ const DEMOS = [
         "common": 671,
         "tank": 11,
         "total": 732
-      }
+      },
+      "tankDmg": 36172
     },
     {
       "name": "无云",
@@ -33856,7 +34037,8 @@ const DEMOS = [
         "common": 179,
         "tank": 8,
         "total": 286
-      }
+      },
+      "tankDmg": 42407
     },
     {
       "name": "ヰ世界情緒",
@@ -33881,7 +34063,8 @@ const DEMOS = [
         "common": 254,
         "tank": 9,
         "total": 400
-      }
+      },
+      "tankDmg": 37959
     }
   ],
   "stats": {
@@ -34083,7 +34266,8 @@ const DEMOS = [
         "common": 526,
         "tank": 5,
         "total": 552
-      }
+      },
+      "tankDmg": 47337
     },
     {
       "name": "BOOMER",
@@ -34108,7 +34292,8 @@ const DEMOS = [
         "common": 320,
         "tank": 5,
         "total": 354
-      }
+      },
+      "tankDmg": 21637
     },
     {
       "name": "符炫",
@@ -34133,7 +34318,8 @@ const DEMOS = [
         "common": 408,
         "tank": 20,
         "total": 514
-      }
+      },
+      "tankDmg": 64838
     },
     {
       "name": "Rosexi",
@@ -34158,7 +34344,8 @@ const DEMOS = [
         "common": 321,
         "tank": 11,
         "total": 360
-      }
+      },
+      "tankDmg": 36190
     }
   ],
   "stats": {
@@ -34997,7 +35184,8 @@ const DEMOS = [
         "common": 1245,
         "tank": 27,
         "total": 1374
-      }
+      },
+      "tankDmg": 87938
     },
     {
       "name": "Cxzstar",
@@ -35022,7 +35210,8 @@ const DEMOS = [
         "common": 1051,
         "tank": 24,
         "total": 1363
-      }
+      },
+      "tankDmg": 125978
     },
     {
       "name": "No_Name_NoNa",
@@ -35047,7 +35236,8 @@ const DEMOS = [
         "common": 1073,
         "tank": 36,
         "total": 1248
-      }
+      },
+      "tankDmg": 137015
     },
     {
       "name": "符炫",
@@ -35072,7 +35262,8 @@ const DEMOS = [
         "common": 694,
         "tank": 32,
         "total": 868
-      }
+      },
+      "tankDmg": 129396
     }
   ],
   "stats": {
@@ -35304,7 +35495,8 @@ const DEMOS = [
         "common": 819,
         "tank": 15,
         "total": 903
-      }
+      },
+      "tankDmg": 57724
     },
     {
       "name": "No_Name_NoNa",
@@ -35329,7 +35521,8 @@ const DEMOS = [
         "common": 380,
         "tank": 21,
         "total": 495
-      }
+      },
+      "tankDmg": 61052
     },
     {
       "name": "符炫",
@@ -35354,7 +35547,8 @@ const DEMOS = [
         "common": 387,
         "tank": 4,
         "total": 514
-      }
+      },
+      "tankDmg": 46246
     },
     {
       "name": "求生小小生",
@@ -35379,7 +35573,8 @@ const DEMOS = [
         "common": 411,
         "tank": 9,
         "total": 530
-      }
+      },
+      "tankDmg": 33986
     }
   ],
   "stats": {
@@ -35979,7 +36174,8 @@ const DEMOS = [
         "common": 589,
         "tank": 6,
         "total": 716
-      }
+      },
+      "tankDmg": 45897
     },
     {
       "name": "No_Name_NoNa",
@@ -36004,7 +36200,8 @@ const DEMOS = [
         "common": 463,
         "tank": 8,
         "total": 553
-      }
+      },
+      "tankDmg": 30587
     },
     {
       "name": "符炫",
@@ -36030,7 +36227,8 @@ const DEMOS = [
         "common": 220,
         "tank": 17,
         "total": 280
-      }
+      },
+      "tankDmg": 47325
     },
     {
       "name": "求生小小生",
@@ -36055,7 +36253,8 @@ const DEMOS = [
         "common": 531,
         "tank": 9,
         "total": 623
-      }
+      },
+      "tankDmg": 41452
     }
   ],
   "stats": {
@@ -36723,7 +36922,8 @@ const DEMOS = [
         "common": 960,
         "tank": 33,
         "total": 1154
-      }
+      },
+      "tankDmg": 158437
     },
     {
       "name": "Vanilla",
@@ -36748,7 +36948,8 @@ const DEMOS = [
         "common": 1784,
         "tank": 35,
         "total": 1893
-      }
+      },
+      "tankDmg": 133174
     },
     {
       "name": "小龙虾",
@@ -36773,7 +36974,8 @@ const DEMOS = [
         "common": 579,
         "tank": 29,
         "total": 839
-      }
+      },
+      "tankDmg": 98139
     },
     {
       "name": "ヰ世界情緒",
@@ -36798,7 +37000,8 @@ const DEMOS = [
         "common": 587,
         "tank": 34,
         "total": 995
-      }
+      },
+      "tankDmg": 135822
     }
   ],
   "stats": {
@@ -42454,6 +42657,1218 @@ const DEMOS = [
   },
   "recorded": "2026-12-12 15:56:22",
   "id": 264
+},
+{
+  "map": "c5m2_park",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "08:25.46",
+  "siMin": 9.496174,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 26,
+      "ci": 25,
+      "tank": 46,
+      "acc": 39.64,
+      "hs": 2.67,
+      "ffGiven": 6,
+      "ffTaken": 12,
+      "alive": "08:25.46",
+      "deaths": 0,
+      "tankDmg": 12760,
+      "kills": {
+        "hunter": 3,
+        "smoker": 6,
+        "boomer": 2,
+        "charger": 4,
+        "jockey": 2,
+        "spitter": 4,
+        "si": 21,
+        "common": 118,
+        "tank": 4,
+        "total": 143
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 42,
+      "ci": 41,
+      "tank": 31,
+      "acc": 53.42,
+      "hs": 5.28,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "08:25.46",
+      "deaths": 0,
+      "tankDmg": 8810,
+      "kills": {
+        "hunter": 6,
+        "smoker": 8,
+        "boomer": 2,
+        "charger": 4,
+        "jockey": 10,
+        "spitter": 4,
+        "si": 34,
+        "common": 190,
+        "tank": 2,
+        "total": 226
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 21,
+      "ci": 12,
+      "tank": 17,
+      "acc": 32.4,
+      "hs": 2.6,
+      "ffGiven": 18,
+      "ffTaken": 9,
+      "alive": "08:25.46",
+      "deaths": 0,
+      "tankDmg": 4810,
+      "kills": {
+        "hunter": 2,
+        "smoker": 4,
+        "boomer": 3,
+        "charger": 4,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 17,
+        "common": 56,
+        "tank": 1,
+        "total": 74
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 10,
+      "ci": 21,
+      "tank": 6,
+      "acc": 21.59,
+      "hs": 1.03,
+      "ffGiven": 3,
+      "ffTaken": 3,
+      "alive": "08:25.46",
+      "deaths": 0,
+      "tankDmg": 1620,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 2,
+        "charger": 3,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 8,
+        "common": 99,
+        "tank": 0,
+        "total": 107
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      26,
+      42,
+      21,
+      10
+    ],
+    "ci": [
+      25,
+      41,
+      12,
+      21
+    ],
+    "tank": [
+      46,
+      31,
+      17,
+      6
+    ],
+    "acc": [
+      39.64,
+      53.42,
+      32.4,
+      21.59
+    ],
+    "hs": [
+      2.67,
+      5.28,
+      2.6,
+      1.03
+    ],
+    "ffGiven": [
+      6,
+      0,
+      18,
+      3
+    ],
+    "ffTaken": [
+      12,
+      3,
+      9,
+      3
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 9,
+      "smokers": 18,
+      "hunters": 12,
+      "jockeys": 15,
+      "chargers": 15,
+      "spitters": 11,
+      "totalSI": 80,
+      "siMin": 9.496174,
+      "tanks": 7,
+      "tankMin": 0.830915,
+      "commons": 463,
+      "ciMin": 54.95911
+    },
+    "timeAlive": {
+      "full": "08:25.46",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:25.47",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "8:25.47",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "8:25.47",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "8:27.53",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "8:27.53",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "8:27.53",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-12 16:15:26",
+  "id": 265
+},
+{
+  "map": "c5m3_cemetery",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "12:19.36",
+  "siMin": 8.277354,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 22,
+      "ci": 19,
+      "tank": 21,
+      "acc": 37.25,
+      "hs": 1.87,
+      "ffGiven": 6,
+      "ffTaken": 21,
+      "alive": "9:54.17",
+      "deaths": 1,
+      "tankDmg": 10317,
+      "kills": {
+        "hunter": 5,
+        "smoker": 5,
+        "boomer": 6,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 22,
+        "common": 124,
+        "tank": 2,
+        "total": 148
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 42,
+      "ci": 31,
+      "tank": 38,
+      "acc": 53.37,
+      "hs": 3.79,
+      "ffGiven": 6,
+      "ffTaken": 6,
+      "alive": "12:19.36",
+      "deaths": 0,
+      "tankDmg": 18920,
+      "kills": {
+        "hunter": 12,
+        "smoker": 6,
+        "boomer": 6,
+        "charger": 8,
+        "jockey": 5,
+        "spitter": 6,
+        "si": 43,
+        "common": 204,
+        "tank": 5,
+        "total": 252
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 20,
+      "ci": 22,
+      "tank": 24,
+      "acc": 34.22,
+      "hs": 1.82,
+      "ffGiven": 21,
+      "ffTaken": 19,
+      "alive": "12:19.36",
+      "deaths": 0,
+      "tankDmg": 11796,
+      "kills": {
+        "hunter": 5,
+        "smoker": 5,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 6,
+        "spitter": 2,
+        "si": 20,
+        "common": 144,
+        "tank": 3,
+        "total": 167
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 17,
+      "ci": 29,
+      "tank": 17,
+      "acc": 29.55,
+      "hs": 1.38,
+      "ffGiven": 25,
+      "ffTaken": 12,
+      "alive": "12:19.36",
+      "deaths": 0,
+      "tankDmg": 8450,
+      "kills": {
+        "hunter": 0,
+        "smoker": 3,
+        "boomer": 1,
+        "charger": 4,
+        "jockey": 4,
+        "spitter": 5,
+        "si": 17,
+        "common": 193,
+        "tank": 1,
+        "total": 211
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      22,
+      42,
+      20,
+      17
+    ],
+    "ci": [
+      19,
+      31,
+      22,
+      29
+    ],
+    "tank": [
+      21,
+      38,
+      24,
+      17
+    ],
+    "acc": [
+      37.25,
+      53.37,
+      34.22,
+      29.55
+    ],
+    "hs": [
+      1.87,
+      3.79,
+      1.82,
+      1.38
+    ],
+    "ffGiven": [
+      6,
+      6,
+      21,
+      25
+    ],
+    "ffTaken": [
+      21,
+      6,
+      19,
+      12
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 14,
+      "smokers": 19,
+      "hunters": 22,
+      "jockeys": 17,
+      "chargers": 15,
+      "spitters": 15,
+      "totalSI": 102,
+      "siMin": 8.277354,
+      "tanks": 11,
+      "tankMin": 0.892655,
+      "commons": 665,
+      "ciMin": 53.965099
+    },
+    "timeAlive": {
+      "full": "12:19.36",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "12:19.37",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "12:19.37",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "12:19.37",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "12:21.40",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "12:21.40",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "12:21.40",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-12 16:27:03",
+  "id": 266
+},
+{
+  "map": "c5m5_bridge",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "10:45.13",
+  "siMin": 7.812337,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 11,
+      "ci": 18,
+      "tank": 14,
+      "acc": 22.51,
+      "hs": 0.92,
+      "ffGiven": 1,
+      "ffTaken": 4,
+      "alive": "10:17.40",
+      "deaths": 1,
+      "tankDmg": 5008,
+      "kills": {
+        "hunter": 1,
+        "smoker": 2,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 9,
+        "common": 107,
+        "tank": 1,
+        "total": 117
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 40,
+      "ci": 29,
+      "tank": 35,
+      "acc": 38.77,
+      "hs": 2.09,
+      "ffGiven": 5,
+      "ffTaken": 11,
+      "alive": "9:57.90",
+      "deaths": 1,
+      "tankDmg": 12550,
+      "kills": {
+        "hunter": 4,
+        "smoker": 11,
+        "boomer": 4,
+        "charger": 6,
+        "jockey": 5,
+        "spitter": 4,
+        "si": 34,
+        "common": 169,
+        "tank": 3,
+        "total": 206
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 24,
+      "ci": 22,
+      "tank": 24,
+      "acc": 19.43,
+      "hs": 0.91,
+      "ffGiven": 13,
+      "ffTaken": 10,
+      "alive": "10:45.13",
+      "deaths": 0,
+      "tankDmg": 8786,
+      "kills": {
+        "hunter": 7,
+        "smoker": 3,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 6,
+        "spitter": 1,
+        "si": 20,
+        "common": 131,
+        "tank": 1,
+        "total": 152
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 25,
+      "ci": 31,
+      "tank": 27,
+      "acc": 26.97,
+      "hs": 1.97,
+      "ffGiven": 10,
+      "ffTaken": 4,
+      "alive": "10:45.13",
+      "deaths": 0,
+      "tankDmg": 9836,
+      "kills": {
+        "hunter": 4,
+        "smoker": 1,
+        "boomer": 4,
+        "charger": 5,
+        "jockey": 2,
+        "spitter": 5,
+        "si": 21,
+        "common": 184,
+        "tank": 4,
+        "total": 209
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      11,
+      40,
+      24,
+      25
+    ],
+    "ci": [
+      18,
+      29,
+      22,
+      31
+    ],
+    "tank": [
+      14,
+      35,
+      24,
+      27
+    ],
+    "acc": [
+      22.51,
+      38.77,
+      19.43,
+      26.97
+    ],
+    "hs": [
+      0.92,
+      2.09,
+      0.91,
+      1.97
+    ],
+    "ffGiven": [
+      1,
+      5,
+      13,
+      10
+    ],
+    "ffTaken": [
+      4,
+      11,
+      10,
+      4
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 11,
+      "smokers": 17,
+      "hunters": 16,
+      "jockeys": 14,
+      "chargers": 14,
+      "spitters": 12,
+      "totalSI": 84,
+      "siMin": 7.812337,
+      "tanks": 9,
+      "tankMin": 0.837036,
+      "commons": 591,
+      "ciMin": 54.965377
+    },
+    "timeAlive": {
+      "full": "10:45.13",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 10,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:28.47",
+          "steam": "U:1:1009724209",
+          "name": "逆行",
+          "action": "join"
+        },
+        {
+          "time": "5:24.70",
+          "steam": "U:1:1009724209",
+          "name": "逆行",
+          "action": "leave"
+        },
+        {
+          "time": "8:03.20",
+          "steam": "U:1:1924550185",
+          "name": "ele walker",
+          "action": "join"
+        },
+        {
+          "time": "10:45.13",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "10:45.13",
+          "steam": "U:1:1924550185",
+          "name": "ele walker",
+          "action": "switch"
+        },
+        {
+          "time": "10:45.13",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "10:45.13",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "10:45.13",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        },
+        {
+          "time": "10:47.20",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        },
+        {
+          "time": "10:47.20",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "10:47.20",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "10:47.20",
+          "steam": "U:1:1924550185",
+          "name": "ele walker",
+          "action": "switch"
+        },
+        {
+          "time": "10:47.20",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-12 17:01:31",
+  "id": 267
+},
+{
+  "map": "c7m3_port",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "11:36.66",
+  "siMin": 7.234449,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 32,
+      "ci": 16,
+      "tank": 21,
+      "acc": 34.47,
+      "hs": 2.66,
+      "ffGiven": 4,
+      "ffTaken": 24,
+      "alive": "10:26.60",
+      "deaths": 1,
+      "tankDmg": 8328,
+      "kills": {
+        "hunter": 5,
+        "smoker": 4,
+        "boomer": 5,
+        "charger": 2,
+        "jockey": 5,
+        "spitter": 6,
+        "si": 27,
+        "common": 109,
+        "tank": 2,
+        "total": 138
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 36,
+      "ci": 45,
+      "tank": 52,
+      "acc": 44.55,
+      "hs": 3.56,
+      "ffGiven": 12,
+      "ffTaken": 9,
+      "alive": "11:31.60",
+      "deaths": 1,
+      "tankDmg": 20998,
+      "kills": {
+        "hunter": 6,
+        "smoker": 6,
+        "boomer": 7,
+        "charger": 3,
+        "jockey": 3,
+        "spitter": 5,
+        "si": 30,
+        "common": 309,
+        "tank": 3,
+        "total": 342
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 19,
+      "ci": 17,
+      "tank": 15,
+      "acc": 18.57,
+      "hs": 1.43,
+      "ffGiven": 38,
+      "ffTaken": 12,
+      "alive": "11:19.90",
+      "deaths": 1,
+      "tankDmg": 5898,
+      "kills": {
+        "hunter": 3,
+        "smoker": 3,
+        "boomer": 0,
+        "charger": 3,
+        "jockey": 3,
+        "spitter": 4,
+        "si": 16,
+        "common": 120,
+        "tank": 3,
+        "total": 139
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 13,
+      "ci": 22,
+      "tank": 12,
+      "acc": 29.94,
+      "hs": 2.37,
+      "ffGiven": 9,
+      "ffTaken": 18,
+      "alive": "11:36.66",
+      "deaths": 0,
+      "tankDmg": 4863,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 3,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 11,
+        "common": 152,
+        "tank": 2,
+        "total": 165
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      32,
+      36,
+      19,
+      13
+    ],
+    "ci": [
+      16,
+      45,
+      17,
+      22
+    ],
+    "tank": [
+      21,
+      52,
+      15,
+      12
+    ],
+    "acc": [
+      34.47,
+      44.55,
+      18.57,
+      29.94
+    ],
+    "hs": [
+      2.66,
+      3.56,
+      1.43,
+      2.37
+    ],
+    "ffGiven": [
+      4,
+      12,
+      38,
+      9
+    ],
+    "ffTaken": [
+      24,
+      9,
+      12,
+      18
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 4
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 14,
+      "smokers": 15,
+      "hunters": 16,
+      "jockeys": 12,
+      "chargers": 11,
+      "spitters": 16,
+      "totalSI": 84,
+      "siMin": 7.234449,
+      "tanks": 10,
+      "tankMin": 0.861243,
+      "commons": 690,
+      "ciMin": 59.425834
+    },
+    "timeAlive": {
+      "full": "11:36.66",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 8,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:24.20",
+          "steam": "U:1:1924550185",
+          "name": "ele walker",
+          "action": "leave"
+        },
+        {
+          "time": "3:26.90",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "join"
+        },
+        {
+          "time": "4:03.63",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "leave"
+        },
+        {
+          "time": "11:36.67",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "switch"
+        },
+        {
+          "time": "11:36.67",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "11:36.67",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "11:36.67",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        },
+        {
+          "time": "11:38.70",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch"
+        },
+        {
+          "time": "11:38.70",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "11:38.70",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "11:38.70",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-12 17:16:59",
+  "id": 268
 }
 ];
 
