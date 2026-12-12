@@ -34453,6 +34453,366 @@ const DEMOS = [
     }
   },
   "id": 240
+},
+{
+  "map": "c2m5_concert",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "02:39.19",
+  "siMin": 6.783919,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 28,
+      "ci": 23,
+      "tank": 26,
+      "acc": 38.0,
+      "hs": 8.0,
+      "ffGiven": 9,
+      "ffTaken": 11,
+      "alive": "02:39.19",
+      "deaths": 1
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 28,
+      "ci": 15,
+      "tank": 41,
+      "acc": 42.95,
+      "hs": 3.85,
+      "ffGiven": 1,
+      "ffTaken": 2,
+      "alive": "02:39.19",
+      "deaths": 0
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 22,
+      "ci": 9,
+      "tank": 28,
+      "acc": 39.86,
+      "hs": 3.62,
+      "ffGiven": 9,
+      "ffTaken": 10,
+      "alive": "02:39.19",
+      "deaths": 0
+    },
+    {
+      "name": "宝哥1980",
+      "steam": "76561198822630140",
+      "si": 22,
+      "ci": 53,
+      "tank": 5,
+      "acc": 53.85,
+      "hs": 6.41,
+      "ffGiven": 4,
+      "ffTaken": 0,
+      "alive": "02:39.19",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      28,
+      28,
+      22,
+      22
+    ],
+    "ci": [
+      23,
+      15,
+      9,
+      53
+    ],
+    "tank": [
+      26,
+      41,
+      28,
+      5
+    ],
+    "acc": [
+      38.0,
+      42.95,
+      39.86,
+      53.85
+    ],
+    "hs": [
+      8.0,
+      3.85,
+      3.62,
+      6.41
+    ],
+    "ffGiven": [
+      9,
+      1,
+      9,
+      4
+    ],
+    "ffTaken": [
+      11,
+      2,
+      10,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 3,
+      "hunters": 4,
+      "jockeys": 3,
+      "chargers": 3,
+      "spitters": 3,
+      "totalSI": 18,
+      "siMin": 6.783919,
+      "tanks": 2,
+      "tankMin": 0.753768,
+      "commons": 117,
+      "ciMin": 44.095478
+    },
+    "timeAlive": {
+      "full": "02:39.19",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 241
+},
+{
+  "map": "c2m5_concert",
+  "category": "trio",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "02:01.20",
+  "siMin": 2.970296,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 33,
+      "ci": 61,
+      "tank": 29,
+      "acc": 59.26,
+      "hs": 3.7,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "1:44.20",
+      "deaths": 1
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 33,
+      "ci": 26,
+      "tank": 43,
+      "acc": 35.63,
+      "hs": 2.3,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:01.20",
+      "deaths": 0
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 33,
+      "ci": 12,
+      "tank": 29,
+      "acc": 43.53,
+      "hs": 3.53,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:01.20",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      33,
+      33,
+      33
+    ],
+    "ci": [
+      61,
+      26,
+      12
+    ],
+    "tank": [
+      29,
+      43,
+      29
+    ],
+    "acc": [
+      59.26,
+      35.63,
+      43.53
+    ],
+    "hs": [
+      3.7,
+      2.3,
+      3.53
+    ],
+    "ffGiven": [
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 2,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 6,
+      "siMin": 2.970296,
+      "tanks": 1,
+      "tankMin": 0.495049,
+      "commons": 88,
+      "ciMin": 43.56435
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "02:01.20",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "id": 242
 }
 ];
 
