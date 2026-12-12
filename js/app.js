@@ -178,7 +178,7 @@ function groupedHtml(list) {
         });
         html += `<div class="cat-title">${esc(catLabel(cat))}</div>`;
         html += '<div class="table-wrap"><table><thead><tr>';
-        html += '<th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>录制时间</th><th>下载</th>';
+        html += '<th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th>';
         html += "</tr></thead><tbody>";
         rows.forEach((d, i) => {
           html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
@@ -186,7 +186,7 @@ function groupedHtml(list) {
           html += `<td>${playerLinks(d.players)}</td>`;
           html += `<td class="num time">${esc(d.time)}</td>`;
           html += `<td class="num">${fmtNum(d.siMin)}</td>`;
-          html += `<td>${formatDateTime(d)}</td>`;
+          html += `<td>${formatDate(d.date)}</td>`;
           html += `<td>${downloadCell(d)}</td>`;
           html += "</tr>";
         });
@@ -200,7 +200,7 @@ function groupedHtml(list) {
 
 function flatHtml(list) {
   let html = '<div class="table-wrap"><table><thead><tr>';
-  html += '<th class="rank">#</th><th>地图</th><th>阵容</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>录制时间</th><th>下载</th>';
+  html += '<th class="rank">#</th><th>地图</th><th>阵容</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th>';
   html += "</tr></thead><tbody>";
   list.forEach((d, i) => {
     const m = mapById(d.map);
@@ -211,7 +211,7 @@ function flatHtml(list) {
     html += `<td>${playerLinks(d.players)}</td>`;
     html += `<td class="num time">${esc(d.time)}</td>`;
     html += `<td class="num">${fmtNum(d.siMin)}</td>`;
-    html += `<td>${formatDateTime(d)}</td>`;
+    html += `<td>${formatDate(d.date)}</td>`;
     html += `<td>${downloadCell(d)}</td>`;
     html += "</tr>";
   });
@@ -313,7 +313,7 @@ function openDetail(id) {
     if (sub.joined && sub.joined.length) parts.push(`${sub.joined.map((x) => esc(x)).join("、")} 加入`);
     subNote = `（<span class="text-warn">⚠ 中途换人：${parts.join("，")}（按规则本局无效）</span>）`;
   }
-  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · ${formatDateTime(d)}</div>`;
+  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · 录制时间 ${formatDateTime(d)}</div>`;
   html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
 
@@ -444,14 +444,14 @@ function renderLeaderboard() {
     const map = mapById(mapId);
     rows.sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time));
     html += `<h2 class="campaign-title">${esc(map.campaign)} — ${esc(map.name)}</h2>`;
-    html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>录制时间</th><th>下载</th></tr></thead><tbody>';
+    html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
     rows.slice(0, 5).forEach((d, i) => {
       html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
       html += `<td class="rank">${i + 1}</td>`;
       html += `<td>${playerLinks(d.players)}</td>`;
       html += `<td class="num time">${esc(d.time)}</td>`;
       html += `<td class="num">${fmtNum(d.siMin)}</td>`;
-      html += `<td>${formatDateTime(d)}</td>`;
+      html += `<td>${formatDate(d.date)}</td>`;
       html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>` : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`}</td>`;
       html += "</tr>";
     });
@@ -575,14 +575,14 @@ function renderHistory() {
   }
   const map = mapById(mapId);
   let html = `<div class="panel"><h2>${esc(map.name)} · ${esc(catLabel(cat))}（${rows.length} 条）</h2>`;
-  html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>录制时间</th><th>下载</th></tr></thead><tbody>';
+  html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
   rows.forEach((d, i) => {
     html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
     html += `<td class="rank">${i + 1}</td>`;
     html += `<td>${playerLinks(d.players)}</td>`;
     html += `<td class="num time">${esc(d.time)}</td>`;
     html += `<td class="num">${fmtNum(d.siMin)}</td>`;
-    html += `<td>${formatDateTime(d)}</td>`;
+    html += `<td>${formatDate(d.date)}</td>`;
     html += `<td>${downloadCell(d)}</td>`;
     html += "</tr>";
   });
