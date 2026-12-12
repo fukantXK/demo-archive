@@ -377,6 +377,16 @@ function openDetail(id) {
   });
   html += "</tbody></table></div></div>";
 
+  // 特感击杀（每玩家 kill stats）
+  if (d.players.some((p) => p.kills && p.kills.total)) {
+    html += `<div class="panel"><h3>特感击杀</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">Hunter</th><th class="num">Smoker</th><th class="num">Boomer</th><th class="num">Charger</th><th class="num">Jockey</th><th class="num">Spitter</th><th class="num">合计</th></tr></thead><tbody>`;
+    d.players.forEach((p) => {
+      const k = p.kills || {};
+      html += `<tr><td>${esc(p.name)}</td><td class="num">${k.hunter || 0}</td><td class="num">${k.smoker || 0}</td><td class="num">${k.boomer || 0}</td><td class="num">${k.charger || 0}</td><td class="num">${k.jockey || 0}</td><td class="num">${k.spitter || 0}</td><td class="num"><b>${k.total || 0}</b></td></tr>`;
+    });
+    html += `</tbody></table></div></div>`;
+  }
+
   // 武器统计
   html += `<div class="panel"><h3>武器统计</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">命中</th><th class="num">爆头</th><th class="num">友伤出</th><th class="num">友伤受</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
@@ -1002,6 +1012,26 @@ function playerStatsHtml(steam64, recs) {
   html += `<div class="item">平均命中率：<b>${accCnt ? fmtNum(accSum / accCnt) : "-"}%</b>　平均爆头率：<b>${hsCnt ? fmtNum(hsSum / hsCnt) : "-"}%</b></div>`;
   html += `<div class="item">友伤：造成 <b>${ffGiven}</b>　承受 <b>${ffTaken}</b></div>`;
   html += `</div></div>`;
+
+  // 敌怪击杀（有 kills 数据的场次）
+  const killTotals = { hunter: 0, smoker: 0, boomer: 0, charger: 0, jockey: 0, spitter: 0, total: 0 };
+  let killRecs = 0;
+  for (const d of recs) {
+    const idx = (d.players || []).findIndex((x) => x.steam === steam64);
+    if (idx < 0) continue;
+    const k = d.players[idx].kills;
+    if (!k) continue;
+    killRecs++;
+    for (const key of ["hunter", "smoker", "boomer", "charger", "jockey", "spitter", "total"]) killTotals[key] += k[key] || 0;
+  }
+  if (killRecs) {
+    html += `<div class="panel"><h3>敌怪击杀（${killRecs} 场有数据）</h3><div class="kv">`;
+    html += `<div class="item">特感击杀：<b>${killTotals.total}</b>　平均每场 <b>${fmtNum(killTotals.total / killRecs)}</b></div>`;
+    html += `<div class="item">Hunter <b>${killTotals.hunter}</b>　Smoker <b>${killTotals.smoker}</b>　Boomer <b>${killTotals.boomer}</b></div>`;
+    html += `<div class="item">Charger <b>${killTotals.charger}</b>　Jockey <b>${killTotals.jockey}</b>　Spitter <b>${killTotals.spitter}</b></div>`;
+    html += `</div></div>`;
+  }
+
   const cats = ["full-team", "trio", "duo", "solo"].filter((c) => catCount[c]);
   if (cats.length) {
     html += `<div class="panel"><h3>阵容分布</h3><div class="kv">`;
