@@ -242,7 +242,7 @@ const DEMOS = [
       "totalSI": 3,
       "siMin": 0.90955,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 42,
       "ciMin": 12.733702
     },
@@ -314,7 +314,7 @@ const DEMOS = [
       "ci": 100,
       "tank": 0,
       "acc": 62.07,
-      "hs": 0.0,
+      "hs": 0,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "01:50.56",
@@ -335,7 +335,7 @@ const DEMOS = [
       62.07
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       0
@@ -369,7 +369,7 @@ const DEMOS = [
       "totalSI": 3,
       "siMin": 1.627977,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 13,
       "ciMin": 7.054568
     },
@@ -416,7 +416,7 @@ const DEMOS = [
       "ci": 100,
       "tank": 0,
       "acc": 79.17,
-      "hs": 0.0,
+      "hs": 0,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "00:50.30",
@@ -437,7 +437,7 @@ const DEMOS = [
       79.17
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       0
@@ -471,7 +471,7 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 1.192841,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 18,
       "ciMin": 21.471151
     },
@@ -3144,7 +3144,7 @@ const DEMOS = [
       "totalSI": 3,
       "siMin": 5.252919,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 31,
       "ciMin": 54.280162
     },
@@ -4518,7 +4518,7 @@ const DEMOS = [
       "totalSI": 6,
       "siMin": 4.126859,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 68,
       "ciMin": 46.771076
     },
@@ -4564,7 +4564,7 @@ const DEMOS = [
       "si": 100,
       "ci": 100,
       "tank": 100,
-      "acc": 50.0,
+      "acc": 50,
       "hs": 6.19,
       "ffGiven": 0,
       "ffTaken": 0,
@@ -4583,7 +4583,7 @@ const DEMOS = [
       100
     ],
     "acc": [
-      50.0
+      50
     ],
     "hs": [
       6.19
@@ -5234,7 +5234,7 @@ const DEMOS = [
       "totalSI": 6,
       "siMin": 5.011606,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 62,
       "ciMin": 51.786598
     },
@@ -5280,7 +5280,7 @@ const DEMOS = [
       "si": 100,
       "ci": 100,
       "tank": 100,
-      "acc": 53.0,
+      "acc": 53,
       "hs": 5.13,
       "ffGiven": 0,
       "ffTaken": 0,
@@ -5299,7 +5299,7 @@ const DEMOS = [
       100
     ],
     "acc": [
-      53.0
+      53
     ],
     "hs": [
       5.13
@@ -6073,7 +6073,7 @@ const DEMOS = [
       "ci": 20,
       "tank": 18,
       "acc": 34.88,
-      "hs": 4.0,
+      "hs": 4,
       "ffGiven": 21,
       "ffTaken": 12,
       "alive": "30:39.30",
@@ -6121,7 +6121,7 @@ const DEMOS = [
     "hs": [
       9.4,
       2.87,
-      4.0,
+      4,
       3.28
     ],
     "ffGiven": [
@@ -7571,7 +7571,7 @@ const DEMOS = [
       "totalSI": 2,
       "siMin": 1.170731,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 23,
       "ciMin": 13.463414
     },
@@ -9488,8 +9488,8 @@ const DEMOS = [
       "si": 100,
       "ci": 100,
       "tank": 0,
-      "acc": 65.0,
-      "hs": 5.0,
+      "acc": 65,
+      "hs": 5,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "00:19.16",
@@ -9507,10 +9507,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      65.0
+      65
     ],
     "hs": [
-      5.0
+      5
     ],
     "ffGiven": [
       0
@@ -9544,7 +9544,7 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 3.130421,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 20,
       "ciMin": 62.608432
     },
@@ -10077,7 +10077,7 @@ const DEMOS = [
   "botsAlive": [],
   "server": "[CSS] Nanjing 2",
   "time": "00:07.96",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-06",
   "region": "Asia & Oceania",
   "verified": true,
@@ -10142,11 +10142,11 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 0,
-      "ciMin": 0.0
+      "ciMin": 0
     },
     "timeAlive": {
       "full": "00:07.96",
@@ -10246,7 +10246,7 @@ const DEMOS = [
       "totalSI": 26,
       "siMin": 4.530931,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 119,
       "ciMin": 20.737726
     },
@@ -11624,7 +11624,7 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 2.328595,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 32,
       "ciMin": 74.515068
     },
@@ -12373,7 +12373,7 @@ const DEMOS = [
   "botsAlive": [],
   "server": "[CSS] Nanjing 2",
   "time": "00:18.16",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-06",
   "region": "Asia & Oceania",
   "verified": true,
@@ -12438,9 +12438,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 12,
       "ciMin": 39.63298
     },
@@ -12657,7 +12657,7 @@ const DEMOS = [
       "totalSI": 4,
       "siMin": 6.040267,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 48,
       "ciMin": 72.483215
     },
@@ -12965,9 +12965,9 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 4.8648,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 0,
-      "ciMin": 0.0
+      "ciMin": 0
     },
     "timeAlive": {
       "full": "-",
@@ -13492,7 +13492,7 @@ const DEMOS = [
       "totalSI": 7,
       "siMin": 5.076547,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 82,
       "ciMin": 59.468128
     },
@@ -13729,7 +13729,7 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 1.001671,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 15,
       "ciMin": 15.025066
     },
@@ -15002,7 +15002,7 @@ const DEMOS = [
       "totalSI": 2,
       "siMin": 1.591511,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 23,
       "ciMin": 18.302387
     },
@@ -15049,7 +15049,7 @@ const DEMOS = [
       "ci": 100,
       "tank": 100,
       "acc": 45.65,
-      "hs": 0.0,
+      "hs": 0,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "02:16.93",
@@ -15070,7 +15070,7 @@ const DEMOS = [
       45.65
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       0
@@ -15104,7 +15104,7 @@ const DEMOS = [
       "totalSI": 7,
       "siMin": 3.067185,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 39,
       "ciMin": 17.088607
     },
@@ -16696,7 +16696,7 @@ const DEMOS = [
       "si": 100,
       "ci": 100,
       "tank": 0,
-      "acc": 50.0,
+      "acc": 50,
       "hs": 5.56,
       "ffGiven": 0,
       "ffTaken": 0,
@@ -16715,7 +16715,7 @@ const DEMOS = [
       0
     ],
     "acc": [
-      50.0
+      50
     ],
     "hs": [
       5.56
@@ -16752,7 +16752,7 @@ const DEMOS = [
       "totalSI": 3,
       "siMin": 2.291995,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 26,
       "ciMin": 19.863962
     },
@@ -17166,7 +17166,7 @@ const DEMOS = [
       "totalSI": 3,
       "siMin": 5.690184,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 41,
       "ciMin": 77.765853
     },
@@ -17988,7 +17988,7 @@ const DEMOS = [
       "totalSI": 7,
       "siMin": 5.185184,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 74,
       "ciMin": 54.814815
     },
@@ -18090,9 +18090,9 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 7.531488,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 0,
-      "ciMin": 0.0
+      "ciMin": 0
     },
     "timeAlive": {
       "full": "-",
@@ -18981,7 +18981,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:12.29",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -18992,8 +18992,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:12.29",
@@ -19011,10 +19011,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -19046,9 +19046,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 14,
       "ciMin": 68.292755
     },
@@ -19094,7 +19094,7 @@ const DEMOS = [
       "si": 100,
       "ci": 100,
       "tank": 100,
-      "acc": 70.0,
+      "acc": 70,
       "hs": 11.25,
       "ffGiven": 0,
       "ffTaken": 0,
@@ -19113,7 +19113,7 @@ const DEMOS = [
       100
     ],
     "acc": [
-      70.0
+      70
     ],
     "hs": [
       11.25
@@ -19252,7 +19252,7 @@ const DEMOS = [
       "totalSI": 4,
       "siMin": 2.559543,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 27,
       "ciMin": 17.276918
     },
@@ -19298,7 +19298,7 @@ const DEMOS = [
       "si": 100,
       "ci": 100,
       "tank": 100,
-      "acc": 50.0,
+      "acc": 50,
       "hs": 2.5,
       "ffGiven": 0,
       "ffTaken": 0,
@@ -19317,7 +19317,7 @@ const DEMOS = [
       100
     ],
     "acc": [
-      50.0
+      50
     ],
     "hs": [
       2.5
@@ -19456,7 +19456,7 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 1.171873,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 22,
       "ciMin": 25.781213
     },
@@ -20161,7 +20161,7 @@ const DEMOS = [
   "botsAlive": [],
   "server": "[CSS] Nanjing 1",
   "time": "00:55.96",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -20226,9 +20226,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 14,
       "ciMin": 15.008931
     },
@@ -20265,7 +20265,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:09.56",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -20276,8 +20276,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 2,
       "ffTaken": 0,
       "alive": "00:09.56",
@@ -20295,10 +20295,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       2
@@ -20330,9 +20330,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 15,
       "ciMin": 94.076644
     },
@@ -20447,7 +20447,7 @@ const DEMOS = [
       "totalSI": 6,
       "siMin": 2.261305,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 55,
       "ciMin": 20.728633
     },
@@ -20549,7 +20549,7 @@ const DEMOS = [
       "totalSI": 8,
       "siMin": 2.990031,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 48,
       "ciMin": 17.940187
     },
@@ -20651,7 +20651,7 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 0.615174,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 30,
       "ciMin": 18.45523
     },
@@ -20686,7 +20686,7 @@ const DEMOS = [
   "botsAlive": [],
   "server": "[CSS] Nanjing 1",
   "time": "00:36.13",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -20698,7 +20698,7 @@ const DEMOS = [
       "ci": 100,
       "tank": 0,
       "acc": 6.67,
-      "hs": 0.0,
+      "hs": 0,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "00:36.13",
@@ -20719,7 +20719,7 @@ const DEMOS = [
       6.67
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       0
@@ -20751,9 +20751,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 1,
       "ciMin": 1.660515
     },
@@ -20792,7 +20792,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:17.70",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -20803,8 +20803,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:17.70",
@@ -20822,10 +20822,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -20857,9 +20857,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 28,
       "ciMin": 94.915191
     },
@@ -20961,7 +20961,7 @@ const DEMOS = [
       "totalSI": 3,
       "siMin": 3.641266,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 50,
       "ciMin": 60.687778
     },
@@ -21454,7 +21454,7 @@ const DEMOS = [
       "totalSI": 4,
       "siMin": 2.488766,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 88,
       "ciMin": 54.752861
     },
@@ -21834,7 +21834,7 @@ const DEMOS = [
       "si": 25,
       "ci": 30,
       "tank": 24,
-      "acc": 36.0,
+      "acc": 36,
       "hs": 2.39,
       "ffGiven": 7,
       "ffTaken": 8,
@@ -21889,7 +21889,7 @@ const DEMOS = [
     ],
     "acc": [
       60.35,
-      36.0,
+      36,
       47.38,
       34.38
     ],
@@ -22066,7 +22066,7 @@ const DEMOS = [
       "si": 39,
       "ci": 24,
       "tank": 34,
-      "acc": 50.0,
+      "acc": 50,
       "hs": 2.67,
       "ffGiven": 3,
       "ffTaken": 12,
@@ -22133,7 +22133,7 @@ const DEMOS = [
       10
     ],
     "acc": [
-      50.0,
+      50,
       29.17,
       42.35,
       37.66
@@ -23909,7 +23909,7 @@ const DEMOS = [
       "si": 38,
       "ci": 36,
       "tank": 7,
-      "acc": 50.0,
+      "acc": 50,
       "hs": 5.38,
       "ffGiven": 0,
       "ffTaken": 13,
@@ -23936,7 +23936,7 @@ const DEMOS = [
     "acc": [
       54.48,
       31.81,
-      50.0
+      50
     ],
     "hs": [
       6.28,
@@ -24375,7 +24375,7 @@ const DEMOS = [
       "totalSI": 3,
       "siMin": 4.199063,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 50,
       "ciMin": 69.98439
     },
@@ -25594,7 +25594,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:08.70",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -25605,8 +25605,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:08.70",
@@ -25624,10 +25624,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -25659,9 +25659,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 10,
       "ciMin": 68.965423
     },
@@ -25700,7 +25700,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:09.73",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -25711,8 +25711,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:09.73",
@@ -25730,10 +25730,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -25765,9 +25765,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 8,
       "ciMin": 49.315044
     },
@@ -25802,7 +25802,7 @@ const DEMOS = [
   "botsAlive": [],
   "server": "[CSS] Nanjing 1",
   "time": "00:05.03",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -25867,11 +25867,11 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 0,
-      "ciMin": 0.0
+      "ciMin": 0
     },
     "timeAlive": {
       "full": "00:05.03",
@@ -25908,7 +25908,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:10.53",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -25919,8 +25919,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:10.53",
@@ -25938,10 +25938,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -25973,9 +25973,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 16,
       "ciMin": 91.139312
     },
@@ -26014,7 +26014,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:10.26",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -26025,8 +26025,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:10.26",
@@ -26044,10 +26044,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -26079,9 +26079,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 4,
       "ciMin": 23.376632
     },
@@ -26120,7 +26120,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:09.86",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -26131,8 +26131,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:09.86",
@@ -26150,10 +26150,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -26185,9 +26185,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 18,
       "ciMin": 109.459434
     },
@@ -26237,8 +26237,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:12.66",
@@ -26256,10 +26256,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -26293,7 +26293,7 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 4.736845,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 8,
       "ciMin": 37.894767
     },
@@ -26332,7 +26332,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:11.50",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -26344,7 +26344,7 @@ const DEMOS = [
       "ci": 25,
       "tank": 0,
       "acc": 42.86,
-      "hs": 0.0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:11.50",
@@ -26365,7 +26365,7 @@ const DEMOS = [
       42.86
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -26397,9 +26397,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 16,
       "ciMin": 83.478263
     },
@@ -26438,7 +26438,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:11.39",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -26449,8 +26449,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:11.39",
@@ -26468,10 +26468,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -26503,9 +26503,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 6,
       "ciMin": 31.578964
     },
@@ -26542,7 +26542,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:08.39",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -26553,8 +26553,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:08.39",
@@ -26572,10 +26572,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -26607,9 +26607,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 2,
       "ciMin": 14.285724
     },
@@ -26648,7 +26648,7 @@ const DEMOS = [
   ],
   "server": "[CSS] Nanjing 1",
   "time": "00:10.03",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-08",
   "region": "Asia & Oceania",
   "verified": true,
@@ -26659,8 +26659,8 @@ const DEMOS = [
       "si": 0,
       "ci": 0,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:10.03",
@@ -26678,10 +26678,10 @@ const DEMOS = [
       0
     ],
     "acc": [
-      0.0
+      0
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -26713,9 +26713,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 14,
       "ciMin": 83.721
     },
@@ -26765,7 +26765,7 @@ const DEMOS = [
       "ci": 0,
       "tank": 0,
       "acc": 33.33,
-      "hs": 0.0,
+      "hs": 0,
       "ffGiven": 3,
       "ffTaken": 0,
       "alive": "00:13.66",
@@ -26786,7 +26786,7 @@ const DEMOS = [
       33.33
     ],
     "hs": [
-      0.0
+      0
     ],
     "ffGiven": [
       3
@@ -26820,7 +26820,7 @@ const DEMOS = [
       "totalSI": 2,
       "siMin": 8.780484,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 2,
       "ciMin": 8.780484
     },
@@ -26922,7 +26922,7 @@ const DEMOS = [
       "totalSI": 3,
       "siMin": 2.402126,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 27,
       "ciMin": 21.61914
     },
@@ -27024,7 +27024,7 @@ const DEMOS = [
       "totalSI": 5,
       "siMin": 2.95271,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 32,
       "ciMin": 18.897346
     },
@@ -28052,7 +28052,7 @@ const DEMOS = [
       "ci": 2,
       "tank": 0,
       "acc": 13.64,
-      "hs": 0.0,
+      "hs": 0,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "1:06.50",
@@ -28084,7 +28084,7 @@ const DEMOS = [
     "hs": [
       8.65,
       7.71,
-      0.0
+      0
     ],
     "ffGiven": [
       1,
@@ -30057,7 +30057,7 @@ const DEMOS = [
   },
   "server": "[CSS] Nanjing 1",
   "time": "00:22.23",
-  "siMin": 0.0,
+  "siMin": 0,
   "date": "2026-12-10",
   "region": "Asia & Oceania",
   "verified": true,
@@ -30081,8 +30081,8 @@ const DEMOS = [
       "si": 0,
       "ci": 55,
       "tank": 0,
-      "acc": 0.0,
-      "hs": 0.0,
+      "acc": 0,
+      "hs": 0,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "0:16.77",
@@ -30104,11 +30104,11 @@ const DEMOS = [
     ],
     "acc": [
       0,
-      0.0
+      0
     ],
     "hs": [
       0,
-      0.0
+      0
     ],
     "ffGiven": [
       0,
@@ -30154,9 +30154,9 @@ const DEMOS = [
       "chargers": 0,
       "spitters": 0,
       "totalSI": 0,
-      "siMin": 0.0,
+      "siMin": 0,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 22,
       "ciMin": 59.37014
     },
@@ -30270,7 +30270,7 @@ const DEMOS = [
       "deaths": 1
     },
     {
-      "name": "符炫 (idle survivor)",
+      "name": "符炫",
       "steam": "76561199757657404",
       "si": 27,
       "ci": 37,
@@ -30516,7 +30516,7 @@ const DEMOS = [
       "deaths": 0
     },
     {
-      "name": "符炫 (idle survivor)",
+      "name": "符炫",
       "steam": "76561199757657404",
       "si": 26,
       "ci": 27,
@@ -30732,12 +30732,7 @@ const DEMOS = [
     "Rochelle"
   ],
   "botsAlive": [],
-  "substitution": {
-    "left": [
-      "符炫 (idle survivor)"
-    ],
-    "joined": []
-  },
+  "substitution": null,
   "server": "[CSS] Nanjing 1",
   "time": "13:45.06",
   "siMin": 10.035551,
@@ -30772,19 +30767,6 @@ const DEMOS = [
       "deaths": 1
     },
     {
-      "name": "符炫 (idle survivor)",
-      "steam": "76561199757657404",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "13:45.06",
-      "deaths": 0
-    },
-    {
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 30,
@@ -30802,42 +30784,35 @@ const DEMOS = [
     "si": [
       61,
       9,
-      0,
       30
     ],
     "ci": [
       35,
       22,
-      0,
       43
     ],
     "tank": [
       47,
       5,
-      0,
       48
     ],
     "acc": [
       56.38,
       36.82,
-      0,
       62.79
     ],
     "hs": [
       6.79,
       1.54,
-      0,
       5.56
     ],
     "ffGiven": [
-      0,
       0,
       0,
       6
     ],
     "ffTaken": [
       6,
-      0,
       0,
       0
     ],
@@ -30862,13 +30837,6 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
       }
     ],
     "throwables": [
@@ -30880,11 +30848,6 @@ const DEMOS = [
       {
         "m": 1,
         "p": 1,
-        "b": 0
-      },
-      {
-        "m": 0,
-        "p": 0,
         "b": 0
       },
       {
@@ -30977,12 +30940,7 @@ const DEMOS = [
     "Rochelle"
   ],
   "botsAlive": [],
-  "substitution": {
-    "left": [
-      "符炫 (idle survivor)"
-    ],
-    "joined": []
-  },
+  "substitution": null,
   "server": "[CSS] Nanjing 1",
   "time": "12:09.40",
   "siMin": 10.200162,
@@ -31017,19 +30975,6 @@ const DEMOS = [
       "deaths": 1
     },
     {
-      "name": "符炫 (idle survivor)",
-      "steam": "76561199757657404",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "12:09.40",
-      "deaths": 0
-    },
-    {
       "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 35,
@@ -31047,42 +30992,35 @@ const DEMOS = [
     "si": [
       56,
       9,
-      0,
       35
     ],
     "ci": [
       30,
       19,
-      0,
       52
     ],
     "tank": [
       51,
       1,
-      0,
       48
     ],
     "acc": [
       56.58,
       37.15,
-      0,
       61.72
     ],
     "hs": [
       5.88,
       1.53,
-      0,
       6.46
     ],
     "ffGiven": [
       3,
       0,
-      0,
       6
     ],
     "ffTaken": [
       6,
-      0,
       0,
       3
     ],
@@ -31097,13 +31035,6 @@ const DEMOS = [
       {
         "kits": 0,
         "pills": 1,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
@@ -31126,11 +31057,6 @@ const DEMOS = [
         "m": 0,
         "p": 0,
         "b": 1
-      },
-      {
-        "m": 0,
-        "p": 0,
-        "b": 0
       },
       {
         "m": 0,
@@ -31722,7 +31648,7 @@ const DEMOS = [
       "ci": 33,
       "tank": 28,
       "acc": 34.05,
-      "hs": 2.0,
+      "hs": 2,
       "ffGiven": 4,
       "ffTaken": 8,
       "alive": "23:38.83",
@@ -31794,7 +31720,7 @@ const DEMOS = [
       38.37
     ],
     "hs": [
-      2.0,
+      2,
       1.45,
       3.55,
       2.27
@@ -32433,7 +32359,7 @@ const DEMOS = [
       "si": 22,
       "ci": 16,
       "tank": 27,
-      "acc": 40.0,
+      "acc": 40,
       "hs": 3.78,
       "ffGiven": 3,
       "ffTaken": 0,
@@ -32460,7 +32386,7 @@ const DEMOS = [
     "acc": [
       32.19,
       26.57,
-      40.0
+      40
     ],
     "hs": [
       3.42,
@@ -33911,8 +33837,8 @@ const DEMOS = [
       "si": 38,
       "ci": 33,
       "tank": 48,
-      "acc": 61.0,
-      "hs": 13.0,
+      "acc": 61,
+      "hs": 13,
       "ffGiven": 0,
       "ffTaken": 5,
       "alive": "2:09.93",
@@ -33951,12 +33877,12 @@ const DEMOS = [
     ],
     "acc": [
       43.98,
-      61.0,
+      61,
       20.91
     ],
     "hs": [
       2.09,
-      13.0,
+      13,
       1.33
     ],
     "ffGiven": [
@@ -34019,7 +33945,7 @@ const DEMOS = [
       "totalSI": 37,
       "siMin": 5.681624,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 128,
       "ciMin": 19.655347
     },
@@ -34473,8 +34399,8 @@ const DEMOS = [
       "si": 28,
       "ci": 23,
       "tank": 26,
-      "acc": 38.0,
-      "hs": 8.0,
+      "acc": 38,
+      "hs": 8,
       "ffGiven": 9,
       "ffTaken": 11,
       "alive": "02:39.19",
@@ -34540,13 +34466,13 @@ const DEMOS = [
       5
     ],
     "acc": [
-      38.0,
+      38,
       42.95,
       39.86,
       53.85
     ],
     "hs": [
-      8.0,
+      8,
       3.85,
       3.62,
       6.41
@@ -35041,8 +34967,8 @@ const DEMOS = [
       "si": 0,
       "ci": 40,
       "tank": 0,
-      "acc": 25.0,
-      "hs": 0.0,
+      "acc": 25,
+      "hs": 0,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "00:17.40",
@@ -35055,7 +34981,7 @@ const DEMOS = [
       "ci": 60,
       "tank": 0,
       "acc": 30.43,
-      "hs": 0.0,
+      "hs": 0,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "00:17.40",
@@ -35096,14 +35022,14 @@ const DEMOS = [
     ],
     "acc": [
       0,
-      25.0,
+      25,
       30.43,
       0
     ],
     "hs": [
       0,
-      0.0,
-      0.0,
+      0,
+      0,
       0
     ],
     "ffGiven": [
@@ -35180,7 +35106,7 @@ const DEMOS = [
       "totalSI": 1,
       "siMin": 3.448275,
       "tanks": 0,
-      "tankMin": 0.0,
+      "tankMin": 0,
       "commons": 5,
       "ciMin": 17.241378
     },
