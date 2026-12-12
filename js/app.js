@@ -910,6 +910,19 @@ function fmtAbility(key, v) {
   }
 }
 
+// 全站平均（作为能力条对照标准）
+let _abilityAvgCache = null;
+function abilityAvg() {
+  if (_abilityAvgCache) return _abilityAvgCache;
+  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam)).filter(Boolean);
+  const avg = {};
+  for (const [key] of ABILITY_META) {
+    avg[key] = rows.length ? rows.reduce((s, r) => s + (r[key] || 0), 0) / rows.length : 0;
+  }
+  _abilityAvgCache = avg;
+  return avg;
+}
+
 // 能力百分位（跨全站玩家）
 function abilityPercentile(steam64) {
   if (!_abilityPctCache) {
@@ -1046,15 +1059,20 @@ function playerTabHtml(steam64, tab, recs) {
 function playerStatsHtml(steam64, recs) {
   const ab = playerAbilityRaw(steam64);
   const max = abilityMax();
+  const avgs = abilityAvg();
   let html = `<div class="panel"><h3>能力（实际数据）</h3><div class="ability-list">`;
   for (const [key, label, desc] of ABILITY_META) {
     const v = ab ? (ab[key] || 0) : 0;
     const ratio = key === "steady"
       ? (max[key] > 0 ? Math.max(0, 100 * (1 - v / max[key])) : 0)
       : (max[key] > 0 ? Math.min(100, (100 * v) / max[key]) : 0);
-    html += `<div class="ability-row" title="${esc(desc)}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${ratio}%"></div></div><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
+    const avg = avgs[key] || 0;
+    const avgRatio = key === "steady"
+      ? (max[key] > 0 ? Math.max(0, 100 * (1 - avg / max[key])) : 0)
+      : (max[key] > 0 ? Math.min(100, (100 * avg) / max[key]) : 0);
+    html += `<div class="ability-row" title="${esc(desc)}　全站平均：${esc(fmtAbility(key, avg))}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${ratio}%"></div><i class="ability-avg" style="left:${avgRatio}%"></i></div><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
   }
-  html += `</div></div>`;
+  html += `</div><div class="ability-legend">竖线 = 全站玩家平均值（对照标准）</div></div>`;
 
   let nValid = 0, totalAlive = 0, siMinSum = 0, siMinMax = 0, accSum = 0, accCnt = 0, hsSum = 0, hsCnt = 0;
   let ffGiven = 0, ffTaken = 0;
