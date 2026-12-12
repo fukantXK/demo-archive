@@ -387,6 +387,34 @@ function openDetail(id) {
     html += `</tbody></table></div></div>`;
   }
 
+  // 事件时间线（物品使用/治疗/倒地/三倒/死亡/BOT）
+  const ev = d.events;
+  if (ev && ((ev.items || []).length || (ev.states || []).length || (ev.deaths || []).length || (ev.bots || []).length)) {
+    const ITEM_LABEL = { kit: "医疗包", pill: "药丸", adrenaline: "肾上腺素", defibrillator: "电击器", molotov: "燃烧瓶", pipebomb: "土制炸弹", bile: "胆汁" };
+    const STATE_LABEL = { incap: "倒地", revive: "被救起", thirdstrike: "进入三倒", thirdstrike_clear: "三倒解除", hang: "挂边", hang_release: "挂边解除", death: "死亡", respawn: "复活", charSwitch: "换角色" };
+    const WEAPON_LABEL = { infected: "被感染者", tank_claw: "被坦克", charger_claw: "被 Charger", hunter_claw: "被 Hunter", smoker_claw: "被 Smoker", spitter_claw: "被 Spitter", jockey_claw: "被 Jockey", boomer_claw: "被 Boomer", world: "环境/摔死", worldspawn: "环境" };
+    const rows = [];
+    for (const it of ev.items || []) {
+      let desc = `<b>${esc(it.user)}</b> 使用了${ITEM_LABEL[it.item] || it.item}`;
+      if (it.target) desc += ` → <b>${esc(it.target)}</b>`;
+      if (it.before != null && it.after != null) desc += `（${Math.round(it.before)} → ${Math.round(it.after)} 血）`;
+      rows.push({ t: it.t, desc, cls: "ev-item" });
+    }
+    for (const s of ev.states || []) {
+      rows.push({ t: s.t, desc: `<b>${esc(s.player)}</b> ${STATE_LABEL[s.event] || s.event}`, cls: "ev-state" });
+    }
+    for (const x of ev.deaths || []) {
+      rows.push({ t: x.t, desc: `<b>${esc(x.player)}</b> 死亡（${WEAPON_LABEL[x.weapon] || x.weapon}${x.headshot ? "，爆头" : ""}）`, cls: "ev-death" });
+    }
+    for (const b of ev.bots || []) {
+      rows.push({ t: b.t, desc: b.takeover ? `BOT 接管 <b>${esc(b.owner)}</b>` : "BOT 释放（玩家回来）", cls: "ev-bot" });
+    }
+    rows.sort((a, b) => a.t.localeCompare(b.t));
+    html += `<div class="panel"><h3>事件时间线</h3><div class="event-list">`;
+    for (const r of rows) html += `<div class="event-row ${r.cls}"><span class="event-time">${r.t}</span><span class="event-desc">${r.desc}</span></div>`;
+    html += `</div></div>`;
+  }
+
   // 武器统计
   html += `<div class="panel"><h3>武器统计</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">命中</th><th class="num">爆头</th><th class="num">友伤出</th><th class="num">友伤受</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
@@ -797,7 +825,7 @@ function globalRankOf(steam64) {
 function playerAbilityRaw(steam64) {
   const p = playerIndex().find((x) => x.steam === steam64);
   if (!p) return null;
-  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, support = 0, util = 0, form = 0, deaths = 0;
+  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, healMate = 0, util = 0, form = 0, medUse = 0, hit = 0, hitN = 0;
   for (const d of p.recs) {
     const idx = (d.players || []).findIndex((x) => x.steam === steam64);
     if (idx < 0) continue;
@@ -806,30 +834,34 @@ function playerAbilityRaw(steam64) {
     si += pl.si || 0;
     if (pl.acc) { acc += pl.acc; accN++; }
     if (pl.hs) { hs += pl.hs; hsN++; }
+    if (pl.hitPerMin) { hit += pl.hitPerMin; hitN++; }
     alive += timeToSeconds(pl.alive);
-    deaths += pl.deaths || 0;
     const m = (d.stats && d.stats.med && d.stats.med[idx]) || {};
-    support += (m.kits || 0) + (m.pills || 0) + (m.adr || 0) + (m.defibUsed || 0);
+    medUse += (m.kits || 0) + (m.pills || 0) + (m.adr || 0) + (m.defibUsed || 0);
+    const ev = d.events || {};
+    for (const it of ev.items || []) {
+      if (it.userSteam === steam64 && it.targetSteam && it.targetSteam !== steam64) healMate++;
+    }
     const th = (d.stats && d.stats.throwables && d.stats.throwables[idx]) || {};
     util += (th.m || 0) + (th.p || 0) + (th.b || 0);
     form += d.siMin || 0;
   }
   const avg = (x) => (n ? x / n : 0);
   return {
-    firepower: avg(si), precision: accN ? acc / accN : 0, headshot: hsN ? hs / hsN : 0,
-    survival: avg(alive), support: avg(support), utility: avg(util), form: avg(form), deaths: avg(deaths),
+    firepower: hitN ? hit / hitN : avg(si), precision: accN ? acc / accN : 0, headshot: hsN ? hs / hsN : 0,
+    survival: avg(alive), support: avg(healMate), utility: avg(util), form: avg(form), steady: avg(medUse),
   };
 }
 
 const ABILITY_META = [
-  ["firepower", "火力", "SI% 平均值"],
+  ["firepower", "火力", "平均每分钟命中（Hit/min）"],
   ["precision", "精准", "平均命中率"],
   ["headshot", "爆头", "平均爆头率"],
   ["survival", "生存", "平均存活时长"],
-  ["support", "支援", "医疗物品使用量"],
+  ["support", "支援", "给队友治疗次数（每场）"],
   ["utility", "投掷", "投掷物使用量"],
   ["form", "状态", "平均 SI/min"],
-  ["deaths", "稳健", "阵亡次数（越少越好）"],
+  ["steady", "稳健", "医疗物品使用数（越少越好）"],
 ];
 
 // 能力百分位（跨全站玩家）
@@ -848,7 +880,7 @@ function abilityPercentile(steam64) {
     for (const r of rows) {
       _abilityPctCache[r.steam] = {};
       for (const k of keys) _abilityPctCache[r.steam][k] = pct(k, r.a[k]);
-      _abilityPctCache[r.steam].deaths = 100 - _abilityPctCache[r.steam].deaths;
+      _abilityPctCache[r.steam].steady = 100 - _abilityPctCache[r.steam].steady;
     }
   }
   return _abilityPctCache[steam64] || null;
@@ -1034,6 +1066,34 @@ function playerStatsHtml(steam64, recs) {
     html += `<div class="item">累计对坦克造成的伤害：<b>${tankDmgTotal.toLocaleString()}</b>（平均每场 ${fmtNum(tankDmgTotal / Math.max(recs.length, 1))}）</div>`;
     html += `<div class="item">Hunter <b>${killTotals.hunter}</b>　Smoker <b>${killTotals.smoker}</b>　Boomer <b>${killTotals.boomer}</b></div>`;
     html += `<div class="item">Charger <b>${killTotals.charger}</b>　Jockey <b>${killTotals.jockey}</b>　Spitter <b>${killTotals.spitter}</b></div>`;
+    html += `</div></div>`;
+  }
+
+  // 事件统计（治疗/倒地/死亡/BOT）
+  const evStat = { healMate: 0, healed: 0, incap: 0, revive: 0, thirdstrike: 0, death: 0, botTakeover: 0 };
+  for (const d of recs) {
+    const ev = d.events;
+    if (!ev) continue;
+    for (const it of ev.items || []) {
+      if (it.userSteam === steam64 && it.targetSteam && it.targetSteam !== steam64) evStat.healMate++;
+      if (it.targetSteam === steam64 && it.userSteam !== steam64) evStat.healed++;
+    }
+    for (const s of ev.states || []) {
+      if (s.steam !== steam64) continue;
+      if (s.event === "incap") evStat.incap++;
+      else if (s.event === "revive") evStat.revive++;
+      else if (s.event === "thirdstrike") evStat.thirdstrike++;
+      else if (s.event === "death") evStat.death++;
+    }
+    for (const b of ev.bots || []) {
+      if ((b.ownerSteam || "") === steam64 && b.takeover) evStat.botTakeover++;
+    }
+  }
+  if (evStat.healMate || evStat.healed || evStat.incap || evStat.revive || evStat.thirdstrike || evStat.death) {
+    html += `<div class="panel"><h3>事件统计</h3><div class="kv">`;
+    html += `<div class="item">治疗队友：<b>${evStat.healMate}</b> 次　被队友治疗：<b>${evStat.healed}</b> 次</div>`;
+    html += `<div class="item">倒地：<b>${evStat.incap}</b> 次　被救起：<b>${evStat.revive}</b> 次　三倒：<b>${evStat.thirdstrike}</b> 次</div>`;
+    html += `<div class="item">死亡：<b>${evStat.death}</b> 次${evStat.botTakeover ? `　BOT 接管：<b>${evStat.botTakeover}</b> 次` : ""}</div>`;
     html += `</div></div>`;
   }
 
