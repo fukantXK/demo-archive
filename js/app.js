@@ -744,72 +744,288 @@ function renderServers() {
   $("#serverList").innerHTML = html || '<div class="panel empty-state">暂无服务器</div>';
 }
 
-/* ===================== 玩家页 ===================== */
-function renderPlayer(steam64) {
-  const box = $("#playerContent");
-  const recs = DEMOS.filter((d) => (d.players || []).some((p) => p.steam === steam64))
-    .sort((a, b) => demoInstant(b) - demoInstant(a) || b.id - a.id);
-  if (!recs.length) {
-    box.innerHTML = '<div class="panel empty-state">没有该玩家的记录（链接可能已失效）</div>';
-    return;
+/* ===================== 玩家页（HLTV 风格资料卡） ===================== */
+let _abilityPctCache = null;
+let _globalRankCache = null;
+let playerProfileTab = { steam: null, tab: "profile" };
+
+// 头像：优先 img/avatars/<steam64>.jpg，失败回退到按名字生成的彩色首字头像
+function avatarHtml(steam64, name, cls = "player-avatar") {
+  const initial = String(name || "?").trim().charAt(0).toUpperCase() || "?";
+  let h = 0;
+  for (const ch of String(steam64 || name)) h = (h * 31 + ch.charCodeAt(0)) % 360;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"><rect width="160" height="160" fill="hsl(${h},42%,34%)"/><text x="80" y="88" font-size="72" fill="#fff" font-family="sans-serif" text-anchor="middle" dominant-baseline="middle">${esc(initial)}</text></svg>`;
+  const fallback = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+  return `<img class="${cls}" src="img/avatars/${esc(steam64)}.jpg" alt="${esc(name)}" onerror="this.onerror=null;this.src='${fallback}';" loading="lazy">`;
+}
+
+// 段位：按最高成绩每 10 分钟一档
+function rankTier(secs) {
+  const band = Math.floor(secs / 600) * 10;
+  if (band >= 100) return { label: "100s", medal: "🥇", cls: "tier-gold" };
+  if (band >= 90) return { label: "90s", medal: "🥈", cls: "tier-silver" };
+  if (band >= 80) return { label: "80s", medal: "🥉", cls: "tier-bronze" };
+  if (band >= 60) return { label: "60s", medal: "🎖️", cls: "tier-iron" };
+  return { label: band + "s", medal: "🎗️", cls: "tier-plain" };
+}
+
+// 全站排名（按每名玩家最高成绩）
+function globalRankOf(steam64) {
+  if (!_globalRankCache) {
+    const best = new Map();
+    for (const d of DEMOS) {
+      const s = timeToSeconds(d.time);
+      for (const p of d.players || []) if (p.steam && (!best.has(p.steam) || s > best.get(p.steam))) best.set(p.steam, s);
+    }
+    _globalRankCache = [...best.entries()].sort((a, b) => b[1] - a[1]).map((x) => x[0]);
   }
-  const latest = recs[0].players.find((p) => p.steam === steam64) || {};
-  const name = latest.name || steam64;
+  const i = _globalRankCache.indexOf(steam64);
+  return i >= 0 ? i + 1 : null;
+}
+
+// 玩家能力原始值（每场平均）
+function playerAbilityRaw(steam64) {
+  const p = playerIndex().find((x) => x.steam === steam64);
+  if (!p) return null;
+  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, support = 0, util = 0, form = 0, deaths = 0;
+  for (const d of p.recs) {
+    const idx = (d.players || []).findIndex((x) => x.steam === steam64);
+    if (idx < 0) continue;
+    n++;
+    const pl = d.players[idx];
+    si += pl.si || 0;
+    if (pl.acc) { acc += pl.acc; accN++; }
+    if (pl.hs) { hs += pl.hs; hsN++; }
+    alive += timeToSeconds(pl.alive);
+    deaths += pl.deaths || 0;
+    const m = (d.stats && d.stats.med && d.stats.med[idx]) || {};
+    support += (m.kits || 0) + (m.pills || 0) + (m.adr || 0) + (m.defibUsed || 0);
+    const th = (d.stats && d.stats.throwables && d.stats.throwables[idx]) || {};
+    util += (th.m || 0) + (th.p || 0) + (th.b || 0);
+    form += d.siMin || 0;
+  }
+  const avg = (x) => (n ? x / n : 0);
+  return {
+    firepower: avg(si), precision: accN ? acc / accN : 0, headshot: hsN ? hs / hsN : 0,
+    survival: avg(alive), support: avg(support), utility: avg(util), form: avg(form), deaths: avg(deaths),
+  };
+}
+
+const ABILITY_META = [
+  ["firepower", "火力", "SI% 平均值"],
+  ["precision", "精准", "平均命中率"],
+  ["headshot", "爆头", "平均爆头率"],
+  ["survival", "生存", "平均存活时长"],
+  ["support", "支援", "医疗物品使用量"],
+  ["utility", "投掷", "投掷物使用量"],
+  ["form", "状态", "平均 SI/min"],
+  ["deaths", "稳健", "阵亡次数（越少越好）"],
+];
+
+// 能力百分位（跨全站玩家）
+function abilityPercentile(steam64) {
+  if (!_abilityPctCache) {
+    const rows = playerIndex().map((p) => ({ steam: p.steam, a: playerAbilityRaw(p.steam) })).filter((r) => r.a);
+    const keys = ABILITY_META.map((x) => x[0]);
+    const sorted = {};
+    for (const k of keys) sorted[k] = rows.map((r) => r.a[k]).sort((x, y) => x - y);
+    const pct = (k, v) => {
+      const arr = sorted[k];
+      if (!arr.length) return 0;
+      return Math.round((100 * arr.filter((x) => x < v).length) / Math.max(arr.length - 1, 1));
+    };
+    _abilityPctCache = {};
+    for (const r of rows) {
+      _abilityPctCache[r.steam] = {};
+      for (const k of keys) _abilityPctCache[r.steam][k] = pct(k, r.a[k]);
+      _abilityPctCache[r.steam].deaths = 100 - _abilityPctCache[r.steam].deaths;
+    }
+  }
+  return _abilityPctCache[steam64] || null;
+}
+
+// 玩家页（资料卡 + 页签），点击玩家名和「玩家统计」页共用
+function renderPlayerProfile(box, steam64, tab = "profile") {
+  const p = playerIndex().find((x) => x.steam === steam64);
+  if (!p) { box.innerHTML = '<div class="panel empty-state">没有找到该玩家的记录</div>'; return; }
+  playerProfileTab = { steam: steam64, tab: tab };
+  const recs = p.recs.slice().sort((a, b) => demoInstant(b) - demoInstant(a) || b.id - a.id);
   const catOrder = ["full-team", "trio", "duo", "solo"];
   const bestByCat = {};
-  const bestByMap = new Map();
-  let bestSecs = 0;
-  let bestRec = null;
+  let bestSecs = 0, bestRec = null;
   for (const d of recs) {
     const secs = timeToSeconds(d.time);
     if (secs > bestSecs) { bestSecs = secs; bestRec = d; }
+    if (!bestByCat[d.category] || secs > bestByCat[d.category].secs) bestByCat[d.category] = { secs, d };
+  }
+  const latest = recs[0].players.find((x) => x.steam === steam64) || {};
+  const name = latest.name || p.name || steam64;
+  const rank = globalRankOf(steam64);
+  const tier = bestRec ? rankTier(timeToSeconds(bestRec.time)) : null;
+
+  let html = "";
+  // 资料卡
+  html += `<div class="player-card">`;
+  html += avatarHtml(steam64, name);
+  html += `<div class="player-card-main">`;
+  html += `<div class="player-name-row"><h1>${esc(name)}</h1><a class="btn ghost" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">Steam 主页</a></div>`;
+  html += `<div class="player-meta-grid">`;
+  html += `<div class="pm"><span>总场次</span><b>${recs.length}</b></div>`;
+  html += `<div class="pm"><span>最高成绩</span><b class="time">${bestRec ? esc(bestRec.time) : "-"}</b></div>`;
+  html += `<div class="pm"><span>荣誉段位</span><b>${tier ? tier.medal + " " + tier.label : "-"}</b></div>`;
+  html += `<div class="pm"><span>全站排名</span><b>${rank ? "#" + rank : "-"}</b></div>`;
+  html += `<div class="pm"><span>参与地图</span><b>${new Set(recs.map((d) => d.map)).size}</b></div>`;
+  html += `<div class="pm"><span>最近活跃</span><b>${esc(formatDateTime(recs[0]))}</b></div>`;
+  html += `</div></div>`;
+  html += `<div class="player-badges">`;
+  if (tier) html += `<div class="pbadge ${tier.cls}" title="最高成绩 ${tier.label} 段">${tier.medal}<span>${tier.label}</span></div>`;
+  for (const cat of catOrder) {
+    const b = bestByCat[cat];
+    if (!b) continue;
+    const t = rankTier(b.secs);
+    html += `<div class="pbadge ${t.cls}" title="${esc(catLabel(cat))}最佳 ${esc(b.d.time)}">${t.medal}<span>${esc(catLabel(cat))} ${t.label}</span></div>`;
+  }
+  html += `</div></div>`;
+  // 页签
+  html += `<div class="player-tabs">`;
+  html += `<button class="ptab ${tab === "profile" ? "active" : ""}" data-ptab="profile">资料</button>`;
+  html += `<button class="ptab ${tab === "stats" ? "active" : ""}" data-ptab="stats">统计</button>`;
+  html += `<button class="ptab ${tab === "records" ? "active" : ""}" data-ptab="records">记录</button>`;
+  html += `</div>`;
+  html += `<div id="playerTabBody">${playerTabHtml(steam64, tab, recs)}</div>`;
+  box.innerHTML = html;
+  box.querySelectorAll("[data-ptab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      box.querySelectorAll("[data-ptab]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      playerProfileTab.tab = btn.dataset.ptab;
+      box.querySelector("#playerTabBody").innerHTML = playerTabHtml(steam64, btn.dataset.ptab, recs);
+      bindQueryRows(box);
+    });
+  });
+  bindQueryRows(box);
+}
+
+function playerTabHtml(steam64, tab, recs) {
+  const catOrder = ["full-team", "trio", "duo", "solo"];
+  if (tab === "stats") return playerStatsHtml(steam64, recs);
+  if (tab === "records") {
+    let html = `<div class="panel"><h3>全部记录（${recs.length}）</h3><div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>日期</th><th>地图</th><th>阵容</th><th class="num">最终时间</th><th class="num">SI/min</th><th>下载</th></tr></thead><tbody>`;
+    recs.forEach((d, i) => {
+      const m = mapById(d.map);
+      html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer"><td class="rank">${i + 1}</td><td>${formatDate(d.date)}</td><td>${esc(m.name)}</td><td>${esc(catLabel(d.category))}</td><td class="num time">${esc(d.time)}</td><td class="num">${fmtNum(d.siMin)}</td><td>${downloadCell(d)}</td></tr>`;
+    });
+    html += `</tbody></table></div></div>`;
+    return html;
+  }
+  // profile tab
+  const bestByCat = {};
+  const bestByMap = new Map();
+  for (const d of recs) {
+    const secs = timeToSeconds(d.time);
     if (!bestByCat[d.category] || secs > bestByCat[d.category].secs) bestByCat[d.category] = { secs, d };
     const cur = bestByMap.get(d.map);
     if (!cur || secs > cur.secs) bestByMap.set(d.map, { secs, d });
   }
   const maps = [...bestByMap.entries()].sort((a, b) => b[1].secs - a[1].secs);
-
-  let html = "";
-  html += `<div class="page-title" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span>${esc(name)}</span>`;
-  html += `<a class="btn ghost" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">Steam 主页</a></div>`;
-  html += `<div class="panel"><h2>概要</h2><div class="kv">`;
-  html += `<div class="item">参与记录：<b>${recs.length}</b> 条</div>`;
-  html += `<div class="item">参与地图：<b>${bestByMap.size}</b> 张</div>`;
-  if (bestRec) html += `<div class="item">最高成绩：<b class="time">${esc(bestRec.time)}</b>（${esc(catLabel(bestRec.category))} · ${esc(mapById(bestRec.map).name)}）</div>`;
-  html += `<div class="item">最近一场：<b>${esc(formatDateTime(recs[0]))}</b></div>`;
-  html += `</div></div>`;
-
-  html += `<div class="panel"><h2>各阵容最佳</h2><div class="kv">`;
+  let html = `<div class="player-two-col">`;
+  html += `<div class="panel"><h3>各阵容最佳</h3><div class="kv">`;
   let anyCat = false;
   for (const cat of catOrder) {
     const b = bestByCat[cat];
     if (!b) continue;
     anyCat = true;
-    html += `<div class="item">${esc(catLabel(cat))}：<b class="time">${esc(b.d.time)}</b> <span class="muted">（${esc(mapById(b.d.map).name)} · ${esc(formatDate(b.d.date))}）</span></div>`;
+    html += `<div class="item">${esc(catLabel(cat))}：<b class="time">${esc(b.d.time)}</b> <span class="muted">（${esc(mapById(b.d.map).name)} · ${formatDate(b.d.date)}）</span></div>`;
   }
   if (!anyCat) html += '<div class="item muted">暂无</div>';
   html += `</div></div>`;
-
-  html += `<div class="panel"><h2>各地图最佳</h2><div class="table-wrap"><table><thead><tr><th>地图</th><th class="num">最佳时间</th><th>阵容</th><th>日期</th></tr></thead><tbody>`;
+  html += `<div class="panel recent-panel"><h3>最近比赛</h3><div class="recent-list">`;
+  for (const d of recs.slice(0, 10)) {
+    const m = mapById(d.map);
+    html += `<div class="recent-row" data-id="${d.id}"><span class="rm-time">${esc(d.time)}</span><span class="rm-map">${esc(m.name)}</span><span class="rm-cat">${esc(catLabel(d.category))}</span><span class="rm-date">${esc(formatDate(d.date))}</span></div>`;
+  }
+  html += `</div></div></div>`;
+  html += `<div class="panel"><h3>各地图最佳</h3><div class="table-wrap"><table><thead><tr><th>地图</th><th class="num">最佳时间</th><th>阵容</th><th>日期</th></tr></thead><tbody>`;
   for (const [mapId, b] of maps) {
     const m = mapById(mapId);
     html += `<tr><td><a class="map-link" href="#map=${encodeURIComponent(mapId)}" data-map="${esc(mapId)}">${esc(m.name)}</a></td><td class="num time">${esc(b.d.time)}</td><td>${esc(catLabel(b.d.category))}</td><td>${formatDate(b.d.date)}</td></tr>`;
   }
   html += `</tbody></table></div></div>`;
+  return html;
+}
 
-  html += `<div class="panel"><h2>全部记录（${recs.length}）</h2><div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>日期</th><th>地图</th><th>阵容</th><th class="num">最终时间</th><th class="num">SI/min</th><th>下载</th></tr></thead><tbody>`;
-  recs.forEach((d, i) => {
-    const m = mapById(d.map);
-    html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer"><td class="rank">${i + 1}</td><td>${formatDate(d.date)}</td><td>${esc(m.name)}</td><td>${esc(catLabel(d.category))}</td><td class="num time">${esc(d.time)}</td><td class="num">${fmtNum(d.siMin)}</td><td>${downloadCell(d)}</td></tr>`;
-  });
-  html += `</tbody></table></div></div>`;
-  box.innerHTML = html;
-  $$("#playerContent .demo-row").forEach((row) => {
-    row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
-  });
-  $$("#playerContent .download-link").forEach((a) => {
-    a.addEventListener("click", (e) => e.stopPropagation());
-  });
+// 统计 tab：能力条 + 详细数据
+function playerStatsHtml(steam64, recs) {
+  const ab = abilityPercentile(steam64);
+  let html = `<div class="panel"><h3>能力（全站百分位）</h3><div class="ability-list">`;
+  for (const [key, label, desc] of ABILITY_META) {
+    const v = ab ? ab[key] : 0;
+    html += `<div class="ability-row" title="${esc(desc)}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${v}%"></div></div><span class="a-val">${v}</span></div>`;
+  }
+  html += `</div></div>`;
+
+  let nValid = 0, totalAlive = 0, siMinSum = 0, siMinMax = 0, accSum = 0, accCnt = 0, hsSum = 0, hsCnt = 0;
+  let ffGiven = 0, ffTaken = 0;
+  const med = { kits: 0, pills: 0, defibs: 0, defibUsed: 0, adr: 0 };
+  const thr = { m: 0, p: 0, b: 0 };
+  const catCount = {};
+  const mapCount = new Map();
+  let bestSecs = 0, bestRec = null;
+  for (const d of recs) {
+    const idx = (d.players || []).findIndex((x) => x.steam === steam64);
+    if (idx < 0) continue;
+    nValid++;
+    const pl = d.players[idx];
+    totalAlive += timeToSeconds(pl.alive);
+    siMinSum += d.siMin || 0;
+    if ((d.siMin || 0) > siMinMax) siMinMax = d.siMin || 0;
+    if (pl.acc) { accSum += pl.acc; accCnt++; }
+    if (pl.hs) { hsSum += pl.hs; hsCnt++; }
+    ffGiven += pl.ffGiven || 0;
+    ffTaken += pl.ffTaken || 0;
+    const m = (d.stats && d.stats.med && d.stats.med[idx]) || {};
+    med.kits += m.kits || 0; med.pills += m.pills || 0; med.defibs += m.defibs || 0; med.defibUsed += m.defibUsed || 0; med.adr += m.adr || 0;
+    const th = (d.stats && d.stats.throwables && d.stats.throwables[idx]) || {};
+    thr.m += th.m || 0; thr.p += th.p || 0; thr.b += th.b || 0;
+    catCount[d.category] = (catCount[d.category] || 0) + 1;
+    mapCount.set(d.map, (mapCount.get(d.map) || 0) + 1);
+    const secs = timeToSeconds(d.time);
+    if (secs > bestSecs) { bestSecs = secs; bestRec = d; }
+  }
+  const rankBand = bestSecs > 0 ? Math.floor(bestSecs / 600) * 10 : null;
+  html += `<div class="panel"><h3>详细数据</h3><div class="kv">`;
+  html += `<div class="item">参与记录：<b>${nValid}</b> 条</div>`;
+  html += `<div class="item">总存活时长：<b>${secondsToTimeStr(totalAlive)}</b></div>`;
+  html += `<div class="item">平均 SI/min：<b>${fmtNum(siMinSum / Math.max(nValid, 1))}</b>　最高 SI/min：<b>${fmtNum(siMinMax)}</b></div>`;
+  if (bestRec) html += `<div class="item">最高成绩：<b class="time">${esc(bestRec.time)}</b>（${esc(catLabel(bestRec.category))} · ${esc(mapById(bestRec.map).name)}）</div>`;
+  if (rankBand !== null) html += `<div class="item">荣誉段位：<b>${rankBand === 0 ? "10 分钟以下" : rankBand + "s 段（" + rankBand + "~" + (rankBand + 9) + " 分钟）"}</b></div>`;
+  html += `<div class="item">平均命中率：<b>${accCnt ? fmtNum(accSum / accCnt) : "-"}%</b>　平均爆头率：<b>${hsCnt ? fmtNum(hsSum / hsCnt) : "-"}%</b></div>`;
+  html += `<div class="item">友伤：造成 <b>${ffGiven}</b>　承受 <b>${ffTaken}</b></div>`;
+  html += `</div></div>`;
+  const cats = ["full-team", "trio", "duo", "solo"].filter((c) => catCount[c]);
+  if (cats.length) {
+    html += `<div class="panel"><h3>阵容分布</h3><div class="kv">`;
+    for (const c of cats) html += `<div class="item">${esc(catLabel(c))}：<b>${catCount[c]}</b> 场</div>`;
+    html += `</div></div>`;
+  }
+  html += `<div class="panel"><h3>物品 / 投掷物使用</h3><div class="kv">`;
+  html += `<div class="item">医疗包：<b>${med.kits}</b>　药丸：<b>${med.pills}</b>　肾上腺素：<b>${med.adr}</b></div>`;
+  html += `<div class="item">电击器：使用 <b>${med.defibUsed}</b>　被救 <b>${med.defibs}</b></div>`;
+  html += `<div class="item">投掷物：燃烧瓶 <b>${thr.m}</b>　土制 <b>${thr.p}</b>　胆汁 <b>${thr.b}</b></div>`;
+  html += `</div></div>`;
+  if (mapCount.size) {
+    const maps = [...mapCount.entries()].sort((a, b) => b[1] - a[1]);
+    html += `<div class="panel"><h3>地图场次</h3><div class="kv">`;
+    for (const [mapId, n] of maps.slice(0, 12)) {
+      html += `<div class="item"><a class="map-link" href="#map=${encodeURIComponent(mapId)}" data-map="${esc(mapId)}">${esc(mapById(mapId).name)}</a>：<b>${n}</b> 场</div>`;
+    }
+    html += `</div></div>`;
+  }
+  return html;
+}
+
+function renderPlayer(steam64) {
+  renderPlayerProfile($("#playerContent"), steam64);
 }
 
 /* ===================== 地图页 ===================== */
@@ -886,6 +1102,9 @@ function bindQueryRows(box) {
   box.querySelectorAll(".demo-row").forEach((row) => {
     row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
   });
+  box.querySelectorAll(".recent-row").forEach((row) => {
+    row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
+  });
   box.querySelectorAll(".download-link").forEach((a) => {
     a.addEventListener("click", (e) => e.stopPropagation());
   });
@@ -927,72 +1146,9 @@ function renderBestTimesFor(box, steam64) {
 
 // —— 玩家统计结果 ——
 function renderPlayerStatsFor(box, steam64) {
-  const p = playerIndex().find((x) => x.steam === steam64);
-  if (!p) { box.innerHTML = '<div class="panel empty-state">没有找到该玩家的记录</div>'; return; }
-  let nValid = 0, totalAlive = 0, siMinSum = 0, siMinMax = 0, accSum = 0, accCnt = 0, hsSum = 0, hsCnt = 0;
-  let ffGiven = 0, ffTaken = 0;
-  const med = { kits: 0, pills: 0, defibs: 0, defibUsed: 0, adr: 0 };
-  const thr = { m: 0, p: 0, b: 0 };
-  const catCount = {};
-  const mapCount = new Map();
-  let bestSecs = 0, bestRec = null;
-  for (const d of p.recs) {
-    const idx = (d.players || []).findIndex((x) => x.steam === steam64);
-    if (idx < 0) continue;
-    nValid++;
-    const pl = d.players[idx];
-    totalAlive += timeToSeconds(pl.alive);
-    siMinSum += d.siMin || 0;
-    if ((d.siMin || 0) > siMinMax) siMinMax = d.siMin || 0;
-    if (pl.acc) { accSum += pl.acc; accCnt++; }
-    if (pl.hs) { hsSum += pl.hs; hsCnt++; }
-    ffGiven += pl.ffGiven || 0;
-    ffTaken += pl.ffTaken || 0;
-    const m = (d.stats && d.stats.med && d.stats.med[idx]) || {};
-    med.kits += m.kits || 0; med.pills += m.pills || 0; med.defibs += m.defibs || 0; med.defibUsed += m.defibUsed || 0; med.adr += m.adr || 0;
-    const th = (d.stats && d.stats.throwables && d.stats.throwables[idx]) || {};
-    thr.m += th.m || 0; thr.p += th.p || 0; thr.b += th.b || 0;
-    catCount[d.category] = (catCount[d.category] || 0) + 1;
-    mapCount.set(d.map, (mapCount.get(d.map) || 0) + 1);
-    const secs = timeToSeconds(d.time);
-    if (secs > bestSecs) { bestSecs = secs; bestRec = d; }
-  }
-  const rankBand = bestSecs > 0 ? Math.floor(bestSecs / 600) * 10 : null;
-  let html = `<div class="panel"><h2>${esc(p.name)}</h2><div class="kv">`;
-  html += `<div class="item">Steam：<a class="player-link" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">${esc(steam64)}</a></div>`;
-  html += `<div class="item">参与记录：<b>${nValid}</b> 条</div>`;
-  html += `<div class="item">总存活时长：<b>${secondsToTimeStr(totalAlive)}</b></div>`;
-  html += `<div class="item">平均 SI/min：<b>${fmtNum(siMinSum / Math.max(nValid, 1))}</b>　最高 SI/min：<b>${fmtNum(siMinMax)}</b></div>`;
-  if (bestRec) html += `<div class="item">最高成绩：<b class="time">${esc(bestRec.time)}</b>（${esc(catLabel(bestRec.category))} · ${esc(mapById(bestRec.map).name)}）</div>`;
-  if (rankBand !== null) html += `<div class="item">荣誉段位：<b>${rankBand === 0 ? "10 分钟以下" : rankBand + "s 段（" + rankBand + "~" + (rankBand + 9) + " 分钟）"}</b></div>`;
-  html += `<div class="item">平均命中率：<b>${accCnt ? fmtNum(accSum / accCnt) : "-"}%</b>　平均爆头率：<b>${hsCnt ? fmtNum(hsSum / hsCnt) : "-"}%</b></div>`;
-  html += `<div class="item">友伤：造成 <b>${ffGiven}</b>　承受 <b>${ffTaken}</b></div>`;
-  html += `</div></div>`;
-  const cats = ["full-team", "trio", "duo", "solo"].filter((c) => catCount[c]);
-  if (cats.length) {
-    html += `<div class="panel"><h2>阵容分布</h2><div class="kv">`;
-    for (const c of cats) html += `<div class="item">${esc(catLabel(c))}：<b>${catCount[c]}</b> 场</div>`;
-    html += `</div></div>`;
-  }
-  html += `<div class="panel"><h2>物品 / 投掷物使用</h2><div class="kv">`;
-  html += `<div class="item">医疗包：<b>${med.kits}</b>　药丸：<b>${med.pills}</b>　肾上腺素：<b>${med.adr}</b></div>`;
-  html += `<div class="item">电击器：使用 <b>${med.defibUsed}</b>　被救 <b>${med.defibs}</b></div>`;
-  html += `<div class="item">投掷物：燃烧瓶 <b>${thr.m}</b>　土制 <b>${thr.p}</b>　胆汁 <b>${thr.b}</b></div>`;
-  html += `</div></div>`;
-  if (mapCount.size) {
-    const maps = [...mapCount.entries()].sort((a, b) => b[1] - a[1]);
-    html += `<div class="panel"><h2>地图场次</h2><div class="kv">`;
-    for (const [mapId, n] of maps.slice(0, 12)) {
-      html += `<div class="item"><a class="map-link" href="#map=${encodeURIComponent(mapId)}" data-map="${esc(mapId)}">${esc(mapById(mapId).name)}</a>：<b>${n}</b> 场</div>`;
-    }
-    html += `</div></div>`;
-  }
-  html += `<p><a class="player-link" href="#player=${encodeURIComponent(steam64)}">查看完整玩家页 →</a></p>`;
-  box.innerHTML = html;
-  bindQueryRows(box);
+  renderPlayerProfile(box, steam64, "stats");
 }
 
-// —— 搜索框绑定 ——
 function bindPlayerQuery(inputId, btnId, resultId, renderer) {
   const input = $("#" + inputId), btn = $("#" + btnId), box = $("#" + resultId);
   if (!input || !btn || !box) return;
