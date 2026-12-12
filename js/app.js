@@ -885,6 +885,31 @@ const ABILITY_META = [
   ["steady", "稳健", "平均每分钟掉血量（越少越好）"],
 ];
 
+// 能力条实际值格式化 + 全站最大值（条宽用）
+let _abilityMaxCache = null;
+function abilityMax() {
+  if (_abilityMaxCache) return _abilityMaxCache;
+  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam)).filter(Boolean);
+  const max = {};
+  for (const [key] of ABILITY_META) max[key] = Math.max(1, ...rows.map((r) => r[key] || 0));
+  _abilityMaxCache = max;
+  return max;
+}
+function fmtAbility(key, v) {
+  if (v == null || !isFinite(v)) return "-";
+  switch (key) {
+    case "firepower": return v.toFixed(1) + " /min";
+    case "precision": return v.toFixed(1) + "%";
+    case "headshot": return v.toFixed(2) + "%";
+    case "survival": return fmtNum(v / 60) + " 分钟";
+    case "support": return v.toFixed(2) + " 次/场";
+    case "utility": return v.toFixed(2) + " 个/场";
+    case "form": return v.toFixed(2) + " SI/min";
+    case "steady": return Math.round(v) + " HP/min";
+    default: return fmtNum(v);
+  }
+}
+
 // 能力百分位（跨全站玩家）
 function abilityPercentile(steam64) {
   if (!_abilityPctCache) {
@@ -1019,11 +1044,15 @@ function playerTabHtml(steam64, tab, recs) {
 
 // 统计 tab：能力条 + 详细数据
 function playerStatsHtml(steam64, recs) {
-  const ab = abilityPercentile(steam64);
-  let html = `<div class="panel"><h3>能力（全站百分位）</h3><div class="ability-list">`;
+  const ab = playerAbilityRaw(steam64);
+  const max = abilityMax();
+  let html = `<div class="panel"><h3>能力（实际数据）</h3><div class="ability-list">`;
   for (const [key, label, desc] of ABILITY_META) {
-    const v = ab ? ab[key] : 0;
-    html += `<div class="ability-row" title="${esc(desc)}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${v}%"></div></div><span class="a-val">${v}</span></div>`;
+    const v = ab ? (ab[key] || 0) : 0;
+    const ratio = key === "steady"
+      ? (max[key] > 0 ? Math.max(0, 100 * (1 - v / max[key])) : 0)
+      : (max[key] > 0 ? Math.min(100, (100 * v) / max[key]) : 0);
+    html += `<div class="ability-row" title="${esc(desc)}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${ratio}%"></div></div><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
   }
   html += `</div></div>`;
 
