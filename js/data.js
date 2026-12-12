@@ -18042,7 +18042,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "07:06.63",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 16,
+        "smoker": 11,
+        "boomer": 7,
+        "charger": 11,
+        "jockey": 13,
+        "spitter": 10,
+        "si": 68,
+        "common": 391,
+        "tank": 5,
+        "total": 464
+      }
     }
   ],
   "stats": {
@@ -18147,7 +18159,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "06:36.50",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 10,
+        "smoker": 14,
+        "boomer": 8,
+        "charger": 9,
+        "jockey": 12,
+        "spitter": 5,
+        "si": 58,
+        "common": 329,
+        "tank": 5,
+        "total": 392
+      }
     }
   ],
   "stats": {
@@ -18252,7 +18276,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "05:55.03",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 12,
+        "smoker": 11,
+        "boomer": 7,
+        "charger": 7,
+        "jockey": 8,
+        "spitter": 6,
+        "si": 51,
+        "common": 348,
+        "tank": 4,
+        "total": 403
+      }
     }
   ],
   "stats": {
@@ -18460,7 +18496,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "08:35.63",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 16,
+        "smoker": 15,
+        "boomer": 12,
+        "charger": 17,
+        "jockey": 20,
+        "spitter": 11,
+        "si": 91,
+        "common": 495,
+        "tank": 7,
+        "total": 593
+      }
     }
   ],
   "stats": {
@@ -18771,7 +18819,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "04:56.70",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 6,
+        "smoker": 7,
+        "boomer": 6,
+        "charger": 8,
+        "jockey": 8,
+        "spitter": 6,
+        "si": 41,
+        "common": 285,
+        "tank": 3,
+        "total": 329
+      }
     }
   ],
   "stats": {
@@ -18876,7 +18936,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "05:57.13",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 8,
+        "smoker": 8,
+        "boomer": 9,
+        "charger": 10,
+        "jockey": 7,
+        "spitter": 6,
+        "si": 48,
+        "common": 337,
+        "tank": 4,
+        "total": 389
+      }
     }
   ],
   "stats": {
@@ -19393,7 +19465,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "06:09.53",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 7,
+        "smoker": 8,
+        "boomer": 8,
+        "charger": 10,
+        "jockey": 11,
+        "spitter": 8,
+        "si": 52,
+        "common": 333,
+        "tank": 4,
+        "total": 389
+      }
     }
   ],
   "stats": {
@@ -19601,7 +19685,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "06:13.90",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 8,
+        "smoker": 8,
+        "boomer": 9,
+        "charger": 8,
+        "jockey": 12,
+        "spitter": 9,
+        "si": 54,
+        "common": 343,
+        "tank": 4,
+        "total": 401
+      }
     }
   ],
   "stats": {
@@ -19805,7 +19901,19 @@ const DEMOS = [
       "ffGiven": 18,
       "ffTaken": 13,
       "alive": "103:06.30",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 53,
+        "smoker": 41,
+        "boomer": 23,
+        "charger": 57,
+        "jockey": 57,
+        "spitter": 39,
+        "si": 270,
+        "common": 2617,
+        "tank": 93,
+        "total": 2980
+      }
     },
     {
       "name": "zhizhu",
@@ -19818,7 +19926,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 12,
       "alive": "102:41.93",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 33,
+        "smoker": 38,
+        "boomer": 31,
+        "charger": 54,
+        "jockey": 74,
+        "spitter": 50,
+        "si": 280,
+        "common": 2666,
+        "tank": 122,
+        "total": 3068
+      }
     },
     {
       "name": "Eternity",
@@ -19832,7 +19952,19 @@ const DEMOS = [
       "ffTaken": 34,
       "alive": "89:14.73",
       "deaths": 2,
-      "aliveFinal": "100:02.73"
+      "aliveFinal": "100:02.73",
+      "kills": {
+        "hunter": 77,
+        "smoker": 161,
+        "boomer": 37,
+        "charger": 69,
+        "jockey": 106,
+        "spitter": 73,
+        "si": 523,
+        "common": 2238,
+        "tank": 54,
+        "total": 2815
+      }
     },
     {
       "name": "夜晚的星空",
@@ -19845,7 +19977,19 @@ const DEMOS = [
       "ffGiven": 37,
       "ffTaken": 9,
       "alive": "102:59.87",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 38,
+        "smoker": 34,
+        "boomer": 49,
+        "charger": 28,
+        "jockey": 31,
+        "spitter": 22,
+        "si": 202,
+        "common": 1400,
+        "tank": 35,
+        "total": 1637
+      }
     }
   ],
   "stats": {
@@ -20147,7 +20291,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "05:31.46",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 8,
+        "smoker": 12,
+        "boomer": 7,
+        "charger": 8,
+        "jockey": 7,
+        "spitter": 6,
+        "si": 48,
+        "common": 298,
+        "tank": 4,
+        "total": 350
+      }
     }
   ],
   "stats": {
@@ -21309,7 +21465,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 4,
       "alive": "14:21.63",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 18,
+        "smoker": 30,
+        "boomer": 7,
+        "charger": 10,
+        "jockey": 11,
+        "spitter": 10,
+        "si": 86,
+        "common": 278,
+        "tank": 4,
+        "total": 368
+      }
     },
     {
       "name": "ff victim",
@@ -21322,7 +21490,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 0,
       "alive": "14:21.63",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 6,
+        "smoker": 13,
+        "boomer": 10,
+        "charger": 16,
+        "jockey": 20,
+        "spitter": 10,
+        "si": 75,
+        "common": 550,
+        "tank": 11,
+        "total": 636
+      }
     }
   ],
   "stats": {
@@ -22435,7 +22615,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "07:24.63",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 11,
+        "smoker": 7,
+        "boomer": 11,
+        "charger": 13,
+        "jockey": 15,
+        "spitter": 7,
+        "si": 64,
+        "common": 406,
+        "tank": 5,
+        "total": 475
+      }
     }
   ],
   "stats": {
@@ -22553,7 +22745,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "04:13.20",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 4,
+        "smoker": 2,
+        "boomer": 3,
+        "charger": 5,
+        "jockey": 1,
+        "spitter": 4,
+        "si": 19,
+        "common": 218,
+        "tank": 3,
+        "total": 240
+      }
     }
   ],
   "stats": {
@@ -22811,7 +23015,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "04:46.86",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 4,
+        "smoker": 6,
+        "boomer": 3,
+        "charger": 5,
+        "jockey": 5,
+        "spitter": 3,
+        "si": 26,
+        "common": 277,
+        "tank": 3,
+        "total": 306
+      }
     }
   ],
   "stats": {
@@ -22971,7 +23187,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "11:28.86",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 13,
+        "smoker": 11,
+        "boomer": 10,
+        "charger": 9,
+        "jockey": 12,
+        "spitter": 9,
+        "si": 64,
+        "common": 522,
+        "tank": 9,
+        "total": 595
+      }
     }
   ],
   "stats": {
@@ -23109,7 +23337,19 @@ const DEMOS = [
       "ffGiven": 7,
       "ffTaken": 18,
       "alive": "32:58.16",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 17,
+        "smoker": 21,
+        "boomer": 17,
+        "charger": 13,
+        "jockey": 41,
+        "spitter": 10,
+        "si": 119,
+        "common": 1021,
+        "tank": 22,
+        "total": 1162
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -23122,7 +23362,19 @@ const DEMOS = [
       "ffGiven": 7,
       "ffTaken": 8,
       "alive": "32:28.17",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 25,
+        "smoker": 41,
+        "boomer": 16,
+        "charger": 31,
+        "jockey": 20,
+        "spitter": 18,
+        "si": 151,
+        "common": 1126,
+        "tank": 27,
+        "total": 1304
+      }
     },
     {
       "name": "无云",
@@ -23135,7 +23387,19 @@ const DEMOS = [
       "ffGiven": 13,
       "ffTaken": 7,
       "alive": "31:53.33",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 30,
+        "smoker": 45,
+        "boomer": 29,
+        "charger": 32,
+        "jockey": 61,
+        "spitter": 34,
+        "si": 231,
+        "common": 863,
+        "tank": 20,
+        "total": 1114
+      }
     },
     {
       "name": "爆刘继芬",
@@ -23148,7 +23412,19 @@ const DEMOS = [
       "ffGiven": 14,
       "ffTaken": 8,
       "alive": "32:58.16",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 21,
+        "smoker": 21,
+        "boomer": 9,
+        "charger": 24,
+        "jockey": 25,
+        "spitter": 13,
+        "si": 113,
+        "common": 802,
+        "tank": 8,
+        "total": 923
+      }
     }
   ],
   "stats": {
@@ -24320,7 +24596,19 @@ const DEMOS = [
       "ffGiven": 3,
       "ffTaken": 28,
       "alive": "27:59.43",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 20,
+        "smoker": 23,
+        "boomer": 15,
+        "charger": 26,
+        "jockey": 16,
+        "spitter": 13,
+        "si": 113,
+        "common": 423,
+        "tank": 16,
+        "total": 552
+      }
     },
     {
       "name": "符炫",
@@ -24333,7 +24621,19 @@ const DEMOS = [
       "ffGiven": 27,
       "ffTaken": 0,
       "alive": "27:59.43",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 11,
+        "smoker": 25,
+        "boomer": 8,
+        "charger": 15,
+        "jockey": 10,
+        "spitter": 9,
+        "si": 78,
+        "common": 289,
+        "tank": 14,
+        "total": 381
+      }
     },
     {
       "name": "求生小小生",
@@ -24346,7 +24646,19 @@ const DEMOS = [
       "ffGiven": 19,
       "ffTaken": 19,
       "alive": "27:59.43",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 19,
+        "smoker": 12,
+        "boomer": 7,
+        "charger": 4,
+        "jockey": 4,
+        "spitter": 8,
+        "si": 54,
+        "common": 677,
+        "tank": 15,
+        "total": 746
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -24359,7 +24671,19 @@ const DEMOS = [
       "ffGiven": 1,
       "ffTaken": 3,
       "alive": "27:59.43",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 15,
+        "smoker": 19,
+        "boomer": 13,
+        "charger": 12,
+        "jockey": 27,
+        "spitter": 11,
+        "si": 97,
+        "common": 796,
+        "tank": 13,
+        "total": 906
+      }
     }
   ],
   "stats": {
@@ -24566,7 +24890,19 @@ const DEMOS = [
       "ffGiven": 5,
       "ffTaken": 6,
       "alive": "28:57.33",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 6,
+        "smoker": 8,
+        "boomer": 7,
+        "charger": 6,
+        "jockey": 3,
+        "spitter": 7,
+        "si": 37,
+        "common": 646,
+        "tank": 15,
+        "total": 698
+      }
     },
     {
       "name": "天蛙",
@@ -24579,7 +24915,19 @@ const DEMOS = [
       "ffGiven": 15,
       "ffTaken": 2,
       "alive": "28:57.33",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 13,
+        "smoker": 35,
+        "boomer": 18,
+        "charger": 35,
+        "jockey": 18,
+        "spitter": 15,
+        "si": 134,
+        "common": 394,
+        "tank": 14,
+        "total": 542
+      }
     },
     {
       "name": "Cxzstar",
@@ -24592,7 +24940,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 10,
       "alive": "28:57.33",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 15,
+        "smoker": 22,
+        "boomer": 12,
+        "charger": 12,
+        "jockey": 11,
+        "spitter": 11,
+        "si": 83,
+        "common": 536,
+        "tank": 17,
+        "total": 636
+      }
     },
     {
       "name": "符炫",
@@ -24605,7 +24965,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 2,
       "alive": "28:57.33",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 19,
+        "smoker": 9,
+        "boomer": 11,
+        "charger": 20,
+        "jockey": 15,
+        "spitter": 16,
+        "si": 90,
+        "common": 586,
+        "tank": 11,
+        "total": 687
+      }
     }
   ],
   "stats": {
@@ -24842,7 +25214,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 47,
       "alive": "43:19.30",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 36,
+        "smoker": 19,
+        "boomer": 12,
+        "charger": 23,
+        "jockey": 20,
+        "spitter": 13,
+        "si": 123,
+        "common": 1189,
+        "tank": 30,
+        "total": 1342
+      }
     },
     {
       "name": "符炫",
@@ -24855,7 +25239,19 @@ const DEMOS = [
       "ffGiven": 49,
       "ffTaken": 3,
       "alive": "43:01.17",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 26,
+        "smoker": 20,
+        "boomer": 14,
+        "charger": 15,
+        "jockey": 24,
+        "spitter": 17,
+        "si": 116,
+        "common": 700,
+        "tank": 24,
+        "total": 840
+      }
     },
     {
       "name": "求生小小生",
@@ -24868,7 +25264,19 @@ const DEMOS = [
       "ffGiven": 18,
       "ffTaken": 12,
       "alive": "43:32.00",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 20,
+        "smoker": 40,
+        "boomer": 14,
+        "charger": 19,
+        "jockey": 26,
+        "spitter": 19,
+        "si": 138,
+        "common": 515,
+        "tank": 35,
+        "total": 688
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -24881,7 +25289,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 13,
       "alive": "43:23.97",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 37,
+        "smoker": 31,
+        "boomer": 32,
+        "charger": 18,
+        "jockey": 38,
+        "spitter": 23,
+        "si": 179,
+        "common": 1110,
+        "tank": 19,
+        "total": 1308
+      }
     }
   ],
   "stats": {
@@ -25359,7 +25779,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "06:05.66",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 11,
+        "smoker": 8,
+        "boomer": 7,
+        "charger": 8,
+        "jockey": 10,
+        "spitter": 6,
+        "si": 50,
+        "common": 314,
+        "tank": 4,
+        "total": 368
+      }
     }
   ],
   "stats": {
@@ -25489,7 +25921,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "04:34.30",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 7,
+        "smoker": 3,
+        "boomer": 5,
+        "charger": 6,
+        "jockey": 7,
+        "spitter": 5,
+        "si": 33,
+        "common": 268,
+        "tank": 3,
+        "total": 304
+      }
     }
   ],
   "stats": {
@@ -25851,7 +26295,19 @@ const DEMOS = [
       "ffGiven": 41,
       "ffTaken": 18,
       "alive": "35:12.40",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 9,
+        "smoker": 1,
+        "boomer": 10,
+        "charger": 18,
+        "jockey": 11,
+        "spitter": 7,
+        "si": 56,
+        "common": 334,
+        "tank": 9,
+        "total": 399
+      }
     },
     {
       "name": "无限",
@@ -25864,7 +26320,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "35:12.40",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 0,
+        "tank": 1,
+        "total": 1
+      }
     },
     {
       "name": "天蛙",
@@ -25877,7 +26345,19 @@ const DEMOS = [
       "ffGiven": 23,
       "ffTaken": 22,
       "alive": "33:47.07",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 20,
+        "smoker": 35,
+        "boomer": 19,
+        "charger": 24,
+        "jockey": 27,
+        "spitter": 15,
+        "si": 140,
+        "common": 334,
+        "tank": 4,
+        "total": 478
+      }
     }
   ],
   "stats": {
@@ -26544,7 +27024,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "05:50.63",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 8,
+        "smoker": 9,
+        "boomer": 7,
+        "charger": 9,
+        "jockey": 8,
+        "spitter": 5,
+        "si": 46,
+        "common": 329,
+        "tank": 4,
+        "total": 379
+      }
     }
   ],
   "stats": {
@@ -28401,7 +28893,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "05:44.36",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 6,
+        "charger": 4,
+        "jockey": 3,
+        "spitter": 3,
+        "si": 20,
+        "common": 105,
+        "tank": 2,
+        "total": 127
+      }
     }
   ],
   "stats": {
@@ -28844,7 +29348,19 @@ const DEMOS = [
       "ffGiven": 26,
       "ffTaken": 21,
       "alive": "29:44.13",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 4,
+        "smoker": 3,
+        "boomer": 4,
+        "charger": 3,
+        "jockey": 1,
+        "spitter": 6,
+        "si": 21,
+        "common": 293,
+        "tank": 13,
+        "total": 327
+      }
     },
     {
       "name": "没睡醒",
@@ -28857,7 +29373,19 @@ const DEMOS = [
       "ffGiven": 27,
       "ffTaken": 9,
       "alive": "33:12.66",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 3,
+        "smoker": 2,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 4,
+        "si": 14,
+        "common": 198,
+        "tank": 11,
+        "total": 223
+      }
     },
     {
       "name": "Phoenix",
@@ -28870,7 +29398,19 @@ const DEMOS = [
       "ffGiven": 9,
       "ffTaken": 9,
       "alive": "33:12.66",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 47,
+        "smoker": 61,
+        "boomer": 25,
+        "charger": 34,
+        "jockey": 46,
+        "spitter": 30,
+        "si": 243,
+        "common": 624,
+        "tank": 17,
+        "total": 884
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -28883,7 +29423,19 @@ const DEMOS = [
       "ffGiven": 15,
       "ffTaken": 38,
       "alive": "33:12.66",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 11,
+        "smoker": 23,
+        "boomer": 15,
+        "charger": 14,
+        "jockey": 18,
+        "spitter": 10,
+        "si": 91,
+        "common": 589,
+        "tank": 22,
+        "total": 702
+      }
     }
   ],
   "stats": {
@@ -29102,7 +29654,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 9,
       "alive": "23:32.96",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 28,
+        "smoker": 17,
+        "boomer": 14,
+        "charger": 14,
+        "jockey": 16,
+        "spitter": 19,
+        "si": 108,
+        "common": 761,
+        "tank": 4,
+        "total": 873
+      }
     },
     {
       "name": "Celester",
@@ -29115,7 +29679,19 @@ const DEMOS = [
       "ffGiven": 27,
       "ffTaken": 3,
       "alive": "23:32.96",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 3,
+        "smoker": 7,
+        "boomer": 2,
+        "charger": 6,
+        "jockey": 5,
+        "spitter": 5,
+        "si": 28,
+        "common": 198,
+        "tank": 12,
+        "total": 238
+      }
     },
     {
       "name": "符炫",
@@ -29128,7 +29704,19 @@ const DEMOS = [
       "ffGiven": 15,
       "ffTaken": 21,
       "alive": "23:32.96",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 22,
+        "smoker": 21,
+        "boomer": 6,
+        "charger": 12,
+        "jockey": 12,
+        "spitter": 13,
+        "si": 86,
+        "common": 266,
+        "tank": 15,
+        "total": 367
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -29141,7 +29729,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 9,
       "alive": "23:32.96",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 14,
+        "smoker": 19,
+        "boomer": 11,
+        "charger": 12,
+        "jockey": 9,
+        "spitter": 6,
+        "si": 71,
+        "common": 453,
+        "tank": 12,
+        "total": 536
+      }
     }
   ],
   "stats": {
@@ -29531,7 +30131,19 @@ const DEMOS = [
       "ffGiven": 8,
       "ffTaken": 16,
       "alive": "62:16.03",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 34,
+        "smoker": 70,
+        "boomer": 40,
+        "charger": 38,
+        "jockey": 35,
+        "spitter": 31,
+        "si": 248,
+        "common": 305,
+        "tank": 20,
+        "total": 573
+      }
     },
     {
       "name": "Cxzstar",
@@ -29544,7 +30156,19 @@ const DEMOS = [
       "ffGiven": 8,
       "ffTaken": 27,
       "alive": "62:24.10",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 38,
+        "smoker": 40,
+        "boomer": 33,
+        "charger": 47,
+        "jockey": 41,
+        "spitter": 25,
+        "si": 224,
+        "common": 1956,
+        "tank": 53,
+        "total": 2233
+      }
     },
     {
       "name": "符炫",
@@ -29557,7 +30181,19 @@ const DEMOS = [
       "ffGiven": 24,
       "ffTaken": 25,
       "alive": "62:20.63",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 36,
+        "smoker": 43,
+        "boomer": 31,
+        "charger": 32,
+        "jockey": 50,
+        "spitter": 33,
+        "si": 225,
+        "common": 558,
+        "tank": 37,
+        "total": 820
+      }
     },
     {
       "name": "金毛",
@@ -29570,7 +30206,19 @@ const DEMOS = [
       "ffGiven": 45,
       "ffTaken": 17,
       "alive": "61:37.30",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 75,
+        "smoker": 63,
+        "boomer": 39,
+        "charger": 53,
+        "jockey": 59,
+        "spitter": 50,
+        "si": 339,
+        "common": 1446,
+        "tank": 47,
+        "total": 1832
+      }
     }
   ],
   "stats": {
@@ -29795,7 +30443,19 @@ const DEMOS = [
       "ffGiven": 6,
       "ffTaken": 3,
       "alive": "24:09.03",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 10,
+        "smoker": 6,
+        "boomer": 6,
+        "charger": 1,
+        "jockey": 6,
+        "spitter": 2,
+        "si": 31,
+        "common": 258,
+        "tank": 10,
+        "total": 299
+      }
     },
     {
       "name": "Cxzstar",
@@ -29808,7 +30468,19 @@ const DEMOS = [
       "ffGiven": 5,
       "ffTaken": 5,
       "alive": "25:12.33",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 6,
+        "smoker": 11,
+        "boomer": 7,
+        "charger": 9,
+        "jockey": 10,
+        "spitter": 9,
+        "si": 52,
+        "common": 506,
+        "tank": 10,
+        "total": 568
+      }
     },
     {
       "name": "符炫",
@@ -29821,7 +30493,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 4,
       "alive": "24:17.33",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 28,
+        "smoker": 11,
+        "boomer": 14,
+        "charger": 21,
+        "jockey": 14,
+        "spitter": 12,
+        "si": 100,
+        "common": 505,
+        "tank": 11,
+        "total": 616
+      }
     },
     {
       "name": "天蛙",
@@ -29834,7 +30518,19 @@ const DEMOS = [
       "ffGiven": 6,
       "ffTaken": 9,
       "alive": "25:01.57",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 17,
+        "smoker": 31,
+        "boomer": 8,
+        "charger": 19,
+        "jockey": 14,
+        "spitter": 10,
+        "si": 99,
+        "common": 260,
+        "tank": 10,
+        "total": 369
+      }
     }
   ],
   "stats": {
@@ -30041,7 +30737,19 @@ const DEMOS = [
       "ffGiven": 2,
       "ffTaken": 0,
       "alive": "23:43.17",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 11,
+        "smoker": 25,
+        "boomer": 13,
+        "charger": 20,
+        "jockey": 12,
+        "spitter": 16,
+        "si": 97,
+        "common": 247,
+        "tank": 17,
+        "total": 361
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -30054,7 +30762,19 @@ const DEMOS = [
       "ffGiven": 2,
       "ffTaken": 5,
       "alive": "26:02.90",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 17,
+        "smoker": 11,
+        "boomer": 8,
+        "charger": 18,
+        "jockey": 28,
+        "spitter": 13,
+        "si": 95,
+        "common": 602,
+        "tank": 14,
+        "total": 711
+      }
     },
     {
       "name": "与小猫为伴",
@@ -30067,7 +30787,19 @@ const DEMOS = [
       "ffGiven": 9,
       "ffTaken": 0,
       "alive": "26:02.90",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 16,
+        "smoker": 25,
+        "boomer": 18,
+        "charger": 28,
+        "jockey": 16,
+        "spitter": 20,
+        "si": 123,
+        "common": 461,
+        "tank": 7,
+        "total": 591
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -30080,7 +30812,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 8,
       "alive": "26:02.90",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 11,
+        "smoker": 3,
+        "boomer": 4,
+        "charger": 18,
+        "jockey": 18,
+        "spitter": 7,
+        "si": 61,
+        "common": 674,
+        "tank": 10,
+        "total": 745
+      }
     }
   ],
   "stats": {
@@ -30299,7 +31043,19 @@ const DEMOS = [
       "ffGiven": 6,
       "ffTaken": 2,
       "alive": "49:08.10",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 35,
+        "smoker": 22,
+        "boomer": 29,
+        "charger": 27,
+        "jockey": 57,
+        "spitter": 21,
+        "si": 191,
+        "common": 1398,
+        "tank": 38,
+        "total": 1627
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -30312,7 +31068,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "48:01.30",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 0,
+        "tank": 33,
+        "total": 33
+      }
     },
     {
       "name": "与小猫为伴",
@@ -30325,7 +31093,19 @@ const DEMOS = [
       "ffGiven": 7,
       "ffTaken": 14,
       "alive": "51:50.70",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 25,
+        "smoker": 40,
+        "boomer": 38,
+        "charger": 40,
+        "jockey": 12,
+        "spitter": 43,
+        "si": 198,
+        "common": 615,
+        "tank": 23,
+        "total": 836
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -30338,7 +31118,19 @@ const DEMOS = [
       "ffGiven": 9,
       "ffTaken": 5,
       "alive": "49:55.77",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 29,
+        "smoker": 8,
+        "boomer": 6,
+        "charger": 38,
+        "jockey": 34,
+        "spitter": 15,
+        "si": 130,
+        "common": 1530,
+        "tank": 33,
+        "total": 1693
+      }
     }
   ],
   "stats": {
@@ -30635,7 +31427,19 @@ const DEMOS = [
       "ffGiven": 15,
       "ffTaken": 11,
       "alive": "23:23.06",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 30,
+        "smoker": 16,
+        "boomer": 9,
+        "charger": 27,
+        "jockey": 31,
+        "spitter": 11,
+        "si": 124,
+        "common": 523,
+        "tank": 5,
+        "total": 652
+      }
     },
     {
       "name": "求生小小生",
@@ -30648,7 +31452,19 @@ const DEMOS = [
       "ffGiven": 2,
       "ffTaken": 15,
       "alive": "23:23.06",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 13,
+        "smoker": 20,
+        "boomer": 10,
+        "charger": 8,
+        "jockey": 13,
+        "spitter": 10,
+        "si": 74,
+        "common": 687,
+        "tank": 7,
+        "total": 768
+      }
     },
     {
       "name": "符炫",
@@ -30661,7 +31477,19 @@ const DEMOS = [
       "ffGiven": 12,
       "ffTaken": 7,
       "alive": "23:23.06",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 14,
+        "smoker": 7,
+        "boomer": 16,
+        "charger": 17,
+        "jockey": 33,
+        "spitter": 18,
+        "si": 105,
+        "common": 385,
+        "tank": 13,
+        "total": 503
+      }
     },
     {
       "name": "天蛙",
@@ -30674,7 +31502,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 0,
       "alive": "23:08.70",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 16,
+        "smoker": 17,
+        "boomer": 5,
+        "charger": 13,
+        "jockey": 11,
+        "spitter": 8,
+        "si": 70,
+        "common": 319,
+        "tank": 19,
+        "total": 408
+      }
     }
   ],
   "stats": {
@@ -30852,7 +31692,19 @@ const DEMOS = [
       "ffGiven": 25,
       "ffTaken": 19,
       "alive": "89:02.87",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 54,
+        "smoker": 35,
+        "boomer": 20,
+        "charger": 22,
+        "jockey": 39,
+        "spitter": 19,
+        "si": 189,
+        "common": 2502,
+        "tank": 62,
+        "total": 2753
+      }
     },
     {
       "name": "鲨鱼搅拌机",
@@ -30865,7 +31717,19 @@ const DEMOS = [
       "ffGiven": 21,
       "ffTaken": 9,
       "alive": "91:15.83",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 52,
+        "smoker": 177,
+        "boomer": 32,
+        "charger": 34,
+        "jockey": 77,
+        "spitter": 100,
+        "si": 472,
+        "common": 2061,
+        "tank": 78,
+        "total": 2611
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -30878,7 +31742,19 @@ const DEMOS = [
       "ffGiven": 26,
       "ffTaken": 13,
       "alive": "89:29.07",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 22,
+        "smoker": 30,
+        "boomer": 14,
+        "charger": 21,
+        "jockey": 22,
+        "spitter": 17,
+        "si": 126,
+        "common": 1336,
+        "tank": 37,
+        "total": 1499
+      }
     },
     {
       "name": "Vanilla",
@@ -30891,7 +31767,19 @@ const DEMOS = [
       "ffGiven": 7,
       "ffTaken": 38,
       "alive": "90:51.73",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 20,
+        "smoker": 16,
+        "boomer": 6,
+        "charger": 9,
+        "jockey": 12,
+        "spitter": 6,
+        "si": 69,
+        "common": 2274,
+        "tank": 73,
+        "total": 2416
+      }
     }
   ],
   "stats": {
@@ -31183,7 +32071,19 @@ const DEMOS = [
       "ffGiven": 8,
       "ffTaken": 59,
       "alive": "22:26.27",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 26,
+        "smoker": 15,
+        "boomer": 16,
+        "charger": 20,
+        "jockey": 15,
+        "spitter": 17,
+        "si": 109,
+        "common": 631,
+        "tank": 9,
+        "total": 749
+      }
     },
     {
       "name": "求生小小生",
@@ -31196,7 +32096,19 @@ const DEMOS = [
       "ffGiven": 7,
       "ffTaken": 56,
       "alive": "22:42.67",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 9,
+        "smoker": 18,
+        "boomer": 9,
+        "charger": 11,
+        "jockey": 17,
+        "spitter": 8,
+        "si": 72,
+        "common": 439,
+        "tank": 8,
+        "total": 519
+      }
     },
     {
       "name": "符炫",
@@ -31209,7 +32121,19 @@ const DEMOS = [
       "ffGiven": 16,
       "ffTaken": 4,
       "alive": "23:00.77",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 13,
+        "smoker": 5,
+        "boomer": 9,
+        "charger": 20,
+        "jockey": 8,
+        "spitter": 9,
+        "si": 64,
+        "common": 236,
+        "tank": 12,
+        "total": 312
+      }
     },
     {
       "name": "天蛙",
@@ -31222,7 +32146,19 @@ const DEMOS = [
       "ffGiven": 97,
       "ffTaken": 9,
       "alive": "23:14.23",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 9,
+        "smoker": 25,
+        "boomer": 10,
+        "charger": 13,
+        "jockey": 10,
+        "spitter": 11,
+        "si": 78,
+        "common": 355,
+        "tank": 14,
+        "total": 447
+      }
     }
   ],
   "stats": {
@@ -31574,7 +32510,19 @@ const DEMOS = [
       "ffGiven": 2,
       "ffTaken": 14,
       "alive": "26:06.89",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 11,
+        "smoker": 6,
+        "boomer": 6,
+        "charger": 8,
+        "jockey": 9,
+        "spitter": 7,
+        "si": 47,
+        "common": 448,
+        "tank": 15,
+        "total": 510
+      }
     },
     {
       "name": "爆刘继芬",
@@ -31587,7 +32535,19 @@ const DEMOS = [
       "ffGiven": 8,
       "ffTaken": 3,
       "alive": "26:06.89",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 13,
+        "smoker": 10,
+        "boomer": 1,
+        "charger": 9,
+        "jockey": 8,
+        "spitter": 7,
+        "si": 48,
+        "common": 322,
+        "tank": 10,
+        "total": 380
+      }
     },
     {
       "name": "Celester",
@@ -31600,7 +32560,19 @@ const DEMOS = [
       "ffGiven": 11,
       "ffTaken": 7,
       "alive": "25:45.57",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 8,
+        "smoker": 13,
+        "boomer": 12,
+        "charger": 6,
+        "jockey": 4,
+        "spitter": 9,
+        "si": 52,
+        "common": 228,
+        "tank": 6,
+        "total": 286
+      }
     },
     {
       "name": "符炫",
@@ -31613,7 +32585,19 @@ const DEMOS = [
       "ffGiven": 6,
       "ffTaken": 3,
       "alive": "26:06.89",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 10,
+        "smoker": 6,
+        "boomer": 7,
+        "charger": 13,
+        "jockey": 14,
+        "spitter": 6,
+        "si": 56,
+        "common": 588,
+        "tank": 14,
+        "total": 658
+      }
     }
   ],
   "stats": {
@@ -32532,7 +33516,19 @@ const DEMOS = [
       "ffGiven": 3,
       "ffTaken": 4,
       "alive": "19:43.43",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 21,
+        "smoker": 25,
+        "boomer": 9,
+        "charger": 15,
+        "jockey": 13,
+        "spitter": 16,
+        "si": 99,
+        "common": 173,
+        "tank": 6,
+        "total": 278
+      }
     },
     {
       "name": "BOOMER",
@@ -32545,7 +33541,19 @@ const DEMOS = [
       "ffGiven": 6,
       "ffTaken": 3,
       "alive": "20:27.86",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 5,
+        "smoker": 9,
+        "boomer": 7,
+        "charger": 8,
+        "jockey": 5,
+        "spitter": 6,
+        "si": 40,
+        "common": 311,
+        "tank": 3,
+        "total": 354
+      }
     },
     {
       "name": "符炫",
@@ -32558,7 +33566,19 @@ const DEMOS = [
       "ffGiven": 17,
       "ffTaken": 3,
       "alive": "20:27.86",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 13,
+        "smoker": 16,
+        "boomer": 6,
+        "charger": 14,
+        "jockey": 22,
+        "spitter": 10,
+        "si": 81,
+        "common": 502,
+        "tank": 15,
+        "total": 598
+      }
     },
     {
       "name": "Rosexi",
@@ -32571,7 +33591,19 @@ const DEMOS = [
       "ffGiven": 3,
       "ffTaken": 19,
       "alive": "20:22.40",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 6,
+        "smoker": 8,
+        "boomer": 7,
+        "charger": 7,
+        "jockey": 5,
+        "spitter": 3,
+        "si": 36,
+        "common": 320,
+        "tank": 5,
+        "total": 361
+      }
     }
   ],
   "stats": {
@@ -32761,7 +33793,19 @@ const DEMOS = [
       "ffGiven": 2,
       "ffTaken": 0,
       "alive": "23:10.56",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 10,
+        "smoker": 7,
+        "boomer": 9,
+        "charger": 11,
+        "jockey": 12,
+        "spitter": 5,
+        "si": 54,
+        "common": 378,
+        "tank": 10,
+        "total": 442
+      }
     },
     {
       "name": "Eternity",
@@ -32775,7 +33819,19 @@ const DEMOS = [
       "ffTaken": 11,
       "alive": "21:03.93",
       "deaths": 2,
-      "aliveFinal": "22:50.03"
+      "aliveFinal": "22:50.03",
+      "kills": {
+        "hunter": 5,
+        "smoker": 14,
+        "boomer": 4,
+        "charger": 9,
+        "jockey": 14,
+        "spitter": 4,
+        "si": 50,
+        "common": 671,
+        "tank": 11,
+        "total": 732
+      }
     },
     {
       "name": "无云",
@@ -32788,7 +33844,19 @@ const DEMOS = [
       "ffGiven": 11,
       "ffTaken": 2,
       "alive": "23:10.56",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 27,
+        "smoker": 15,
+        "boomer": 19,
+        "charger": 11,
+        "jockey": 11,
+        "spitter": 16,
+        "si": 99,
+        "common": 179,
+        "tank": 8,
+        "total": 286
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -32801,7 +33869,19 @@ const DEMOS = [
       "ffGiven": 2,
       "ffTaken": 2,
       "alive": "23:10.56",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 33,
+        "smoker": 23,
+        "boomer": 15,
+        "charger": 18,
+        "jockey": 28,
+        "spitter": 20,
+        "si": 137,
+        "common": 254,
+        "tank": 9,
+        "total": 400
+      }
     }
   ],
   "stats": {
@@ -32991,7 +34071,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 8,
       "alive": "23:38.83",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 5,
+        "smoker": 3,
+        "boomer": 2,
+        "charger": 2,
+        "jockey": 5,
+        "spitter": 4,
+        "si": 21,
+        "common": 526,
+        "tank": 5,
+        "total": 552
+      }
     },
     {
       "name": "BOOMER",
@@ -33004,7 +34096,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 4,
       "alive": "22:53.03",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 6,
+        "smoker": 7,
+        "boomer": 6,
+        "charger": 3,
+        "jockey": 4,
+        "spitter": 3,
+        "si": 29,
+        "common": 320,
+        "tank": 5,
+        "total": 354
+      }
     },
     {
       "name": "符炫",
@@ -33017,7 +34121,19 @@ const DEMOS = [
       "ffGiven": 11,
       "ffTaken": 12,
       "alive": "23:38.83",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 7,
+        "smoker": 26,
+        "boomer": 3,
+        "charger": 7,
+        "jockey": 21,
+        "spitter": 22,
+        "si": 86,
+        "common": 408,
+        "tank": 20,
+        "total": 514
+      }
     },
     {
       "name": "Rosexi",
@@ -33030,7 +34146,19 @@ const DEMOS = [
       "ffGiven": 11,
       "ffTaken": 6,
       "alive": "23:13.97",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 8,
+        "smoker": 3,
+        "boomer": 5,
+        "charger": 3,
+        "jockey": 7,
+        "spitter": 2,
+        "si": 28,
+        "common": 321,
+        "tank": 11,
+        "total": 360
+      }
     }
   ],
   "stats": {
@@ -33857,7 +34985,19 @@ const DEMOS = [
       "ffGiven": 10,
       "ffTaken": 25,
       "alive": "46:37.23",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 10,
+        "smoker": 8,
+        "boomer": 19,
+        "charger": 14,
+        "jockey": 38,
+        "spitter": 13,
+        "si": 102,
+        "common": 1245,
+        "tank": 27,
+        "total": 1374
+      }
     },
     {
       "name": "Cxzstar",
@@ -33870,7 +35010,19 @@ const DEMOS = [
       "ffGiven": 3,
       "ffTaken": 12,
       "alive": "46:54.10",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 48,
+        "smoker": 71,
+        "boomer": 39,
+        "charger": 50,
+        "jockey": 40,
+        "spitter": 40,
+        "si": 288,
+        "common": 1051,
+        "tank": 24,
+        "total": 1363
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -33883,7 +35035,19 @@ const DEMOS = [
       "ffGiven": 7,
       "ffTaken": 9,
       "alive": "46:23.83",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 33,
+        "smoker": 29,
+        "boomer": 15,
+        "charger": 18,
+        "jockey": 28,
+        "spitter": 16,
+        "si": 139,
+        "common": 1073,
+        "tank": 36,
+        "total": 1248
+      }
     },
     {
       "name": "符炫",
@@ -33896,7 +35060,19 @@ const DEMOS = [
       "ffGiven": 33,
       "ffTaken": 7,
       "alive": "46:15.23",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 25,
+        "smoker": 30,
+        "boomer": 15,
+        "charger": 9,
+        "jockey": 28,
+        "spitter": 35,
+        "si": 142,
+        "common": 694,
+        "tank": 32,
+        "total": 868
+      }
     }
   ],
   "stats": {
@@ -34116,7 +35292,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 5,
       "alive": "24:37.37",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 14,
+        "smoker": 13,
+        "boomer": 9,
+        "charger": 12,
+        "jockey": 8,
+        "spitter": 13,
+        "si": 69,
+        "common": 819,
+        "tank": 15,
+        "total": 903
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -34129,7 +35317,19 @@ const DEMOS = [
       "ffGiven": 15,
       "ffTaken": 4,
       "alive": "24:45.56",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 13,
+        "smoker": 30,
+        "boomer": 10,
+        "charger": 22,
+        "jockey": 15,
+        "spitter": 4,
+        "si": 94,
+        "common": 380,
+        "tank": 21,
+        "total": 495
+      }
     },
     {
       "name": "符炫",
@@ -34142,7 +35342,19 @@ const DEMOS = [
       "ffGiven": 12,
       "ffTaken": 9,
       "alive": "24:43.43",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 22,
+        "smoker": 8,
+        "boomer": 23,
+        "charger": 16,
+        "jockey": 34,
+        "spitter": 20,
+        "si": 123,
+        "common": 387,
+        "tank": 4,
+        "total": 514
+      }
     },
     {
       "name": "求生小小生",
@@ -34155,7 +35367,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 13,
       "alive": "24:45.56",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 16,
+        "smoker": 32,
+        "boomer": 11,
+        "charger": 11,
+        "jockey": 21,
+        "spitter": 19,
+        "si": 110,
+        "common": 411,
+        "tank": 9,
+        "total": 530
+      }
     }
   ],
   "stats": {
@@ -34743,7 +35967,19 @@ const DEMOS = [
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "22:25.83",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 31,
+        "smoker": 25,
+        "boomer": 15,
+        "charger": 16,
+        "jockey": 19,
+        "spitter": 15,
+        "si": 121,
+        "common": 589,
+        "tank": 6,
+        "total": 716
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -34756,7 +35992,19 @@ const DEMOS = [
       "ffGiven": 41,
       "ffTaken": 15,
       "alive": "25:46.06",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 23,
+        "smoker": 14,
+        "boomer": 5,
+        "charger": 11,
+        "jockey": 16,
+        "spitter": 13,
+        "si": 82,
+        "common": 463,
+        "tank": 8,
+        "total": 553
+      }
     },
     {
       "name": "符炫",
@@ -34770,7 +36018,19 @@ const DEMOS = [
       "ffTaken": 13,
       "alive": "21:29.03",
       "deaths": 2,
-      "aliveFinal": "25:28.60"
+      "aliveFinal": "25:28.60",
+      "kills": {
+        "hunter": 12,
+        "smoker": 2,
+        "boomer": 9,
+        "charger": 10,
+        "jockey": 5,
+        "spitter": 5,
+        "si": 43,
+        "common": 220,
+        "tank": 17,
+        "total": 280
+      }
     },
     {
       "name": "求生小小生",
@@ -34783,7 +36043,19 @@ const DEMOS = [
       "ffGiven": 15,
       "ffTaken": 29,
       "alive": "25:46.06",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 21,
+        "smoker": 16,
+        "boomer": 14,
+        "charger": 6,
+        "jockey": 14,
+        "spitter": 12,
+        "si": 83,
+        "common": 531,
+        "tank": 9,
+        "total": 623
+      }
     }
   ],
   "stats": {
@@ -35439,7 +36711,19 @@ const DEMOS = [
       "ffGiven": 8,
       "ffTaken": 3,
       "alive": "52:30.30",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 34,
+        "smoker": 7,
+        "boomer": 19,
+        "charger": 38,
+        "jockey": 44,
+        "spitter": 19,
+        "si": 161,
+        "common": 960,
+        "tank": 33,
+        "total": 1154
+      }
     },
     {
       "name": "Vanilla",
@@ -35452,7 +36736,19 @@ const DEMOS = [
       "ffGiven": 4,
       "ffTaken": 9,
       "alive": "52:31.83",
-      "deaths": 0
+      "deaths": 0,
+      "kills": {
+        "hunter": 8,
+        "smoker": 10,
+        "boomer": 4,
+        "charger": 29,
+        "jockey": 17,
+        "spitter": 6,
+        "si": 74,
+        "common": 1784,
+        "tank": 35,
+        "total": 1893
+      }
     },
     {
       "name": "小龙虾",
@@ -35465,7 +36761,19 @@ const DEMOS = [
       "ffGiven": 8,
       "ffTaken": 5,
       "alive": "52:31.83",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 38,
+        "smoker": 50,
+        "boomer": 43,
+        "charger": 32,
+        "jockey": 27,
+        "spitter": 41,
+        "si": 231,
+        "common": 579,
+        "tank": 29,
+        "total": 839
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -35478,7 +36786,19 @@ const DEMOS = [
       "ffGiven": 6,
       "ffTaken": 9,
       "alive": "52:00.37",
-      "deaths": 1
+      "deaths": 1,
+      "kills": {
+        "hunter": 79,
+        "smoker": 106,
+        "boomer": 41,
+        "charger": 37,
+        "jockey": 59,
+        "spitter": 52,
+        "si": 374,
+        "common": 587,
+        "tank": 34,
+        "total": 995
+      }
     }
   ],
   "stats": {
@@ -39641,6 +40961,1499 @@ const DEMOS = [
   },
   "recorded": "2026-12-12 13:44:58",
   "id": 258
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:29.06",
+  "siMin": 3.220041,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 40.43,
+      "hs": 1.06,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:29.06",
+      "deaths": 0,
+      "tankDmg": 0,
+      "kills": {
+        "hunter": 2,
+        "smoker": 1,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 8,
+        "common": 39,
+        "tank": 0,
+        "total": 47
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      40.43
+    ],
+    "hs": [
+      1.06
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 1,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 8,
+      "siMin": 3.220041,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 39,
+      "ciMin": 15.697702
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:29.06"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:07.97",
+          "steam": "U:1:1596564226",
+          "name": "ZeYan:D",
+          "action": "join"
+        },
+        {
+          "time": "2:07.97",
+          "steam": "U:1:1596564226",
+          "name": "ZeYan:D",
+          "action": "switch"
+        },
+        {
+          "time": "2:25.70",
+          "steam": "U:1:1697533137",
+          "name": "没睡醒",
+          "action": "join"
+        },
+        {
+          "time": "2:25.70",
+          "steam": "U:1:1697533137",
+          "name": "没睡醒",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-12 14:49:29",
+  "id": 259
+},
+{
+  "map": "c3m4_plantation",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "05:29.10",
+  "siMin": 4.922515,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 59,
+      "ci": 40,
+      "tank": 32,
+      "acc": 56.9,
+      "hs": 6.9,
+      "ffGiven": 14,
+      "ffTaken": 31,
+      "alive": "05:29.10",
+      "deaths": 0,
+      "tankDmg": 4384,
+      "kills": {
+        "hunter": 5,
+        "smoker": 2,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 5,
+        "spitter": 2,
+        "si": 16,
+        "common": 117,
+        "tank": 2,
+        "total": 135
+      }
+    },
+    {
+      "name": "NNTBN",
+      "steam": "76561199387600147",
+      "si": 11,
+      "ci": 11,
+      "tank": 15,
+      "acc": 43.2,
+      "hs": 7.2,
+      "ffGiven": 0,
+      "ffTaken": 22,
+      "alive": "4:33.93",
+      "deaths": 1,
+      "tankDmg": 2087,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 3,
+        "common": 33,
+        "tank": 0,
+        "total": 36
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 19,
+      "ci": 22,
+      "tank": 31,
+      "acc": 54.32,
+      "hs": 4.53,
+      "ffGiven": 58,
+      "ffTaken": 15,
+      "alive": "4:46.23",
+      "deaths": 1,
+      "tankDmg": 4264,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 5,
+        "common": 64,
+        "tank": 0,
+        "total": 69
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 7,
+      "ci": 18,
+      "tank": 22,
+      "acc": 64.03,
+      "hs": 4.32,
+      "ffGiven": 16,
+      "ffTaken": 20,
+      "alive": "3:59.60",
+      "deaths": 1,
+      "tankDmg": 2979,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 2,
+        "common": 51,
+        "tank": 1,
+        "total": 54
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      59,
+      11,
+      19,
+      7
+    ],
+    "ci": [
+      40,
+      11,
+      22,
+      18
+    ],
+    "tank": [
+      32,
+      15,
+      31,
+      22
+    ],
+    "acc": [
+      56.9,
+      43.2,
+      54.32,
+      64.03
+    ],
+    "hs": [
+      6.9,
+      7.2,
+      4.53,
+      4.32
+    ],
+    "ffGiven": [
+      14,
+      0,
+      58,
+      16
+    ],
+    "ffTaken": [
+      31,
+      22,
+      15,
+      20
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 5,
+      "hunters": 7,
+      "jockeys": 5,
+      "chargers": 4,
+      "spitters": 4,
+      "totalSI": 27,
+      "siMin": 4.922515,
+      "tanks": 3,
+      "tankMin": 0.546946,
+      "commons": 290,
+      "ciMin": 52.871459
+    },
+    "timeAlive": {
+      "full": "05:29.10",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:07.80",
+          "steam": "U:1:1427334419",
+          "name": "NNTBN",
+          "action": "leave"
+        },
+        {
+          "time": "2:14.20",
+          "steam": "U:1:1427334419",
+          "name": "NNTBN",
+          "action": "join"
+        },
+        {
+          "time": "2:15.93",
+          "steam": "U:1:1427334419",
+          "name": "NNTBN",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-12 14:59:27",
+  "id": 260
+},
+{
+  "map": "c4m3_sugarmill_b",
+  "category": "full-team",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [
+    "Coach"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "03:55.23",
+  "siMin": 4.081053,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 31,
+      "ci": 33,
+      "tank": 15,
+      "acc": 23.39,
+      "hs": 2.92,
+      "ffGiven": 0,
+      "ffTaken": 11,
+      "alive": "03:55.23",
+      "deaths": 1,
+      "tankDmg": 1440,
+      "kills": {
+        "hunter": 0,
+        "smoker": 2,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 5,
+        "common": 70,
+        "tank": 0,
+        "total": 75
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 19,
+      "ci": 23,
+      "tank": 42,
+      "acc": 48.98,
+      "hs": 4.08,
+      "ffGiven": 17,
+      "ffTaken": 0,
+      "alive": "03:55.23",
+      "deaths": 0,
+      "tankDmg": 4109,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 2,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 3,
+        "common": 48,
+        "tank": 1,
+        "total": 52
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 31,
+      "ci": 17,
+      "tank": 14,
+      "acc": 37.85,
+      "hs": 1.69,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "2:56.07",
+      "deaths": 1,
+      "tankDmg": 1360,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 5,
+        "common": 37,
+        "tank": 0,
+        "total": 42
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      31,
+      19,
+      31
+    ],
+    "ci": [
+      33,
+      23,
+      17
+    ],
+    "tank": [
+      15,
+      42,
+      14
+    ],
+    "acc": [
+      23.39,
+      48.98,
+      37.85
+    ],
+    "hs": [
+      2.92,
+      4.08,
+      1.69
+    ],
+    "ffGiven": [
+      0,
+      17,
+      0
+    ],
+    "ffTaken": [
+      11,
+      0,
+      3
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 2,
+      "hunters": 3,
+      "jockeys": 2,
+      "chargers": 3,
+      "spitters": 3,
+      "totalSI": 16,
+      "siMin": 4.081053,
+      "tanks": 2,
+      "tankMin": 0.510131,
+      "commons": 212,
+      "ciMin": 54.073963
+    },
+    "timeAlive": {
+      "full": "03:55.23",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "recorded": "2026-12-12 15:31:30",
+  "id": 261
+},
+{
+  "map": "c4m3_sugarmill_b",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "03:40.03",
+  "siMin": 4.635661,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 47,
+      "ci": 40,
+      "tank": 40,
+      "acc": 36.41,
+      "hs": 3.59,
+      "ffGiven": 3,
+      "ffTaken": 1,
+      "alive": "3:23.10",
+      "deaths": 1,
+      "tankDmg": 4856,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 8,
+        "common": 80,
+        "tank": 2,
+        "total": 90
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 29,
+      "ci": 27,
+      "tank": 25,
+      "acc": 52.2,
+      "hs": 5.66,
+      "ffGiven": 1,
+      "ffTaken": 4,
+      "alive": "03:40.03",
+      "deaths": 0,
+      "tankDmg": 3041,
+      "kills": {
+        "hunter": 2,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 5,
+        "common": 54,
+        "tank": 1,
+        "total": 60
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 0,
+      "ci": 10,
+      "tank": 10,
+      "acc": 38.56,
+      "hs": 2.61,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "2:22.27",
+      "deaths": 1,
+      "tankDmg": 1168,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 21,
+        "tank": 0,
+        "total": 21
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 24,
+      "ci": 23,
+      "tank": 24,
+      "acc": 28.51,
+      "hs": 1.81,
+      "ffGiven": 5,
+      "ffTaken": 4,
+      "alive": "03:40.03",
+      "deaths": 0,
+      "tankDmg": 2935,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 4,
+        "common": 46,
+        "tank": 0,
+        "total": 50
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      47,
+      29,
+      0,
+      24
+    ],
+    "ci": [
+      40,
+      27,
+      10,
+      23
+    ],
+    "tank": [
+      40,
+      25,
+      10,
+      24
+    ],
+    "acc": [
+      36.41,
+      52.2,
+      38.56,
+      28.51
+    ],
+    "hs": [
+      3.59,
+      5.66,
+      2.61,
+      1.81
+    ],
+    "ffGiven": [
+      3,
+      1,
+      0,
+      5
+    ],
+    "ffTaken": [
+      1,
+      4,
+      0,
+      4
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 2,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 1,
+      "hunters": 3,
+      "jockeys": 4,
+      "chargers": 4,
+      "spitters": 2,
+      "totalSI": 17,
+      "siMin": 4.635661,
+      "tanks": 2,
+      "tankMin": 0.545371,
+      "commons": 201,
+      "ciMin": 54.809879
+    },
+    "timeAlive": {
+      "full": "03:40.03",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:11.73",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "join"
+        },
+        {
+          "time": "1:26.53",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join"
+        },
+        {
+          "time": "3:40.03",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "3:40.03",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "3:40.03",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "3:42.10",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "3:42.10",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "3:42.10",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-12 15:37:47",
+  "id": 262
+},
+{
+  "map": "c4m3_sugarmill_b",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "08:48.70",
+  "siMin": 7.944013,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 30,
+      "ci": 16,
+      "tank": 29,
+      "acc": 31.73,
+      "hs": 1.56,
+      "ffGiven": 3,
+      "ffTaken": 24,
+      "alive": "08:48.70",
+      "deaths": 0,
+      "tankDmg": 8471,
+      "kills": {
+        "hunter": 4,
+        "smoker": 4,
+        "boomer": 5,
+        "charger": 4,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 21,
+        "common": 94,
+        "tank": 2,
+        "total": 117
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 34,
+      "ci": 62,
+      "tank": 40,
+      "acc": 68.09,
+      "hs": 14.44,
+      "ffGiven": 68,
+      "ffTaken": 0,
+      "alive": "08:48.70",
+      "deaths": 0,
+      "tankDmg": 11848,
+      "kills": {
+        "hunter": 5,
+        "smoker": 5,
+        "boomer": 2,
+        "charger": 4,
+        "jockey": 5,
+        "spitter": 3,
+        "si": 24,
+        "common": 360,
+        "tank": 5,
+        "total": 389
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 17,
+      "ci": 10,
+      "tank": 23,
+      "acc": 33.76,
+      "hs": 2.57,
+      "ffGiven": 1,
+      "ffTaken": 8,
+      "alive": "6:42.53",
+      "deaths": 1,
+      "tankDmg": 6790,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 2,
+        "jockey": 3,
+        "spitter": 1,
+        "si": 12,
+        "common": 59,
+        "tank": 0,
+        "total": 71
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 19,
+      "ci": 11,
+      "tank": 8,
+      "acc": 26.26,
+      "hs": 2.19,
+      "ffGiven": 6,
+      "ffTaken": 46,
+      "alive": "7:30.93",
+      "deaths": 1,
+      "tankDmg": 2345,
+      "kills": {
+        "hunter": 3,
+        "smoker": 4,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 3,
+        "spitter": 2,
+        "si": 13,
+        "common": 66,
+        "tank": 0,
+        "total": 79
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      30,
+      34,
+      17,
+      19
+    ],
+    "ci": [
+      16,
+      62,
+      10,
+      11
+    ],
+    "tank": [
+      29,
+      40,
+      23,
+      8
+    ],
+    "acc": [
+      31.73,
+      68.09,
+      33.76,
+      26.26
+    ],
+    "hs": [
+      1.56,
+      14.44,
+      2.57,
+      2.19
+    ],
+    "ffGiven": [
+      3,
+      68,
+      1,
+      6
+    ],
+    "ffTaken": [
+      24,
+      0,
+      8,
+      46
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 1,
+        "b": 1
+      },
+      {
+        "m": 4,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 10,
+      "smokers": 15,
+      "hunters": 14,
+      "jockeys": 13,
+      "chargers": 10,
+      "spitters": 8,
+      "totalSI": 70,
+      "siMin": 7.944013,
+      "tanks": 7,
+      "tankMin": 0.794401,
+      "commons": 579,
+      "ciMin": 65.708335
+    },
+    "timeAlive": {
+      "full": "08:48.70",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:48.70",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "8:48.70",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "8:48.70",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "8:50.73",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "8:50.73",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "8:50.73",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-12 15:43:09",
+  "id": 263
+},
+{
+  "map": "c5m1_waterfront",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "15:57.60",
+  "siMin": 6.766916,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 55,
+      "ci": 16,
+      "tank": 11,
+      "acc": 31.12,
+      "hs": 1.96,
+      "ffGiven": 0,
+      "ffTaken": 24,
+      "alive": "15:50.63",
+      "deaths": 1,
+      "tankDmg": 8179,
+      "kills": {
+        "hunter": 7,
+        "smoker": 14,
+        "boomer": 10,
+        "charger": 4,
+        "jockey": 16,
+        "spitter": 8,
+        "si": 59,
+        "common": 135,
+        "tank": 3,
+        "total": 197
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 25,
+      "ci": 40,
+      "tank": 46,
+      "acc": 43.55,
+      "hs": 4.34,
+      "ffGiven": 12,
+      "ffTaken": 4,
+      "alive": "15:44.97",
+      "deaths": 1,
+      "tankDmg": 34997,
+      "kills": {
+        "hunter": 7,
+        "smoker": 5,
+        "boomer": 4,
+        "charger": 7,
+        "jockey": 1,
+        "spitter": 3,
+        "si": 27,
+        "common": 331,
+        "tank": 4,
+        "total": 362
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 9,
+      "ci": 17,
+      "tank": 21,
+      "acc": 27.52,
+      "hs": 1.26,
+      "ffGiven": 21,
+      "ffTaken": 0,
+      "alive": "15:57.60",
+      "deaths": 0,
+      "tankDmg": 16083,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 0,
+        "charger": 3,
+        "jockey": 3,
+        "spitter": 0,
+        "si": 10,
+        "common": 143,
+        "tank": 4,
+        "total": 157
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 11,
+      "ci": 26,
+      "tank": 22,
+      "acc": 29.16,
+      "hs": 1.96,
+      "ffGiven": 4,
+      "ffTaken": 9,
+      "alive": "15:57.60",
+      "deaths": 0,
+      "tankDmg": 16502,
+      "kills": {
+        "hunter": 3,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 12,
+        "common": 219,
+        "tank": 7,
+        "total": 238
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      55,
+      25,
+      9,
+      11
+    ],
+    "ci": [
+      16,
+      40,
+      17,
+      26
+    ],
+    "tank": [
+      11,
+      46,
+      21,
+      22
+    ],
+    "acc": [
+      31.12,
+      43.55,
+      27.52,
+      29.16
+    ],
+    "hs": [
+      1.96,
+      4.34,
+      1.26,
+      1.96
+    ],
+    "ffGiven": [
+      0,
+      12,
+      21,
+      4
+    ],
+    "ffTaken": [
+      24,
+      4,
+      0,
+      9
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 16,
+      "smokers": 23,
+      "hunters": 19,
+      "jockeys": 22,
+      "chargers": 15,
+      "spitters": 13,
+      "totalSI": 108,
+      "siMin": 6.766916,
+      "tanks": 18,
+      "tankMin": 1.127819,
+      "commons": 828,
+      "ciMin": 51.879692
+    },
+    "timeAlive": {
+      "full": "15:57.60",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:02.67",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join"
+        },
+        {
+          "time": "1:03.67",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "leave"
+        },
+        {
+          "time": "15:57.60",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "15:57.60",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "15:57.60",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "15:59.70",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "15:59.70",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch"
+        },
+        {
+          "time": "15:59.70",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-12 15:56:22",
+  "id": 264
 }
 ];
 
