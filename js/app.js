@@ -29,9 +29,14 @@ function timeToSeconds(t) {
   return m ? parseInt(m[1], 10) * 60 + parseFloat(m[2]) : 0;
 }
 
-// 记录的真实时间点：优先用 demo 文件名里的录制时间戳（auto-YYYYMMDD-HHMMSS-map.dem），
+// 记录的真实时间点：优先用 recorded 字段（录制时间戳，2026-12-12 起 data.js 已带），
+// 其次 demo 文件名里的时间戳（auto-YYYYMMDD-HHMMSS-map.dem），
 // 只有日期没有时刻时回退到 date + id，保证同一天内的前后顺序也正确。
 function demoInstant(d) {
+  if (d.recorded) {
+    const t = new Date(d.recorded.replace(" ", "T") + "+08:00").getTime();
+    if (!isNaN(t)) return t;
+  }
   const m = (d.demoUrl || "").match(/auto-(\d{8})-(\d{6})/);
   if (m) {
     const iso = `${m[1].slice(0, 4)}-${m[1].slice(4, 6)}-${m[1].slice(6, 8)}T` +
@@ -41,6 +46,15 @@ function demoInstant(d) {
   }
   const base = new Date((d.date || "1970-01-01") + "T00:00:00").getTime();
   return isNaN(base) ? 0 : base + (d.id || 0) * 1000;
+}
+
+// 列表里的时间显示：有录制时间戳就显示到秒（同一天内也能分清先后），否则只显示日期。
+function formatDateTime(d) {
+  if (d.recorded) {
+    const parts = d.recorded.split(" ");
+    if (parts.length === 2) return `${formatDate(parts[0])} ${parts[1]}`;
+  }
+  return formatDate(d.date);
 }
 
 function catLabel(c) {
@@ -164,7 +178,7 @@ function groupedHtml(list) {
         });
         html += `<div class="cat-title">${esc(catLabel(cat))}</div>`;
         html += '<div class="table-wrap"><table><thead><tr>';
-        html += '<th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th>';
+        html += '<th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>录制时间</th><th>下载</th>';
         html += "</tr></thead><tbody>";
         rows.forEach((d, i) => {
           html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
@@ -172,7 +186,7 @@ function groupedHtml(list) {
           html += `<td>${playerLinks(d.players)}</td>`;
           html += `<td class="num time">${esc(d.time)}</td>`;
           html += `<td class="num">${fmtNum(d.siMin)}</td>`;
-          html += `<td>${formatDate(d.date)}</td>`;
+          html += `<td>${formatDateTime(d)}</td>`;
           html += `<td>${downloadCell(d)}</td>`;
           html += "</tr>";
         });
@@ -186,7 +200,7 @@ function groupedHtml(list) {
 
 function flatHtml(list) {
   let html = '<div class="table-wrap"><table><thead><tr>';
-  html += '<th class="rank">#</th><th>地图</th><th>阵容</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th>';
+  html += '<th class="rank">#</th><th>地图</th><th>阵容</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>录制时间</th><th>下载</th>';
   html += "</tr></thead><tbody>";
   list.forEach((d, i) => {
     const m = mapById(d.map);
@@ -197,7 +211,7 @@ function flatHtml(list) {
     html += `<td>${playerLinks(d.players)}</td>`;
     html += `<td class="num time">${esc(d.time)}</td>`;
     html += `<td class="num">${fmtNum(d.siMin)}</td>`;
-    html += `<td>${formatDate(d.date)}</td>`;
+    html += `<td>${formatDateTime(d)}</td>`;
     html += `<td>${downloadCell(d)}</td>`;
     html += "</tr>";
   });
@@ -299,7 +313,7 @@ function openDetail(id) {
     if (sub.joined && sub.joined.length) parts.push(`${sub.joined.map((x) => esc(x)).join("、")} 加入`);
     subNote = `（<span class="text-warn">⚠ 中途换人：${parts.join("，")}（按规则本局无效）</span>）`;
   }
-  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · ${formatDate(d.date)}</div>`;
+  html += `<div class="detail-meta">${esc(map.campaign)} / ${esc(map.name)} · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · ${formatDateTime(d)}</div>`;
   html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
 
@@ -430,14 +444,14 @@ function renderLeaderboard() {
     const map = mapById(mapId);
     rows.sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time));
     html += `<h2 class="campaign-title">${esc(map.campaign)} — ${esc(map.name)}</h2>`;
-    html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
+    html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>录制时间</th><th>下载</th></tr></thead><tbody>';
     rows.slice(0, 5).forEach((d, i) => {
       html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
       html += `<td class="rank">${i + 1}</td>`;
       html += `<td>${playerLinks(d.players)}</td>`;
       html += `<td class="num time">${esc(d.time)}</td>`;
       html += `<td class="num">${fmtNum(d.siMin)}</td>`;
-      html += `<td>${formatDate(d.date)}</td>`;
+      html += `<td>${formatDateTime(d)}</td>`;
       html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>` : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`}</td>`;
       html += "</tr>";
     });
@@ -553,7 +567,7 @@ function renderHistory() {
     return;
   }
   const rows = DEMOS.filter((d) => d.map === mapId && d.category === cat).sort(
-    (a, b) => new Date(a.date) - new Date(b.date) || a.id - b.id
+    (a, b) => demoInstant(a) - demoInstant(b) || a.id - b.id
   );
   if (!rows.length) {
     box.innerHTML = '<div class="panel empty-state">该地图 + 阵容暂无记录</div>';
@@ -561,14 +575,14 @@ function renderHistory() {
   }
   const map = mapById(mapId);
   let html = `<div class="panel"><h2>${esc(map.name)} · ${esc(catLabel(cat))}（${rows.length} 条）</h2>`;
-  html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
+  html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>录制时间</th><th>下载</th></tr></thead><tbody>';
   rows.forEach((d, i) => {
     html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
     html += `<td class="rank">${i + 1}</td>`;
     html += `<td>${playerLinks(d.players)}</td>`;
     html += `<td class="num time">${esc(d.time)}</td>`;
     html += `<td class="num">${fmtNum(d.siMin)}</td>`;
-    html += `<td>${formatDate(d.date)}</td>`;
+    html += `<td>${formatDateTime(d)}</td>`;
     html += `<td>${downloadCell(d)}</td>`;
     html += "</tr>";
   });
