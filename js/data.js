@@ -34085,6 +34085,582 @@ const DEMOS = [
   "id": 247
 },
 {
+  "map": "c11m2_offices",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "06:38.66",
+  "siMin": 6.772574,
+  "date": "2026-12-11",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 20,
+      "ci": 37,
+      "tank": 24,
+      "acc": 29.28,
+      "hs": 1.72,
+      "ffGiven": 2,
+      "ffTaken": 0,
+      "alive": "06:38.66",
+      "deaths": 0
+    },
+    {
+      "name": "BOOMER",
+      "steam": "76561198349423029",
+      "si": 13,
+      "ci": 16,
+      "tank": 19,
+      "acc": 28.12,
+      "hs": 1.17,
+      "ffGiven": 4,
+      "ffTaken": 5,
+      "alive": "0:00.00",
+      "deaths": 1
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 53,
+      "ci": 33,
+      "tank": 42,
+      "acc": 37.24,
+      "hs": 3.16,
+      "ffGiven": 5,
+      "ffTaken": 4,
+      "alive": "0:00.00",
+      "deaths": 1
+    },
+    {
+      "name": "Rosexi",
+      "steam": "76561199795201945",
+      "si": 13,
+      "ci": 15,
+      "tank": 15,
+      "acc": 30.99,
+      "hs": 2.14,
+      "ffGiven": 2,
+      "ffTaken": 4,
+      "alive": "06:38.66",
+      "deaths": 0
+    }
+  ],
+  "stats": {
+    "si": [
+      20,
+      13,
+      53,
+      13
+    ],
+    "ci": [
+      37,
+      16,
+      33,
+      15
+    ],
+    "tank": [
+      24,
+      19,
+      42,
+      15
+    ],
+    "acc": [
+      29.28,
+      28.12,
+      37.24,
+      30.99
+    ],
+    "hs": [
+      1.72,
+      1.17,
+      3.16,
+      2.14
+    ],
+    "ffGiven": [
+      2,
+      4,
+      5,
+      2
+    ],
+    "ffTaken": [
+      0,
+      5,
+      4,
+      4
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 12,
+      "hunters": 9,
+      "jockeys": 5,
+      "chargers": 6,
+      "spitters": 8,
+      "totalSI": 45,
+      "siMin": 6.772574,
+      "tanks": 5,
+      "tankMin": 0.752508,
+      "commons": 326,
+      "ciMin": 49.063541
+    },
+    "timeAlive": {
+      "full": "06:38.66",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:00.00",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave"
+        },
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        },
+        {
+          "time": "0:01.03",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-11 20:01:22",
+  "id": 249
+},
+{
+  "map": "c11m3_garage",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "52:31.83",
+  "siMin": 15.990692,
+  "date": "2026-12-11",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 19,
+      "ci": 25,
+      "tank": 30,
+      "acc": 52.75,
+      "hs": 3.21,
+      "ffGiven": 8,
+      "ffTaken": 3,
+      "alive": "52:30.30",
+      "deaths": 1
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 9,
+      "ci": 46,
+      "tank": 25,
+      "acc": 46.54,
+      "hs": 6.17,
+      "ffGiven": 4,
+      "ffTaken": 9,
+      "alive": "52:31.83",
+      "deaths": 0
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "si": 28,
+      "ci": 15,
+      "tank": 19,
+      "acc": 47.11,
+      "hs": 4.14,
+      "ffGiven": 8,
+      "ffTaken": 5,
+      "alive": "52:31.83",
+      "deaths": 1
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "si": 45,
+      "ci": 15,
+      "tank": 26,
+      "acc": 47.99,
+      "hs": 5.63,
+      "ffGiven": 6,
+      "ffTaken": 9,
+      "alive": "52:00.37",
+      "deaths": 1
+    }
+  ],
+  "stats": {
+    "si": [
+      19,
+      9,
+      28,
+      45
+    ],
+    "ci": [
+      25,
+      46,
+      15,
+      15
+    ],
+    "tank": [
+      30,
+      25,
+      19,
+      26
+    ],
+    "acc": [
+      52.75,
+      46.54,
+      47.11,
+      47.99
+    ],
+    "hs": [
+      3.21,
+      6.17,
+      4.14,
+      5.63
+    ],
+    "ffGiven": [
+      8,
+      4,
+      8,
+      6
+    ],
+    "ffTaken": [
+      3,
+      9,
+      5,
+      9
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 4,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 107,
+      "smokers": 173,
+      "hunters": 159,
+      "jockeys": 147,
+      "chargers": 136,
+      "spitters": 118,
+      "totalSI": 840,
+      "siMin": 15.990692,
+      "tanks": 131,
+      "tankMin": 2.493786,
+      "commons": 3910,
+      "ciMin": 74.432861
+    },
+    "timeAlive": {
+      "full": "52:31.83",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 9,
+      "reconnects": 5,
+      "joins": 12,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:36.20",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join"
+        },
+        {
+          "time": "9:58.67",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join"
+        },
+        {
+          "time": "11:21.80",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "join"
+        },
+        {
+          "time": "15:40.27",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "16:29.40",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        },
+        {
+          "time": "16:37.73",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "16:54.63",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "join"
+        },
+        {
+          "time": "18:42.70",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        },
+        {
+          "time": "18:54.83",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "21:21.33",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave"
+        },
+        {
+          "time": "26:37.10",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "join"
+        },
+        {
+          "time": "28:19.93",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        },
+        {
+          "time": "28:38.93",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "28:48.40",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "leave"
+        },
+        {
+          "time": "28:53.93",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "leave"
+        },
+        {
+          "time": "29:56.87",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "join"
+        },
+        {
+          "time": "30:01.63",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        },
+        {
+          "time": "30:54.37",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join"
+        },
+        {
+          "time": "31:11.23",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave"
+        },
+        {
+          "time": "38:40.80",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "join"
+        },
+        {
+          "time": "39:04.97",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave"
+        },
+        {
+          "time": "52:31.83",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        },
+        {
+          "time": "52:31.83",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "52:31.83",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "52:33.87",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch"
+        },
+        {
+          "time": "52:33.87",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "switch"
+        },
+        {
+          "time": "52:33.87",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch"
+        }
+      ]
+    }
+  },
+  "recorded": "2026-12-11 21:31:48",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-213148-c11m3_garage/auto-20261211-213148-c11m3_garage.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261211-213148-c11m3_garage/auto-20261211-213148-c11m3_garage.dem",
+  "id": 250
+},
+{
   "map": "c1m4_atrium",
   "category": "trio",
   "bots": [
