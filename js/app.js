@@ -794,6 +794,175 @@ function renderMap(mapId) {
   });
 }
 
+/* ===================== 玩家查询（最佳时间/玩家统计） ===================== */
+let _playerIndexCache = null;
+function playerIndex() {
+  if (_playerIndexCache) return _playerIndexCache;
+  const map = new Map();
+  for (const d of DEMOS) {
+    for (const p of d.players || []) {
+      if (!p.steam) continue;
+      let item = map.get(p.steam);
+      if (!item) { item = { steam: p.steam, name: p.name, lastKey: "", recs: [] }; map.set(p.steam, item); }
+      item.recs.push(d);
+      const key = (d.recorded || d.date || "") + "|" + String(d.id).padStart(6, "0");
+      if (!item.lastKey || key > item.lastKey) { item.name = p.name; item.lastKey = key; }
+    }
+  }
+  _playerIndexCache = [...map.values()];
+  return _playerIndexCache;
+}
+
+// 支持：Steam 昵称（模糊）、SteamID64（完整或前缀）、Steam 个人资料链接
+function searchPlayers(q) {
+  const query = String(q || "").trim();
+  if (!query) return [];
+  const url = query.match(/steamcommunity\.com\/profiles\/(\d{6,20})/i);
+  if (url) return playerIndex().filter((p) => p.steam === url[1]);
+  if (/^\d{6,20}$/.test(query)) {
+    const exact = playerIndex().filter((p) => p.steam === query);
+    return exact.length ? exact : playerIndex().filter((p) => p.steam.startsWith(query));
+  }
+  const low = query.toLowerCase();
+  return playerIndex().filter((p) => (p.name || "").toLowerCase().includes(low));
+}
+
+function bindQueryRows(box) {
+  box.querySelectorAll(".demo-row").forEach((row) => {
+    row.addEventListener("click", () => openDetail(parseInt(row.dataset.id, 10)));
+  });
+  box.querySelectorAll(".download-link").forEach((a) => {
+    a.addEventListener("click", (e) => e.stopPropagation());
+  });
+}
+
+// —— 最佳时间结果 ——
+function renderBestTimesFor(box, steam64) {
+  const p = playerIndex().find((x) => x.steam === steam64);
+  if (!p) { box.innerHTML = '<div class="panel empty-state">没有找到该玩家的记录</div>'; return; }
+  const catOrder = ["full-team", "trio", "duo", "solo"];
+  const bestByCat = {};
+  const bestByMap = new Map();
+  for (const d of p.recs) {
+    const secs = timeToSeconds(d.time);
+    if (!bestByCat[d.category] || secs > bestByCat[d.category].secs) bestByCat[d.category] = { secs, d };
+    const cur = bestByMap.get(d.map);
+    if (!cur || secs > cur.secs) bestByMap.set(d.map, { secs, d });
+  }
+  const maps = [...bestByMap.entries()].sort((a, b) => b[1].secs - a[1].secs);
+  let html = `<div class="panel"><h2>${esc(p.name)}</h2><div class="kv">`;
+  html += `<div class="item">Steam：<a class="player-link" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">${esc(steam64)}</a></div>`;
+  html += `<div class="item">参与记录：<b>${p.recs.length}</b> 条</div>`;
+  for (const cat of catOrder) {
+    const b = bestByCat[cat];
+    if (!b) continue;
+    html += `<div class="item">${esc(catLabel(cat))}最佳：<b class="time">${esc(b.d.time)}</b> <span class="muted">（${esc(mapById(b.d.map).name)} · ${formatDate(b.d.date)}）</span></div>`;
+  }
+  html += `<div class="item"><a class="player-link" href="#player=${encodeURIComponent(steam64)}">查看完整玩家页（含全部记录）→</a></div>`;
+  html += `</div></div>`;
+  html += `<div class="panel"><h2>各地图最佳</h2><div class="table-wrap"><table><thead><tr><th>地图</th><th class="num">最佳时间</th><th>阵容</th><th>日期</th><th>下载</th></tr></thead><tbody>`;
+  for (const [mapId, b] of maps) {
+    const m = mapById(mapId);
+    html += `<tr data-id="${b.d.id}" class="demo-row" style="cursor:pointer"><td>${esc(m.name)}</td><td class="num time">${esc(b.d.time)}</td><td>${esc(catLabel(b.d.category))}</td><td>${formatDate(b.d.date)}</td><td>${downloadCell(b.d)}</td></tr>`;
+  }
+  html += `</tbody></table></div></div>`;
+  box.innerHTML = html;
+  bindQueryRows(box);
+}
+
+// —— 玩家统计结果 ——
+function renderPlayerStatsFor(box, steam64) {
+  const p = playerIndex().find((x) => x.steam === steam64);
+  if (!p) { box.innerHTML = '<div class="panel empty-state">没有找到该玩家的记录</div>'; return; }
+  let nValid = 0, totalAlive = 0, siMinSum = 0, siMinMax = 0, accSum = 0, accCnt = 0, hsSum = 0, hsCnt = 0;
+  let ffGiven = 0, ffTaken = 0;
+  const med = { kits: 0, pills: 0, defibs: 0, defibUsed: 0, adr: 0 };
+  const thr = { m: 0, p: 0, b: 0 };
+  const catCount = {};
+  const mapCount = new Map();
+  let bestSecs = 0, bestRec = null;
+  for (const d of p.recs) {
+    const idx = (d.players || []).findIndex((x) => x.steam === steam64);
+    if (idx < 0) continue;
+    nValid++;
+    const pl = d.players[idx];
+    totalAlive += timeToSeconds(pl.alive);
+    siMinSum += d.siMin || 0;
+    if ((d.siMin || 0) > siMinMax) siMinMax = d.siMin || 0;
+    if (pl.acc) { accSum += pl.acc; accCnt++; }
+    if (pl.hs) { hsSum += pl.hs; hsCnt++; }
+    ffGiven += pl.ffGiven || 0;
+    ffTaken += pl.ffTaken || 0;
+    const m = (d.stats && d.stats.med && d.stats.med[idx]) || {};
+    med.kits += m.kits || 0; med.pills += m.pills || 0; med.defibs += m.defibs || 0; med.defibUsed += m.defibUsed || 0; med.adr += m.adr || 0;
+    const th = (d.stats && d.stats.throwables && d.stats.throwables[idx]) || {};
+    thr.m += th.m || 0; thr.p += th.p || 0; thr.b += th.b || 0;
+    catCount[d.category] = (catCount[d.category] || 0) + 1;
+    mapCount.set(d.map, (mapCount.get(d.map) || 0) + 1);
+    const secs = timeToSeconds(d.time);
+    if (secs > bestSecs) { bestSecs = secs; bestRec = d; }
+  }
+  const rankBand = bestSecs > 0 ? Math.floor(bestSecs / 600) * 10 : null;
+  let html = `<div class="panel"><h2>${esc(p.name)}</h2><div class="kv">`;
+  html += `<div class="item">Steam：<a class="player-link" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">${esc(steam64)}</a></div>`;
+  html += `<div class="item">参与记录：<b>${nValid}</b> 条</div>`;
+  html += `<div class="item">总存活时长：<b>${secondsToTimeStr(totalAlive)}</b></div>`;
+  html += `<div class="item">平均 SI/min：<b>${fmtNum(siMinSum / Math.max(nValid, 1))}</b>　最高 SI/min：<b>${fmtNum(siMinMax)}</b></div>`;
+  if (bestRec) html += `<div class="item">最高成绩：<b class="time">${esc(bestRec.time)}</b>（${esc(catLabel(bestRec.category))} · ${esc(mapById(bestRec.map).name)}）</div>`;
+  if (rankBand !== null) html += `<div class="item">荣誉段位：<b>${rankBand === 0 ? "10 分钟以下" : rankBand + "s 段（" + rankBand + "~" + (rankBand + 9) + " 分钟）"}</b></div>`;
+  html += `<div class="item">平均命中率：<b>${accCnt ? fmtNum(accSum / accCnt) : "-"}%</b>　平均爆头率：<b>${hsCnt ? fmtNum(hsSum / hsCnt) : "-"}%</b></div>`;
+  html += `<div class="item">友伤：造成 <b>${ffGiven}</b>　承受 <b>${ffTaken}</b></div>`;
+  html += `</div></div>`;
+  const cats = ["full-team", "trio", "duo", "solo"].filter((c) => catCount[c]);
+  if (cats.length) {
+    html += `<div class="panel"><h2>阵容分布</h2><div class="kv">`;
+    for (const c of cats) html += `<div class="item">${esc(catLabel(c))}：<b>${catCount[c]}</b> 场</div>`;
+    html += `</div></div>`;
+  }
+  html += `<div class="panel"><h2>物品 / 投掷物使用</h2><div class="kv">`;
+  html += `<div class="item">医疗包：<b>${med.kits}</b>　药丸：<b>${med.pills}</b>　肾上腺素：<b>${med.adr}</b></div>`;
+  html += `<div class="item">电击器：使用 <b>${med.defibUsed}</b>　被救 <b>${med.defibs}</b></div>`;
+  html += `<div class="item">投掷物：燃烧瓶 <b>${thr.m}</b>　土制 <b>${thr.p}</b>　胆汁 <b>${thr.b}</b></div>`;
+  html += `</div></div>`;
+  if (mapCount.size) {
+    const maps = [...mapCount.entries()].sort((a, b) => b[1] - a[1]);
+    html += `<div class="panel"><h2>地图场次</h2><div class="kv">`;
+    for (const [mapId, n] of maps.slice(0, 12)) {
+      html += `<div class="item"><a class="map-link" href="#map=${encodeURIComponent(mapId)}" data-map="${esc(mapId)}">${esc(mapById(mapId).name)}</a>：<b>${n}</b> 场</div>`;
+    }
+    html += `</div></div>`;
+  }
+  html += `<p><a class="player-link" href="#player=${encodeURIComponent(steam64)}">查看完整玩家页 →</a></p>`;
+  box.innerHTML = html;
+  bindQueryRows(box);
+}
+
+// —— 搜索框绑定 ——
+function bindPlayerQuery(inputId, btnId, resultId, renderer) {
+  const input = $("#" + inputId), btn = $("#" + btnId), box = $("#" + resultId);
+  if (!input || !btn || !box) return;
+  const run = () => {
+    const results = searchPlayers(input.value);
+    if (!results.length) {
+      box.innerHTML = '<div class="panel empty-state">没有找到匹配的玩家。可输入 Steam 昵称、SteamID64（17 位数字）或 Steam 个人资料链接（/profiles/数字）。</div>';
+      return;
+    }
+    if (results.length === 1) { renderer(box, results[0].steam); return; }
+    results.sort((a, b) => b.recs.length - a.recs.length);
+    let html = `<div class="panel"><h2>匹配到 ${results.length} 位玩家，点选查看</h2><div class="kv">`;
+    for (const r of results.slice(0, 50)) {
+      html += `<div class="item"><a class="player-link" href="#" data-query-player="${esc(r.steam)}">${esc(r.name)}</a> <span class="muted">${r.recs.length} 条记录 · ${esc(r.steam)}</span></div>`;
+    }
+    html += `</div></div>`;
+    box.innerHTML = html;
+    box.querySelectorAll("[data-query-player]").forEach((a) => {
+      a.addEventListener("click", (e) => { e.preventDefault(); renderer(box, a.dataset.queryPlayer); });
+    });
+  };
+  btn.addEventListener("click", run);
+  input.addEventListener("keydown", (e) => { if (e.key === "Enter") run(); });
+}
+
 /* ===================== 玩家/地图路由 ===================== */
 function applyRoute() {
   const h = (location.hash || "").replace(/^#/, "");
@@ -902,4 +1071,7 @@ document.addEventListener("DOMContentLoaded", () => {
   safe(() => $("#backFromPlayer").addEventListener("click", () => { location.hash = ""; showView("archive"); }), "bindBackPlayer");
   safe(() => $("#backFromMap").addEventListener("click", () => { location.hash = ""; showView("archive"); }), "bindBackMap");
   safe(applyRoute, "applyRoute");
+  // 玩家查询（最佳时间/玩家统计）
+  safe(() => bindPlayerQuery("bestTimesInput", "bestTimesSearch", "bestTimesResults", renderBestTimesFor), "bindBestTimes");
+  safe(() => bindPlayerQuery("playerStatsInput", "playerStatsSearch", "playerStatsResults", renderPlayerStatsFor), "bindPlayerStats");
 });
