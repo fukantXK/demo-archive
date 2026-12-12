@@ -165,6 +165,18 @@ td.time, .time { font-family: "SFMono-Regular", Consolas, "Liberation Mono", mon
   text-transform: uppercase; letter-spacing: 0.08em;
 }
 
+/* 地图缩略图（详情页/地图页） */
+.map-hero {
+  margin: 0 0 16px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  max-width: 560px;
+  background: var(--bg-panel);
+  line-height: 0;
+}
+.map-hero img { display: block; width: 100%; height: auto; }
+
 /* ===================== 详情 ===================== */
 .detail-head {
   display: flex; flex-wrap: wrap; gap: 14px; align-items: center;

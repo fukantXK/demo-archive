@@ -24,6 +24,12 @@ function mapById(id) {
   return { campaign: "未知", name: id, id };
 }
 
+// 地图缩略图（img/maps/<id>.jpg，缺失时回退 generic.jpg）
+function mapImageHtml(mapId, extraClass = "") {
+  const m = mapById(mapId);
+  return `<div class="map-hero ${extraClass}"><img src="img/maps/${esc(mapId)}.jpg" alt="${esc(m.name)}" loading="lazy" onerror="this.onerror=null;this.src='img/maps/generic.jpg';"></div>`;
+}
+
 function timeToSeconds(t) {
   const m = String(t).match(/^(\d+):(\d+(?:\.\d+)?)$/);
   return m ? parseInt(m[1], 10) * 60 + parseFloat(m[2]) : 0;
@@ -361,6 +367,7 @@ function openDetail(id) {
   html += `<div class="detail-meta"><span class="map-link" data-map="${esc(d.map)}" style="cursor:pointer" title="查看地图页">${esc(map.campaign)} / ${esc(map.name)}</span> · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · 录制时间 ${formatDateTime(d)}</div>`;
   html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
+  html += mapImageHtml(d.map);
 
   html += '<div class="detail-grid">';
   // 玩家统计
@@ -812,13 +819,14 @@ function renderMap(mapId) {
   const recs = DEMOS.filter((d) => d.map === mapId)
     .sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time) || demoInstant(b) - demoInstant(a) || b.id - a.id);
   if (!recs.length) {
-    box.innerHTML = '<div class="panel empty-state">该地图暂无记录</div>';
+    box.innerHTML = mapImageHtml(mapId) + '<div class="panel empty-state">该地图暂无记录</div>';
     return;
   }
   const catOrder = ["full-team", "trio", "duo", "solo"];
   let html = "";
   html += `<div class="page-title" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span>${esc(m.name)}</span>`;
   html += `<button class="btn ghost" data-archive-map="${esc(mapId)}">在存档中筛选此地图</button></div>`;
+  html += mapImageHtml(mapId);
   html += `<div class="panel"><div class="kv"><div class="item">战役：<b>${esc(m.campaign)}</b></div><div class="item">记录数：<b>${recs.length}</b> 条</div></div></div>`;
   for (const cat of catOrder) {
     const rows = recs.filter((d) => d.category === cat);
