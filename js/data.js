@@ -77965,7 +77965,7 @@ const DEMOS = [
       {
         "t": "06:20.27",
         "secs": 380.27,
-        "user": "绂诲潥鐧?",
+        "user": "离坚白",
         "userSteam": "76561199202486717",
         "item": "pill"
       },
@@ -77979,10 +77979,10 @@ const DEMOS = [
       {
         "t": "07:12.87",
         "secs": 432.87,
-        "user": "绂诲潥鐧?",
+        "user": "离坚白",
         "userSteam": "76561199202486717",
         "item": "kit",
-        "target": "绂诲潥鐧?",
+        "target": "离坚白",
         "targetSteam": "76561199202486717",
         "prop": "m_iHealth",
         "before": 4.0,
@@ -78017,7 +78017,7 @@ const DEMOS = [
       {
         "t": "17:46.43",
         "secs": 1066.43,
-        "user": "绂诲潥鐧?",
+        "user": "离坚白",
         "userSteam": "76561199202486717",
         "item": "molotov"
       }
@@ -78026,14 +78026,14 @@ const DEMOS = [
       {
         "t": "00:50.33",
         "secs": 50.33,
-        "player": "绂诲潥鐧?",
+        "player": "离坚白",
         "steam": "76561199202486717",
         "event": "respawn"
       },
       {
         "t": "05:00.30",
         "secs": 300.3,
-        "player": "绂诲潥鐧?",
+        "player": "离坚白",
         "steam": "76561199202486717",
         "event": "respawn"
       },
@@ -78082,7 +78082,7 @@ const DEMOS = [
       {
         "t": "17:48.50",
         "secs": 1068.5,
-        "player": "绂诲潥鐧?",
+        "player": "离坚白",
         "steam": "76561199202486717",
         "event": "incap"
       }
@@ -78121,7 +78121,7 @@ const DEMOS = [
       {
         "t": "00:49.73",
         "ent": 10,
-        "owner": "绂诲潥鐧?",
+        "owner": "离坚白",
         "ownerSteam": "76561199202486717",
         "takeover": true
       },
@@ -78146,7 +78146,7 @@ const DEMOS = [
       {
         "t": "05:02.97",
         "secs": 302.96679501499995,
-        "player": "绂诲潥鐧?",
+        "player": "离坚白",
         "steam": "76561199202486717",
         "kind": "hunter",
         "end": "05:04.90",
@@ -78191,7 +78191,7 @@ const DEMOS = [
       {
         "t": "12:38.40",
         "secs": 758.4001511199999,
-        "player": "绂诲潥鐧?",
+        "player": "离坚白",
         "steam": "76561199202486717",
         "kind": "smoker",
         "end": "12:39.30",
