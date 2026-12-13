@@ -1006,7 +1006,7 @@ function abilityCardsHtml(steam64) {
   return html + `</div>`;
 }
 
-// 能力排行：8 项能力完整榜单（玩家生涯平均；稳健反向），卡片内可滚动
+// 能力排行：8 项能力各 Top 10（点能力名进入完整榜单）
 function renderAbilities() {
   const box = $("#abilityRankGrid");
   if (!box) return;
@@ -1017,12 +1017,50 @@ function renderAbilities() {
     const valid = players.filter((p) => p.a[key] != null);
     const rows = valid
       .slice()
-      .sort((x, y) => (key === "steady" ? x.a[key] - y.a[key] : y.a[key] - x.a[key]));
+      .sort((x, y) => (key === "steady" ? x.a[key] - y.a[key] : y.a[key] - x.a[key]))
+      .slice(0, 10);
     const list = rows.map((p, i) =>
       `<li class="ar-row"><span class="ar-rank">${i + 1}</span><a class="ar-name" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a><span class="ar-games">${p.a.n || 0} 场</span><span class="ar-val">${esc(fmtAbility(key, p.a[key]))}</span></li>`
     ).join("");
-    return `<div class="ar-card"><div class="ar-head"><span class="ar-title">${esc(label)}</span><span class="ar-desc">${esc(desc)}</span></div><ol class="ar-list">${list}</ol><div class="ar-foot">共 ${valid.length} 位玩家有数据</div></div>`;
+    return `<div class="ar-card"><div class="ar-head"><div class="ar-head-row"><a class="ar-title-link" href="#ability=${key}" data-ability="${esc(key)}" title="查看${esc(label)}完整榜单">${esc(label)}</a><a class="ar-more" href="#ability=${key}" data-ability="${esc(key)}">完整榜单 →</a></div><span class="ar-desc">${esc(desc)}</span></div><ol class="ar-list">${list}</ol><div class="ar-foot">共 ${valid.length} 位玩家有数据</div></div>`;
   }).join("");
+}
+
+// 单项能力完整榜单（点击能力名进入）
+function renderAbilityDetail(key) {
+  const box = $("#abilityDetailContent");
+  if (!box) return;
+  const meta = ABILITY_META.find((x) => x[0] === key);
+  if (!meta) {
+    box.innerHTML = '<div class="panel empty-state">未知能力</div>';
+    return;
+  }
+  const label = meta[1], desc = meta[2];
+  const players = playerIndex()
+    .map((p) => ({ steam: p.steam, name: p.name, a: playerAbilityRaw(p.steam) }))
+    .filter((p) => p.a);
+  const valid = players.filter((p) => p.a[key] != null);
+  const reverse = key === "steady";
+  valid.sort((x, y) => (reverse ? x.a[key] - y.a[key] : y.a[key] - x.a[key]));
+  const avgs = abilityAvg();
+  const avgVal = avgs[key];
+  const best = valid.length ? valid[0].a[key] : null;
+  const worst = valid.length ? valid[valid.length - 1].a[key] : null;
+
+  let html = `<h1 class="page-title">${esc(label)}排行榜</h1>`;
+  html += `<p class="page-desc">${esc(desc)}　共 ${valid.length} 位玩家有数据（按生涯平均，${reverse ? "越低越好" : "越高越好"}）。全站平均：<b>${esc(fmtAbility(key, avgVal))}</b></p>`;
+  html += `<div class="panel"><div class="table-wrap"><table><thead><tr><th class="num">#</th><th>玩家</th><th class="num">场次</th><th class="num">${esc(label)}</th></tr></thead><tbody>`;
+  for (let i = 0; i < valid.length; i++) {
+    const p = valid[i];
+    html += `<tr><td class="num">${i + 1}</td><td><a class="player-link" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a></td><td class="num">${p.a.n || 0}</td><td class="num">${esc(fmtAbility(key, p.a[key]))}</td></tr>`;
+  }
+  html += `</tbody></table></div></div>`;
+  box.innerHTML = html;
+}
+
+function openAbility(key) {
+  location.hash = "ability=" + encodeURIComponent(key);
+  applyRoute();
 }
 
 // 能力百分位（跨全站玩家）
@@ -1493,6 +1531,13 @@ function applyRoute() {
     showView("map");
     return true;
   }
+  if (h.startsWith("ability=")) {
+    const s = decodeURIComponent(h.slice(8));
+    if (!s) return false;
+    renderAbilityDetail(s);
+    showView("ability");
+    return true;
+  }
   return false;
 }
 
@@ -1520,6 +1565,13 @@ document.addEventListener("click", (e) => {
     e.preventDefault();
     e.stopPropagation();
     openMap(mp.dataset.map);
+    return;
+  }
+  const ab = e.target.closest("[data-ability]");
+  if (ab) {
+    e.preventDefault();
+    e.stopPropagation();
+    openAbility(ab.dataset.ability);
     return;
   }
   const am = e.target.closest("[data-archive-map]");
@@ -1584,6 +1636,7 @@ document.addEventListener("DOMContentLoaded", () => {
   safe(() => window.addEventListener("hashchange", applyRoute), "bindHashRoute");
   safe(() => $("#backFromPlayer").addEventListener("click", () => goBack()), "bindBackPlayer");
   safe(() => $("#backFromMap").addEventListener("click", () => goBack()), "bindBackMap");
+  safe(() => $("#backFromAbility").addEventListener("click", () => goBack()), "bindBackAbility");
   safe(applyRoute, "applyRoute");
   // 玩家查询（最佳时间/玩家统计）
   safe(() => bindPlayerQuery("bestTimesInput", "bestTimesSearch", "bestTimesResults", renderBestTimesFor), "bindBestTimes");
