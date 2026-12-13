@@ -375,6 +375,24 @@ function openDetail(id) {
   d.players.forEach((p, i) => {
     html += `<tr><td>${esc(p.name)}</td><td class="num">${(s.si && s.si[i] !== undefined ? fmtNum(s.si[i]) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? fmtNum(s.ci[i]) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? fmtNum(s.tank[i]) : "-")}%</td></tr>`;
   });
+  // 中途加入的玩家没有统计报告：补一行「未统计」显示剩余百分比，避免三列加和不到 100%
+  const statNames = new Set((d.players || []).map((p) => p.name));
+  const tlConn = (d.stats && d.stats.connections && d.stats.connections.timeline) || [];
+  const midNames = [];
+  for (const t of tlConn) {
+    if ((t.action === "join" || t.action === "switch") && t.name && !statNames.has(t.name) && !midNames.includes(t.name)) {
+      midNames.push(t.name);
+    }
+  }
+  const sumOf = (arr) => (arr || []).reduce((acc, v) => acc + (typeof v === "number" ? v : 0), 0);
+  const siRest = 100 - sumOf(s.si), ciRest = 100 - sumOf(s.ci), tankRest = 100 - sumOf(s.tank);
+  if (midNames.length || siRest > 0.5 || ciRest > 0.5 || tankRest > 0.5) {
+    const label = midNames.length
+      ? `中途玩家（未统计）<br><small class="muted">${midNames.map(esc).join("、")}</small>`
+      : "中途玩家（未统计）";
+    const cell = (rest) => (rest > 0.5 ? fmtNum(rest) + "%" : "-");
+    html += `<tr><td>${label}</td><td class="num">${cell(siRest)}</td><td class="num">${cell(ciRest)}</td><td class="num">${cell(tankRest)}</td></tr>`;
+  }
   html += "</tbody></table></div></div>";
 
   // 敌怪击杀（特感细分 + 普通感染者 + 坦克）
