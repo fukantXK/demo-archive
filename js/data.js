@@ -522,6 +522,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:00.46",
       "deaths": 0,
+      "tankDmg": 7304,
+      "hitPerMin": 17.57,
       "kills": {
         "hunter": 5,
         "smoker": 1,
@@ -533,9 +535,7 @@ const DEMOS = [
         "common": 134,
         "tank": 1,
         "total": 149
-      },
-      "tankDmg": 7304,
-      "hitPerMin": 17.57
+      }
     }
   ],
   "stats": {
@@ -732,6 +732,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:25.26",
       "deaths": 0,
+      "tankDmg": 7307,
+      "hitPerMin": 20.25,
       "kills": {
         "hunter": 4,
         "smoker": 3,
@@ -743,9 +745,7 @@ const DEMOS = [
         "common": 193,
         "tank": 2,
         "total": 216
-      },
-      "tankDmg": 7307,
-      "hitPerMin": 20.25
+      }
     }
   ],
   "stats": {
@@ -1001,6 +1001,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "34:13.60",
       "deaths": 0,
+      "tankDmg": 96458,
+      "hitPerMin": 62.61,
       "kills": {
         "hunter": 35,
         "smoker": 24,
@@ -1012,9 +1014,7 @@ const DEMOS = [
         "common": 853,
         "tank": 26,
         "total": 1041
-      },
-      "tankDmg": 96458,
-      "hitPerMin": 62.61
+      }
     },
     {
       "name": "Vanilla",
@@ -1028,6 +1028,8 @@ const DEMOS = [
       "ffTaken": 13,
       "alive": "31:19.13",
       "deaths": 1,
+      "tankDmg": 71660,
+      "hitPerMin": 35.85,
       "kills": {
         "hunter": 18,
         "smoker": 11,
@@ -1039,9 +1041,7 @@ const DEMOS = [
         "common": 95,
         "tank": 23,
         "total": 207
-      },
-      "tankDmg": 71660,
-      "hitPerMin": 35.85
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -1055,6 +1055,8 @@ const DEMOS = [
       "ffTaken": 64,
       "alive": "33:36.53",
       "deaths": 1,
+      "tankDmg": 79042,
+      "hitPerMin": 52.8,
       "kills": {
         "hunter": 27,
         "smoker": 30,
@@ -1066,9 +1068,7 @@ const DEMOS = [
         "common": 929,
         "tank": 16,
         "total": 1107
-      },
-      "tankDmg": 79042,
-      "hitPerMin": 52.8
+      }
     },
     {
       "name": "小龙虾",
@@ -1082,6 +1082,8 @@ const DEMOS = [
       "ffTaken": 6,
       "alive": "33:16.60",
       "deaths": 1,
+      "tankDmg": 44930,
+      "hitPerMin": 34.65,
       "kills": {
         "hunter": 41,
         "smoker": 35,
@@ -1094,8 +1096,7 @@ const DEMOS = [
         "tank": 8,
         "total": 435
       },
-      "tankDmg": 44930,
-      "hitPerMin": 34.65
+      "reconnect": "9:09.67"
     }
   ],
   "stats": {
@@ -2332,6 +2333,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "07:08.36",
       "deaths": 0,
+      "tankDmg": 21220,
+      "hitPerMin": 107.29,
       "kills": {
         "hunter": 18,
         "smoker": 10,
@@ -2343,9 +2346,7 @@ const DEMOS = [
         "common": 351,
         "tank": 6,
         "total": 423
-      },
-      "tankDmg": 21220,
-      "hitPerMin": 107.29
+      }
     }
   ],
   "stats": {
@@ -2672,6 +2673,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:59.66",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 100.59,
       "kills": {
         "hunter": 8,
         "smoker": 8,
@@ -2683,9 +2686,7 @@ const DEMOS = [
         "common": 344,
         "tank": 4,
         "total": 395
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 100.59
+      }
     }
   ],
   "stats": {
@@ -3403,6 +3404,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "12:11.10",
       "deaths": 0,
+      "tankDmg": 45437,
+      "hitPerMin": 102.01,
       "kills": {
         "hunter": 25,
         "smoker": 25,
@@ -3414,9 +3417,7 @@ const DEMOS = [
         "common": 688,
         "tank": 10,
         "total": 837
-      },
-      "tankDmg": 45437,
-      "hitPerMin": 102.01
+      }
     }
   ],
   "stats": {
@@ -4120,6 +4121,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:01.06",
       "deaths": 0,
+      "tankDmg": 16112,
+      "hitPerMin": 105.02,
       "kills": {
         "hunter": 11,
         "smoker": 10,
@@ -4131,9 +4134,7 @@ const DEMOS = [
         "common": 357,
         "tank": 4,
         "total": 413
-      },
-      "tankDmg": 16112,
-      "hitPerMin": 105.02
+      }
     }
   ],
   "stats": {
@@ -4354,6 +4355,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:15.39",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 100.85,
       "kills": {
         "hunter": 8,
         "smoker": 11,
@@ -4365,9 +4368,7 @@ const DEMOS = [
         "common": 326,
         "tank": 4,
         "total": 385
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 100.85
+      }
     }
   ],
   "stats": {
@@ -4908,6 +4909,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "11:54.23",
       "deaths": 0,
+      "tankDmg": 45767,
+      "hitPerMin": 107.36,
       "kills": {
         "hunter": 23,
         "smoker": 36,
@@ -4919,9 +4922,7 @@ const DEMOS = [
         "common": 668,
         "tank": 11,
         "total": 821
-      },
-      "tankDmg": 45767,
-      "hitPerMin": 107.36
+      }
     }
   ],
   "stats": {
@@ -5427,6 +5428,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:33.46",
       "deaths": 1,
+      "tankDmg": 16000,
+      "hitPerMin": 113.35,
       "kills": {
         "hunter": 12,
         "smoker": 8,
@@ -5438,9 +5441,7 @@ const DEMOS = [
         "common": 341,
         "tank": 4,
         "total": 398
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 113.35
+      }
     }
   ],
   "stats": {
@@ -5910,6 +5911,8 @@ const DEMOS = [
       "ffTaken": 16,
       "alive": "40:14.27",
       "deaths": 1,
+      "tankDmg": 32011,
+      "hitPerMin": 42.44,
       "kills": {
         "hunter": 30,
         "smoker": 6,
@@ -5921,9 +5924,7 @@ const DEMOS = [
         "common": 1054,
         "tank": 9,
         "total": 1153
-      },
-      "tankDmg": 32011,
-      "hitPerMin": 42.44
+      }
     },
     {
       "name": "Eternity",
@@ -5937,6 +5938,8 @@ const DEMOS = [
       "ffTaken": 17,
       "alive": "38:15.57",
       "deaths": 1,
+      "tankDmg": 27992,
+      "hitPerMin": 32.03,
       "kills": {
         "hunter": 8,
         "smoker": 16,
@@ -5948,9 +5951,7 @@ const DEMOS = [
         "common": 555,
         "tank": 6,
         "total": 633
-      },
-      "tankDmg": 27992,
-      "hitPerMin": 32.03
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -5964,6 +5965,8 @@ const DEMOS = [
       "ffTaken": 13,
       "alive": "39:24.63",
       "deaths": 1,
+      "tankDmg": 21348,
+      "hitPerMin": 34.37,
       "kills": {
         "hunter": 10,
         "smoker": 9,
@@ -5975,9 +5978,7 @@ const DEMOS = [
         "common": 593,
         "tank": 7,
         "total": 676
-      },
-      "tankDmg": 21348,
-      "hitPerMin": 34.37
+      }
     },
     {
       "name": "无云",
@@ -5991,6 +5992,8 @@ const DEMOS = [
       "ffTaken": 28,
       "alive": "41:53.70",
       "deaths": 0,
+      "tankDmg": 19511,
+      "hitPerMin": 33.85,
       "kills": {
         "hunter": 22,
         "smoker": 29,
@@ -6002,9 +6005,7 @@ const DEMOS = [
         "common": 642,
         "tank": 3,
         "total": 777
-      },
-      "tankDmg": 19511,
-      "hitPerMin": 33.85
+      }
     }
   ],
   "stats": {
@@ -6906,6 +6907,8 @@ const DEMOS = [
       "ffTaken": 13,
       "alive": "49:13.13",
       "deaths": 0,
+      "tankDmg": 36578,
+      "hitPerMin": 37.69,
       "kills": {
         "hunter": 27,
         "smoker": 6,
@@ -6917,9 +6920,7 @@ const DEMOS = [
         "common": 1061,
         "tank": 9,
         "total": 1165
-      },
-      "tankDmg": 36578,
-      "hitPerMin": 37.69
+      }
     },
     {
       "name": "Eternity",
@@ -6933,6 +6934,8 @@ const DEMOS = [
       "ffTaken": 10,
       "alive": "45:03.40",
       "deaths": 1,
+      "tankDmg": 33366,
+      "hitPerMin": 37.67,
       "kills": {
         "hunter": 11,
         "smoker": 15,
@@ -6944,9 +6947,7 @@ const DEMOS = [
         "common": 752,
         "tank": 10,
         "total": 859
-      },
-      "tankDmg": 33366,
-      "hitPerMin": 37.67
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -6960,6 +6961,8 @@ const DEMOS = [
       "ffTaken": 14,
       "alive": "46:06.10",
       "deaths": 1,
+      "tankDmg": 28424,
+      "hitPerMin": 34.48,
       "kills": {
         "hunter": 13,
         "smoker": 14,
@@ -6971,9 +6974,7 @@ const DEMOS = [
         "common": 694,
         "tank": 11,
         "total": 791
-      },
-      "tankDmg": 28424,
-      "hitPerMin": 34.48
+      }
     },
     {
       "name": "无云",
@@ -6987,6 +6988,8 @@ const DEMOS = [
       "ffTaken": 18,
       "alive": "47:35.60",
       "deaths": 1,
+      "tankDmg": 26120,
+      "hitPerMin": 35.82,
       "kills": {
         "hunter": 25,
         "smoker": 38,
@@ -6998,9 +7001,7 @@ const DEMOS = [
         "common": 657,
         "tank": 0,
         "total": 823
-      },
-      "tankDmg": 26120,
-      "hitPerMin": 35.82
+      }
     }
   ],
   "stats": {
@@ -8364,6 +8365,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "04:39.26",
       "deaths": 0,
+      "tankDmg": 12304,
+      "hitPerMin": 109.36,
       "kills": {
         "hunter": 8,
         "smoker": 5,
@@ -8375,9 +8378,7 @@ const DEMOS = [
         "common": 273,
         "tank": 3,
         "total": 312
-      },
-      "tankDmg": 12304,
-      "hitPerMin": 109.36
+      }
     }
   ],
   "stats": {
@@ -8860,12 +8861,14 @@ const DEMOS = [
       "si": 100,
       "ci": 100,
       "tank": 100,
-      "acc": 53,
+      "acc": 53.0,
       "hs": 5.13,
       "ffGiven": 0,
       "ffTaken": 0,
       "alive": "05:28.00",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 111.59,
       "kills": {
         "hunter": 7,
         "smoker": 11,
@@ -8877,9 +8880,7 @@ const DEMOS = [
         "common": 303,
         "tank": 4,
         "total": 358
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 111.59
+      }
     }
   ],
   "stats": {
@@ -8893,7 +8894,7 @@ const DEMOS = [
       100
     ],
     "acc": [
-      53
+      53.0
     ],
     "hs": [
       5.13
@@ -9286,6 +9287,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "04:49.76",
       "deaths": 0,
+      "tankDmg": 12922,
+      "hitPerMin": 109.12,
       "kills": {
         "hunter": 10,
         "smoker": 7,
@@ -9297,9 +9300,7 @@ const DEMOS = [
         "common": 290,
         "tank": 3,
         "total": 335
-      },
-      "tankDmg": 12922,
-      "hitPerMin": 109.12
+      }
     }
   ],
   "stats": {
@@ -9816,6 +9817,8 @@ const DEMOS = [
       "ffTaken": 59,
       "alive": "12:29.17",
       "deaths": 1,
+      "tankDmg": 98290,
+      "hitPerMin": 64.32,
       "kills": {
         "hunter": 40,
         "smoker": 17,
@@ -9827,9 +9830,7 @@ const DEMOS = [
         "common": 928,
         "tank": 25,
         "total": 1098
-      },
-      "tankDmg": 98290,
-      "hitPerMin": 64.32
+      }
     },
     {
       "name": "仙人",
@@ -9843,6 +9844,8 @@ const DEMOS = [
       "ffTaken": 44,
       "alive": "32:31.33",
       "deaths": 1,
+      "tankDmg": 64584,
+      "hitPerMin": 77.3,
       "kills": {
         "hunter": 41,
         "smoker": 34,
@@ -9854,9 +9857,7 @@ const DEMOS = [
         "common": 717,
         "tank": 20,
         "total": 902
-      },
-      "tankDmg": 64584,
-      "hitPerMin": 77.3
+      }
     },
     {
       "name": "爆刘继芬",
@@ -9865,11 +9866,13 @@ const DEMOS = [
       "ci": 20,
       "tank": 18,
       "acc": 34.88,
-      "hs": 4,
+      "hs": 4.0,
       "ffGiven": 21,
       "ffTaken": 12,
       "alive": "30:39.30",
       "deaths": 1,
+      "tankDmg": 56099,
+      "hitPerMin": 63.56,
       "kills": {
         "hunter": 28,
         "smoker": 13,
@@ -9881,9 +9884,7 @@ const DEMOS = [
         "common": 739,
         "tank": 7,
         "total": 852
-      },
-      "tankDmg": 56099,
-      "hitPerMin": 63.56
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -9897,6 +9898,8 @@ const DEMOS = [
       "ffTaken": 52,
       "alive": "33:02.36",
       "deaths": 0,
+      "tankDmg": 88086,
+      "hitPerMin": 105.12,
       "kills": {
         "hunter": 24,
         "smoker": 22,
@@ -9908,9 +9911,7 @@ const DEMOS = [
         "common": 1261,
         "tank": 24,
         "total": 1436
-      },
-      "tankDmg": 88086,
-      "hitPerMin": 105.12
+      }
     }
   ],
   "stats": {
@@ -9941,7 +9942,7 @@ const DEMOS = [
     "hs": [
       9.4,
       2.87,
-      4,
+      4.0,
       3.28
     ],
     "ffGiven": [
@@ -11230,6 +11231,8 @@ const DEMOS = [
       "ffTaken": 39,
       "alive": "38:00.43",
       "deaths": 1,
+      "tankDmg": 119916,
+      "hitPerMin": 65.29,
       "kills": {
         "hunter": 35,
         "smoker": 31,
@@ -11241,9 +11244,7 @@ const DEMOS = [
         "common": 1257,
         "tank": 40,
         "total": 1465
-      },
-      "tankDmg": 119916,
-      "hitPerMin": 65.29
+      }
     },
     {
       "name": "仙人",
@@ -11257,6 +11258,8 @@ const DEMOS = [
       "ffTaken": 20,
       "alive": "35:03.50",
       "deaths": 1,
+      "tankDmg": 74336,
+      "hitPerMin": 80.47,
       "kills": {
         "hunter": 45,
         "smoker": 54,
@@ -11268,9 +11271,7 @@ const DEMOS = [
         "common": 926,
         "tank": 20,
         "total": 1163
-      },
-      "tankDmg": 74336,
-      "hitPerMin": 80.47
+      }
     },
     {
       "name": "爆刘继芬",
@@ -11284,6 +11285,8 @@ const DEMOS = [
       "ffTaken": 29,
       "alive": "38:01.17",
       "deaths": 1,
+      "tankDmg": 69806,
+      "hitPerMin": 73.78,
       "kills": {
         "hunter": 26,
         "smoker": 25,
@@ -11295,9 +11298,7 @@ const DEMOS = [
         "common": 900,
         "tank": 13,
         "total": 1040
-      },
-      "tankDmg": 69806,
-      "hitPerMin": 73.78
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -11311,6 +11312,8 @@ const DEMOS = [
       "ffTaken": 24,
       "alive": "38:15.70",
       "deaths": 0,
+      "tankDmg": 103355,
+      "hitPerMin": 99.53,
       "kills": {
         "hunter": 20,
         "smoker": 32,
@@ -11322,9 +11325,7 @@ const DEMOS = [
         "common": 1345,
         "tank": 19,
         "total": 1518
-      },
-      "tankDmg": 103355,
-      "hitPerMin": 99.53
+      }
     }
   ],
   "stats": {
@@ -12935,6 +12936,8 @@ const DEMOS = [
       "ffTaken": 11,
       "alive": "22:14.86",
       "deaths": 1,
+      "tankDmg": 43510,
+      "hitPerMin": 59.29,
       "kills": {
         "hunter": 8,
         "smoker": 5,
@@ -12946,9 +12949,7 @@ const DEMOS = [
         "common": 353,
         "tank": 9,
         "total": 395
-      },
-      "tankDmg": 43510,
-      "hitPerMin": 59.29
+      }
     },
     {
       "name": "求生小小生",
@@ -12962,6 +12963,8 @@ const DEMOS = [
       "ffTaken": 2,
       "alive": "21:45.07",
       "deaths": 1,
+      "tankDmg": 51026,
+      "hitPerMin": 57.44,
       "kills": {
         "hunter": 7,
         "smoker": 2,
@@ -12973,9 +12976,7 @@ const DEMOS = [
         "common": 479,
         "tank": 10,
         "total": 519
-      },
-      "tankDmg": 51026,
-      "hitPerMin": 57.44
+      }
     },
     {
       "name": "爆刘继芬",
@@ -12988,8 +12989,9 @@ const DEMOS = [
       "ffGiven": 8,
       "ffTaken": 9,
       "alive": "19:31.30",
-      "aliveFinal": "21:46.83",
       "deaths": 2,
+      "tankDmg": 38883,
+      "hitPerMin": 46.66,
       "kills": {
         "hunter": 4,
         "smoker": 2,
@@ -13002,8 +13004,7 @@ const DEMOS = [
         "tank": 12,
         "total": 201
       },
-      "tankDmg": 38883,
-      "hitPerMin": 46.66
+      "aliveFinal": "21:46.83"
     },
     {
       "name": "No_Name_NoNa",
@@ -13017,6 +13018,8 @@ const DEMOS = [
       "ffTaken": 7,
       "alive": "22:14.86",
       "deaths": 0,
+      "tankDmg": 14829,
+      "hitPerMin": 53.08,
       "kills": {
         "hunter": 13,
         "smoker": 23,
@@ -13028,9 +13031,7 @@ const DEMOS = [
         "common": 296,
         "tank": 5,
         "total": 405
-      },
-      "tankDmg": 14829,
-      "hitPerMin": 53.08
+      }
     }
   ],
   "stats": {
@@ -13638,6 +13639,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "72:08.23",
       "deaths": 1,
+      "tankDmg": 123270,
+      "hitPerMin": 81.71,
       "kills": {
         "hunter": 32,
         "smoker": 59,
@@ -13649,9 +13652,7 @@ const DEMOS = [
         "common": 1134,
         "tank": 19,
         "total": 1345
-      },
-      "tankDmg": 123270,
-      "hitPerMin": 81.71
+      }
     },
     {
       "name": "Cxzstar",
@@ -13665,6 +13666,8 @@ const DEMOS = [
       "ffTaken": 30,
       "alive": "73:22.66",
       "deaths": 1,
+      "tankDmg": 271263,
+      "hitPerMin": 46.54,
       "kills": {
         "hunter": 35,
         "smoker": 34,
@@ -13676,9 +13679,7 @@ const DEMOS = [
         "common": 804,
         "tank": 53,
         "total": 1035
-      },
-      "tankDmg": 271263,
-      "hitPerMin": 46.54
+      }
     },
     {
       "name": "天蛙",
@@ -13692,6 +13693,8 @@ const DEMOS = [
       "ffTaken": 17,
       "alive": "73:18.50",
       "deaths": 1,
+      "tankDmg": 76676,
+      "hitPerMin": 81.74,
       "kills": {
         "hunter": 38,
         "smoker": 19,
@@ -13703,9 +13706,7 @@ const DEMOS = [
         "common": 2058,
         "tank": 21,
         "total": 2252
-      },
-      "tankDmg": 76676,
-      "hitPerMin": 81.74
+      }
     },
     {
       "name": "符炫",
@@ -13719,6 +13720,8 @@ const DEMOS = [
       "ffTaken": 38,
       "alive": "73:17.10",
       "deaths": 1,
+      "tankDmg": 238011,
+      "hitPerMin": 88.08,
       "kills": {
         "hunter": 60,
         "smoker": 54,
@@ -13730,9 +13733,7 @@ const DEMOS = [
         "common": 837,
         "tank": 83,
         "total": 1181
-      },
-      "tankDmg": 238011,
-      "hitPerMin": 88.08
+      }
     }
   ],
   "stats": {
@@ -14575,6 +14576,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "45:33.53",
       "deaths": 1,
+      "tankDmg": 104082,
+      "hitPerMin": 57.79,
       "kills": {
         "hunter": 16,
         "smoker": 3,
@@ -14586,9 +14589,7 @@ const DEMOS = [
         "common": 2046,
         "tank": 33,
         "total": 2125
-      },
-      "tankDmg": 104082,
-      "hitPerMin": 57.79
+      }
     },
     {
       "name": "小龙虾",
@@ -14602,6 +14603,8 @@ const DEMOS = [
       "ffTaken": 64,
       "alive": "45:33.53",
       "deaths": 0,
+      "tankDmg": 94094,
+      "hitPerMin": 46.25,
       "kills": {
         "hunter": 53,
         "smoker": 32,
@@ -14613,9 +14616,7 @@ const DEMOS = [
         "common": 654,
         "tank": 15,
         "total": 884
-      },
-      "tankDmg": 94094,
-      "hitPerMin": 46.25
+      }
     },
     {
       "name": "Eternity",
@@ -14629,6 +14630,8 @@ const DEMOS = [
       "ffTaken": 61,
       "alive": "45:33.53",
       "deaths": 0,
+      "tankDmg": 105005,
+      "hitPerMin": 43.11,
       "kills": {
         "hunter": 44,
         "smoker": 37,
@@ -14640,9 +14643,7 @@ const DEMOS = [
         "common": 554,
         "tank": 26,
         "total": 758
-      },
-      "tankDmg": 105005,
-      "hitPerMin": 43.11
+      }
     },
     {
       "name": "Vanilla",
@@ -14656,6 +14657,8 @@ const DEMOS = [
       "ffTaken": 22,
       "alive": "45:33.53",
       "deaths": 0,
+      "tankDmg": 83033,
+      "hitPerMin": 35.4,
       "kills": {
         "hunter": 26,
         "smoker": 35,
@@ -14668,8 +14671,7 @@ const DEMOS = [
         "tank": 23,
         "total": 485
       },
-      "tankDmg": 83033,
-      "hitPerMin": 35.4
+      "reconnect": "14:15.03"
     }
   ],
   "stats": {
@@ -16271,6 +16273,8 @@ const DEMOS = [
       "ffTaken": 31,
       "alive": "209:00.46",
       "deaths": 0,
+      "tankDmg": 670890,
+      "hitPerMin": 62.1,
       "kills": {
         "hunter": 169,
         "smoker": 106,
@@ -16282,9 +16286,7 @@ const DEMOS = [
         "common": 3281,
         "tank": 169,
         "total": 4193
-      },
-      "tankDmg": 670890,
-      "hitPerMin": 62.1
+      }
     },
     {
       "name": "Eternity",
@@ -16298,6 +16300,8 @@ const DEMOS = [
       "ffTaken": 15,
       "alive": "208:16.63",
       "deaths": 1,
+      "tankDmg": 544500,
+      "hitPerMin": 58.08,
       "kills": {
         "hunter": 73,
         "smoker": 70,
@@ -16309,9 +16313,7 @@ const DEMOS = [
         "common": 5231,
         "tank": 176,
         "total": 5876
-      },
-      "tankDmg": 544500,
-      "hitPerMin": 58.08
+      }
     },
     {
       "name": "忽而今夏",
@@ -16324,8 +16326,9 @@ const DEMOS = [
       "ffGiven": 31,
       "ffTaken": 45,
       "alive": "125:56.33",
-      "aliveFinal": "209:00.46",
       "deaths": 2,
+      "tankDmg": 542772,
+      "hitPerMin": 51.62,
       "kills": {
         "hunter": 255,
         "smoker": 126,
@@ -16338,8 +16341,7 @@ const DEMOS = [
         "tank": 115,
         "total": 2756
       },
-      "tankDmg": 542772,
-      "hitPerMin": 51.62
+      "aliveFinal": "209:00.46"
     },
     {
       "name": "Seriva",
@@ -16353,6 +16355,8 @@ const DEMOS = [
       "ffTaken": 24,
       "alive": "209:00.46",
       "deaths": 1,
+      "tankDmg": 668498,
+      "hitPerMin": 76.7,
       "kills": {
         "hunter": 230,
         "smoker": 174,
@@ -16364,9 +16368,7 @@ const DEMOS = [
         "common": 4899,
         "tank": 146,
         "total": 6264
-      },
-      "tankDmg": 668498,
-      "hitPerMin": 76.7
+      }
     }
   ],
   "stats": {
@@ -17708,7 +17710,8 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "botsAlive": []
 },
 {
   "map": "c1m4_atrium",
@@ -18059,6 +18062,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:51.73",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 108.49,
       "kills": {
         "hunter": 8,
         "smoker": 13,
@@ -18070,9 +18075,7 @@ const DEMOS = [
         "common": 347,
         "tank": 4,
         "total": 407
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 108.49
+      }
     }
   ],
   "stats": {
@@ -18589,6 +18592,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:03.96",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 97.59,
       "kills": {
         "hunter": 10,
         "smoker": 9,
@@ -18600,9 +18605,7 @@ const DEMOS = [
         "common": 340,
         "tank": 4,
         "total": 399
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 97.59
+      }
     }
   ],
   "stats": {
@@ -18920,6 +18923,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "04:23.53",
       "deaths": 0,
+      "tankDmg": 12000,
+      "hitPerMin": 98.58,
       "kills": {
         "hunter": 5,
         "smoker": 4,
@@ -18931,9 +18936,7 @@ const DEMOS = [
         "common": 251,
         "tank": 3,
         "total": 287
-      },
-      "tankDmg": 12000,
-      "hitPerMin": 98.58
+      }
     }
   ],
   "stats": {
@@ -19334,6 +19337,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:35.93",
       "deaths": 0,
+      "tankDmg": 15998,
+      "hitPerMin": 102.16,
       "kills": {
         "hunter": 6,
         "smoker": 6,
@@ -19345,9 +19350,7 @@ const DEMOS = [
         "common": 290,
         "tank": 4,
         "total": 337
-      },
-      "tankDmg": 15998,
-      "hitPerMin": 102.16
+      }
     }
   ],
   "stats": {
@@ -19579,6 +19582,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "07:24.46",
       "deaths": 0,
+      "tankDmg": 22736,
+      "hitPerMin": 93.82,
       "kills": {
         "hunter": 13,
         "smoker": 16,
@@ -19590,9 +19595,7 @@ const DEMOS = [
         "common": 396,
         "tank": 5,
         "total": 472
-      },
-      "tankDmg": 22736,
-      "hitPerMin": 93.82
+      }
     }
   ],
   "stats": {
@@ -19879,6 +19882,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:52.70",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 101.22,
       "kills": {
         "hunter": 8,
         "smoker": 10,
@@ -19890,9 +19895,7 @@ const DEMOS = [
         "common": 339,
         "tank": 4,
         "total": 389
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 101.22
+      }
     }
   ],
   "stats": {
@@ -20088,6 +20091,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:09.90",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 104.3,
       "kills": {
         "hunter": 7,
         "smoker": 14,
@@ -20099,9 +20104,7 @@ const DEMOS = [
         "common": 340,
         "tank": 4,
         "total": 397
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 104.3
+      }
     }
   ],
   "stats": {
@@ -20620,6 +20623,8 @@ const DEMOS = [
       "ffTaken": 14,
       "alive": "37:46.03",
       "deaths": 1,
+      "tankDmg": 108089,
+      "hitPerMin": 88.46,
       "kills": {
         "hunter": 9,
         "smoker": 18,
@@ -20631,9 +20636,7 @@ const DEMOS = [
         "common": 967,
         "tank": 32,
         "total": 1085
-      },
-      "tankDmg": 108089,
-      "hitPerMin": 88.46
+      }
     },
     {
       "name": "天蛙",
@@ -20647,6 +20650,8 @@ const DEMOS = [
       "ffTaken": 12,
       "alive": "37:59.56",
       "deaths": 0,
+      "tankDmg": 62331,
+      "hitPerMin": 46.64,
       "kills": {
         "hunter": 58,
         "smoker": 79,
@@ -20659,8 +20664,7 @@ const DEMOS = [
         "tank": 9,
         "total": 675
       },
-      "tankDmg": 62331,
-      "hitPerMin": 46.64
+      "reconnect": "1:45.97"
     },
     {
       "name": "Cxzstar",
@@ -20674,6 +20678,8 @@ const DEMOS = [
       "ffTaken": 2,
       "alive": "37:59.56",
       "deaths": 0,
+      "tankDmg": 107016,
+      "hitPerMin": 83.83,
       "kills": {
         "hunter": 21,
         "smoker": 9,
@@ -20685,9 +20691,7 @@ const DEMOS = [
         "common": 1084,
         "tank": 21,
         "total": 1198
-      },
-      "tankDmg": 107016,
-      "hitPerMin": 83.83
+      }
     },
     {
       "name": "圆蛤镇突击手皮特",
@@ -20701,6 +20705,8 @@ const DEMOS = [
       "ffTaken": 16,
       "alive": "36:15.87",
       "deaths": 1,
+      "tankDmg": 60321,
+      "hitPerMin": 37.01,
       "kills": {
         "hunter": 6,
         "smoker": 7,
@@ -20712,9 +20718,7 @@ const DEMOS = [
         "common": 465,
         "tank": 21,
         "total": 523
-      },
-      "tankDmg": 60321,
-      "hitPerMin": 37.01
+      }
     }
   ],
   "stats": {
@@ -21419,6 +21423,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "08:22.13",
       "deaths": 0,
+      "tankDmg": 31098,
+      "hitPerMin": 102.04,
       "kills": {
         "hunter": 14,
         "smoker": 16,
@@ -21430,9 +21436,7 @@ const DEMOS = [
         "common": 449,
         "tank": 8,
         "total": 532
-      },
-      "tankDmg": 31098,
-      "hitPerMin": 102.04
+      }
     }
   ],
   "stats": {
@@ -21707,6 +21711,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:00.79",
       "deaths": 0,
+      "tankDmg": 16001,
+      "hitPerMin": 100.94,
       "kills": {
         "hunter": 10,
         "smoker": 10,
@@ -21718,9 +21724,7 @@ const DEMOS = [
         "common": 322,
         "tank": 4,
         "total": 380
-      },
-      "tankDmg": 16001,
-      "hitPerMin": 100.94
+      }
     }
   ],
   "stats": {
@@ -22063,6 +22067,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:44.30",
       "deaths": 0,
+      "tankDmg": 810,
+      "hitPerMin": 27.36,
       "kills": {
         "hunter": 7,
         "smoker": 1,
@@ -22075,8 +22081,7 @@ const DEMOS = [
         "tank": 0,
         "total": 145
       },
-      "tankDmg": 810,
-      "hitPerMin": 27.36
+      "left": "5:47.50"
     }
   ],
   "stats": {
@@ -22241,6 +22246,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "07:47.13",
       "deaths": 0,
+      "tankDmg": 25693,
+      "hitPerMin": 96.08,
       "kills": {
         "hunter": 16,
         "smoker": 15,
@@ -22252,9 +22259,7 @@ const DEMOS = [
         "common": 437,
         "tank": 5,
         "total": 516
-      },
-      "tankDmg": 25693,
-      "hitPerMin": 96.08
+      }
     }
   ],
   "stats": {
@@ -22711,6 +22716,8 @@ const DEMOS = [
       "ffTaken": 5,
       "alive": "57:05.96",
       "deaths": 0,
+      "tankDmg": 188903,
+      "hitPerMin": 90.26,
       "kills": {
         "hunter": 26,
         "smoker": 57,
@@ -22722,9 +22729,7 @@ const DEMOS = [
         "common": 1066,
         "tank": 42,
         "total": 1289
-      },
-      "tankDmg": 188903,
-      "hitPerMin": 90.26
+      }
     },
     {
       "name": "Vanilla",
@@ -22738,6 +22743,8 @@ const DEMOS = [
       "ffTaken": 7,
       "alive": "57:05.96",
       "deaths": 0,
+      "tankDmg": 116447,
+      "hitPerMin": 73.26,
       "kills": {
         "hunter": 34,
         "smoker": 34,
@@ -22749,9 +22756,7 @@ const DEMOS = [
         "common": 1404,
         "tank": 36,
         "total": 1608
-      },
-      "tankDmg": 116447,
-      "hitPerMin": 73.26
+      }
     },
     {
       "name": "闪光橘子皮",
@@ -22765,6 +22770,8 @@ const DEMOS = [
       "ffTaken": 4,
       "alive": "56:55.97",
       "deaths": 1,
+      "tankDmg": 124287,
+      "hitPerMin": 64.05,
       "kills": {
         "hunter": 16,
         "smoker": 22,
@@ -22776,9 +22783,7 @@ const DEMOS = [
         "common": 551,
         "tank": 29,
         "total": 697
-      },
-      "tankDmg": 124287,
-      "hitPerMin": 64.05
+      }
     },
     {
       "name": "海源Ockun",
@@ -22792,6 +22797,8 @@ const DEMOS = [
       "ffTaken": 6,
       "alive": "57:05.96",
       "deaths": 0,
+      "tankDmg": 116111,
+      "hitPerMin": 78.37,
       "kills": {
         "hunter": 39,
         "smoker": 23,
@@ -22803,9 +22810,7 @@ const DEMOS = [
         "common": 1658,
         "tank": 29,
         "total": 1921
-      },
-      "tankDmg": 116111,
-      "hitPerMin": 78.37
+      }
     }
   ],
   "stats": {
@@ -23867,6 +23872,8 @@ const DEMOS = [
       "ffTaken": 62,
       "alive": "53:40.66",
       "deaths": 0,
+      "tankDmg": 116842,
+      "hitPerMin": 67.64,
       "kills": {
         "hunter": 8,
         "smoker": 18,
@@ -23878,9 +23885,7 @@ const DEMOS = [
         "common": 994,
         "tank": 34,
         "total": 1106
-      },
-      "tankDmg": 116842,
-      "hitPerMin": 67.64
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -23894,6 +23899,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "49:38.17",
       "deaths": 1,
+      "tankDmg": 134925,
+      "hitPerMin": 80.48,
       "kills": {
         "hunter": 20,
         "smoker": 5,
@@ -23905,9 +23912,7 @@ const DEMOS = [
         "common": 1689,
         "tank": 26,
         "total": 1765
-      },
-      "tankDmg": 134925,
-      "hitPerMin": 80.48
+      }
     },
     {
       "name": "海源Ockun",
@@ -23921,6 +23926,8 @@ const DEMOS = [
       "ffTaken": 21,
       "alive": "53:40.66",
       "deaths": 0,
+      "tankDmg": 206520,
+      "hitPerMin": 109.34,
       "kills": {
         "hunter": 57,
         "smoker": 38,
@@ -23932,9 +23939,7 @@ const DEMOS = [
         "common": 1207,
         "tank": 56,
         "total": 1505
-      },
-      "tankDmg": 206520,
-      "hitPerMin": 109.34
+      }
     },
     {
       "name": "Phoenix",
@@ -23948,6 +23953,8 @@ const DEMOS = [
       "ffTaken": 17,
       "alive": "53:40.66",
       "deaths": 0,
+      "tankDmg": 79785,
+      "hitPerMin": 85.03,
       "kills": {
         "hunter": 122,
         "smoker": 115,
@@ -23959,9 +23966,7 @@ const DEMOS = [
         "common": 789,
         "tank": 17,
         "total": 1383
-      },
-      "tankDmg": 79785,
-      "hitPerMin": 85.03
+      }
     }
   ],
   "stats": {
@@ -25403,6 +25408,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "04:38.43",
       "deaths": 0,
+      "tankDmg": 12380,
+      "hitPerMin": 107.75,
       "kills": {
         "hunter": 9,
         "smoker": 6,
@@ -25414,9 +25421,7 @@ const DEMOS = [
         "common": 276,
         "tank": 3,
         "total": 320
-      },
-      "tankDmg": 12380,
-      "hitPerMin": 107.75
+      }
     }
   ],
   "stats": {
@@ -25815,6 +25820,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "10:54.06",
       "deaths": 0,
+      "tankDmg": 38486,
+      "hitPerMin": 104.48,
       "kills": {
         "hunter": 17,
         "smoker": 38,
@@ -25826,9 +25833,7 @@ const DEMOS = [
         "common": 641,
         "tank": 10,
         "total": 774
-      },
-      "tankDmg": 38486,
-      "hitPerMin": 104.48
+      }
     }
   ],
   "stats": {
@@ -26093,6 +26098,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "31:17.13",
       "deaths": 1,
+      "tankDmg": 8874,
+      "hitPerMin": 21.15,
       "kills": {
         "hunter": 9,
         "smoker": 7,
@@ -26104,9 +26111,7 @@ const DEMOS = [
         "common": 278,
         "tank": 1,
         "total": 339
-      },
-      "tankDmg": 8874,
-      "hitPerMin": 21.15
+      }
     },
     {
       "name": "天蛙",
@@ -26120,7 +26125,8 @@ const DEMOS = [
       "ffTaken": 11,
       "alive": "22:46.83",
       "deaths": 2,
-      "aliveFinal": "29:45.47",
+      "tankDmg": 21903,
+      "hitPerMin": 20.21,
       "kills": {
         "hunter": 17,
         "smoker": 19,
@@ -26133,8 +26139,7 @@ const DEMOS = [
         "tank": 6,
         "total": 413
       },
-      "tankDmg": 21903,
-      "hitPerMin": 20.21
+      "aliveFinal": "29:45.47"
     },
     {
       "name": "Cxzstar",
@@ -26148,6 +26153,8 @@ const DEMOS = [
       "ffTaken": 14,
       "alive": "18:34.47",
       "deaths": 1,
+      "tankDmg": 6626,
+      "hitPerMin": 19.24,
       "kills": {
         "hunter": 10,
         "smoker": 29,
@@ -26159,9 +26166,7 @@ const DEMOS = [
         "common": 374,
         "tank": 1,
         "total": 468
-      },
-      "tankDmg": 6626,
-      "hitPerMin": 19.24
+      }
     }
   ],
   "stats": {
@@ -27248,6 +27253,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:36.90",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 96.3,
       "kills": {
         "hunter": 11,
         "smoker": 12,
@@ -27259,9 +27266,7 @@ const DEMOS = [
         "common": 335,
         "tank": 4,
         "total": 395
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 96.3
+      }
     }
   ],
   "stats": {
@@ -28180,6 +28185,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "04:51.10",
       "deaths": 0,
+      "tankDmg": 13435,
+      "hitPerMin": 110.27,
       "kills": {
         "hunter": 6,
         "smoker": 9,
@@ -28191,9 +28198,7 @@ const DEMOS = [
         "common": 294,
         "tank": 3,
         "total": 341
-      },
-      "tankDmg": 13435,
-      "hitPerMin": 110.27
+      }
     }
   ],
   "stats": {
@@ -28560,6 +28565,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:08.53",
       "deaths": 0,
+      "tankDmg": 16110,
+      "hitPerMin": 97.36,
       "kills": {
         "hunter": 10,
         "smoker": 11,
@@ -28571,9 +28578,7 @@ const DEMOS = [
         "common": 336,
         "tank": 4,
         "total": 389
-      },
-      "tankDmg": 16110,
-      "hitPerMin": 97.36
+      }
     }
   ],
   "stats": {
@@ -28773,6 +28778,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "07:48.66",
       "deaths": 0,
+      "tankDmg": 27950,
+      "hitPerMin": 103.44,
       "kills": {
         "hunter": 14,
         "smoker": 11,
@@ -28784,9 +28791,7 @@ const DEMOS = [
         "common": 451,
         "tank": 7,
         "total": 533
-      },
-      "tankDmg": 27950,
-      "hitPerMin": 103.44
+      }
     }
   ],
   "stats": {
@@ -29279,6 +29284,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:18.30",
       "deaths": 1,
+      "tankDmg": 16000,
+      "hitPerMin": 95.96,
       "kills": {
         "hunter": 8,
         "smoker": 7,
@@ -29290,9 +29297,7 @@ const DEMOS = [
         "common": 342,
         "tank": 4,
         "total": 398
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 95.96
+      }
     }
   ],
   "stats": {
@@ -29743,6 +29748,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:09.53",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 100.67,
       "kills": {
         "hunter": 13,
         "smoker": 7,
@@ -29754,9 +29761,7 @@ const DEMOS = [
         "common": 328,
         "tank": 4,
         "total": 383
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 100.67
+      }
     }
   ],
   "stats": {
@@ -30073,6 +30078,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:31.33",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 109.01,
       "kills": {
         "hunter": 7,
         "smoker": 6,
@@ -30084,9 +30091,7 @@ const DEMOS = [
         "common": 303,
         "tank": 4,
         "total": 354
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 109.01
+      }
     }
   ],
   "stats": {
@@ -30512,6 +30517,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:01.36",
       "deaths": 0,
+      "tankDmg": 13634,
+      "hitPerMin": 105.72,
       "kills": {
         "hunter": 7,
         "smoker": 9,
@@ -30523,9 +30530,7 @@ const DEMOS = [
         "common": 296,
         "tank": 3,
         "total": 342
-      },
-      "tankDmg": 13634,
-      "hitPerMin": 105.72
+      }
     }
   ],
   "stats": {
@@ -31321,6 +31326,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:22.00",
       "deaths": 0,
+      "tankDmg": 13563,
+      "hitPerMin": 13.35,
       "kills": {
         "hunter": 3,
         "smoker": 4,
@@ -31332,9 +31339,7 @@ const DEMOS = [
         "common": 112,
         "tank": 2,
         "total": 136
-      },
-      "tankDmg": 13563,
-      "hitPerMin": 13.35
+      }
     }
   ],
   "stats": {
@@ -31503,6 +31508,8 @@ const DEMOS = [
       "ffTaken": 12,
       "alive": "17:23.83",
       "deaths": 0,
+      "tankDmg": 20640,
+      "hitPerMin": 19.6,
       "kills": {
         "hunter": 11,
         "smoker": 18,
@@ -31514,9 +31521,7 @@ const DEMOS = [
         "common": 210,
         "tank": 5,
         "total": 286
-      },
-      "tankDmg": 20640,
-      "hitPerMin": 19.6
+      }
     },
     {
       "name": "ZeYan:D",
@@ -31530,6 +31535,8 @@ const DEMOS = [
       "ffTaken": 26,
       "alive": "17:06.83",
       "deaths": 1,
+      "tankDmg": 1992,
+      "hitPerMin": 13.62,
       "kills": {
         "hunter": 2,
         "smoker": 3,
@@ -31541,9 +31548,7 @@ const DEMOS = [
         "common": 69,
         "tank": 0,
         "total": 87
-      },
-      "tankDmg": 1992,
-      "hitPerMin": 13.62
+      }
     },
     {
       "name": "y星程",
@@ -31557,6 +31562,8 @@ const DEMOS = [
       "ffTaken": 17,
       "alive": "17:23.83",
       "deaths": 1,
+      "tankDmg": 1094,
+      "hitPerMin": 11.5,
       "kills": {
         "hunter": 1,
         "smoker": 1,
@@ -31568,9 +31575,7 @@ const DEMOS = [
         "common": 141,
         "tank": 0,
         "total": 151
-      },
-      "tankDmg": 1094,
-      "hitPerMin": 11.5
+      }
     }
   ],
   "stats": {
@@ -32413,6 +32418,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "12:39.76",
       "deaths": 0,
+      "tankDmg": 48516,
+      "hitPerMin": 104.56,
       "kills": {
         "hunter": 23,
         "smoker": 27,
@@ -32424,9 +32431,7 @@ const DEMOS = [
         "common": 683,
         "tank": 12,
         "total": 829
-      },
-      "tankDmg": 48516,
-      "hitPerMin": 104.56
+      }
     }
   ],
   "stats": {
@@ -33710,6 +33715,8 @@ const DEMOS = [
       "ffTaken": 12,
       "alive": "30:05.30",
       "deaths": 0,
+      "tankDmg": 101125,
+      "hitPerMin": 77.27,
       "kills": {
         "hunter": 20,
         "smoker": 19,
@@ -33721,9 +33728,7 @@ const DEMOS = [
         "common": 727,
         "tank": 19,
         "total": 854
-      },
-      "tankDmg": 101125,
-      "hitPerMin": 77.27
+      }
     },
     {
       "name": "ZeYan:D",
@@ -33737,6 +33742,8 @@ const DEMOS = [
       "ffTaken": 8,
       "alive": "28:00.80",
       "deaths": 1,
+      "tankDmg": 28378,
+      "hitPerMin": 34.63,
       "kills": {
         "hunter": 2,
         "smoker": 12,
@@ -33748,9 +33755,7 @@ const DEMOS = [
         "common": 291,
         "tank": 10,
         "total": 326
-      },
-      "tankDmg": 28378,
-      "hitPerMin": 34.63
+      }
     },
     {
       "name": "y星程",
@@ -33764,6 +33769,8 @@ const DEMOS = [
       "ffTaken": 11,
       "alive": "28:06.17",
       "deaths": 1,
+      "tankDmg": 21051,
+      "hitPerMin": 29.75,
       "kills": {
         "hunter": 5,
         "smoker": 14,
@@ -33775,9 +33782,7 @@ const DEMOS = [
         "common": 209,
         "tank": 11,
         "total": 260
-      },
-      "tankDmg": 21051,
-      "hitPerMin": 29.75
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -33791,6 +33796,8 @@ const DEMOS = [
       "ffTaken": 4,
       "alive": "28:29.67",
       "deaths": 1,
+      "tankDmg": 32265,
+      "hitPerMin": 49.65,
       "kills": {
         "hunter": 12,
         "smoker": 18,
@@ -33802,9 +33809,7 @@ const DEMOS = [
         "common": 542,
         "tank": 4,
         "total": 621
-      },
-      "tankDmg": 32265,
-      "hitPerMin": 49.65
+      }
     }
   ],
   "stats": {
@@ -34954,6 +34959,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "07:06.63",
       "deaths": 0,
+      "tankDmg": 19780,
+      "hitPerMin": 104.63,
       "kills": {
         "hunter": 16,
         "smoker": 11,
@@ -34965,9 +34972,7 @@ const DEMOS = [
         "common": 391,
         "tank": 5,
         "total": 464
-      },
-      "tankDmg": 19780,
-      "hitPerMin": 104.63
+      }
     }
   ],
   "stats": {
@@ -35158,6 +35163,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:36.50",
       "deaths": 0,
+      "tankDmg": 22993,
+      "hitPerMin": 107.74,
       "kills": {
         "hunter": 10,
         "smoker": 14,
@@ -35169,9 +35176,7 @@ const DEMOS = [
         "common": 329,
         "tank": 5,
         "total": 392
-      },
-      "tankDmg": 22993,
-      "hitPerMin": 107.74
+      }
     }
   ],
   "stats": {
@@ -35377,6 +35382,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:55.03",
       "deaths": 0,
+      "tankDmg": 18948,
+      "hitPerMin": 108.33,
       "kills": {
         "hunter": 12,
         "smoker": 11,
@@ -35388,9 +35395,7 @@ const DEMOS = [
         "common": 348,
         "tank": 4,
         "total": 403
-      },
-      "tankDmg": 18948,
-      "hitPerMin": 108.33
+      }
     }
   ],
   "stats": {
@@ -35670,6 +35675,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "08:35.63",
       "deaths": 0,
+      "tankDmg": 30804,
+      "hitPerMin": 103.21,
       "kills": {
         "hunter": 16,
         "smoker": 15,
@@ -35681,9 +35688,7 @@ const DEMOS = [
         "common": 495,
         "tank": 7,
         "total": 593
-      },
-      "tankDmg": 30804,
-      "hitPerMin": 103.21
+      }
     }
   ],
   "stats": {
@@ -36166,6 +36171,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "04:56.70",
       "deaths": 0,
+      "tankDmg": 14727,
+      "hitPerMin": 103.13,
       "kills": {
         "hunter": 6,
         "smoker": 7,
@@ -36177,9 +36184,7 @@ const DEMOS = [
         "common": 285,
         "tank": 3,
         "total": 329
-      },
-      "tankDmg": 14727,
-      "hitPerMin": 103.13
+      }
     }
   ],
   "stats": {
@@ -36333,6 +36338,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:57.13",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 106.85,
       "kills": {
         "hunter": 8,
         "smoker": 8,
@@ -36344,9 +36351,7 @@ const DEMOS = [
         "common": 337,
         "tank": 4,
         "total": 389
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 106.85
+      }
     }
   ],
   "stats": {
@@ -36933,6 +36938,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:09.53",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 100.83,
       "kills": {
         "hunter": 7,
         "smoker": 8,
@@ -36944,9 +36951,7 @@ const DEMOS = [
         "common": 333,
         "tank": 4,
         "total": 389
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 100.83
+      }
     }
   ],
   "stats": {
@@ -37259,6 +37264,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:13.90",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 101.9,
       "kills": {
         "hunter": 8,
         "smoker": 8,
@@ -37270,9 +37277,7 @@ const DEMOS = [
         "common": 343,
         "tank": 4,
         "total": 401
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 101.9
+      }
     }
   ],
   "stats": {
@@ -37562,6 +37567,8 @@ const DEMOS = [
       "ffTaken": 13,
       "alive": "103:06.30",
       "deaths": 0,
+      "tankDmg": 299290,
+      "hitPerMin": 89.88,
       "kills": {
         "hunter": 53,
         "smoker": 41,
@@ -37573,9 +37580,7 @@ const DEMOS = [
         "common": 2617,
         "tank": 93,
         "total": 2980
-      },
-      "tankDmg": 299290,
-      "hitPerMin": 89.88
+      }
     },
     {
       "name": "zhizhu",
@@ -37589,6 +37594,8 @@ const DEMOS = [
       "ffTaken": 12,
       "alive": "102:41.93",
       "deaths": 1,
+      "tankDmg": 430106,
+      "hitPerMin": 112.37,
       "kills": {
         "hunter": 33,
         "smoker": 38,
@@ -37600,9 +37607,7 @@ const DEMOS = [
         "common": 2666,
         "tank": 122,
         "total": 3068
-      },
-      "tankDmg": 430106,
-      "hitPerMin": 112.37
+      }
     },
     {
       "name": "Eternity",
@@ -37616,7 +37621,8 @@ const DEMOS = [
       "ffTaken": 34,
       "alive": "89:14.73",
       "deaths": 2,
-      "aliveFinal": "100:02.73",
+      "tankDmg": 302967,
+      "hitPerMin": 93.05,
       "kills": {
         "hunter": 77,
         "smoker": 161,
@@ -37629,8 +37635,7 @@ const DEMOS = [
         "tank": 54,
         "total": 2815
       },
-      "tankDmg": 302967,
-      "hitPerMin": 93.05
+      "aliveFinal": "100:02.73"
     },
     {
       "name": "夜晚的星空",
@@ -37644,6 +37649,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "102:59.87",
       "deaths": 1,
+      "tankDmg": 179366,
+      "hitPerMin": 57.24,
       "kills": {
         "hunter": 38,
         "smoker": 34,
@@ -37655,9 +37662,7 @@ const DEMOS = [
         "common": 1400,
         "tank": 35,
         "total": 1637
-      },
-      "tankDmg": 179366,
-      "hitPerMin": 57.24
+      }
     }
   ],
   "stats": {
@@ -39122,6 +39127,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:31.46",
       "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 110.24,
       "kills": {
         "hunter": 8,
         "smoker": 12,
@@ -39133,9 +39140,7 @@ const DEMOS = [
         "common": 298,
         "tank": 4,
         "total": 350
-      },
-      "tankDmg": 16000,
-      "hitPerMin": 110.24
+      }
     }
   ],
   "stats": {
@@ -40382,6 +40387,8 @@ const DEMOS = [
       "ffTaken": 4,
       "alive": "14:21.63",
       "deaths": 0,
+      "tankDmg": 30445,
+      "hitPerMin": 77.57,
       "kills": {
         "hunter": 18,
         "smoker": 30,
@@ -40393,9 +40400,7 @@ const DEMOS = [
         "common": 278,
         "tank": 4,
         "total": 368
-      },
-      "tankDmg": 30445,
-      "hitPerMin": 77.57
+      }
     },
     {
       "name": "ff victim",
@@ -40409,6 +40414,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "14:21.63",
       "deaths": 0,
+      "tankDmg": 31150,
+      "hitPerMin": 77.64,
       "kills": {
         "hunter": 6,
         "smoker": 13,
@@ -40420,9 +40427,7 @@ const DEMOS = [
         "common": 550,
         "tank": 11,
         "total": 636
-      },
-      "tankDmg": 31150,
-      "hitPerMin": 77.64
+      }
     }
   ],
   "stats": {
@@ -41602,6 +41607,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "07:24.63",
       "deaths": 0,
+      "tankDmg": 24588,
+      "hitPerMin": 62.07,
       "kills": {
         "hunter": 11,
         "smoker": 7,
@@ -41613,9 +41620,7 @@ const DEMOS = [
         "common": 406,
         "tank": 5,
         "total": 475
-      },
-      "tankDmg": 24588,
-      "hitPerMin": 62.07
+      }
     }
   ],
   "stats": {
@@ -41885,6 +41890,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "04:13.20",
       "deaths": 0,
+      "tankDmg": 11900,
+      "hitPerMin": 45.73,
       "kills": {
         "hunter": 4,
         "smoker": 2,
@@ -41896,9 +41903,7 @@ const DEMOS = [
         "common": 218,
         "tank": 3,
         "total": 240
-      },
-      "tankDmg": 11900,
-      "hitPerMin": 45.73
+      }
     }
   ],
   "stats": {
@@ -42276,6 +42281,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "04:46.86",
       "deaths": 0,
+      "tankDmg": 12000,
+      "hitPerMin": 51.03,
       "kills": {
         "hunter": 4,
         "smoker": 6,
@@ -42287,9 +42294,7 @@ const DEMOS = [
         "common": 277,
         "tank": 3,
         "total": 306
-      },
-      "tankDmg": 12000,
-      "hitPerMin": 51.03
+      }
     }
   ],
   "stats": {
@@ -42560,6 +42565,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "11:28.86",
       "deaths": 0,
+      "tankDmg": 33991,
+      "hitPerMin": 43.55,
       "kills": {
         "hunter": 13,
         "smoker": 11,
@@ -42571,9 +42578,7 @@ const DEMOS = [
         "common": 522,
         "tank": 9,
         "total": 595
-      },
-      "tankDmg": 33991,
-      "hitPerMin": 43.55
+      }
     }
   ],
   "stats": {
@@ -42938,6 +42943,8 @@ const DEMOS = [
       "ffTaken": 18,
       "alive": "32:58.16",
       "deaths": 0,
+      "tankDmg": 93827,
+      "hitPerMin": 66.15,
       "kills": {
         "hunter": 17,
         "smoker": 21,
@@ -42949,9 +42956,7 @@ const DEMOS = [
         "common": 1021,
         "tank": 22,
         "total": 1162
-      },
-      "tankDmg": 93827,
-      "hitPerMin": 66.15
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -42959,12 +42964,14 @@ const DEMOS = [
       "si": 25,
       "ci": 30,
       "tank": 24,
-      "acc": 36,
+      "acc": 36.0,
       "hs": 2.39,
       "ffGiven": 7,
       "ffTaken": 8,
       "alive": "32:28.17",
       "deaths": 1,
+      "tankDmg": 75386,
+      "hitPerMin": 98.85,
       "kills": {
         "hunter": 25,
         "smoker": 41,
@@ -42976,9 +42983,7 @@ const DEMOS = [
         "common": 1126,
         "tank": 27,
         "total": 1304
-      },
-      "tankDmg": 75386,
-      "hitPerMin": 98.85
+      }
     },
     {
       "name": "无云",
@@ -42992,6 +42997,8 @@ const DEMOS = [
       "ffTaken": 7,
       "alive": "31:53.33",
       "deaths": 1,
+      "tankDmg": 80142,
+      "hitPerMin": 97.58,
       "kills": {
         "hunter": 30,
         "smoker": 45,
@@ -43003,9 +43010,7 @@ const DEMOS = [
         "common": 863,
         "tank": 20,
         "total": 1114
-      },
-      "tankDmg": 80142,
-      "hitPerMin": 97.58
+      }
     },
     {
       "name": "爆刘继芬",
@@ -43019,6 +43024,8 @@ const DEMOS = [
       "ffTaken": 8,
       "alive": "32:58.16",
       "deaths": 0,
+      "tankDmg": 61348,
+      "hitPerMin": 71.01,
       "kills": {
         "hunter": 21,
         "smoker": 21,
@@ -43030,9 +43037,7 @@ const DEMOS = [
         "common": 802,
         "tank": 8,
         "total": 923
-      },
-      "tankDmg": 61348,
-      "hitPerMin": 71.01
+      }
     }
   ],
   "stats": {
@@ -43056,7 +43061,7 @@ const DEMOS = [
     ],
     "acc": [
       60.35,
-      36,
+      36.0,
       47.38,
       34.38
     ],
@@ -44987,6 +44992,8 @@ const DEMOS = [
       "ffTaken": 28,
       "alive": "27:59.43",
       "deaths": 1,
+      "tankDmg": 77825,
+      "hitPerMin": 56.38,
       "kills": {
         "hunter": 20,
         "smoker": 23,
@@ -44998,9 +45005,7 @@ const DEMOS = [
         "common": 423,
         "tank": 16,
         "total": 552
-      },
-      "tankDmg": 77825,
-      "hitPerMin": 56.38
+      }
     },
     {
       "name": "符炫",
@@ -45014,6 +45019,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "27:59.43",
       "deaths": 0,
+      "tankDmg": 77063,
+      "hitPerMin": 50.59,
       "kills": {
         "hunter": 11,
         "smoker": 25,
@@ -45025,9 +45032,7 @@ const DEMOS = [
         "common": 289,
         "tank": 14,
         "total": 381
-      },
-      "tankDmg": 77063,
-      "hitPerMin": 50.59
+      }
     },
     {
       "name": "求生小小生",
@@ -45041,6 +45046,8 @@ const DEMOS = [
       "ffTaken": 19,
       "alive": "27:59.43",
       "deaths": 0,
+      "tankDmg": 41702,
+      "hitPerMin": 59.38,
       "kills": {
         "hunter": 19,
         "smoker": 12,
@@ -45052,9 +45059,7 @@ const DEMOS = [
         "common": 677,
         "tank": 15,
         "total": 746
-      },
-      "tankDmg": 41702,
-      "hitPerMin": 59.38
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -45068,6 +45073,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "27:59.43",
       "deaths": 0,
+      "tankDmg": 36966,
+      "hitPerMin": 70.95,
       "kills": {
         "hunter": 15,
         "smoker": 19,
@@ -45079,9 +45086,7 @@ const DEMOS = [
         "common": 796,
         "tank": 13,
         "total": 906
-      },
-      "tankDmg": 36966,
-      "hitPerMin": 70.95
+      }
     }
   ],
   "stats": {
@@ -45641,6 +45646,8 @@ const DEMOS = [
       "ffTaken": 6,
       "alive": "28:57.33",
       "deaths": 0,
+      "tankDmg": 64900,
+      "hitPerMin": 71.73,
       "kills": {
         "hunter": 6,
         "smoker": 8,
@@ -45652,9 +45659,7 @@ const DEMOS = [
         "common": 646,
         "tank": 15,
         "total": 698
-      },
-      "tankDmg": 64900,
-      "hitPerMin": 71.73
+      }
     },
     {
       "name": "天蛙",
@@ -45668,6 +45673,8 @@ const DEMOS = [
       "ffTaken": 2,
       "alive": "28:57.33",
       "deaths": 0,
+      "tankDmg": 49599,
+      "hitPerMin": 43.72,
       "kills": {
         "hunter": 13,
         "smoker": 35,
@@ -45679,9 +45686,7 @@ const DEMOS = [
         "common": 394,
         "tank": 14,
         "total": 542
-      },
-      "tankDmg": 49599,
-      "hitPerMin": 43.72
+      }
     },
     {
       "name": "Cxzstar",
@@ -45695,6 +45700,8 @@ const DEMOS = [
       "ffTaken": 10,
       "alive": "28:57.33",
       "deaths": 0,
+      "tankDmg": 84160,
+      "hitPerMin": 79.09,
       "kills": {
         "hunter": 15,
         "smoker": 22,
@@ -45706,9 +45713,7 @@ const DEMOS = [
         "common": 536,
         "tank": 17,
         "total": 636
-      },
-      "tankDmg": 84160,
-      "hitPerMin": 79.09
+      }
     },
     {
       "name": "符炫",
@@ -45722,6 +45727,8 @@ const DEMOS = [
       "ffTaken": 2,
       "alive": "28:57.33",
       "deaths": 0,
+      "tankDmg": 31654,
+      "hitPerMin": 56.4,
       "kills": {
         "hunter": 19,
         "smoker": 9,
@@ -45733,9 +45740,7 @@ const DEMOS = [
         "common": 586,
         "tank": 11,
         "total": 687
-      },
-      "tankDmg": 31654,
-      "hitPerMin": 56.4
+      }
     }
   ],
   "stats": {
@@ -46377,6 +46382,8 @@ const DEMOS = [
       "ffTaken": 47,
       "alive": "43:19.30",
       "deaths": 1,
+      "tankDmg": 96236,
+      "hitPerMin": 78.38,
       "kills": {
         "hunter": 36,
         "smoker": 19,
@@ -46388,9 +46395,7 @@ const DEMOS = [
         "common": 1189,
         "tank": 30,
         "total": 1342
-      },
-      "tankDmg": 96236,
-      "hitPerMin": 78.38
+      }
     },
     {
       "name": "符炫",
@@ -46404,6 +46409,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "43:01.17",
       "deaths": 1,
+      "tankDmg": 120486,
+      "hitPerMin": 53.36,
       "kills": {
         "hunter": 26,
         "smoker": 20,
@@ -46415,9 +46422,7 @@ const DEMOS = [
         "common": 700,
         "tank": 24,
         "total": 840
-      },
-      "tankDmg": 120486,
-      "hitPerMin": 53.36
+      }
     },
     {
       "name": "求生小小生",
@@ -46431,6 +46436,8 @@ const DEMOS = [
       "ffTaken": 12,
       "alive": "43:32.00",
       "deaths": 0,
+      "tankDmg": 137344,
+      "hitPerMin": 55.98,
       "kills": {
         "hunter": 20,
         "smoker": 40,
@@ -46442,9 +46449,7 @@ const DEMOS = [
         "common": 515,
         "tank": 35,
         "total": 688
-      },
-      "tankDmg": 137344,
-      "hitPerMin": 55.98
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -46458,6 +46463,8 @@ const DEMOS = [
       "ffTaken": 13,
       "alive": "43:23.97",
       "deaths": 1,
+      "tankDmg": 75757,
+      "hitPerMin": 74.29,
       "kills": {
         "hunter": 37,
         "smoker": 31,
@@ -46469,9 +46476,7 @@ const DEMOS = [
         "common": 1110,
         "tank": 19,
         "total": 1308
-      },
-      "tankDmg": 75757,
-      "hitPerMin": 74.29
+      }
     }
   ],
   "stats": {
@@ -47755,6 +47760,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "06:05.66",
       "deaths": 0,
+      "tankDmg": 16779,
+      "hitPerMin": 58.91,
       "kills": {
         "hunter": 11,
         "smoker": 8,
@@ -47766,9 +47773,7 @@ const DEMOS = [
         "common": 314,
         "tank": 4,
         "total": 368
-      },
-      "tankDmg": 16779,
-      "hitPerMin": 58.91
+      }
     }
   ],
   "stats": {
@@ -48015,6 +48020,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "04:34.30",
       "deaths": 0,
+      "tankDmg": 12000,
+      "hitPerMin": 61.47,
       "kills": {
         "hunter": 7,
         "smoker": 3,
@@ -48026,9 +48033,7 @@ const DEMOS = [
         "common": 268,
         "tank": 3,
         "total": 304
-      },
-      "tankDmg": 12000,
-      "hitPerMin": 61.47
+      }
     }
   ],
   "stats": {
@@ -48491,6 +48496,8 @@ const DEMOS = [
       "ffTaken": 18,
       "alive": "35:12.40",
       "deaths": 0,
+      "tankDmg": 44563,
+      "hitPerMin": 26.05,
       "kills": {
         "hunter": 9,
         "smoker": 1,
@@ -48502,9 +48509,7 @@ const DEMOS = [
         "common": 334,
         "tank": 9,
         "total": 399
-      },
-      "tankDmg": 44563,
-      "hitPerMin": 26.05
+      }
     },
     {
       "name": "无限",
@@ -48518,6 +48523,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "35:12.40",
       "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": null,
       "kills": {
         "hunter": 0,
         "smoker": 0,
@@ -48530,7 +48537,7 @@ const DEMOS = [
         "tank": 1,
         "total": 1
       },
-      "tankDmg": 0
+      "left": "15:56.93"
     },
     {
       "name": "天蛙",
@@ -48544,6 +48551,8 @@ const DEMOS = [
       "ffTaken": 22,
       "alive": "33:47.07",
       "deaths": 1,
+      "tankDmg": 13804,
+      "hitPerMin": 21.96,
       "kills": {
         "hunter": 20,
         "smoker": 35,
@@ -48555,46 +48564,114 @@ const DEMOS = [
         "common": 334,
         "tank": 4,
         "total": 478
+      }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 27,
+      "ci": 25,
+      "tank": 11,
+      "acc": 40.97,
+      "hs": 4.49,
+      "ffGiven": 9,
+      "ffTaken": 33,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 7789,
+      "hitPerMin": 13.46,
+      "kills": {
+        "hunter": 15,
+        "smoker": 12,
+        "boomer": 10,
+        "charger": 13,
+        "jockey": 17,
+        "spitter": 19,
+        "si": 86,
+        "common": 269,
+        "tank": 1,
+        "total": 356
       },
-      "tankDmg": 13804,
-      "hitPerMin": 21.96
+      "mid": "6:39.83"
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 1,
+      "ci": 0,
+      "tank": 2,
+      "acc": 54.84,
+      "hs": 2.15,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1587,
+      "hitPerMin": 1.45,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 2,
+        "common": 5,
+        "tank": 0,
+        "total": 7
+      }
     }
   ],
   "stats": {
     "si": [
       17,
       0,
-      43
+      43,
+      27,
+      1
     ],
     "ci": [
       31,
       0,
-      31
+      31,
+      25,
+      0
     ],
     "tank": [
       63,
       0,
-      19
+      19,
+      11,
+      2
     ],
     "acc": [
       69.26,
       0,
-      48.59
+      48.59,
+      40.97,
+      54.84
     ],
     "hs": [
       10.5,
       0,
-      5.03
+      5.03,
+      4.49,
+      2.15
     ],
     "ffGiven": [
       41,
       0,
-      23
+      23,
+      9,
+      0
     ],
     "ffTaken": [
       18,
       0,
-      22
+      22,
+      33,
+      0
     ],
     "med": [
       {
@@ -48617,6 +48694,20 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 1,
         "adr": 3
+      },
+      {
+        "kits": 2,
+        "pills": 4,
+        "defibs": 2,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
       }
     ],
     "throwables": [
@@ -48633,6 +48724,16 @@ const DEMOS = [
       {
         "m": 1,
         "p": 2,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
         "b": 0
       }
     ],
@@ -49587,6 +49688,14 @@ const DEMOS = [
         "success": true
       }
     ]
+  },
+  "substitution": {
+    "left": [
+      "无限"
+    ],
+    "joined": [
+      "Cxzstar"
+    ]
   }
 },
 {
@@ -50110,6 +50219,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:50.63",
       "deaths": 0,
+      "tankDmg": 16736,
+      "hitPerMin": 74.27,
       "kills": {
         "hunter": 8,
         "smoker": 9,
@@ -50121,9 +50232,7 @@ const DEMOS = [
         "common": 329,
         "tank": 4,
         "total": 379
-      },
-      "tankDmg": 16736,
-      "hitPerMin": 74.27
+      }
     }
   ],
   "stats": {
@@ -52072,6 +52181,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "05:44.36",
       "deaths": 0,
+      "tankDmg": 14078,
+      "hitPerMin": 13.94,
       "kills": {
         "hunter": 2,
         "smoker": 2,
@@ -52083,9 +52194,7 @@ const DEMOS = [
         "common": 105,
         "tank": 2,
         "total": 127
-      },
-      "tankDmg": 14078,
-      "hitPerMin": 13.94
+      }
     }
   ],
   "stats": {
@@ -52630,6 +52739,8 @@ const DEMOS = [
       "ffTaken": 21,
       "alive": "29:44.13",
       "deaths": 1,
+      "tankDmg": 41594,
+      "hitPerMin": 22.67,
       "kills": {
         "hunter": 4,
         "smoker": 3,
@@ -52641,9 +52752,7 @@ const DEMOS = [
         "common": 293,
         "tank": 13,
         "total": 327
-      },
-      "tankDmg": 41594,
-      "hitPerMin": 22.67
+      }
     },
     {
       "name": "没睡醒",
@@ -52657,6 +52766,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "33:12.66",
       "deaths": 0,
+      "tankDmg": 40488,
+      "hitPerMin": 21.05,
       "kills": {
         "hunter": 3,
         "smoker": 2,
@@ -52668,9 +52779,7 @@ const DEMOS = [
         "common": 198,
         "tank": 11,
         "total": 223
-      },
-      "tankDmg": 40488,
-      "hitPerMin": 21.05
+      }
     },
     {
       "name": "Phoenix",
@@ -52684,6 +52793,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "33:12.66",
       "deaths": 0,
+      "tankDmg": 84273,
+      "hitPerMin": 58.32,
       "kills": {
         "hunter": 47,
         "smoker": 61,
@@ -52695,9 +52806,7 @@ const DEMOS = [
         "common": 624,
         "tank": 17,
         "total": 884
-      },
-      "tankDmg": 84273,
-      "hitPerMin": 58.32
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -52711,6 +52820,8 @@ const DEMOS = [
       "ffTaken": 38,
       "alive": "33:12.66",
       "deaths": 1,
+      "tankDmg": 85645,
+      "hitPerMin": 48.12,
       "kills": {
         "hunter": 11,
         "smoker": 23,
@@ -52722,9 +52833,7 @@ const DEMOS = [
         "common": 589,
         "tank": 22,
         "total": 702
-      },
-      "tankDmg": 85645,
-      "hitPerMin": 48.12
+      }
     }
   ],
   "stats": {
@@ -53516,6 +53625,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "23:32.96",
       "deaths": 0,
+      "tankDmg": 24019,
+      "hitPerMin": 63.36,
       "kills": {
         "hunter": 28,
         "smoker": 17,
@@ -53527,9 +53638,7 @@ const DEMOS = [
         "common": 761,
         "tank": 4,
         "total": 873
-      },
-      "tankDmg": 24019,
-      "hitPerMin": 63.36
+      }
     },
     {
       "name": "Celester",
@@ -53543,6 +53652,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "23:32.96",
       "deaths": 1,
+      "tankDmg": 52676,
+      "hitPerMin": 38.77,
       "kills": {
         "hunter": 3,
         "smoker": 7,
@@ -53554,9 +53665,7 @@ const DEMOS = [
         "common": 198,
         "tank": 12,
         "total": 238
-      },
-      "tankDmg": 52676,
-      "hitPerMin": 38.77
+      }
     },
     {
       "name": "符炫",
@@ -53570,6 +53679,8 @@ const DEMOS = [
       "ffTaken": 21,
       "alive": "23:32.96",
       "deaths": 0,
+      "tankDmg": 55511,
+      "hitPerMin": 48.88,
       "kills": {
         "hunter": 22,
         "smoker": 21,
@@ -53581,9 +53692,7 @@ const DEMOS = [
         "common": 266,
         "tank": 15,
         "total": 367
-      },
-      "tankDmg": 55511,
-      "hitPerMin": 48.88
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -53597,6 +53706,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "23:32.96",
       "deaths": 0,
+      "tankDmg": 43957,
+      "hitPerMin": 66.29,
       "kills": {
         "hunter": 14,
         "smoker": 19,
@@ -53608,9 +53719,7 @@ const DEMOS = [
         "common": 453,
         "tank": 12,
         "total": 536
-      },
-      "tankDmg": 43957,
-      "hitPerMin": 66.29
+      }
     }
   ],
   "stats": {
@@ -54194,6 +54303,8 @@ const DEMOS = [
       "ffTaken": 16,
       "alive": "62:16.03",
       "deaths": 1,
+      "tankDmg": 147783,
+      "hitPerMin": 42.58,
       "kills": {
         "hunter": 34,
         "smoker": 70,
@@ -54205,9 +54316,7 @@ const DEMOS = [
         "common": 305,
         "tank": 20,
         "total": 573
-      },
-      "tankDmg": 147783,
-      "hitPerMin": 42.58
+      }
     },
     {
       "name": "Cxzstar",
@@ -54221,6 +54330,8 @@ const DEMOS = [
       "ffTaken": 27,
       "alive": "62:24.10",
       "deaths": 0,
+      "tankDmg": 187809,
+      "hitPerMin": 73.14,
       "kills": {
         "hunter": 38,
         "smoker": 40,
@@ -54232,9 +54343,7 @@ const DEMOS = [
         "common": 1956,
         "tank": 53,
         "total": 2233
-      },
-      "tankDmg": 187809,
-      "hitPerMin": 73.14
+      }
     },
     {
       "name": "符炫",
@@ -54248,6 +54357,8 @@ const DEMOS = [
       "ffTaken": 25,
       "alive": "62:20.63",
       "deaths": 1,
+      "tankDmg": 126147,
+      "hitPerMin": 41.87,
       "kills": {
         "hunter": 36,
         "smoker": 43,
@@ -54259,9 +54370,7 @@ const DEMOS = [
         "common": 558,
         "tank": 37,
         "total": 820
-      },
-      "tankDmg": 126147,
-      "hitPerMin": 41.87
+      }
     },
     {
       "name": "金毛",
@@ -54275,6 +54384,8 @@ const DEMOS = [
       "ffTaken": 17,
       "alive": "61:37.30",
       "deaths": 1,
+      "tankDmg": 170654,
+      "hitPerMin": 61.73,
       "kills": {
         "hunter": 75,
         "smoker": 63,
@@ -54286,9 +54397,7 @@ const DEMOS = [
         "common": 1446,
         "tank": 47,
         "total": 1832
-      },
-      "tankDmg": 170654,
-      "hitPerMin": 61.73
+      }
     }
   ],
   "stats": {
@@ -55294,6 +55403,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "24:09.03",
       "deaths": 1,
+      "tankDmg": 33517,
+      "hitPerMin": 43.48,
       "kills": {
         "hunter": 10,
         "smoker": 6,
@@ -55305,9 +55416,7 @@ const DEMOS = [
         "common": 258,
         "tank": 10,
         "total": 299
-      },
-      "tankDmg": 33517,
-      "hitPerMin": 43.48
+      }
     },
     {
       "name": "Cxzstar",
@@ -55321,6 +55430,8 @@ const DEMOS = [
       "ffTaken": 5,
       "alive": "25:12.33",
       "deaths": 0,
+      "tankDmg": 41419,
+      "hitPerMin": 60.74,
       "kills": {
         "hunter": 6,
         "smoker": 11,
@@ -55332,9 +55443,7 @@ const DEMOS = [
         "common": 506,
         "tank": 10,
         "total": 568
-      },
-      "tankDmg": 41419,
-      "hitPerMin": 60.74
+      }
     },
     {
       "name": "符炫",
@@ -55348,6 +55457,8 @@ const DEMOS = [
       "ffTaken": 4,
       "alive": "24:17.33",
       "deaths": 1,
+      "tankDmg": 40216,
+      "hitPerMin": 66.97,
       "kills": {
         "hunter": 28,
         "smoker": 11,
@@ -55359,9 +55470,7 @@ const DEMOS = [
         "common": 505,
         "tank": 11,
         "total": 616
-      },
-      "tankDmg": 40216,
-      "hitPerMin": 66.97
+      }
     },
     {
       "name": "天蛙",
@@ -55375,6 +55484,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "25:01.57",
       "deaths": 1,
+      "tankDmg": 48880,
+      "hitPerMin": 40.35,
       "kills": {
         "hunter": 17,
         "smoker": 31,
@@ -55386,9 +55497,7 @@ const DEMOS = [
         "common": 260,
         "tank": 10,
         "total": 369
-      },
-      "tankDmg": 48880,
-      "hitPerMin": 40.35
+      }
     }
   ],
   "stats": {
@@ -55981,6 +56090,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "23:43.17",
       "deaths": 1,
+      "tankDmg": 59619,
+      "hitPerMin": 74.02,
       "kills": {
         "hunter": 11,
         "smoker": 25,
@@ -55992,9 +56103,7 @@ const DEMOS = [
         "common": 247,
         "tank": 17,
         "total": 361
-      },
-      "tankDmg": 59619,
-      "hitPerMin": 74.02
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -56008,6 +56117,8 @@ const DEMOS = [
       "ffTaken": 5,
       "alive": "26:02.90",
       "deaths": 0,
+      "tankDmg": 47893,
+      "hitPerMin": 74.25,
       "kills": {
         "hunter": 17,
         "smoker": 11,
@@ -56019,9 +56130,7 @@ const DEMOS = [
         "common": 602,
         "tank": 14,
         "total": 711
-      },
-      "tankDmg": 47893,
-      "hitPerMin": 74.25
+      }
     },
     {
       "name": "与小猫为伴",
@@ -56035,6 +56144,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "26:02.90",
       "deaths": 0,
+      "tankDmg": 58072,
+      "hitPerMin": 78.09,
       "kills": {
         "hunter": 16,
         "smoker": 25,
@@ -56046,9 +56157,7 @@ const DEMOS = [
         "common": 461,
         "tank": 7,
         "total": 591
-      },
-      "tankDmg": 58072,
-      "hitPerMin": 78.09
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -56062,6 +56171,8 @@ const DEMOS = [
       "ffTaken": 8,
       "alive": "26:02.90",
       "deaths": 1,
+      "tankDmg": 30244,
+      "hitPerMin": 56.01,
       "kills": {
         "hunter": 11,
         "smoker": 3,
@@ -56073,9 +56184,7 @@ const DEMOS = [
         "common": 674,
         "tank": 10,
         "total": 745
-      },
-      "tankDmg": 30244,
-      "hitPerMin": 56.01
+      }
     }
   ],
   "stats": {
@@ -56596,6 +56705,8 @@ const DEMOS = [
       "ffTaken": 2,
       "alive": "49:08.10",
       "deaths": 1,
+      "tankDmg": 122643,
+      "hitPerMin": 82.79,
       "kills": {
         "hunter": 35,
         "smoker": 22,
@@ -56607,9 +56718,7 @@ const DEMOS = [
         "common": 1398,
         "tank": 38,
         "total": 1627
-      },
-      "tankDmg": 122643,
-      "hitPerMin": 82.79
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -56623,6 +56732,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "48:01.30",
       "deaths": 1,
+      "tankDmg": 0,
+      "hitPerMin": null,
       "kills": {
         "hunter": 0,
         "smoker": 0,
@@ -56635,7 +56746,7 @@ const DEMOS = [
         "tank": 33,
         "total": 33
       },
-      "tankDmg": 0
+      "left": "49:41.97"
     },
     {
       "name": "与小猫为伴",
@@ -56649,6 +56760,8 @@ const DEMOS = [
       "ffTaken": 14,
       "alive": "51:50.70",
       "deaths": 0,
+      "tankDmg": 181936,
+      "hitPerMin": 69.59,
       "kills": {
         "hunter": 25,
         "smoker": 40,
@@ -56660,9 +56773,7 @@ const DEMOS = [
         "common": 615,
         "tank": 23,
         "total": 836
-      },
-      "tankDmg": 181936,
-      "hitPerMin": 69.59
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -56676,6 +56787,8 @@ const DEMOS = [
       "ffTaken": 5,
       "alive": "49:55.77",
       "deaths": 1,
+      "tankDmg": 82592,
+      "hitPerMin": 69.82,
       "kills": {
         "hunter": 29,
         "smoker": 8,
@@ -56687,9 +56800,7 @@ const DEMOS = [
         "common": 1530,
         "tank": 33,
         "total": 1693
-      },
-      "tankDmg": 82592,
-      "hitPerMin": 69.82
+      }
     }
   ],
   "stats": {
@@ -57420,6 +57531,14 @@ const DEMOS = [
       "76561199805488324": 1
     },
     "revives": []
+  },
+  "substitution": {
+    "left": [
+      "ヰ世界情緒"
+    ],
+    "joined": [
+      "Celester"
+    ]
   }
 },
 {
@@ -57446,6 +57565,8 @@ const DEMOS = [
       "ffTaken": 11,
       "alive": "23:23.06",
       "deaths": 0,
+      "tankDmg": 44601,
+      "hitPerMin": 70.65,
       "kills": {
         "hunter": 30,
         "smoker": 16,
@@ -57457,9 +57578,7 @@ const DEMOS = [
         "common": 523,
         "tank": 5,
         "total": 652
-      },
-      "tankDmg": 44601,
-      "hitPerMin": 70.65
+      }
     },
     {
       "name": "求生小小生",
@@ -57473,6 +57592,8 @@ const DEMOS = [
       "ffTaken": 15,
       "alive": "23:23.06",
       "deaths": 0,
+      "tankDmg": 47880,
+      "hitPerMin": 75.31,
       "kills": {
         "hunter": 13,
         "smoker": 20,
@@ -57484,9 +57605,7 @@ const DEMOS = [
         "common": 687,
         "tank": 7,
         "total": 768
-      },
-      "tankDmg": 47880,
-      "hitPerMin": 75.31
+      }
     },
     {
       "name": "符炫",
@@ -57500,6 +57619,8 @@ const DEMOS = [
       "ffTaken": 7,
       "alive": "23:23.06",
       "deaths": 0,
+      "tankDmg": 42067,
+      "hitPerMin": 66.84,
       "kills": {
         "hunter": 14,
         "smoker": 7,
@@ -57511,9 +57632,7 @@ const DEMOS = [
         "common": 385,
         "tank": 13,
         "total": 503
-      },
-      "tankDmg": 42067,
-      "hitPerMin": 66.84
+      }
     },
     {
       "name": "天蛙",
@@ -57527,6 +57646,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "23:08.70",
       "deaths": 1,
+      "tankDmg": 46284,
+      "hitPerMin": 64.7,
       "kills": {
         "hunter": 16,
         "smoker": 17,
@@ -57538,9 +57659,7 @@ const DEMOS = [
         "common": 319,
         "tank": 19,
         "total": 408
-      },
-      "tankDmg": 46284,
-      "hitPerMin": 64.7
+      }
     }
   ],
   "stats": {
@@ -58057,7 +58176,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 1",
   "time": "91:15.83",
   "siMin": 9.379393,
@@ -58077,6 +58195,8 @@ const DEMOS = [
       "ffTaken": 19,
       "alive": "89:02.87",
       "deaths": 1,
+      "tankDmg": 213168,
+      "hitPerMin": 78.51,
       "kills": {
         "hunter": 54,
         "smoker": 35,
@@ -58088,9 +58208,7 @@ const DEMOS = [
         "common": 2502,
         "tank": 62,
         "total": 2753
-      },
-      "tankDmg": 213168,
-      "hitPerMin": 78.51
+      }
     },
     {
       "name": "鲨鱼搅拌机",
@@ -58104,6 +58222,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "91:15.83",
       "deaths": 0,
+      "tankDmg": 334909,
+      "hitPerMin": 108.3,
       "kills": {
         "hunter": 52,
         "smoker": 177,
@@ -58115,9 +58235,7 @@ const DEMOS = [
         "common": 2061,
         "tank": 78,
         "total": 2611
-      },
-      "tankDmg": 334909,
-      "hitPerMin": 108.3
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -58131,6 +58249,8 @@ const DEMOS = [
       "ffTaken": 13,
       "alive": "89:29.07",
       "deaths": 1,
+      "tankDmg": 127561,
+      "hitPerMin": 47.01,
       "kills": {
         "hunter": 22,
         "smoker": 30,
@@ -58142,9 +58262,7 @@ const DEMOS = [
         "common": 1336,
         "tank": 37,
         "total": 1499
-      },
-      "tankDmg": 127561,
-      "hitPerMin": 47.01
+      }
     },
     {
       "name": "Vanilla",
@@ -58158,6 +58276,8 @@ const DEMOS = [
       "ffTaken": 38,
       "alive": "90:51.73",
       "deaths": 1,
+      "tankDmg": 325270,
+      "hitPerMin": 95.8,
       "kills": {
         "hunter": 20,
         "smoker": 16,
@@ -58170,8 +58290,7 @@ const DEMOS = [
         "tank": 73,
         "total": 2416
       },
-      "tankDmg": 325270,
-      "hitPerMin": 95.8
+      "reconnect": "66:11.73"
     }
   ],
   "stats": {
@@ -59795,7 +59914,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "23:14.23",
   "siMin": 13.900112,
@@ -59815,6 +59933,8 @@ const DEMOS = [
       "ffTaken": 59,
       "alive": "22:26.27",
       "deaths": 1,
+      "tankDmg": 35368,
+      "hitPerMin": 70.79,
       "kills": {
         "hunter": 26,
         "smoker": 15,
@@ -59826,9 +59946,7 @@ const DEMOS = [
         "common": 631,
         "tank": 9,
         "total": 749
-      },
-      "tankDmg": 35368,
-      "hitPerMin": 70.79
+      }
     },
     {
       "name": "求生小小生",
@@ -59842,6 +59960,8 @@ const DEMOS = [
       "ffTaken": 56,
       "alive": "22:42.67",
       "deaths": 1,
+      "tankDmg": 39253,
+      "hitPerMin": 56.29,
       "kills": {
         "hunter": 9,
         "smoker": 18,
@@ -59853,9 +59973,7 @@ const DEMOS = [
         "common": 439,
         "tank": 8,
         "total": 519
-      },
-      "tankDmg": 39253,
-      "hitPerMin": 56.29
+      }
     },
     {
       "name": "符炫",
@@ -59869,6 +59987,8 @@ const DEMOS = [
       "ffTaken": 4,
       "alive": "23:00.77",
       "deaths": 1,
+      "tankDmg": 56399,
+      "hitPerMin": 64.98,
       "kills": {
         "hunter": 13,
         "smoker": 5,
@@ -59880,9 +60000,7 @@ const DEMOS = [
         "common": 236,
         "tank": 12,
         "total": 312
-      },
-      "tankDmg": 56399,
-      "hitPerMin": 64.98
+      }
     },
     {
       "name": "天蛙",
@@ -59896,6 +60014,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "23:14.23",
       "deaths": 0,
+      "tankDmg": 40630,
+      "hitPerMin": 40.54,
       "kills": {
         "hunter": 9,
         "smoker": 25,
@@ -59907,9 +60027,7 @@ const DEMOS = [
         "common": 355,
         "tank": 14,
         "total": 447
-      },
-      "tankDmg": 40630,
-      "hitPerMin": 40.54
+      }
     }
   ],
   "stats": {
@@ -60687,7 +60805,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 1",
   "time": "26:06.89",
   "siMin": 7.811603,
@@ -60707,6 +60824,8 @@ const DEMOS = [
       "ffTaken": 14,
       "alive": "26:06.89",
       "deaths": 0,
+      "tankDmg": 49201,
+      "hitPerMin": 96.04,
       "kills": {
         "hunter": 11,
         "smoker": 6,
@@ -60718,9 +60837,7 @@ const DEMOS = [
         "common": 448,
         "tank": 15,
         "total": 510
-      },
-      "tankDmg": 49201,
-      "hitPerMin": 96.04
+      }
     },
     {
       "name": "爆刘继芬",
@@ -60734,6 +60851,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "26:06.89",
       "deaths": 0,
+      "tankDmg": 31317,
+      "hitPerMin": 80.68,
       "kills": {
         "hunter": 13,
         "smoker": 10,
@@ -60745,9 +60864,7 @@ const DEMOS = [
         "common": 322,
         "tank": 10,
         "total": 380
-      },
-      "tankDmg": 31317,
-      "hitPerMin": 80.68
+      }
     },
     {
       "name": "Celester",
@@ -60761,6 +60878,8 @@ const DEMOS = [
       "ffTaken": 7,
       "alive": "25:45.57",
       "deaths": 1,
+      "tankDmg": 52498,
+      "hitPerMin": 55.37,
       "kills": {
         "hunter": 8,
         "smoker": 13,
@@ -60772,9 +60891,7 @@ const DEMOS = [
         "common": 228,
         "tank": 6,
         "total": 286
-      },
-      "tankDmg": 52498,
-      "hitPerMin": 55.37
+      }
     },
     {
       "name": "符炫",
@@ -60788,6 +60905,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "26:06.89",
       "deaths": 0,
+      "tankDmg": 47485,
+      "hitPerMin": 113.61,
       "kills": {
         "hunter": 10,
         "smoker": 6,
@@ -60800,8 +60919,7 @@ const DEMOS = [
         "tank": 14,
         "total": 658
       },
-      "tankDmg": 47485,
-      "hitPerMin": 113.61
+      "mid": "1:02.73"
     }
   ],
   "stats": {
@@ -61991,7 +62109,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 1",
   "time": "20:27.86",
   "siMin": 12.509501,
@@ -62011,6 +62128,8 @@ const DEMOS = [
       "ffTaken": 4,
       "alive": "19:43.43",
       "deaths": 1,
+      "tankDmg": 25818,
+      "hitPerMin": 34.5,
       "kills": {
         "hunter": 21,
         "smoker": 25,
@@ -62022,9 +62141,7 @@ const DEMOS = [
         "common": 173,
         "tank": 6,
         "total": 278
-      },
-      "tankDmg": 25818,
-      "hitPerMin": 34.5
+      }
     },
     {
       "name": "BOOMER",
@@ -62038,6 +62155,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "20:27.86",
       "deaths": 0,
+      "tankDmg": 32886,
+      "hitPerMin": 54.92,
       "kills": {
         "hunter": 5,
         "smoker": 9,
@@ -62049,9 +62168,7 @@ const DEMOS = [
         "common": 311,
         "tank": 3,
         "total": 354
-      },
-      "tankDmg": 32886,
-      "hitPerMin": 54.92
+      }
     },
     {
       "name": "符炫",
@@ -62065,6 +62182,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "20:27.86",
       "deaths": 0,
+      "tankDmg": 31742,
+      "hitPerMin": 65.38,
       "kills": {
         "hunter": 13,
         "smoker": 16,
@@ -62076,9 +62195,7 @@ const DEMOS = [
         "common": 502,
         "tank": 15,
         "total": 598
-      },
-      "tankDmg": 31742,
-      "hitPerMin": 65.38
+      }
     },
     {
       "name": "Rosexi",
@@ -62092,6 +62209,8 @@ const DEMOS = [
       "ffTaken": 19,
       "alive": "20:22.40",
       "deaths": 1,
+      "tankDmg": 31813,
+      "hitPerMin": 51.65,
       "kills": {
         "hunter": 6,
         "smoker": 8,
@@ -62103,9 +62222,7 @@ const DEMOS = [
         "common": 320,
         "tank": 5,
         "total": 361
-      },
-      "tankDmg": 31813,
-      "hitPerMin": 51.65
+      }
     }
   ],
   "stats": {
@@ -62803,7 +62920,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "23:10.56",
   "siMin": 14.79972,
@@ -62823,6 +62939,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "23:10.56",
       "deaths": 0,
+      "tankDmg": 35337,
+      "hitPerMin": 54.02,
       "kills": {
         "hunter": 10,
         "smoker": 7,
@@ -62834,9 +62952,7 @@ const DEMOS = [
         "common": 378,
         "tank": 10,
         "total": 442
-      },
-      "tankDmg": 35337,
-      "hitPerMin": 54.02
+      }
     },
     {
       "name": "Eternity",
@@ -62850,7 +62966,8 @@ const DEMOS = [
       "ffTaken": 11,
       "alive": "21:03.93",
       "deaths": 2,
-      "aliveFinal": "22:50.03",
+      "tankDmg": 36172,
+      "hitPerMin": 58.98,
       "kills": {
         "hunter": 5,
         "smoker": 14,
@@ -62863,8 +62980,7 @@ const DEMOS = [
         "tank": 11,
         "total": 732
       },
-      "tankDmg": 36172,
-      "hitPerMin": 58.98
+      "aliveFinal": "22:50.03"
     },
     {
       "name": "无云",
@@ -62878,6 +62994,8 @@ const DEMOS = [
       "ffTaken": 2,
       "alive": "23:10.56",
       "deaths": 0,
+      "tankDmg": 42407,
+      "hitPerMin": 57.26,
       "kills": {
         "hunter": 27,
         "smoker": 15,
@@ -62889,9 +63007,7 @@ const DEMOS = [
         "common": 179,
         "tank": 8,
         "total": 286
-      },
-      "tankDmg": 42407,
-      "hitPerMin": 57.26
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -62905,6 +63021,8 @@ const DEMOS = [
       "ffTaken": 2,
       "alive": "23:10.56",
       "deaths": 0,
+      "tankDmg": 37959,
+      "hitPerMin": 54.88,
       "kills": {
         "hunter": 33,
         "smoker": 23,
@@ -62917,8 +63035,7 @@ const DEMOS = [
         "tank": 9,
         "total": 400
       },
-      "tankDmg": 37959,
-      "hitPerMin": 54.88
+      "reconnect": "6:12.07"
     }
   ],
   "stats": {
@@ -63538,7 +63655,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 1",
   "time": "23:38.83",
   "siMin": 6.935274,
@@ -63553,11 +63669,13 @@ const DEMOS = [
       "ci": 33,
       "tank": 28,
       "acc": 34.05,
-      "hs": 2,
+      "hs": 2.0,
       "ffGiven": 4,
       "ffTaken": 8,
       "alive": "23:38.83",
       "deaths": 0,
+      "tankDmg": 47337,
+      "hitPerMin": 62.63,
       "kills": {
         "hunter": 5,
         "smoker": 3,
@@ -63569,9 +63687,7 @@ const DEMOS = [
         "common": 526,
         "tank": 5,
         "total": 552
-      },
-      "tankDmg": 47337,
-      "hitPerMin": 62.63
+      }
     },
     {
       "name": "BOOMER",
@@ -63585,6 +63701,8 @@ const DEMOS = [
       "ffTaken": 4,
       "alive": "22:53.03",
       "deaths": 1,
+      "tankDmg": 21637,
+      "hitPerMin": 37.13,
       "kills": {
         "hunter": 6,
         "smoker": 7,
@@ -63596,9 +63714,7 @@ const DEMOS = [
         "common": 320,
         "tank": 5,
         "total": 354
-      },
-      "tankDmg": 21637,
-      "hitPerMin": 37.13
+      }
     },
     {
       "name": "符炫",
@@ -63612,6 +63728,8 @@ const DEMOS = [
       "ffTaken": 12,
       "alive": "23:38.83",
       "deaths": 0,
+      "tankDmg": 64838,
+      "hitPerMin": 74.43,
       "kills": {
         "hunter": 7,
         "smoker": 26,
@@ -63623,9 +63741,7 @@ const DEMOS = [
         "common": 408,
         "tank": 20,
         "total": 514
-      },
-      "tankDmg": 64838,
-      "hitPerMin": 74.43
+      }
     },
     {
       "name": "Rosexi",
@@ -63639,6 +63755,8 @@ const DEMOS = [
       "ffTaken": 6,
       "alive": "23:13.97",
       "deaths": 1,
+      "tankDmg": 36190,
+      "hitPerMin": 50.7,
       "kills": {
         "hunter": 8,
         "smoker": 3,
@@ -63650,9 +63768,7 @@ const DEMOS = [
         "common": 321,
         "tank": 11,
         "total": 360
-      },
-      "tankDmg": 36190,
-      "hitPerMin": 50.7
+      }
     }
   ],
   "stats": {
@@ -63681,7 +63797,7 @@ const DEMOS = [
       38.37
     ],
     "hs": [
-      2,
+      2.0,
       1.45,
       3.55,
       2.27
@@ -65282,7 +65398,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "46:54.10",
   "siMin": 14.306527,
@@ -65302,6 +65417,8 @@ const DEMOS = [
       "ffTaken": 25,
       "alive": "46:37.23",
       "deaths": 1,
+      "tankDmg": 87938,
+      "hitPerMin": 71.94,
       "kills": {
         "hunter": 10,
         "smoker": 8,
@@ -65313,9 +65430,7 @@ const DEMOS = [
         "common": 1245,
         "tank": 27,
         "total": 1374
-      },
-      "tankDmg": 87938,
-      "hitPerMin": 71.94
+      }
     },
     {
       "name": "Cxzstar",
@@ -65329,6 +65444,8 @@ const DEMOS = [
       "ffTaken": 12,
       "alive": "46:54.10",
       "deaths": 0,
+      "tankDmg": 125978,
+      "hitPerMin": 96.48,
       "kills": {
         "hunter": 48,
         "smoker": 71,
@@ -65340,9 +65457,7 @@ const DEMOS = [
         "common": 1051,
         "tank": 24,
         "total": 1363
-      },
-      "tankDmg": 125978,
-      "hitPerMin": 96.48
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -65356,6 +65471,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "46:23.83",
       "deaths": 1,
+      "tankDmg": 137015,
+      "hitPerMin": 82.75,
       "kills": {
         "hunter": 33,
         "smoker": 29,
@@ -65367,9 +65484,7 @@ const DEMOS = [
         "common": 1073,
         "tank": 36,
         "total": 1248
-      },
-      "tankDmg": 137015,
-      "hitPerMin": 82.75
+      }
     },
     {
       "name": "符炫",
@@ -65383,6 +65498,8 @@ const DEMOS = [
       "ffTaken": 7,
       "alive": "46:15.23",
       "deaths": 1,
+      "tankDmg": 129396,
+      "hitPerMin": 76.07,
       "kills": {
         "hunter": 25,
         "smoker": 30,
@@ -65394,9 +65511,7 @@ const DEMOS = [
         "common": 694,
         "tank": 32,
         "total": 868
-      },
-      "tankDmg": 129396,
-      "hitPerMin": 76.07
+      }
     }
   ],
   "stats": {
@@ -66409,7 +66524,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "24:45.56",
   "siMin": 15.993895,
@@ -66429,6 +66543,8 @@ const DEMOS = [
       "ffTaken": 5,
       "alive": "24:37.37",
       "deaths": 1,
+      "tankDmg": 57724,
+      "hitPerMin": 81.91,
       "kills": {
         "hunter": 14,
         "smoker": 13,
@@ -66440,9 +66556,7 @@ const DEMOS = [
         "common": 819,
         "tank": 15,
         "total": 903
-      },
-      "tankDmg": 57724,
-      "hitPerMin": 81.91
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -66456,6 +66570,8 @@ const DEMOS = [
       "ffTaken": 4,
       "alive": "24:45.56",
       "deaths": 0,
+      "tankDmg": 61052,
+      "hitPerMin": 65.47,
       "kills": {
         "hunter": 13,
         "smoker": 30,
@@ -66467,9 +66583,7 @@ const DEMOS = [
         "common": 380,
         "tank": 21,
         "total": 495
-      },
-      "tankDmg": 61052,
-      "hitPerMin": 65.47
+      }
     },
     {
       "name": "符炫",
@@ -66483,6 +66597,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "24:43.43",
       "deaths": 1,
+      "tankDmg": 46246,
+      "hitPerMin": 63.05,
       "kills": {
         "hunter": 22,
         "smoker": 8,
@@ -66494,9 +66610,7 @@ const DEMOS = [
         "common": 387,
         "tank": 4,
         "total": 514
-      },
-      "tankDmg": 46246,
-      "hitPerMin": 63.05
+      }
     },
     {
       "name": "求生小小生",
@@ -66510,6 +66624,8 @@ const DEMOS = [
       "ffTaken": 13,
       "alive": "24:45.56",
       "deaths": 0,
+      "tankDmg": 33986,
+      "hitPerMin": 57.92,
       "kills": {
         "hunter": 16,
         "smoker": 32,
@@ -66521,9 +66637,7 @@ const DEMOS = [
         "common": 411,
         "tank": 9,
         "total": 530
-      },
-      "tankDmg": 33986,
-      "hitPerMin": 57.92
+      }
     }
   ],
   "stats": {
@@ -67714,7 +67828,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "25:46.06",
   "siMin": 12.767883,
@@ -67734,6 +67847,8 @@ const DEMOS = [
       "ffTaken": 0,
       "alive": "22:25.83",
       "deaths": 1,
+      "tankDmg": 45897,
+      "hitPerMin": 66.56,
       "kills": {
         "hunter": 31,
         "smoker": 25,
@@ -67745,9 +67860,7 @@ const DEMOS = [
         "common": 589,
         "tank": 6,
         "total": 716
-      },
-      "tankDmg": 45897,
-      "hitPerMin": 66.56
+      }
     },
     {
       "name": "No_Name_NoNa",
@@ -67761,6 +67874,8 @@ const DEMOS = [
       "ffTaken": 15,
       "alive": "25:46.06",
       "deaths": 0,
+      "tankDmg": 30587,
+      "hitPerMin": 33.65,
       "kills": {
         "hunter": 23,
         "smoker": 14,
@@ -67772,9 +67887,7 @@ const DEMOS = [
         "common": 463,
         "tank": 8,
         "total": 553
-      },
-      "tankDmg": 30587,
-      "hitPerMin": 33.65
+      }
     },
     {
       "name": "符炫",
@@ -67788,7 +67901,8 @@ const DEMOS = [
       "ffTaken": 13,
       "alive": "21:29.03",
       "deaths": 2,
-      "aliveFinal": "25:28.60",
+      "tankDmg": 47325,
+      "hitPerMin": 49.56,
       "kills": {
         "hunter": 12,
         "smoker": 2,
@@ -67801,8 +67915,7 @@ const DEMOS = [
         "tank": 17,
         "total": 280
       },
-      "tankDmg": 47325,
-      "hitPerMin": 49.56
+      "aliveFinal": "25:28.60"
     },
     {
       "name": "求生小小生",
@@ -67816,6 +67929,8 @@ const DEMOS = [
       "ffTaken": 29,
       "alive": "25:46.06",
       "deaths": 1,
+      "tankDmg": 41452,
+      "hitPerMin": 52.59,
       "kills": {
         "hunter": 21,
         "smoker": 16,
@@ -67828,8 +67943,7 @@ const DEMOS = [
         "tank": 9,
         "total": 623
       },
-      "tankDmg": 41452,
-      "hitPerMin": 52.59
+      "reconnect": "12:12.20"
     }
   ],
   "stats": {
@@ -69011,7 +69125,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 1",
   "time": "52:31.83",
   "siMin": 15.990692,
@@ -69031,6 +69144,8 @@ const DEMOS = [
       "ffTaken": 3,
       "alive": "52:30.30",
       "deaths": 1,
+      "tankDmg": 158437,
+      "hitPerMin": 86.98,
       "kills": {
         "hunter": 34,
         "smoker": 7,
@@ -69042,9 +69157,7 @@ const DEMOS = [
         "common": 960,
         "tank": 33,
         "total": 1154
-      },
-      "tankDmg": 158437,
-      "hitPerMin": 86.98
+      }
     },
     {
       "name": "Vanilla",
@@ -69058,6 +69171,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "52:31.83",
       "deaths": 0,
+      "tankDmg": 133174,
+      "hitPerMin": 79.27,
       "kills": {
         "hunter": 8,
         "smoker": 10,
@@ -69069,9 +69184,7 @@ const DEMOS = [
         "common": 1784,
         "tank": 35,
         "total": 1893
-      },
-      "tankDmg": 133174,
-      "hitPerMin": 79.27
+      }
     },
     {
       "name": "小龙虾",
@@ -69085,6 +69198,8 @@ const DEMOS = [
       "ffTaken": 5,
       "alive": "52:31.83",
       "deaths": 1,
+      "tankDmg": 98139,
+      "hitPerMin": 63.2,
       "kills": {
         "hunter": 38,
         "smoker": 50,
@@ -69096,9 +69211,7 @@ const DEMOS = [
         "common": 579,
         "tank": 29,
         "total": 839
-      },
-      "tankDmg": 98139,
-      "hitPerMin": 63.2
+      }
     },
     {
       "name": "ヰ世界情緒",
@@ -69112,6 +69225,8 @@ const DEMOS = [
       "ffTaken": 9,
       "alive": "52:00.37",
       "deaths": 1,
+      "tankDmg": 135822,
+      "hitPerMin": 78.34,
       "kills": {
         "hunter": 79,
         "smoker": 106,
@@ -69123,9 +69238,7 @@ const DEMOS = [
         "common": 587,
         "tank": 34,
         "total": 995
-      },
-      "tankDmg": 135822,
-      "hitPerMin": 78.34
+      }
     }
   ],
   "stats": {
@@ -74016,7 +74129,6 @@ const DEMOS = [
     "Coach"
   ],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "02:29.06",
   "siMin": 3.220041,
@@ -74037,6 +74149,7 @@ const DEMOS = [
       "alive": "02:29.06",
       "deaths": 0,
       "tankDmg": 0,
+      "hitPerMin": 15.3,
       "kills": {
         "hunter": 2,
         "smoker": 1,
@@ -74154,7 +74267,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "05:29.10",
   "siMin": 4.922515,
@@ -74175,6 +74287,7 @@ const DEMOS = [
       "alive": "05:29.10",
       "deaths": 0,
       "tankDmg": 4384,
+      "hitPerMin": 18.05,
       "kills": {
         "hunter": 5,
         "smoker": 2,
@@ -74201,6 +74314,7 @@ const DEMOS = [
       "alive": "4:33.93",
       "deaths": 1,
       "tankDmg": 2087,
+      "hitPerMin": 9.85,
       "kills": {
         "hunter": 1,
         "smoker": 1,
@@ -74212,7 +74326,8 @@ const DEMOS = [
         "common": 33,
         "tank": 0,
         "total": 36
-      }
+      },
+      "reconnect": "2:15.93"
     },
     {
       "name": "ZeYan:D",
@@ -74227,6 +74342,7 @@ const DEMOS = [
       "alive": "4:46.23",
       "deaths": 1,
       "tankDmg": 4264,
+      "hitPerMin": 24.07,
       "kills": {
         "hunter": 1,
         "smoker": 1,
@@ -74253,6 +74369,7 @@ const DEMOS = [
       "alive": "3:59.60",
       "deaths": 1,
       "tankDmg": 2979,
+      "hitPerMin": 16.23,
       "kills": {
         "hunter": 0,
         "smoker": 1,
@@ -74425,7 +74542,6 @@ const DEMOS = [
   "botsAlive": [
     "Coach"
   ],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "03:55.23",
   "siMin": 4.081053,
@@ -74446,6 +74562,7 @@ const DEMOS = [
       "alive": "03:55.23",
       "deaths": 1,
       "tankDmg": 1440,
+      "hitPerMin": 10.2,
       "kills": {
         "hunter": 0,
         "smoker": 2,
@@ -74472,6 +74589,7 @@ const DEMOS = [
       "alive": "03:55.23",
       "deaths": 0,
       "tankDmg": 4109,
+      "hitPerMin": 24.49,
       "kills": {
         "hunter": 1,
         "smoker": 0,
@@ -74498,6 +74616,7 @@ const DEMOS = [
       "alive": "2:56.07",
       "deaths": 1,
       "tankDmg": 1360,
+      "hitPerMin": 17.09,
       "kills": {
         "hunter": 1,
         "smoker": 0,
@@ -74510,48 +74629,90 @@ const DEMOS = [
         "tank": 0,
         "total": 42
       }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 19,
+      "ci": 27,
+      "tank": 29,
+      "acc": 87.93,
+      "hs": 23.28,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2787,
+      "hitPerMin": 26.02,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 3,
+        "common": 57,
+        "tank": 0,
+        "total": 60
+      }
     }
   ],
   "stats": {
     "si": [
       31,
       19,
-      31
+      31,
+      19
     ],
     "ci": [
       33,
       23,
-      17
+      17,
+      27
     ],
     "tank": [
       15,
       42,
-      14
+      14,
+      29
     ],
     "acc": [
       23.39,
       48.98,
-      37.85
+      37.85,
+      87.93
     ],
     "hs": [
       2.92,
       4.08,
-      1.69
+      1.69,
+      23.28
     ],
     "ffGiven": [
       0,
       17,
+      0,
       0
     ],
     "ffTaken": [
       11,
       0,
+      3,
       3
     ],
     "med": [
       {
         "kits": 2,
         "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
@@ -74584,6 +74745,11 @@ const DEMOS = [
       },
       {
         "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
         "p": 0,
         "b": 0
       }
@@ -74628,7 +74794,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "03:40.03",
   "siMin": 4.635661,
@@ -74649,6 +74814,7 @@ const DEMOS = [
       "alive": "3:23.10",
       "deaths": 1,
       "tankDmg": 4856,
+      "hitPerMin": 19.36,
       "kills": {
         "hunter": 1,
         "smoker": 1,
@@ -74675,6 +74841,7 @@ const DEMOS = [
       "alive": "03:40.03",
       "deaths": 0,
       "tankDmg": 3041,
+      "hitPerMin": 22.63,
       "kills": {
         "hunter": 2,
         "smoker": 0,
@@ -74701,6 +74868,7 @@ const DEMOS = [
       "alive": "2:22.27",
       "deaths": 1,
       "tankDmg": 1168,
+      "hitPerMin": 16.09,
       "kills": {
         "hunter": 0,
         "smoker": 0,
@@ -74727,6 +74895,7 @@ const DEMOS = [
       "alive": "03:40.03",
       "deaths": 0,
       "tankDmg": 2935,
+      "hitPerMin": 17.18,
       "kills": {
         "hunter": 0,
         "smoker": 0,
@@ -74925,7 +75094,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "08:48.70",
   "siMin": 7.944013,
@@ -74946,6 +75114,7 @@ const DEMOS = [
       "alive": "08:48.70",
       "deaths": 0,
       "tankDmg": 8471,
+      "hitPerMin": 23.15,
       "kills": {
         "hunter": 4,
         "smoker": 4,
@@ -74972,6 +75141,7 @@ const DEMOS = [
       "alive": "08:48.70",
       "deaths": 0,
       "tankDmg": 11848,
+      "hitPerMin": 43.35,
       "kills": {
         "hunter": 5,
         "smoker": 5,
@@ -74998,6 +75168,7 @@ const DEMOS = [
       "alive": "6:42.53",
       "deaths": 1,
       "tankDmg": 6790,
+      "hitPerMin": 20.88,
       "kills": {
         "hunter": 2,
         "smoker": 2,
@@ -75024,6 +75195,7 @@ const DEMOS = [
       "alive": "7:30.93",
       "deaths": 1,
       "tankDmg": 2345,
+      "hitPerMin": 13.62,
       "kills": {
         "hunter": 3,
         "smoker": 4,
@@ -75210,7 +75382,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "15:57.60",
   "siMin": 6.766916,
@@ -75231,6 +75402,7 @@ const DEMOS = [
       "alive": "15:50.63",
       "deaths": 1,
       "tankDmg": 8179,
+      "hitPerMin": 29.89,
       "kills": {
         "hunter": 7,
         "smoker": 14,
@@ -75257,6 +75429,7 @@ const DEMOS = [
       "alive": "15:44.97",
       "deaths": 1,
       "tankDmg": 34997,
+      "hitPerMin": 66.6,
       "kills": {
         "hunter": 7,
         "smoker": 5,
@@ -75283,6 +75456,7 @@ const DEMOS = [
       "alive": "15:57.60",
       "deaths": 0,
       "tankDmg": 16083,
+      "hitPerMin": 32.89,
       "kills": {
         "hunter": 2,
         "smoker": 2,
@@ -75309,6 +75483,7 @@ const DEMOS = [
       "alive": "15:57.60",
       "deaths": 0,
       "tankDmg": 16502,
+      "hitPerMin": 40.04,
       "kills": {
         "hunter": 3,
         "smoker": 2,
@@ -75507,7 +75682,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "08:25.46",
   "siMin": 9.496174,
@@ -75528,6 +75702,7 @@ const DEMOS = [
       "alive": "08:25.46",
       "deaths": 0,
       "tankDmg": 12760,
+      "hitPerMin": 38.82,
       "kills": {
         "hunter": 3,
         "smoker": 6,
@@ -75554,6 +75729,7 @@ const DEMOS = [
       "alive": "08:25.46",
       "deaths": 0,
       "tankDmg": 8810,
+      "hitPerMin": 40.83,
       "kills": {
         "hunter": 6,
         "smoker": 8,
@@ -75580,6 +75756,7 @@ const DEMOS = [
       "alive": "08:25.46",
       "deaths": 0,
       "tankDmg": 4810,
+      "hitPerMin": 19.23,
       "kills": {
         "hunter": 2,
         "smoker": 4,
@@ -75606,6 +75783,7 @@ const DEMOS = [
       "alive": "08:25.46",
       "deaths": 0,
       "tankDmg": 1620,
+      "hitPerMin": 19.94,
       "kills": {
         "hunter": 1,
         "smoker": 0,
@@ -75792,7 +75970,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "12:19.36",
   "siMin": 8.277354,
@@ -75813,6 +75990,7 @@ const DEMOS = [
       "alive": "9:54.17",
       "deaths": 1,
       "tankDmg": 10317,
+      "hitPerMin": 22.64,
       "kills": {
         "hunter": 5,
         "smoker": 5,
@@ -75839,6 +76017,7 @@ const DEMOS = [
       "alive": "12:19.36",
       "deaths": 0,
       "tankDmg": 18920,
+      "hitPerMin": 36.6,
       "kills": {
         "hunter": 12,
         "smoker": 6,
@@ -75865,6 +76044,7 @@ const DEMOS = [
       "alive": "12:19.36",
       "deaths": 0,
       "tankDmg": 11796,
+      "hitPerMin": 25.97,
       "kills": {
         "hunter": 5,
         "smoker": 5,
@@ -75891,6 +76071,7 @@ const DEMOS = [
       "alive": "12:19.36",
       "deaths": 0,
       "tankDmg": 8450,
+      "hitPerMin": 24.26,
       "kills": {
         "hunter": 0,
         "smoker": 3,
@@ -76077,7 +76258,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "10:45.13",
   "siMin": 7.812337,
@@ -76098,6 +76278,7 @@ const DEMOS = [
       "alive": "10:17.40",
       "deaths": 1,
       "tankDmg": 5008,
+      "hitPerMin": 50.13,
       "kills": {
         "hunter": 1,
         "smoker": 2,
@@ -76124,6 +76305,7 @@ const DEMOS = [
       "alive": "9:57.90",
       "deaths": 1,
       "tankDmg": 12550,
+      "hitPerMin": 87.98,
       "kills": {
         "hunter": 4,
         "smoker": 11,
@@ -76150,6 +76332,7 @@ const DEMOS = [
       "alive": "10:45.13",
       "deaths": 0,
       "tankDmg": 8786,
+      "hitPerMin": 63.71,
       "kills": {
         "hunter": 7,
         "smoker": 3,
@@ -76176,6 +76359,7 @@ const DEMOS = [
       "alive": "10:45.13",
       "deaths": 0,
       "tankDmg": 9836,
+      "hitPerMin": 65.01,
       "kills": {
         "hunter": 4,
         "smoker": 1,
@@ -76404,7 +76588,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "11:36.66",
   "siMin": 7.234449,
@@ -76425,6 +76608,7 @@ const DEMOS = [
       "alive": "10:26.60",
       "deaths": 1,
       "tankDmg": 8328,
+      "hitPerMin": 31.26,
       "kills": {
         "hunter": 5,
         "smoker": 4,
@@ -76451,6 +76635,7 @@ const DEMOS = [
       "alive": "11:31.60",
       "deaths": 1,
       "tankDmg": 20998,
+      "hitPerMin": 58.13,
       "kills": {
         "hunter": 6,
         "smoker": 6,
@@ -76477,6 +76662,7 @@ const DEMOS = [
       "alive": "11:19.90",
       "deaths": 1,
       "tankDmg": 5898,
+      "hitPerMin": 30.23,
       "kills": {
         "hunter": 3,
         "smoker": 3,
@@ -76503,6 +76689,7 @@ const DEMOS = [
       "alive": "11:36.66",
       "deaths": 0,
       "tankDmg": 4863,
+      "hitPerMin": 18.52,
       "kills": {
         "hunter": 2,
         "smoker": 2,
@@ -76722,7 +76909,6 @@ const DEMOS = [
     "Coach"
   ],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "05:18.00",
   "siMin": 3.773584,
@@ -76743,6 +76929,7 @@ const DEMOS = [
       "alive": "3:24.47",
       "deaths": 2,
       "tankDmg": 810,
+      "hitPerMin": 11.32,
       "kills": {
         "hunter": 0,
         "smoker": 2,
@@ -76770,6 +76957,7 @@ const DEMOS = [
       "alive": "05:18.00",
       "deaths": 0,
       "tankDmg": 6887,
+      "hitPerMin": 14.34,
       "kills": {
         "hunter": 2,
         "smoker": 1,
@@ -76909,7 +77097,6 @@ const DEMOS = [
     "Coach"
   ],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "03:16.00",
   "siMin": 3.979591,
@@ -76930,6 +77117,7 @@ const DEMOS = [
       "alive": "03:16.00",
       "deaths": 1,
       "tankDmg": 6869,
+      "hitPerMin": 12.55,
       "kills": {
         "hunter": 0,
         "smoker": 2,
@@ -76956,6 +77144,7 @@ const DEMOS = [
       "alive": "03:16.00",
       "deaths": 0,
       "tankDmg": 450,
+      "hitPerMin": 12.55,
       "kills": {
         "hunter": 1,
         "smoker": 1,
@@ -77095,7 +77284,6 @@ const DEMOS = [
     "Coach"
   ],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "07:31.69",
   "siMin": 4.117777,
@@ -77116,6 +77304,7 @@ const DEMOS = [
       "alive": "7:23.70",
       "deaths": 1,
       "tankDmg": 3820,
+      "hitPerMin": 15.01,
       "kills": {
         "hunter": 2,
         "smoker": 4,
@@ -77142,6 +77331,7 @@ const DEMOS = [
       "alive": "07:31.69",
       "deaths": 0,
       "tankDmg": 1710,
+      "hitPerMin": 16.74,
       "kills": {
         "hunter": 3,
         "smoker": 1,
@@ -77281,7 +77471,6 @@ const DEMOS = [
     "Louis"
   ],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "06:09.43",
   "siMin": 9.09501,
@@ -77302,6 +77491,7 @@ const DEMOS = [
       "alive": "06:09.43",
       "deaths": 0,
       "tankDmg": 21351,
+      "hitPerMin": 95.01,
       "kills": {
         "hunter": 11,
         "smoker": 11,
@@ -77313,8 +77503,7 @@ const DEMOS = [
         "common": 334,
         "tank": 4,
         "total": 394
-      },
-      "hitPerMin": 95.01
+      }
     }
   ],
   "stats": {
@@ -77472,7 +77661,6 @@ const DEMOS = [
     "Rochelle"
   ],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 1",
   "time": "06:26.16",
   "siMin": 6.059559,
@@ -77739,7 +77927,6 @@ const DEMOS = [
   "category": "full-team",
   "bots": [],
   "botsAlive": [],
-  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "17:49.33",
   "siMin": 9.370322,
@@ -77800,36 +77987,106 @@ const DEMOS = [
         "tank": 0,
         "total": 130
       }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 29,
+      "ci": 32,
+      "tank": 16,
+      "acc": 50.41,
+      "hs": 5.67,
+      "ffGiven": 6,
+      "ffTaken": 9,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1116,
+      "hitPerMin": 17.45,
+      "kills": {
+        "hunter": 11,
+        "smoker": 9,
+        "boomer": 8,
+        "charger": 8,
+        "jockey": 6,
+        "spitter": 6,
+        "si": 48,
+        "common": 166,
+        "tank": 0,
+        "total": 214
+      },
+      "mid": "0:41.27"
+    },
+    {
+      "name": "离坚白",
+      "steam": "76561199202486717",
+      "si": 33,
+      "ci": 17,
+      "tank": 29,
+      "acc": 37.61,
+      "hs": 4.39,
+      "ffGiven": 6,
+      "ffTaken": 6,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2006,
+      "hitPerMin": 12.01,
+      "kills": {
+        "hunter": 9,
+        "smoker": 8,
+        "boomer": 11,
+        "charger": 4,
+        "jockey": 12,
+        "spitter": 11,
+        "si": 55,
+        "common": 88,
+        "tank": 1,
+        "total": 144
+      },
+      "reconnect": "3:35.50"
     }
   ],
   "stats": {
     "si": [
       8,
-      30
+      30,
+      29,
+      33
     ],
     "ci": [
       33,
-      15
+      15,
+      32,
+      17
     ],
     "tank": [
       43,
-      8
+      8,
+      16,
+      29
     ],
     "acc": [
       51.55,
-      50.98
+      50.98,
+      50.41,
+      37.61
     ],
     "hs": [
       8.25,
-      7.07
+      7.07,
+      5.67,
+      4.39
     ],
     "ffGiven": [
       13,
-      9
+      9,
+      6,
+      6
     ],
     "ffTaken": [
       12,
-      7
+      7,
+      9,
+      6
     ],
     "med": [
       {
@@ -77845,6 +78102,20 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
       }
     ],
     "throwables": [
@@ -77855,6 +78126,16 @@ const DEMOS = [
       },
       {
         "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
         "p": 0,
         "b": 0
       }

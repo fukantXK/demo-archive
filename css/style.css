@@ -150,6 +150,18 @@ td.time, .time { font-family: "SFMono-Regular", Consolas, "Liberation Mono", mon
   background: var(--bg); color: var(--text-dim);
 }
 .badge.verified { color: var(--good); border-color: var(--good); }
+/* 玩家身份标识（BOT / 中途加入 / 中途离开） */
+.ptag {
+  display: inline-block; padding: 0 6px; margin-left: 4px;
+  border-radius: 4px; font-size: 10px; line-height: 16px;
+  border: 1px solid var(--border); color: var(--text-dim);
+  vertical-align: 1px; white-space: nowrap;
+}
+.ptag-bot { color: #d19a66; border-color: rgba(209, 154, 102, 0.55); background: rgba(209, 154, 102, 0.12); }
+.ptag-mid { color: #6cb6ff; border-color: rgba(108, 182, 255, 0.55); background: rgba(108, 182, 255, 0.12); }
+.ptag-reconnect { color: #9aa4b2; border-color: rgba(154, 164, 178, 0.55); background: rgba(154, 164, 178, 0.12); }
+.ptag-left { color: #e5484d; border-color: rgba(229, 72, 77, 0.5); background: rgba(229, 72, 77, 0.1); }
+.row-dim td { color: var(--text-dim); font-style: italic; }
 .player-link { white-space: nowrap; }
 .download-link { white-space: nowrap; }
 

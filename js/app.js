@@ -68,8 +68,9 @@ function catLabel(c) {
 }
 
 function playerLinks(players) {
-  return players
+  return (players || [])
     .map((p) => {
+      if (p.bot) return `${esc(p.name)}<span class="ptag ptag-bot" title="机器人（BOT）">BOT</span>`;
       if (!p.steam) return esc(p.name);
       return `<a class="player-link" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a>`;
     })
@@ -328,6 +329,17 @@ function bindFilters() {
 /* ===================== 详情 ===================== */
 let currentDetailId = null;
 
+// 玩家单元格：名字 + 身份标识（BOT / 中途加入时间 / 重连时间 / 中途离开时间）
+function playerCell(p) {
+  if (!p) return "-";
+  let s = esc(p.name || "-");
+  if (p.bot) s += ' <span class="ptag ptag-bot" title="机器人（BOT）">BOT</span>';
+  if (p.mid) s += ` <span class="ptag ptag-mid" title="中途加入的生还者">中途加入 ${esc(p.mid)}</span>`;
+  if (p.reconnect) s += ` <span class="ptag ptag-reconnect" title="断线重连（中途回来）">重连 ${esc(p.reconnect)}</span>`;
+  if (p.left) s += ` <span class="ptag ptag-left" title="中途离开生还者阵营">中途离开 ${esc(p.left)}</span>`;
+  return s;
+}
+
 function openDetail(id) {
   const d = DEMOS.find((x) => x.id === id);
   if (!d) return;
@@ -373,25 +385,14 @@ function openDetail(id) {
   // 玩家统计
   html += `<div class="panel"><h3>玩家统计（SI% / CI% / Tank%）</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">SI%</th><th class="num">CI%</th><th class="num">Tank%</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
-    html += `<tr><td>${esc(p.name)}</td><td class="num">${(s.si && s.si[i] !== undefined ? fmtNum(s.si[i]) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? fmtNum(s.ci[i]) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? fmtNum(s.tank[i]) : "-")}%</td></tr>`;
+    html += `<tr><td>${playerCell(p)}</td><td class="num">${(s.si && s.si[i] !== undefined ? fmtNum(s.si[i]) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? fmtNum(s.ci[i]) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? fmtNum(s.tank[i]) : "-")}%</td></tr>`;
   });
-  // 中途加入的玩家没有统计报告：补一行「未统计」显示剩余百分比，避免三列加和不到 100%
-  const statNames = new Set((d.players || []).map((p) => p.name));
-  const tlConn = (d.stats && d.stats.connections && d.stats.connections.timeline) || [];
-  const midNames = [];
-  for (const t of tlConn) {
-    if ((t.action === "join" || t.action === "switch") && t.name && !statNames.has(t.name) && !midNames.includes(t.name)) {
-      midNames.push(t.name);
-    }
-  }
+  // 统计报告之外的剩余份额（挂机/统计口径取整等）：显著剩余时才补一行，避免表格列加和差太多
   const sumOf = (arr) => (arr || []).reduce((acc, v) => acc + (typeof v === "number" ? v : 0), 0);
   const siRest = 100 - sumOf(s.si), ciRest = 100 - sumOf(s.ci), tankRest = 100 - sumOf(s.tank);
-  if (midNames.length || siRest > 0.5 || ciRest > 0.5 || tankRest > 0.5) {
-    const label = midNames.length
-      ? `中途玩家（未统计）<br><small class="muted">${midNames.map(esc).join("、")}</small>`
-      : "中途玩家（未统计）";
-    const cell = (rest) => (rest > 0.5 ? fmtNum(rest) + "%" : "-");
-    html += `<tr><td>${label}</td><td class="num">${cell(siRest)}</td><td class="num">${cell(ciRest)}</td><td class="num">${cell(tankRest)}</td></tr>`;
+  if (siRest > 1.5 || ciRest > 1.5 || tankRest > 1.5) {
+    const restCell = (rest) => (rest > 1.5 ? fmtNum(rest) + "%" : "-");
+    html += `<tr class="row-dim"><td>未统计（报告外）</td><td class="num">${restCell(siRest)}</td><td class="num">${restCell(ciRest)}</td><td class="num">${restCell(tankRest)}</td></tr>`;
   }
   html += "</tbody></table></div></div>";
 
@@ -400,7 +401,7 @@ function openDetail(id) {
     html += `<div class="panel"><h3>敌怪击杀</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">Hunter</th><th class="num">Smoker</th><th class="num">Boomer</th><th class="num">Charger</th><th class="num">Jockey</th><th class="num">Spitter</th><th class="num">特感</th><th class="num">小僵尸</th><th class="num">坦克</th><th class="num">坦克伤害</th><th class="num">合计</th></tr></thead><tbody>`;
     d.players.forEach((p) => {
       const k = p.kills || {};
-      html += `<tr><td>${esc(p.name)}</td><td class="num">${k.hunter || 0}</td><td class="num">${k.smoker || 0}</td><td class="num">${k.boomer || 0}</td><td class="num">${k.charger || 0}</td><td class="num">${k.jockey || 0}</td><td class="num">${k.spitter || 0}</td><td class="num">${k.si || 0}</td><td class="num">${k.common || 0}</td><td class="num">${k.tank || 0}</td><td class="num">${p.tankDmg ? p.tankDmg.toLocaleString() : 0}</td><td class="num"><b>${k.total || 0}</b></td></tr>`;
+      html += `<tr><td>${playerCell(p)}</td><td class="num">${k.hunter || 0}</td><td class="num">${k.smoker || 0}</td><td class="num">${k.boomer || 0}</td><td class="num">${k.charger || 0}</td><td class="num">${k.jockey || 0}</td><td class="num">${k.spitter || 0}</td><td class="num">${k.si || 0}</td><td class="num">${k.common || 0}</td><td class="num">${k.tank || 0}</td><td class="num">${p.tankDmg ? p.tankDmg.toLocaleString() : 0}</td><td class="num"><b>${k.total || 0}</b></td></tr>`;
     });
     html += `</tbody></table></div></div>`;
   }
@@ -450,7 +451,7 @@ function openDetail(id) {
     const hs = s.hs && s.hs[i] !== undefined ? fmtNum(s.hs[i]) + "%" : "-";
     const fg = s.ffGiven && s.ffGiven[i] !== undefined ? s.ffGiven[i] : "-";
     const ft = s.ffTaken && s.ffTaken[i] !== undefined ? s.ffTaken[i] : "-";
-    html += `<tr><td>${esc(p.name)}</td><td class="num">${acc}</td><td class="num">${hs}</td><td class="num">${fg}</td><td class="num">${ft}</td></tr>`;
+    html += `<tr><td>${playerCell(p)}</td><td class="num">${acc}</td><td class="num">${hs}</td><td class="num">${fg}</td><td class="num">${ft}</td></tr>`;
   });
   html += "</tbody></table></div></div>";
 
@@ -462,7 +463,7 @@ function openDetail(id) {
   d.players.forEach((p, i) => {
     const m = medArr[i] || {};
     const t = thrArr[i] || {};
-    html += `<tr><td>${esc(p.name)}</td><td class="num">${cell(m.kits)}</td><td class="num">${cell(m.pills)}</td><td class="num">${cell(m.adr)}</td><td class="num">${cell(m.defibUsed)}/${cell(m.defibs)}</td><td class="num">${cell(t.m)}</td><td class="num">${cell(t.p)}</td><td class="num">${cell(t.b)}</td></tr>`;
+    html += `<tr><td>${playerCell(p)}</td><td class="num">${cell(m.kits)}</td><td class="num">${cell(m.pills)}</td><td class="num">${cell(m.adr)}</td><td class="num">${cell(m.defibUsed)}/${cell(m.defibs)}</td><td class="num">${cell(t.m)}</td><td class="num">${cell(t.p)}</td><td class="num">${cell(t.b)}</td></tr>`;
   });
   html += "</tbody></table></div></div>";
 
@@ -494,7 +495,7 @@ function openDetail(id) {
     const finalAlive = p && p.aliveFinal && p.aliveFinal !== alive ? p.aliveFinal : null;
     const val = finalAlive ? `${alive} → ${finalAlive}` : alive;
     const deathsN = p && p.deaths !== undefined ? p.deaths : "-";
-    html += `<tr><td>${esc(p.name)}</td><td class="num time">${esc(val)}</td><td class="num">${deathsN}</td></tr>`;
+    html += `<tr><td>${playerCell(p)}</td><td class="num time">${esc(val)}</td><td class="num">${deathsN}</td></tr>`;
   });
   html += "</tbody></table></div></div>";
 
@@ -853,7 +854,7 @@ function globalRankOf(steam64) {
 function playerAbilityRaw(steam64) {
   const p = playerIndex().find((x) => x.steam === steam64);
   if (!p) return null;
-  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, supportActs = 0, util = 0, form = 0, hit = 0, hitN = 0, dmgPerMin = 0, dmgN = 0;
+  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, aliveN = 0, supportActs = 0, util = 0, form = 0, hit = 0, hitN = 0, dmgPerMin = 0, dmgN = 0;
   for (const d of p.recs) {
     const idx = (d.players || []).findIndex((x) => x.steam === steam64);
     if (idx < 0) continue;
@@ -863,7 +864,8 @@ function playerAbilityRaw(steam64) {
     if (pl.acc) { acc += pl.acc; accN++; }
     if (pl.hs) { hs += pl.hs; hsN++; }
     if (pl.hitPerMin) { hit += pl.hitPerMin; hitN++; }
-    alive += timeToSeconds(pl.alive);
+    // 中途加入/离开的玩家没有完整存活时间（"-"），不计入「生存」平均
+    if (pl.alive && pl.alive !== "-") { alive += timeToSeconds(pl.alive); aliveN++; }
     const ev = d.events || {};
     // 支援行为：给队友治疗/给药/电击复活 + 解控救援
     for (const it of ev.items || []) {
@@ -887,7 +889,7 @@ function playerAbilityRaw(steam64) {
   const avg = (x) => (n ? x / n : 0);
   return {
     firepower: hitN ? hit / hitN : avg(si), precision: accN ? acc / accN : 0, headshot: hsN ? hs / hsN : 0,
-    survival: avg(alive), support: avg(supportActs), utility: avg(util), form: avg(form),
+    survival: aliveN ? alive / aliveN : null, support: avg(supportActs), utility: avg(util), form: avg(form),
     steady: dmgN ? dmgPerMin / dmgN : null,
     n,
   };
@@ -1430,7 +1432,8 @@ function playerIndex() {
   const map = new Map();
   for (const d of DEMOS) {
     for (const p of d.players || []) {
-      if (!p.steam) continue;
+      // BOT 行不建玩家页：不参与全站能力排行/玩家索引（中途加入的真人照常参与）
+      if (p.bot || !p.steam) continue;
       let item = map.get(p.steam);
       if (!item) { item = { steam: p.steam, name: p.name, lastKey: "", recs: [] }; map.set(p.steam, item); }
       item.recs.push(d);
