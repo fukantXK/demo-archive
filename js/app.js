@@ -871,6 +871,7 @@ function playerAbilityRaw(steam64) {
     firepower: hitN ? hit / hitN : avg(si), precision: accN ? acc / accN : 0, headshot: hsN ? hs / hsN : 0,
     survival: avg(alive), support: avg(supportActs), utility: avg(util), form: avg(form),
     steady: dmgN ? dmgPerMin / dmgN : null,
+    n,
   };
 }
 
@@ -1005,7 +1006,7 @@ function abilityCardsHtml(steam64) {
   return html + `</div>`;
 }
 
-// 能力排行：8 项能力各 Top 10（玩家生涯平均；稳健反向）
+// 能力排行：8 项能力完整榜单（玩家生涯平均；稳健反向），卡片内可滚动
 function renderAbilities() {
   const box = $("#abilityRankGrid");
   if (!box) return;
@@ -1016,10 +1017,9 @@ function renderAbilities() {
     const valid = players.filter((p) => p.a[key] != null);
     const rows = valid
       .slice()
-      .sort((x, y) => (key === "steady" ? x.a[key] - y.a[key] : y.a[key] - x.a[key]))
-      .slice(0, 10);
+      .sort((x, y) => (key === "steady" ? x.a[key] - y.a[key] : y.a[key] - x.a[key]));
     const list = rows.map((p, i) =>
-      `<li class="ar-row"><span class="ar-rank">${i + 1}</span><a class="ar-name" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a><span class="ar-val">${esc(fmtAbility(key, p.a[key]))}</span></li>`
+      `<li class="ar-row"><span class="ar-rank">${i + 1}</span><a class="ar-name" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a><span class="ar-games">${p.a.n || 0} 场</span><span class="ar-val">${esc(fmtAbility(key, p.a[key]))}</span></li>`
     ).join("");
     return `<div class="ar-card"><div class="ar-head"><span class="ar-title">${esc(label)}</span><span class="ar-desc">${esc(desc)}</span></div><ol class="ar-list">${list}</ol><div class="ar-foot">共 ${valid.length} 位玩家有数据</div></div>`;
   }).join("");
