@@ -406,7 +406,7 @@ function openDetail(id) {
     const KIND_LABEL = { smoker: "被 Smoker 缠住", hunter: "被 Hunter 扑倒", charger: "被 Charger 抓住", jockey: "被 Jockey 骑住" };
     for (const c of ev.control || []) {
       let desc = `<b>${esc(c.player)}</b> ${KIND_LABEL[c.kind] || c.kind}`;
-      if (c.rescuer) desc += ` → <b>${esc(c.rescuer)}</b> 救出`;
+      if (c.rescuer) desc += ` → <b>${esc(displayPlayerName(c.rescuer))}</b> 救出`;
       else desc += "（自行脱困/未记录）";
       rows.push({ t: c.t, desc, cls: "ev-control" });
     }
@@ -1422,6 +1422,17 @@ function playerIndex() {
   }
   _playerIndexCache = [...map.values()];
   return _playerIndexCache;
+}
+
+// 事件里的 steam64 值显示为玩家名（历史数据的 control.rescuer 存的是 steam64）
+function displayPlayerName(v) {
+  if (!v) return "";
+  const s = String(v);
+  if (/^\d{15,17}$/.test(s)) {
+    const p = playerIndex().find((x) => x.steam === s);
+    return p ? p.name : s;
+  }
+  return s;
 }
 
 // 支持：Steam 昵称（模糊）、SteamID64（完整或前缀）、Steam 个人资料链接
