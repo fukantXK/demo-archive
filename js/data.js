@@ -703,7 +703,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199213385289": 167
+      "76561199213385289": 167,
+      "76561199076925118": 1
     },
     "revives": []
   }
@@ -1373,6 +1374,13 @@ const DEMOS = [
         "item": "pipebomb"
       },
       {
+        "t": "31:06.30",
+        "secs": 1866.3,
+        "user": "小龙虾",
+        "userSteam": "76561199802535334",
+        "item": "pipebomb"
+      },
+      {
         "t": "31:29.27",
         "secs": 1889.27,
         "user": "ヰ世界情緒",
@@ -1385,10 +1393,24 @@ const DEMOS = [
         "after": 77.22385
       },
       {
+        "t": "31:36.50",
+        "secs": 1896.5,
+        "user": "小龙虾",
+        "userSteam": "76561199802535334",
+        "item": "pipebomb"
+      },
+      {
         "t": "31:46.13",
         "secs": 1906.13,
         "user": "与小猫为伴",
         "userSteam": "76561199213385289",
+        "item": "pipebomb"
+      },
+      {
+        "t": "31:55.10",
+        "secs": 1915.1,
+        "user": "小龙虾",
+        "userSteam": "76561199802535334",
         "item": "pipebomb"
       },
       {
@@ -1397,6 +1419,13 @@ const DEMOS = [
         "user": "ヰ世界情緒",
         "userSteam": "76561199076925118",
         "item": "molotov"
+      },
+      {
+        "t": "32:18.37",
+        "secs": 1938.37,
+        "user": "小龙虾",
+        "userSteam": "76561199802535334",
+        "item": "pill"
       },
       {
         "t": "32:21.27",
@@ -1486,109 +1515,11 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "09:03.57",
-        "secs": 543.57,
+        "t": "09:09.70",
+        "secs": 549.7,
         "player": "小龙虾",
         "steam": "76561199802535334",
-        "event": "death"
-      },
-      {
-        "t": "11:56.43",
-        "secs": 716.43,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "incap"
-      },
-      {
-        "t": "11:57.90",
-        "secs": 717.9,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "revive"
-      },
-      {
-        "t": "15:28.17",
-        "secs": 928.17,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "incap"
-      },
-      {
-        "t": "15:29.57",
-        "secs": 929.57,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "revive"
-      },
-      {
-        "t": "21:26.73",
-        "secs": 1286.73,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "incap"
-      },
-      {
-        "t": "21:29.93",
-        "secs": 1289.93,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "revive"
-      },
-      {
-        "t": "23:31.00",
-        "secs": 1411.0,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "incap"
-      },
-      {
-        "t": "23:34.27",
-        "secs": 1414.27,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "revive"
-      },
-      {
-        "t": "24:56.37",
-        "secs": 1496.37,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "incap"
-      },
-      {
-        "t": "24:59.57",
-        "secs": 1499.57,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "revive"
-      },
-      {
-        "t": "26:49.93",
-        "secs": 1609.93,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "incap"
-      },
-      {
-        "t": "26:53.20",
-        "secs": 1613.2,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "revive"
-      },
-      {
-        "t": "29:07.80",
-        "secs": 1747.8,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "incap"
-      },
-      {
-        "t": "29:11.07",
-        "secs": 1751.07,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "revive"
+        "event": "respawn"
       },
       {
         "t": "29:46.40",
@@ -1598,32 +1529,11 @@ const DEMOS = [
         "event": "incap"
       },
       {
-        "t": "29:58.03",
-        "secs": 1798.03,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "incap"
-      },
-      {
-        "t": "30:01.27",
-        "secs": 1801.27,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "revive"
-      },
-      {
         "t": "30:06.57",
         "secs": 1806.57,
         "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "event": "revive"
-      },
-      {
-        "t": "30:47.93",
-        "secs": 1847.93,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "incap"
       },
       {
         "t": "30:49.87",
@@ -1659,13 +1569,6 @@ const DEMOS = [
         "player": "Vanilla",
         "steam": "76561199208744812",
         "event": "incap"
-      },
-      {
-        "t": "30:51.20",
-        "secs": 1851.2,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "revive"
       },
       {
         "t": "31:00.70",
@@ -1724,6 +1627,20 @@ const DEMOS = [
         "event": "death"
       },
       {
+        "t": "33:07.03",
+        "secs": 1987.03,
+        "player": "小龙虾",
+        "steam": "76561199802535334",
+        "event": "incap"
+      },
+      {
+        "t": "33:16.63",
+        "secs": 1996.63,
+        "player": "小龙虾",
+        "steam": "76561199802535334",
+        "event": "death"
+      },
+      {
         "t": "33:36.57",
         "secs": 2016.57,
         "player": "ヰ世界情緒",
@@ -1747,6 +1664,13 @@ const DEMOS = [
         "headshot": false
       },
       {
+        "t": "33:16.60",
+        "player": "小龙虾",
+        "steam": "76561199802535334",
+        "weapon": "charger_claw",
+        "headshot": false
+      },
+      {
         "t": "33:36.53",
         "player": "ヰ世界情緒",
         "steam": "76561199076925118",
@@ -1754,7 +1678,22 @@ const DEMOS = [
         "headshot": false
       }
     ],
-    "bots": [],
+    "bots": [
+      {
+        "t": "09:08.60",
+        "ent": 10,
+        "owner": "小龙虾",
+        "ownerSteam": "76561199802535334",
+        "takeover": true
+      },
+      {
+        "t": "09:09.70",
+        "ent": 10,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
     "control": [
       {
         "t": "29:43.87",
@@ -1766,12 +1705,58 @@ const DEMOS = [
         "rescuer": "与小猫为伴"
       },
       {
+        "t": "30:13.73",
+        "secs": 1813.7333213399997,
+        "player": "小龙虾",
+        "steam": "76561199802535334",
+        "kind": "smoker",
+        "end": "30:15.00",
+        "rescuer": "Vanilla"
+      },
+      {
         "t": "30:49.47",
         "secs": 1849.4666564599997,
         "player": "Vanilla",
         "steam": "76561199208744812",
         "kind": "jockey",
-        "end": "30:50.70"
+        "end": "30:50.70",
+        "rescuer": "小龙虾"
+      },
+      {
+        "t": "31:01.83",
+        "secs": 1861.8333237449997,
+        "player": "小龙虾",
+        "steam": "76561199802535334",
+        "kind": "smoker",
+        "end": "31:02.77",
+        "rescuer": "与小猫为伴"
+      },
+      {
+        "t": "32:45.33",
+        "secs": 1965.3333289199998,
+        "player": "小龙虾",
+        "steam": "76561199802535334",
+        "kind": "smoker",
+        "end": "32:46.70",
+        "rescuer": "ヰ世界情緒"
+      },
+      {
+        "t": "33:01.03",
+        "secs": 1981.0333297049997,
+        "player": "小龙虾",
+        "steam": "76561199802535334",
+        "kind": "charger",
+        "end": "33:01.73",
+        "rescuer": "与小猫为伴"
+      },
+      {
+        "t": "33:04.43",
+        "secs": 1984.4333298749998,
+        "player": "小龙虾",
+        "steam": "76561199802535334",
+        "kind": "smoker",
+        "end": "33:04.47",
+        "rescuer": "与小猫为伴"
       },
       {
         "t": "33:08.00",
@@ -1780,6 +1765,15 @@ const DEMOS = [
         "steam": "76561199076925118",
         "kind": "smoker",
         "end": "33:12.90"
+      },
+      {
+        "t": "33:04.47",
+        "secs": 1984.4666632099998,
+        "player": "小龙虾",
+        "steam": "76561199802535334",
+        "kind": "charger",
+        "end": "33:16.63",
+        "rescuer": "ヰ世界情緒"
       },
       {
         "t": "33:18.57",
@@ -1825,9 +1819,14 @@ const DEMOS = [
       }
     ],
     "damage": {
+      "76561199472908675": 1,
       "76561199076925118": 924,
-      "76561199802535334": 92419,
+      "76561199802535334": 399,
+      "76561198804785099": 1,
       "76561199208744812": 385,
+      "76561198369320985": 1,
+      "76561199093916719": 1,
+      "76561199757657404": 1,
       "76561199213385289": 425
     },
     "revives": [
@@ -1844,8 +1843,8 @@ const DEMOS = [
       {
         "t": "30:55.67",
         "secs": 1855.6666567699997,
-        "rescuer": "slot15",
-        "rescuerSteam": "",
+        "rescuer": "小龙虾",
+        "rescuerSteam": "76561199802535334",
         "target": "与小猫为伴",
         "targetSteam": "76561199213385289",
         "end": "31:00.70",
@@ -1854,8 +1853,8 @@ const DEMOS = [
       {
         "t": "31:00.73",
         "secs": 1860.7333236899997,
-        "rescuer": "slot15",
-        "rescuerSteam": "",
+        "rescuer": "小龙虾",
+        "rescuerSteam": "76561199802535334",
         "target": "ヰ世界情緒",
         "targetSteam": "76561199076925118",
         "end": "31:01.07",
@@ -3740,7 +3739,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 432
+      "76561198369320985": 432,
+      "76561199757657404": 1
     },
     "revives": []
   }
@@ -5632,7 +5632,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 99
+      "76561198369320985": 99,
+      "76561198411370935": 1
     },
     "revives": []
   }
@@ -6875,7 +6876,9 @@ const DEMOS = [
       "76561198369320985": 547,
       "76561198804785099": 398,
       "76561198411370935": 466,
-      "76561199472908675": 285
+      "76561199472908675": 285,
+      "76561198812422646": 1,
+      "76561199005109295": 1
     },
     "revives": []
   }
@@ -7903,7 +7906,10 @@ const DEMOS = [
       "76561199472908675": 398,
       "76561198369320985": 229,
       "76561198804785099": 902,
-      "76561198411370935": 450
+      "76561198411370935": 450,
+      "76561199802535334": 1,
+      "76561198304848542": 1,
+      "76561199757657404": 1
     },
     "revives": [
       {
@@ -9430,13 +9436,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "01:22.53",
-        "secs": 82.53,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "death"
-      },
-      {
         "t": "04:49.57",
         "secs": 289.57,
         "player": "Ada is tryin to be better",
@@ -9467,8 +9466,7 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 258,
-      "76561199757657404": 656
+      "76561198369320985": 258
     },
     "revives": []
   }
@@ -10065,17 +10063,17 @@ const DEMOS = [
       {
         "t": "09:47.27",
         "secs": 587.27,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill"
       },
       {
         "t": "11:13.10",
         "secs": 673.1,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 50.048874,
@@ -10084,7 +10082,7 @@ const DEMOS = [
       {
         "t": "11:21.30",
         "secs": 681.3,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -10136,17 +10134,17 @@ const DEMOS = [
       {
         "t": "13:01.83",
         "secs": 781.83,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "13:03.97",
         "secs": 783.97,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 0.0,
@@ -10155,10 +10153,10 @@ const DEMOS = [
       {
         "t": "14:25.30",
         "secs": 865.3,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "kit",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_iHealth",
         "before": 12.0,
@@ -10191,7 +10189,7 @@ const DEMOS = [
       {
         "t": "16:16.63",
         "secs": 976.63,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -10210,7 +10208,7 @@ const DEMOS = [
       {
         "t": "17:13.30",
         "secs": 1033.3,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -10229,7 +10227,7 @@ const DEMOS = [
       {
         "t": "17:59.33",
         "secs": 1079.33,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10248,14 +10246,14 @@ const DEMOS = [
       {
         "t": "19:30.17",
         "secs": 1170.17,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "19:53.87",
         "secs": 1193.87,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10269,7 +10267,7 @@ const DEMOS = [
       {
         "t": "20:45.93",
         "secs": 1245.93,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10295,7 +10293,7 @@ const DEMOS = [
       {
         "t": "21:24.30",
         "secs": 1284.3,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10314,14 +10312,14 @@ const DEMOS = [
       {
         "t": "21:57.23",
         "secs": 1317.23,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "22:37.33",
         "secs": 1357.33,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10335,14 +10333,14 @@ const DEMOS = [
       {
         "t": "24:20.33",
         "secs": 1460.33,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "24:51.87",
         "secs": 1491.87,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10363,7 +10361,7 @@ const DEMOS = [
       {
         "t": "26:35.67",
         "secs": 1595.67,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10382,14 +10380,14 @@ const DEMOS = [
       {
         "t": "27:50.90",
         "secs": 1670.9,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "28:28.17",
         "secs": 1708.17,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10415,10 +10413,10 @@ const DEMOS = [
       {
         "t": "30:05.50",
         "secs": 1805.5,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 29.912025,
@@ -10427,7 +10425,7 @@ const DEMOS = [
       {
         "t": "30:09.23",
         "secs": 1809.23,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10472,17 +10470,17 @@ const DEMOS = [
       {
         "t": "30:37.13",
         "secs": 1837.13,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "30:40.77",
         "secs": 1840.77,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 22.28739,
@@ -10498,7 +10496,7 @@ const DEMOS = [
       {
         "t": "30:42.77",
         "secs": 1842.77,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -10524,17 +10522,17 @@ const DEMOS = [
       {
         "t": "30:58.17",
         "secs": 1858.17,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "31:01.47",
         "secs": 1861.47,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 41.446724,
@@ -10543,7 +10541,7 @@ const DEMOS = [
       {
         "t": "31:11.97",
         "secs": 1871.97,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -10557,17 +10555,17 @@ const DEMOS = [
       {
         "t": "31:17.20",
         "secs": 1877.2,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
         "t": "31:19.17",
         "secs": 1879.17,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 44.965786,
@@ -10576,7 +10574,7 @@ const DEMOS = [
       {
         "t": "31:26.53",
         "secs": 1886.53,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -10614,10 +10612,10 @@ const DEMOS = [
       {
         "t": "31:35.53",
         "secs": 1895.53,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 2.737048,
@@ -10626,7 +10624,7 @@ const DEMOS = [
       {
         "t": "31:41.33",
         "secs": 1901.33,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -10640,10 +10638,10 @@ const DEMOS = [
       {
         "t": "31:51.83",
         "secs": 1911.83,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 9.384164,
@@ -10652,14 +10650,14 @@ const DEMOS = [
       {
         "t": "31:53.87",
         "secs": 1913.87,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "32:07.03",
         "secs": 1927.03,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -10699,7 +10697,7 @@ const DEMOS = [
       {
         "t": "32:26.53",
         "secs": 1946.53,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -10713,10 +10711,10 @@ const DEMOS = [
       {
         "t": "32:36.30",
         "secs": 1956.3,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "kit",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_iHealth",
         "before": 1.0,
@@ -10725,7 +10723,7 @@ const DEMOS = [
       {
         "t": "32:48.03",
         "secs": 1968.03,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       }
@@ -10734,35 +10732,35 @@ const DEMOS = [
       {
         "t": "12:17.60",
         "secs": 737.6,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "incap"
       },
       {
         "t": "12:29.20",
         "secs": 749.2,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "death"
       },
       {
         "t": "12:53.47",
         "secs": 773.47,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "respawn"
       },
       {
         "t": "29:52.83",
         "secs": 1792.83,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "incap"
       },
       {
         "t": "30:03.93",
         "secs": 1803.93,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "revive"
       },
@@ -10846,7 +10844,7 @@ const DEMOS = [
       {
         "t": "33:01.97",
         "secs": 1981.97,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "incap"
       }
@@ -10854,7 +10852,7 @@ const DEMOS = [
     "deaths": [
       {
         "t": "12:29.17",
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "weapon": "hunter_claw",
         "headshot": false
@@ -10915,7 +10913,7 @@ const DEMOS = [
       {
         "t": "12:11.63",
         "secs": 731.63340413,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "hunter",
         "end": "12:24.00",
@@ -10924,7 +10922,7 @@ const DEMOS = [
       {
         "t": "12:27.70",
         "secs": 747.7000716,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "hunter",
         "end": "12:29.20",
@@ -11014,7 +11012,7 @@ const DEMOS = [
       {
         "t": "22:53.17",
         "secs": 1373.16676954,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
         "end": "22:54.10",
@@ -11023,7 +11021,7 @@ const DEMOS = [
       {
         "t": "25:13.50",
         "secs": 1513.50010989,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "hunter",
         "end": "25:15.77",
@@ -11068,7 +11066,7 @@ const DEMOS = [
       {
         "t": "30:24.77",
         "secs": 1824.76679212,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
         "end": "30:32.90",
@@ -11077,7 +11075,7 @@ const DEMOS = [
       {
         "t": "30:33.93",
         "secs": 1833.933459245,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
         "end": "30:34.97",
@@ -11095,7 +11093,7 @@ const DEMOS = [
       {
         "t": "31:26.90",
         "secs": 1886.90012856,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
         "end": "31:31.03",
@@ -11141,7 +11139,7 @@ const DEMOS = [
         "secs": 1798.933457495,
         "rescuer": "No_Name_NoNa",
         "rescuerSteam": "76561198411370935",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "end": "30:03.93",
         "success": true
@@ -11199,7 +11197,7 @@ const DEMOS = [
       {
         "t": "32:07.47",
         "secs": 1927.466797255,
-        "rescuer": "CSShost",
+        "rescuer": "Ada is tryin to be better",
         "rescuerSteam": "76561198369320985",
         "target": "仙人",
         "targetSteam": "76561198812422646",
@@ -11521,21 +11519,21 @@ const DEMOS = [
       {
         "t": "13:01.93",
         "secs": 781.93,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "13:32.57",
         "secs": 812.57,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "14:48.27",
         "secs": 888.27,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill"
       },
@@ -11549,17 +11547,17 @@ const DEMOS = [
       {
         "t": "15:18.00",
         "secs": 918.0,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "15:48.63",
         "secs": 948.63,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 50.048874,
@@ -11580,17 +11578,17 @@ const DEMOS = [
       {
         "t": "17:14.50",
         "secs": 1034.5,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "17:54.47",
         "secs": 1074.47,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 28.543499,
@@ -11599,7 +11597,7 @@ const DEMOS = [
       {
         "t": "18:11.67",
         "secs": 1091.67,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -11618,10 +11616,10 @@ const DEMOS = [
       {
         "t": "18:42.00",
         "secs": 1122.0,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "kit",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_iHealth",
         "before": 1.0,
@@ -11642,7 +11640,7 @@ const DEMOS = [
       {
         "t": "18:51.77",
         "secs": 1131.77,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -11661,63 +11659,63 @@ const DEMOS = [
       {
         "t": "19:30.97",
         "secs": 1170.97,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "20:48.63",
         "secs": 1248.63,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "21:09.10",
         "secs": 1269.1,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "21:43.77",
         "secs": 1303.77,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "22:33.40",
         "secs": 1353.4,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "22:57.93",
         "secs": 1377.93,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "23:32.33",
         "secs": 1412.33,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "23:58.53",
         "secs": 1438.53,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "24:26.70",
         "secs": 1466.7,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -11731,7 +11729,7 @@ const DEMOS = [
       {
         "t": "24:40.17",
         "secs": 1480.17,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -11750,14 +11748,14 @@ const DEMOS = [
       {
         "t": "24:57.00",
         "secs": 1497.0,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "25:13.93",
         "secs": 1513.93,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -11795,7 +11793,7 @@ const DEMOS = [
       {
         "t": "26:05.63",
         "secs": 1565.63,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -11814,17 +11812,17 @@ const DEMOS = [
       {
         "t": "28:50.70",
         "secs": 1730.7,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "28:59.93",
         "secs": 1739.93,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 0.0,
@@ -11833,7 +11831,7 @@ const DEMOS = [
       {
         "t": "29:06.27",
         "secs": 1746.27,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -11859,17 +11857,17 @@ const DEMOS = [
       {
         "t": "29:29.30",
         "secs": 1769.3,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "30:03.37",
         "secs": 1803.37,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 50.048874,
@@ -11878,21 +11876,21 @@ const DEMOS = [
       {
         "t": "31:13.40",
         "secs": 1873.4,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "31:40.87",
         "secs": 1900.87,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "32:18.30",
         "secs": 1938.3,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -11906,7 +11904,7 @@ const DEMOS = [
       {
         "t": "32:38.73",
         "secs": 1958.73,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -11937,14 +11935,14 @@ const DEMOS = [
       {
         "t": "33:00.47",
         "secs": 1980.47,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "34:03.23",
         "secs": 2043.23,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -11963,14 +11961,14 @@ const DEMOS = [
       {
         "t": "34:22.37",
         "secs": 2062.37,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "34:25.20",
         "secs": 2065.2,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "adrenaline"
       },
@@ -11989,17 +11987,17 @@ const DEMOS = [
       {
         "t": "34:33.73",
         "secs": 2073.73,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "34:36.87",
         "secs": 2076.87,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 31.867058,
@@ -12008,7 +12006,7 @@ const DEMOS = [
       {
         "t": "34:39.70",
         "secs": 2079.7,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -12041,24 +12039,24 @@ const DEMOS = [
       {
         "t": "34:57.00",
         "secs": 2097.0,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "35:15.70",
         "secs": 2115.7,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "35:17.87",
         "secs": 2117.87,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 79.9609,
@@ -12074,17 +12072,17 @@ const DEMOS = [
       {
         "t": "35:39.50",
         "secs": 2139.5,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "35:45.00",
         "secs": 2145.0,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 34.995113,
@@ -12093,7 +12091,7 @@ const DEMOS = [
       {
         "t": "35:48.20",
         "secs": 2148.2,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -12119,7 +12117,7 @@ const DEMOS = [
       {
         "t": "35:55.90",
         "secs": 2155.9,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -12133,17 +12131,17 @@ const DEMOS = [
       {
         "t": "36:03.17",
         "secs": 2163.17,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "36:06.97",
         "secs": 2166.97,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 39.882698,
@@ -12152,14 +12150,14 @@ const DEMOS = [
       {
         "t": "36:08.50",
         "secs": 2168.5,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "36:18.33",
         "secs": 2178.33,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
@@ -12178,10 +12176,10 @@ const DEMOS = [
       {
         "t": "36:20.63",
         "secs": 2180.63,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 46.13881,
@@ -12204,17 +12202,17 @@ const DEMOS = [
       {
         "t": "36:27.97",
         "secs": 2187.97,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "36:33.43",
         "secs": 2193.43,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 72.14076,
@@ -12223,7 +12221,7 @@ const DEMOS = [
       {
         "t": "36:37.83",
         "secs": 2197.83,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -12261,31 +12259,31 @@ const DEMOS = [
       {
         "t": "36:56.30",
         "secs": 2216.3,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "37:07.00",
         "secs": 2227.0,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "37:12.47",
         "secs": 2232.47,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "37:19.57",
         "secs": 2239.57,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 49.071358,
@@ -12294,14 +12292,14 @@ const DEMOS = [
       {
         "t": "37:22.50",
         "secs": 2242.5,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "37:33.47",
         "secs": 2253.47,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
@@ -12315,27 +12313,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "18:53.07",
-        "secs": 1133.07,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "death"
-      },
-      {
-        "t": "20:09.27",
-        "secs": 1209.27,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "incap"
-      },
-      {
-        "t": "20:12.47",
-        "secs": 1212.47,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "revive"
-      },
-      {
         "t": "25:21.67",
         "secs": 1521.67,
         "player": "爆刘继芬",
@@ -12347,48 +12324,6 @@ const DEMOS = [
         "secs": 1552.6,
         "player": "爆刘继芬",
         "steam": "76561199805488324",
-        "event": "revive"
-      },
-      {
-        "t": "26:22.07",
-        "secs": 1582.07,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "incap"
-      },
-      {
-        "t": "26:25.30",
-        "secs": 1585.3,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "revive"
-      },
-      {
-        "t": "28:13.30",
-        "secs": 1693.3,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "incap"
-      },
-      {
-        "t": "28:16.50",
-        "secs": 1696.5,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "revive"
-      },
-      {
-        "t": "29:58.57",
-        "secs": 1798.57,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "incap"
-      },
-      {
-        "t": "30:01.77",
-        "secs": 1801.77,
-        "player": "ccccc",
-        "steam": "76561199021183806",
         "event": "revive"
       },
       {
@@ -12420,20 +12355,6 @@ const DEMOS = [
         "event": "thirdstrike_clear"
       },
       {
-        "t": "33:26.03",
-        "secs": 2006.03,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "incap"
-      },
-      {
-        "t": "33:27.50",
-        "secs": 2007.5,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "revive"
-      },
-      {
         "t": "33:57.90",
         "secs": 2037.9,
         "player": "仙人",
@@ -12445,20 +12366,6 @@ const DEMOS = [
         "secs": 2050.7,
         "player": "仙人",
         "steam": "76561198812422646",
-        "event": "revive"
-      },
-      {
-        "t": "34:17.27",
-        "secs": 2057.27,
-        "player": "ccccc",
-        "steam": "76561199021183806",
-        "event": "incap"
-      },
-      {
-        "t": "34:18.70",
-        "secs": 2058.7,
-        "player": "ccccc",
-        "steam": "76561199021183806",
         "event": "revive"
       },
       {
@@ -12513,14 +12420,14 @@ const DEMOS = [
       {
         "t": "37:40.00",
         "secs": 2260.0,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "incap"
       },
       {
         "t": "38:00.47",
         "secs": 2280.47,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "death"
       },
@@ -12549,7 +12456,7 @@ const DEMOS = [
       },
       {
         "t": "38:00.43",
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "weapon": "worldspawn",
         "headshot": false
@@ -12594,7 +12501,7 @@ const DEMOS = [
       {
         "t": "09:52.93",
         "secs": 592.9334481950002,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "hunter",
         "end": "09:53.50",
@@ -12612,7 +12519,7 @@ const DEMOS = [
       {
         "t": "14:35.33",
         "secs": 875.3334623150002,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "charger",
         "end": "14:35.67",
@@ -12621,7 +12528,7 @@ const DEMOS = [
       {
         "t": "14:36.43",
         "secs": 876.4334623700001,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "charger",
         "end": "14:43.63",
@@ -12702,7 +12609,7 @@ const DEMOS = [
       {
         "t": "24:05.17",
         "secs": 1445.1668241400002,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "hunter",
         "end": "24:05.80",
@@ -12819,7 +12726,7 @@ const DEMOS = [
       {
         "t": "29:58.13",
         "secs": 1798.133508455,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
         "end": "29:59.33",
@@ -12837,7 +12744,7 @@ const DEMOS = [
       {
         "t": "30:35.20",
         "secs": 1835.2001769750002,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
         "end": "30:35.50",
@@ -12908,7 +12815,7 @@ const DEMOS = [
       {
         "t": "35:29.83",
         "secs": 2129.83352504,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
         "end": "35:31.80",
@@ -12917,7 +12824,7 @@ const DEMOS = [
       {
         "t": "37:14.90",
         "secs": 2234.9001969600004,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
         "end": "37:17.63",
@@ -12926,7 +12833,7 @@ const DEMOS = [
       {
         "t": "37:38.20",
         "secs": 2258.200198125,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
         "end": "37:40.00"
@@ -12934,10 +12841,12 @@ const DEMOS = [
     ],
     "damage": {
       "76561198812422646": 829,
+      "76561199707535542": 1,
       "76561199805488324": 1436,
       "76561198369320985": 477,
       "76561198411370935": 549,
-      "76561199021183806": 60561
+      "76561198067478543": 1,
+      "76561199763376476": 1
     },
     "revives": [
       {
@@ -12973,7 +12882,7 @@ const DEMOS = [
       {
         "t": "34:05.70",
         "secs": 2045.7001875,
-        "rescuer": "CSShost",
+        "rescuer": "Ada is tryin to be better",
         "rescuerSteam": "76561198369320985",
         "target": "仙人",
         "targetSteam": "76561198812422646",
@@ -13649,7 +13558,8 @@ const DEMOS = [
       "76561199805488324": 1042,
       "76561198411370935": 1012,
       "76561199707535542": 454,
-      "76561198812422646": 398
+      "76561198812422646": 398,
+      "76561198072390256": 1
     },
     "revives": [
       {
@@ -14594,7 +14504,9 @@ const DEMOS = [
       "76561198999242989": 514,
       "76561199082399836": 670,
       "76561199757657404": 759,
-      "76561198873643294": 904
+      "76561199707535542": 1,
+      "76561198873643294": 904,
+      "76561198708233956": 1
     },
     "revives": [
       {
@@ -15053,11 +14965,28 @@ const DEMOS = [
         "item": "pipebomb"
       },
       {
+        "t": "19:12.73",
+        "secs": 1152.73,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 10.0,
+        "after": 82.0
+      },
+      {
         "t": "19:13.60",
         "secs": 1153.6,
         "user": "Eternity",
         "userSteam": "76561198804785099",
-        "item": "pill"
+        "item": "pill",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 10.0,
+        "after": 82.0
       },
       {
         "t": "19:45.17",
@@ -15146,6 +15075,18 @@ const DEMOS = [
         "item": "pipebomb"
       },
       {
+        "t": "28:46.23",
+        "secs": 1726.23,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
         "t": "29:13.43",
         "secs": 1753.43,
         "user": "小龙虾",
@@ -15227,6 +15168,13 @@ const DEMOS = [
         "after": 98.92473
       },
       {
+        "t": "32:49.03",
+        "secs": 1969.03,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "molotov"
+      },
+      {
         "t": "32:49.60",
         "secs": 1969.6,
         "user": "与小猫为伴",
@@ -15305,6 +15253,13 @@ const DEMOS = [
         "item": "bile"
       },
       {
+        "t": "34:28.27",
+        "secs": 2068.27,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "bile"
+      },
+      {
         "t": "34:38.27",
         "secs": 2078.27,
         "user": "Eternity",
@@ -15315,6 +15270,13 @@ const DEMOS = [
         "prop": "m_healthBuffer",
         "before": 29.912025,
         "after": 79.56989
+      },
+      {
+        "t": "34:49.90",
+        "secs": 2089.9,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "pill"
       },
       {
         "t": "34:52.23",
@@ -15331,6 +15293,18 @@ const DEMOS = [
         "item": "pipebomb"
       },
       {
+        "t": "35:13.83",
+        "secs": 2113.83,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "adrenaline",
+        "target": "小龙虾",
+        "targetSteam": "76561199802535334",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
         "t": "35:17.03",
         "secs": 2117.03,
         "user": "小龙虾",
@@ -15338,6 +15312,18 @@ const DEMOS = [
         "item": "kit",
         "target": "小龙虾",
         "targetSteam": "76561199802535334",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "35:31.13",
+        "secs": 2131.13,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
         "prop": "m_iHealth",
         "before": 1.0,
         "after": 80.0
@@ -15412,25 +15398,18 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "10:45.43",
-        "secs": 645.43,
+        "t": "11:26.13",
+        "secs": 686.13,
         "player": "Vanilla",
         "steam": "76561199208744812",
-        "event": "death"
+        "event": "respawn"
       },
       {
-        "t": "11:48.27",
-        "secs": 708.27,
+        "t": "14:15.07",
+        "secs": 855.07,
         "player": "Vanilla",
         "steam": "76561199208744812",
-        "event": "incap"
-      },
-      {
-        "t": "11:51.47",
-        "secs": 711.47,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "revive"
+        "event": "respawn"
       },
       {
         "t": "14:29.93",
@@ -15458,104 +15437,6 @@ const DEMOS = [
         "secs": 900.87,
         "player": "与小猫为伴",
         "steam": "76561199213385289",
-        "event": "revive"
-      },
-      {
-        "t": "17:39.93",
-        "secs": 1059.93,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "incap"
-      },
-      {
-        "t": "17:41.37",
-        "secs": 1061.37,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "revive"
-      },
-      {
-        "t": "19:07.97",
-        "secs": 1147.97,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "incap"
-      },
-      {
-        "t": "19:11.17",
-        "secs": 1151.17,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "revive"
-      },
-      {
-        "t": "24:37.63",
-        "secs": 1477.63,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "incap"
-      },
-      {
-        "t": "24:39.03",
-        "secs": 1479.03,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "revive"
-      },
-      {
-        "t": "25:27.50",
-        "secs": 1527.5,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "incap"
-      },
-      {
-        "t": "25:30.70",
-        "secs": 1530.7,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "revive"
-      },
-      {
-        "t": "26:57.63",
-        "secs": 1617.63,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "incap"
-      },
-      {
-        "t": "26:59.07",
-        "secs": 1619.07,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "revive"
-      },
-      {
-        "t": "27:40.63",
-        "secs": 1660.63,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "incap"
-      },
-      {
-        "t": "27:43.83",
-        "secs": 1663.83,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "revive"
-      },
-      {
-        "t": "28:55.20",
-        "secs": 1735.2,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "incap"
-      },
-      {
-        "t": "28:56.63",
-        "secs": 1736.63,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
         "event": "revive"
       },
       {
@@ -15615,20 +15496,6 @@ const DEMOS = [
         "event": "thirdstrike_clear"
       },
       {
-        "t": "43:43.53",
-        "secs": 2623.53,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "incap"
-      },
-      {
-        "t": "43:46.77",
-        "secs": 2626.77,
-        "player": "Vanilla",
-        "steam": "76561199208744812",
-        "event": "revive"
-      },
-      {
         "t": "44:06.00",
         "secs": 2646.0,
         "player": "Eternity",
@@ -15664,6 +15531,13 @@ const DEMOS = [
         "event": "incap"
       },
       {
+        "t": "45:32.90",
+        "secs": 2732.9,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
         "t": "45:38.47",
         "secs": 2738.47,
         "player": "与小猫为伴",
@@ -15680,7 +15554,50 @@ const DEMOS = [
         "headshot": false
       }
     ],
-    "bots": [],
+    "bots": [
+      {
+        "t": "10:44.63",
+        "ent": 13,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "11:24.57",
+        "ent": 13,
+        "owner": "Vanilla",
+        "ownerSteam": "76561199208744812",
+        "takeover": true
+      },
+      {
+        "t": "11:26.13",
+        "ent": 13,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "12:41.17",
+        "ent": 12,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "14:14.30",
+        "ent": 12,
+        "owner": "Vanilla",
+        "ownerSteam": "76561199208744812",
+        "takeover": true
+      },
+      {
+        "t": "14:15.07",
+        "ent": 12,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
     "control": [
       {
         "t": "00:09.07",
@@ -15745,6 +15662,15 @@ const DEMOS = [
         "rescuer": "Vanilla"
       },
       {
+        "t": "12:24.90",
+        "secs": 744.8999672349998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "12:25.93",
+        "rescuer": "小龙虾"
+      },
+      {
         "t": "13:44.40",
         "secs": 824.3999712099999,
         "player": "小龙虾",
@@ -15759,7 +15685,26 @@ const DEMOS = [
         "player": "小龙虾",
         "steam": "76561199802535334",
         "kind": "smoker",
-        "end": "14:25.77"
+        "end": "14:25.77",
+        "rescuer": "Vanilla"
+      },
+      {
+        "t": "14:52.10",
+        "secs": 892.0999745949998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "14:52.87",
+        "rescuer": "Eternity"
+      },
+      {
+        "t": "14:53.63",
+        "secs": 893.6333080049999,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "14:54.37",
+        "rescuer": "Eternity"
       },
       {
         "t": "14:57.47",
@@ -15777,7 +15722,7 @@ const DEMOS = [
         "steam": "76561199802535334",
         "kind": "hunter",
         "end": "15:06.57",
-        "rescuer": "与小猫为伴"
+        "rescuer": "Vanilla"
       },
       {
         "t": "15:31.47",
@@ -15795,6 +15740,15 @@ const DEMOS = [
         "steam": "76561199213385289",
         "kind": "smoker",
         "end": "16:21.17",
+        "rescuer": "Vanilla"
+      },
+      {
+        "t": "16:58.50",
+        "secs": 1018.4999809149998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "16:60.00",
         "rescuer": "Eternity"
       },
       {
@@ -15825,12 +15779,48 @@ const DEMOS = [
         "rescuer": "小龙虾"
       },
       {
+        "t": "18:27.70",
+        "secs": 1107.6999853749999,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "18:28.40",
+        "rescuer": "Vanilla"
+      },
+      {
+        "t": "18:59.53",
+        "secs": 1139.5333202999998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "18:59.93"
+      },
+      {
+        "t": "19:00.70",
+        "secs": 1140.699987025,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "19:03.00",
+        "rescuer": "小龙虾"
+      },
+      {
+        "t": "19:14.47",
+        "secs": 1154.46665438,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "19:17.50",
+        "rescuer": "小龙虾"
+      },
+      {
         "t": "19:47.93",
         "secs": 1187.9333227199998,
         "player": "Eternity",
         "steam": "76561198804785099",
         "kind": "hunter",
-        "end": "19:48.40"
+        "end": "19:48.40",
+        "rescuer": "Vanilla"
       },
       {
         "t": "20:25.37",
@@ -15838,7 +15828,26 @@ const DEMOS = [
         "player": "Eternity",
         "steam": "76561198804785099",
         "kind": "smoker",
-        "end": "20:26.60"
+        "end": "20:26.60",
+        "rescuer": "Vanilla"
+      },
+      {
+        "t": "22:23.43",
+        "secs": 1343.4333304949998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "22:24.90",
+        "rescuer": "Eternity"
+      },
+      {
+        "t": "24:40.00",
+        "secs": 1480.0000039899999,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "24:42.37",
+        "rescuer": "Eternity"
       },
       {
         "t": "25:36.07",
@@ -15848,6 +15857,24 @@ const DEMOS = [
         "kind": "hunter",
         "end": "25:37.50",
         "rescuer": "小龙虾"
+      },
+      {
+        "t": "27:11.97",
+        "secs": 1631.9666782549998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "hunter",
+        "end": "27:12.97",
+        "rescuer": "Eternity"
+      },
+      {
+        "t": "28:26.40",
+        "secs": 1706.4000153099998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "28:27.07",
+        "rescuer": "Eternity"
       },
       {
         "t": "29:03.00",
@@ -15864,7 +15891,8 @@ const DEMOS = [
         "player": "Eternity",
         "steam": "76561198804785099",
         "kind": "hunter",
-        "end": "30:36.83"
+        "end": "30:36.83",
+        "rescuer": "Vanilla"
       },
       {
         "t": "31:29.20",
@@ -15873,7 +15901,7 @@ const DEMOS = [
         "steam": "76561198804785099",
         "kind": "smoker",
         "end": "31:30.47",
-        "rescuer": "Eternity"
+        "rescuer": "Vanilla"
       },
       {
         "t": "32:28.73",
@@ -15885,12 +15913,22 @@ const DEMOS = [
         "rescuer": "与小猫为伴"
       },
       {
+        "t": "32:52.83",
+        "secs": 1972.8333619649998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "32:57.73",
+        "rescuer": "Eternity"
+      },
+      {
         "t": "33:17.97",
         "secs": 1997.9666965549998,
         "player": "与小猫为伴",
         "steam": "76561199213385289",
         "kind": "charger",
-        "end": "33:18.07"
+        "end": "33:18.07",
+        "rescuer": "Vanilla"
       },
       {
         "t": "33:18.83",
@@ -15899,6 +15937,15 @@ const DEMOS = [
         "steam": "76561199213385289",
         "kind": "charger",
         "end": "33:19.43",
+        "rescuer": "Vanilla"
+      },
+      {
+        "t": "33:40.73",
+        "secs": 2020.7333643599998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "33:43.37",
         "rescuer": "小龙虾"
       },
       {
@@ -15943,7 +15990,8 @@ const DEMOS = [
         "player": "小龙虾",
         "steam": "76561199802535334",
         "kind": "smoker",
-        "end": "36:45.67"
+        "end": "36:45.67",
+        "rescuer": "Vanilla"
       },
       {
         "t": "36:45.83",
@@ -15951,7 +15999,8 @@ const DEMOS = [
         "player": "与小猫为伴",
         "steam": "76561199213385289",
         "kind": "hunter",
-        "end": "36:47.77"
+        "end": "36:47.77",
+        "rescuer": "Vanilla"
       },
       {
         "t": "37:29.73",
@@ -15960,7 +16009,16 @@ const DEMOS = [
         "steam": "76561198804785099",
         "kind": "smoker",
         "end": "37:30.03",
-        "rescuer": "小龙虾"
+        "rescuer": "Vanilla"
+      },
+      {
+        "t": "37:47.73",
+        "secs": 2267.73337671,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "37:49.47",
+        "rescuer": "Eternity"
       },
       {
         "t": "38:16.77",
@@ -15968,7 +16026,17 @@ const DEMOS = [
         "player": "Eternity",
         "steam": "76561198804785099",
         "kind": "jockey",
-        "end": "38:19.03"
+        "end": "38:19.03",
+        "rescuer": "Vanilla"
+      },
+      {
+        "t": "40:04.20",
+        "secs": 2404.2000501999996,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "40:04.80",
+        "rescuer": "Eternity"
       },
       {
         "t": "40:33.50",
@@ -15989,12 +16057,40 @@ const DEMOS = [
         "rescuer": "小龙虾"
       },
       {
+        "t": "41:11.70",
+        "secs": 2471.700053575,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "41:13.40",
+        "rescuer": "Eternity"
+      },
+      {
         "t": "42:04.47",
         "secs": 2524.46672288,
         "player": "Eternity",
         "steam": "76561198804785099",
         "kind": "hunter",
-        "end": "42:04.77"
+        "end": "42:04.77",
+        "rescuer": "Vanilla"
+      },
+      {
+        "t": "42:34.73",
+        "secs": 2554.7333910599996,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "42:35.93",
+        "rescuer": "Vanilla"
+      },
+      {
+        "t": "42:38.30",
+        "secs": 2558.300057905,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "42:39.07",
+        "rescuer": "Vanilla"
       },
       {
         "t": "43:00.90",
@@ -16003,7 +16099,7 @@ const DEMOS = [
         "steam": "76561199802535334",
         "kind": "hunter",
         "end": "43:02.07",
-        "rescuer": "Eternity"
+        "rescuer": "Vanilla"
       },
       {
         "t": "44:39.67",
@@ -16011,7 +16107,8 @@ const DEMOS = [
         "player": "Eternity",
         "steam": "76561198804785099",
         "kind": "hunter",
-        "end": "44:40.23"
+        "end": "44:40.23",
+        "rescuer": "Vanilla"
       },
       {
         "t": "45:20.90",
@@ -16021,12 +16118,30 @@ const DEMOS = [
         "kind": "jockey",
         "end": "45:22.90",
         "rescuer": "小龙虾"
+      },
+      {
+        "t": "45:27.73",
+        "secs": 2727.73339971,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "45:27.97",
+        "rescuer": "小龙虾"
+      },
+      {
+        "t": "45:28.73",
+        "secs": 2728.73339976,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "45:33.23",
+        "rescuer": "与小猫为伴"
       }
     ],
     "damage": {
       "76561198804785099": 1679,
       "76561199802535334": 734,
-      "76561199208744812": 86260,
+      "76561199208744812": 521,
       "76561199213385289": 750
     },
     "revives": [
@@ -16063,8 +16178,8 @@ const DEMOS = [
       {
         "t": "32:50.60",
         "secs": 1970.6000285199998,
-        "rescuer": "slot12",
-        "rescuerSteam": "",
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
         "target": "小龙虾",
         "targetSteam": "76561199802535334",
         "end": "32:52.73",
@@ -16073,8 +16188,8 @@ const DEMOS = [
       {
         "t": "33:01.60",
         "secs": 1981.60002907,
-        "rescuer": "slot12",
-        "rescuerSteam": "",
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
         "target": "小龙虾",
         "targetSteam": "76561199802535334",
         "end": "33:06.60",
@@ -16113,8 +16228,8 @@ const DEMOS = [
       {
         "t": "44:11.20",
         "secs": 2651.20006255,
-        "rescuer": "slot12",
-        "rescuerSteam": "",
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
         "target": "Eternity",
         "targetSteam": "76561198804785099",
         "end": "44:16.27",
@@ -16123,8 +16238,8 @@ const DEMOS = [
       {
         "t": "45:22.47",
         "secs": 2722.46673278,
-        "rescuer": "slot12",
-        "rescuerSteam": "",
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
         "target": "与小猫为伴",
         "targetSteam": "76561199213385289",
         "end": "45:27.30",
@@ -17431,7 +17546,15 @@ const DEMOS = [
       "76561199479179038": 848,
       "76561198804785099": 1436,
       "76561199001434815": 1991,
-      "76561199802535334": 1108
+      "76561199802535334": 1108,
+      "76561199076925118": 2,
+      "76561199124185453": 1,
+      "76561199093916719": 2,
+      "76561199005109295": 1,
+      "76561199472908675": 1,
+      "76561199222295098": 2,
+      "76561199489185788": 1,
+      "76561199372537653": 1
     },
     "revives": [
       {
@@ -21239,7 +21362,9 @@ const DEMOS = [
       "76561199082399836": 1130,
       "76561198873643294": 548,
       "76561199007992814": 4439,
-      "76561198999242989": 300
+      "76561198999242989": 300,
+      "76561198708233956": 1,
+      "76561199021183806": 1
     },
     "revives": [
       {
@@ -22072,41 +22197,6 @@ const DEMOS = [
     "items": [],
     "states": [
       {
-        "t": "02:11.73",
-        "secs": 131.73,
-        "player": "slot5",
-        "steam": "",
-        "event": "death"
-      },
-      {
-        "t": "02:22.10",
-        "secs": 142.1,
-        "player": "slot5",
-        "steam": "",
-        "event": "respawn"
-      },
-      {
-        "t": "02:32.27",
-        "secs": 152.27,
-        "player": "slot5",
-        "steam": "",
-        "event": "death"
-      },
-      {
-        "t": "03:26.07",
-        "secs": 206.07,
-        "player": "slot5",
-        "steam": "",
-        "event": "respawn"
-      },
-      {
-        "t": "03:38.20",
-        "secs": 218.2,
-        "player": "slot5",
-        "steam": "",
-        "event": "death"
-      },
-      {
         "t": "05:43.70",
         "secs": 343.7,
         "player": "金毛",
@@ -22392,7 +22482,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 177
+      "76561198369320985": 177,
+      "76561198687599580": 1
     },
     "revives": []
   }
@@ -23688,9 +23779,14 @@ const DEMOS = [
     ],
     "damage": {
       "76561198304848542": 377,
+      "76561198343425687": 1,
       "76561199213385289": 1227,
       "76561199208744812": 499,
-      "76561199241176826": 685
+      "76561199802535334": 2,
+      "76561198411370935": 1,
+      "76561199241176826": 685,
+      "76561198298190742": 1,
+      "76561199757657404": 1
     },
     "revives": [
       {
@@ -24280,104 +24376,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "02:02.23",
-        "secs": 122.23,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "death"
-      },
-      {
-        "t": "05:37.63",
-        "secs": 337.63,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "05:40.87",
-        "secs": 340.87,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "06:22.17",
-        "secs": 382.17,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "death"
-      },
-      {
-        "t": "08:40.33",
-        "secs": 520.33,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "08:43.57",
-        "secs": 523.57,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "10:22.90",
-        "secs": 622.9,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "incap"
-      },
-      {
-        "t": "10:26.10",
-        "secs": 626.1,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "revive"
-      },
-      {
-        "t": "11:05.67",
-        "secs": 665.67,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "11:08.90",
-        "secs": 668.9,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "13:16.60",
-        "secs": 796.6,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "13:18.00",
-        "secs": 798.0,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "14:16.40",
-        "secs": 856.4,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "incap"
-      },
-      {
-        "t": "14:19.70",
-        "secs": 859.7,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "revive"
-      },
-      {
         "t": "17:42.83",
         "secs": 1062.83,
         "player": "Phoenix",
@@ -24420,104 +24418,6 @@ const DEMOS = [
         "event": "thirdstrike_clear"
       },
       {
-        "t": "20:32.57",
-        "secs": 1232.57,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "20:35.80",
-        "secs": 1235.8,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "21:13.40",
-        "secs": 1273.4,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "21:14.87",
-        "secs": 1274.87,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "22:54.23",
-        "secs": 1374.23,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "22:57.43",
-        "secs": 1377.43,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "23:41.20",
-        "secs": 1421.2,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "incap"
-      },
-      {
-        "t": "23:44.43",
-        "secs": 1424.43,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "revive"
-      },
-      {
-        "t": "24:25.07",
-        "secs": 1465.07,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "24:28.27",
-        "secs": 1468.27,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "26:09.77",
-        "secs": 1569.77,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "incap"
-      },
-      {
-        "t": "26:13.03",
-        "secs": 1573.03,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "revive"
-      },
-      {
-        "t": "26:45.47",
-        "secs": 1605.47,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "26:48.73",
-        "secs": 1608.73,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
         "t": "28:00.17",
         "secs": 1680.17,
         "player": "海源Ockun",
@@ -24532,132 +24432,6 @@ const DEMOS = [
         "event": "revive"
       },
       {
-        "t": "29:00.63",
-        "secs": 1740.63,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "29:03.87",
-        "secs": 1743.87,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "34:53.17",
-        "secs": 2093.17,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "34:56.43",
-        "secs": 2096.43,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "36:16.07",
-        "secs": 2176.07,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "36:19.33",
-        "secs": 2179.33,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "36:52.57",
-        "secs": 2212.57,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "36:54.03",
-        "secs": 2214.03,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "37:39.30",
-        "secs": 2259.3,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "37:42.57",
-        "secs": 2262.57,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "38:28.37",
-        "secs": 2308.37,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "incap"
-      },
-      {
-        "t": "38:31.63",
-        "secs": 2311.63,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "revive"
-      },
-      {
-        "t": "39:08.13",
-        "secs": 2348.13,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "incap"
-      },
-      {
-        "t": "39:11.33",
-        "secs": 2351.33,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "revive"
-      },
-      {
-        "t": "40:14.00",
-        "secs": 2414.0,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "incap"
-      },
-      {
-        "t": "40:17.20",
-        "secs": 2417.2,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "revive"
-      },
-      {
-        "t": "41:21.43",
-        "secs": 2481.43,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "41:24.70",
-        "secs": 2484.7,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
         "t": "43:22.77",
         "secs": 2602.77,
         "player": "ヰ世界情緒",
@@ -24669,48 +24443,6 @@ const DEMOS = [
         "secs": 2636.63,
         "player": "ヰ世界情緒",
         "steam": "76561199076925118",
-        "event": "revive"
-      },
-      {
-        "t": "44:25.53",
-        "secs": 2665.53,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "44:28.80",
-        "secs": 2668.8,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "44:38.80",
-        "secs": 2678.8,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "incap"
-      },
-      {
-        "t": "44:42.03",
-        "secs": 2682.03,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "revive"
-      },
-      {
-        "t": "46:33.90",
-        "secs": 2793.9,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
-        "event": "incap"
-      },
-      {
-        "t": "46:37.10",
-        "secs": 2797.1,
-        "player": "闂厜姗樺瓙鐨?",
-        "steam": "76561199241176826",
         "event": "revive"
       },
       {
@@ -24753,34 +24485,6 @@ const DEMOS = [
         "secs": 3069.1,
         "player": "Phoenix",
         "steam": "76561198298190742",
-        "event": "revive"
-      },
-      {
-        "t": "51:29.83",
-        "secs": 3089.83,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "51:33.07",
-        "secs": 3093.07,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "52:34.13",
-        "secs": 3154.13,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "52:37.40",
-        "secs": 3157.4,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
         "event": "revive"
       },
       {
@@ -25424,12 +25128,14 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199757657404": 178990,
       "76561198298190742": 1324,
-      "76561199241176826": 106811,
       "76561198304848542": 938,
       "76561199076925118": 677,
-      "76561199208744812": 300
+      "76561199124185453": 1,
+      "76561199208744812": 300,
+      "76561198263670122": 1,
+      "76561198770309237": 1,
+      "76561199472908675": 1
     },
     "revives": [
       {
@@ -25878,7 +25584,8 @@ const DEMOS = [
     "bots": [],
     "control": [],
     "damage": {
-      "76561198369320985": 273
+      "76561198369320985": 273,
+      "76561198687599580": 1
     },
     "revives": []
   }
@@ -26329,13 +26036,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "05:05.73",
-        "secs": 305.73,
-        "player": "杩滄磱 閽荤煶婀?",
-        "steam": "76561198873643294",
-        "event": "death"
-      },
-      {
         "t": "10:53.60",
         "secs": 653.6,
         "player": "Ada is tryin to be better",
@@ -26373,8 +26073,7 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 302,
-      "76561198873643294": 2667
+      "76561198369320985": 302
     },
     "revives": []
   }
@@ -27124,13 +26823,6 @@ const DEMOS = [
     ],
     "deaths": [
       {
-        "t": "03:39.53",
-        "player": "Ellis",
-        "steam": "",
-        "weapon": "worldspawn",
-        "headshot": false
-      },
-      {
         "t": "18:34.47",
         "player": "Cxzstar",
         "steam": "76561198999242989",
@@ -27449,7 +27141,9 @@ const DEMOS = [
     "damage": {
       "76561198999242989": 1393,
       "76561199082399836": 1274,
-      "76561198873643294": 854
+      "76561198873643294": 854,
+      "76561199007992814": 2,
+      "76561199140646422": 1
     },
     "revives": [
       {
@@ -27758,13 +27452,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "01:48.27",
-        "secs": 108.27,
-        "player": "杩滄磱 閽荤煶婀?",
-        "steam": "76561198873643294",
-        "event": "death"
-      },
-      {
         "t": "06:36.00",
         "secs": 396.0,
         "player": "Ada is tryin to be better",
@@ -27793,7 +27480,7 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198873643294": 2418,
+      "76561198873643294": 1,
       "76561198369320985": 344
     },
     "revives": []
@@ -29825,7 +29512,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 99
+      "76561198369320985": 99,
+      "76561199021183806": 1
     },
     "revives": []
   }
@@ -30562,13 +30250,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "00:45.13",
-        "secs": 45.13,
-        "player": "y鏄熺▼",
-        "steam": "76561199822355417",
-        "event": "death"
-      },
-      {
         "t": "05:30.80",
         "secs": 330.8,
         "player": "Ada is tryin to be better",
@@ -30597,8 +30278,7 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 272,
-      "76561199822355417": 1720
+      "76561198369320985": 272
     },
     "revives": []
   }
@@ -32627,7 +32307,8 @@ const DEMOS = [
     "damage": {
       "76561199556829954": 1042,
       "76561199822355417": 1202,
-      "76561198369320985": 360
+      "76561198369320985": 360,
+      "76561198411370935": 1
     },
     "revives": [
       {
@@ -33150,7 +32831,9 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 325
+      "76561198369320985": 325,
+      "76561198293307156": 1,
+      "76561199822355417": 1
     },
     "revives": []
   }
@@ -34589,13 +34272,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "02:47.70",
-        "secs": 167.7,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
-        "event": "death"
-      },
-      {
         "t": "02:48.57",
         "secs": 168.57,
         "player": "ZeYan:D",
@@ -34607,20 +34283,6 @@ const DEMOS = [
         "secs": 177.23,
         "player": "ZeYan:D",
         "steam": "76561199556829954",
-        "event": "revive"
-      },
-      {
-        "t": "03:37.60",
-        "secs": 217.6,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
-        "event": "incap"
-      },
-      {
-        "t": "03:40.77",
-        "secs": 220.77,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
         "event": "revive"
       },
       {
@@ -34649,20 +34311,6 @@ const DEMOS = [
         "secs": 550.37,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
-        "event": "revive"
-      },
-      {
-        "t": "10:42.17",
-        "secs": 642.17,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
-        "event": "incap"
-      },
-      {
-        "t": "10:45.40",
-        "secs": 645.4,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
         "event": "revive"
       },
       {
@@ -34720,48 +34368,6 @@ const DEMOS = [
         "player": "y星程",
         "steam": "76561199822355417",
         "event": "thirdstrike_clear"
-      },
-      {
-        "t": "16:26.90",
-        "secs": 986.9,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
-        "event": "incap"
-      },
-      {
-        "t": "16:30.17",
-        "secs": 990.17,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
-        "event": "revive"
-      },
-      {
-        "t": "17:54.37",
-        "secs": 1074.37,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
-        "event": "incap"
-      },
-      {
-        "t": "17:57.63",
-        "secs": 1077.63,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
-        "event": "revive"
-      },
-      {
-        "t": "19:16.53",
-        "secs": 1156.53,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
-        "event": "incap"
-      },
-      {
-        "t": "19:17.97",
-        "secs": 1157.97,
-        "player": "鏃犱簯",
-        "steam": "76561199472908675",
-        "event": "revive"
       },
       {
         "t": "27:20.70",
@@ -35150,7 +34756,6 @@ const DEMOS = [
       "76561199822355417": 1068,
       "76561198369320985": 824,
       "76561199556829954": 1519,
-      "76561199472908675": 51768,
       "76561198411370935": 743
     },
     "revives": [
@@ -38508,307 +38113,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "14:32.70",
-        "secs": 872.7,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "14:34.13",
-        "secs": 874.13,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "death"
-      },
-      {
-        "t": "15:44.33",
-        "secs": 944.33,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "15:45.77",
-        "secs": 945.77,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "19:02.03",
-        "secs": 1142.03,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "19:05.27",
-        "secs": 1145.27,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "23:00.47",
-        "secs": 1380.47,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "23:03.63",
-        "secs": 1383.63,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "23:06.30",
-        "secs": 1386.3,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "death"
-      },
-      {
-        "t": "23:42.00",
-        "secs": 1422.0,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "23:45.20",
-        "secs": 1425.2,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "26:06.03",
-        "secs": 1566.03,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "26:09.27",
-        "secs": 1569.27,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "26:53.97",
-        "secs": 1613.97,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "26:55.43",
-        "secs": 1615.43,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "27:28.83",
-        "secs": 1648.83,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "27:32.03",
-        "secs": 1652.03,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "32:20.47",
-        "secs": 1940.47,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "32:21.93",
-        "secs": 1941.93,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "37:04.10",
-        "secs": 2224.1,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "37:05.57",
-        "secs": 2225.57,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "37:30.20",
-        "secs": 2250.2,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "37:31.67",
-        "secs": 2251.67,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "40:35.37",
-        "secs": 2435.37,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "40:36.77",
-        "secs": 2436.77,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "41:24.03",
-        "secs": 2484.03,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "41:27.30",
-        "secs": 2487.3,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "42:21.87",
-        "secs": 2541.87,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "42:25.10",
-        "secs": 2545.1,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "43:08.47",
-        "secs": 2588.47,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "43:11.67",
-        "secs": 2591.67,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "43:46.97",
-        "secs": 2626.97,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "43:48.43",
-        "secs": 2628.43,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "45:07.17",
-        "secs": 2707.17,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "45:08.63",
-        "secs": 2708.63,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "46:05.93",
-        "secs": 2765.93,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "46:07.37",
-        "secs": 2767.37,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "49:01.03",
-        "secs": 2941.03,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "49:04.23",
-        "secs": 2944.23,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "50:48.23",
-        "secs": 3048.23,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "50:49.67",
-        "secs": 3049.67,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "52:25.13",
-        "secs": 3145.13,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "52:28.33",
-        "secs": 3148.33,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
         "t": "52:38.47",
         "secs": 3158.47,
         "player": "Eternity",
@@ -38820,132 +38124,6 @@ const DEMOS = [
         "secs": 3167.0,
         "player": "Eternity",
         "steam": "76561198804785099",
-        "event": "revive"
-      },
-      {
-        "t": "53:45.13",
-        "secs": 3225.13,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "53:46.53",
-        "secs": 3226.53,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "53:57.97",
-        "secs": 3237.97,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "53:59.40",
-        "secs": 3239.4,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "54:20.23",
-        "secs": 3260.23,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "54:21.67",
-        "secs": 3261.67,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "56:32.77",
-        "secs": 3392.77,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "56:36.00",
-        "secs": 3396.0,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "57:29.83",
-        "secs": 3449.83,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "57:33.07",
-        "secs": 3453.07,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "59:30.40",
-        "secs": 3570.4,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "59:33.60",
-        "secs": 3573.6,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "60:16.23",
-        "secs": 3616.23,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "60:17.67",
-        "secs": 3617.67,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "61:33.17",
-        "secs": 3693.17,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "61:34.60",
-        "secs": 3694.6,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "62:29.97",
-        "secs": 3749.97,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "62:33.23",
-        "secs": 3753.23,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
         "event": "revive"
       },
       {
@@ -38974,174 +38152,6 @@ const DEMOS = [
         "secs": 3895.27,
         "player": "Eternity",
         "steam": "76561198804785099",
-        "event": "revive"
-      },
-      {
-        "t": "66:56.90",
-        "secs": 4016.9,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "67:00.10",
-        "secs": 4020.1,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "69:08.50",
-        "secs": 4148.5,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "69:09.97",
-        "secs": 4149.97,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "69:37.73",
-        "secs": 4177.73,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "69:39.13",
-        "secs": 4179.13,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "70:30.57",
-        "secs": 4230.57,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "70:32.03",
-        "secs": 4232.03,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "71:43.47",
-        "secs": 4303.47,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "71:46.67",
-        "secs": 4306.67,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "72:26.57",
-        "secs": 4346.57,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "72:27.97",
-        "secs": 4347.97,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "74:26.17",
-        "secs": 4466.17,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "74:29.43",
-        "secs": 4469.43,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "76:08.50",
-        "secs": 4568.5,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "76:11.77",
-        "secs": 4571.77,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "77:19.93",
-        "secs": 4639.93,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "77:23.13",
-        "secs": 4643.13,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "80:41.10",
-        "secs": 4841.1,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "80:44.37",
-        "secs": 4844.37,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "81:27.60",
-        "secs": 4887.6,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "81:29.03",
-        "secs": 4889.03,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "85:03.23",
-        "secs": 5103.23,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "85:06.43",
-        "secs": 5106.43,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
         "event": "revive"
       },
       {
@@ -39180,48 +38190,6 @@ const DEMOS = [
         "event": "thirdstrike"
       },
       {
-        "t": "87:59.97",
-        "secs": 5279.97,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "88:03.20",
-        "secs": 5283.2,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "88:45.93",
-        "secs": 5325.93,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "88:47.33",
-        "secs": 5327.33,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "89:04.37",
-        "secs": 5344.37,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "89:05.83",
-        "secs": 5345.83,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
         "t": "89:14.77",
         "secs": 5354.77,
         "player": "Eternity",
@@ -39243,67 +38211,11 @@ const DEMOS = [
         "event": "thirdstrike_clear"
       },
       {
-        "t": "90:29.70",
-        "secs": 5429.7,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "90:32.90",
-        "secs": 5432.9,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "95:06.87",
-        "secs": 5706.87,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "95:08.27",
-        "secs": 5708.27,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "96:35.53",
-        "secs": 5795.53,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "96:38.80",
-        "secs": 5798.8,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
         "t": "98:42.83",
         "secs": 5922.83,
         "player": "Eternity",
         "steam": "76561198804785099",
         "event": "incap"
-      },
-      {
-        "t": "98:46.17",
-        "secs": 5926.17,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "98:49.43",
-        "secs": 5929.43,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
       },
       {
         "t": "98:56.00",
@@ -39324,20 +38236,6 @@ const DEMOS = [
         "secs": 5944.13,
         "player": "酸黄瓜",
         "steam": "76561198654955702",
-        "event": "revive"
-      },
-      {
-        "t": "99:23.53",
-        "secs": 5963.53,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "99:24.97",
-        "secs": 5964.97,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
         "event": "revive"
       },
       {
@@ -39362,20 +38260,6 @@ const DEMOS = [
         "event": "incap"
       },
       {
-        "t": "101:36.03",
-        "secs": 6096.03,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "incap"
-      },
-      {
-        "t": "101:39.33",
-        "secs": 6099.33,
-        "player": "绗︾偒",
-        "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
         "t": "101:43.40",
         "secs": 6103.4,
         "player": "夜晚的星空",
@@ -39388,20 +38272,6 @@ const DEMOS = [
         "player": "夜晚的星空",
         "steam": "76561198735231780",
         "event": "incap"
-      },
-      {
-        "t": "102:16.30",
-        "secs": 6136.3,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "incap"
-      },
-      {
-        "t": "102:19.53",
-        "secs": 6139.53,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "revive"
       },
       {
         "t": "102:29.97",
@@ -39983,8 +38853,8 @@ const DEMOS = [
       "76561198735231780": 1073,
       "76561198804785099": 2313,
       "76561198654955702": 537,
-      "76561199757657404": 318359,
-      "76561198411370935": 192247
+      "76561199757657404": 1,
+      "76561198263670122": 1
     },
     "revives": [
       {
@@ -41662,7 +40532,7 @@ const DEMOS = [
       {
         "t": "11:40.80",
         "secs": 700.8,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "molotov"
       },
@@ -41685,7 +40555,7 @@ const DEMOS = [
       {
         "t": "14:16.63",
         "secs": 856.63,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
@@ -43665,7 +42535,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 342
+      "76561198369320985": 342,
+      "76561199805488324": 1
     },
     "revives": []
   }
@@ -44358,31 +43229,31 @@ const DEMOS = [
       {
         "t": "03:42.87",
         "secs": 222.87,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "13:26.77",
         "secs": 806.77,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "13:58.53",
         "secs": 838.53,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill"
       },
       {
         "t": "14:32.30",
         "secs": 872.3,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 50.048874,
@@ -44391,24 +43262,24 @@ const DEMOS = [
       {
         "t": "15:12.63",
         "secs": 912.63,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "15:34.03",
         "secs": 934.03,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "16:24.70",
         "secs": 984.7,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 39.100685,
@@ -44417,10 +43288,10 @@ const DEMOS = [
       {
         "t": "16:51.67",
         "secs": 1011.67,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 61.192574,
@@ -44429,10 +43300,10 @@ const DEMOS = [
       {
         "t": "20:20.70",
         "secs": 1220.7,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "kit",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_iHealth",
         "before": 1.0,
@@ -44441,28 +43312,28 @@ const DEMOS = [
       {
         "t": "20:43.47",
         "secs": 1243.47,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "21:31.17",
         "secs": 1291.17,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "22:30.47",
         "secs": 1350.47,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "22:53.27",
         "secs": 1373.27,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -44481,28 +43352,28 @@ const DEMOS = [
       {
         "t": "25:10.97",
         "secs": 1510.97,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "26:00.10",
         "secs": 1560.1,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "26:21.53",
         "secs": 1581.53,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "26:52.03",
         "secs": 1612.03,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -44516,7 +43387,7 @@ const DEMOS = [
       {
         "t": "27:26.20",
         "secs": 1646.2,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -44535,7 +43406,7 @@ const DEMOS = [
       {
         "t": "27:51.40",
         "secs": 1671.4,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -44554,7 +43425,7 @@ const DEMOS = [
       {
         "t": "28:40.67",
         "secs": 1720.67,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
@@ -44585,52 +43456,52 @@ const DEMOS = [
       {
         "t": "29:22.37",
         "secs": 1762.37,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "30:01.70",
         "secs": 1801.7,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "30:12.47",
         "secs": 1812.47,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "30:51.33",
         "secs": 1851.33,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "30:59.13",
         "secs": 1859.13,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "31:13.90",
         "secs": 1873.9,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "31:15.90",
         "secs": 1875.9,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 0.0,
@@ -44646,21 +43517,21 @@ const DEMOS = [
       {
         "t": "31:35.97",
         "secs": 1895.97,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "31:40.27",
         "secs": 1900.27,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "31:45.57",
         "secs": 1905.57,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -44674,24 +43545,24 @@ const DEMOS = [
       {
         "t": "31:55.43",
         "secs": 1915.43,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "32:05.33",
         "secs": 1925.33,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "32:09.83",
         "secs": 1929.83,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pill",
-        "target": "CSShost",
+        "target": "Ada is tryin to be better",
         "targetSteam": "76561198369320985",
         "prop": "m_healthBuffer",
         "before": 50.048874,
@@ -44700,7 +43571,7 @@ const DEMOS = [
       {
         "t": "32:23.10",
         "secs": 1943.1,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
@@ -44726,21 +43597,21 @@ const DEMOS = [
       {
         "t": "32:34.47",
         "secs": 1954.47,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "bile"
       },
       {
         "t": "32:41.70",
         "secs": 1961.7,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
         "t": "32:51.10",
         "secs": 1971.1,
-        "user": "CSShost",
+        "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       }
@@ -44807,7 +43678,7 @@ const DEMOS = [
       {
         "t": "32:58.13",
         "secs": 1978.13,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "incap"
       }
@@ -44833,7 +43704,7 @@ const DEMOS = [
       {
         "t": "07:28.10",
         "secs": 448.09995683000017,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "hunter",
         "end": "07:28.23",
@@ -44851,7 +43722,7 @@ const DEMOS = [
       {
         "t": "12:20.17",
         "secs": 740.1666381000001,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "charger",
         "end": "12:26.87",
@@ -44878,7 +43749,7 @@ const DEMOS = [
       {
         "t": "14:36.13",
         "secs": 876.1333115650001,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
         "end": "14:37.03",
@@ -44887,7 +43758,7 @@ const DEMOS = [
       {
         "t": "14:47.57",
         "secs": 887.5666454700001,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
         "end": "14:48.43",
@@ -44994,7 +43865,7 @@ const DEMOS = [
       {
         "t": "28:22.03",
         "secs": 1702.0333528600002,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
         "end": "28:23.93",
@@ -45075,7 +43946,7 @@ const DEMOS = [
       {
         "t": "31:36.50",
         "secs": 1896.5000292500001,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
         "end": "31:38.20",
@@ -45093,7 +43964,7 @@ const DEMOS = [
       {
         "t": "31:40.77",
         "secs": 1900.7666961300001,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
         "end": "31:42.67",
@@ -45102,7 +43973,7 @@ const DEMOS = [
       {
         "t": "32:27.03",
         "secs": 1947.0333651100002,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "hunter",
         "end": "32:27.57"
@@ -45110,7 +43981,7 @@ const DEMOS = [
       {
         "t": "32:57.13",
         "secs": 1977.133366615,
-        "player": "CSShost",
+        "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "hunter",
         "end": "33:00.93",
@@ -45121,7 +43992,10 @@ const DEMOS = [
       "76561199805488324": 443,
       "76561198369320985": 300,
       "76561199472908675": 767,
-      "76561198411370935": 546
+      "76561198411370935": 546,
+      "76561199124185453": 1,
+      "76561199802535334": 1,
+      "76561199707535542": 1
     },
     "revives": [
       {
@@ -46475,13 +45349,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "10:37.10",
-        "secs": 637.1,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "death"
-      },
-      {
         "t": "13:25.17",
         "secs": 805.17,
         "player": "符炫",
@@ -46510,76 +45377,6 @@ const DEMOS = [
         "event": "hang_release"
       },
       {
-        "t": "14:08.43",
-        "secs": 848.43,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "incap"
-      },
-      {
-        "t": "14:09.87",
-        "secs": 849.87,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "revive"
-      },
-      {
-        "t": "16:16.63",
-        "secs": 976.63,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "incap"
-      },
-      {
-        "t": "16:18.03",
-        "secs": 978.03,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "revive"
-      },
-      {
-        "t": "19:17.13",
-        "secs": 1157.13,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "incap"
-      },
-      {
-        "t": "19:20.40",
-        "secs": 1160.4,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "revive"
-      },
-      {
-        "t": "22:18.10",
-        "secs": 1338.1,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "incap"
-      },
-      {
-        "t": "22:21.30",
-        "secs": 1341.3,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "revive"
-      },
-      {
-        "t": "23:15.30",
-        "secs": 1395.3,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "incap"
-      },
-      {
-        "t": "23:16.80",
-        "secs": 1396.8,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "revive"
-      },
-      {
         "t": "27:11.13",
         "secs": 1631.13,
         "player": "求生小小生",
@@ -46606,20 +45403,6 @@ const DEMOS = [
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
         "event": "incap"
-      },
-      {
-        "t": "27:47.60",
-        "secs": 1667.6,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "incap"
-      },
-      {
-        "t": "27:50.87",
-        "secs": 1670.87,
-        "player": "鐖嗗垬缁ц姮",
-        "steam": "76561199805488324",
-        "event": "revive"
       },
       {
         "t": "27:54.30",
@@ -46826,10 +45609,11 @@ const DEMOS = [
       }
     ],
     "damage": {
+      "76561199802535334": 1,
       "76561198411370935": 367,
       "76561199707535542": 762,
+      "76561198293307156": 1,
       "76561198369320985": 398,
-      "76561199805488324": 56404,
       "76561199757657404": 462
     },
     "revives": [
@@ -47562,8 +46346,11 @@ const DEMOS = [
     "damage": {
       "76561198873643294": 192,
       "76561198999242989": 358,
+      "76561198804785099": 3,
+      "76561199213385289": 1,
       "76561199757657404": 858,
-      "76561199082399836": 186
+      "76561199082399836": 186,
+      "76561198617985078": 1
     },
     "revives": [
       {
@@ -49217,7 +48004,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 288
+      "76561198369320985": 288,
+      "76561199472908675": 1
     },
     "revives": []
   }
@@ -49955,6 +48743,18 @@ const DEMOS = [
         "item": "pipebomb"
       },
       {
+        "t": "09:59.43",
+        "secs": 599.43,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "kit",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
         "t": "10:03.00",
         "secs": 603.0,
         "user": "无限",
@@ -49972,11 +48772,11 @@ const DEMOS = [
         "user": "天蛙",
         "userSteam": "76561199082399836",
         "item": "pill",
-        "target": "无限",
-        "targetSteam": "76561199471080415",
-        "prop": "m_healthBuffer",
-        "before": 29.912025,
-        "after": 79.56989
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
       },
       {
         "t": "10:26.67",
@@ -50029,6 +48829,13 @@ const DEMOS = [
         "after": 84.0
       },
       {
+        "t": "17:47.17",
+        "secs": 1067.17,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pipebomb"
+      },
+      {
         "t": "17:50.63",
         "secs": 1070.63,
         "user": "远洋 钻石湾",
@@ -50048,6 +48855,18 @@ const DEMOS = [
         "after": 25.024437
       },
       {
+        "t": "17:59.30",
+        "secs": 1079.3,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
         "t": "18:43.50",
         "secs": 1123.5,
         "user": "天蛙",
@@ -50060,11 +48879,35 @@ const DEMOS = [
         "after": 82.0
       },
       {
+        "t": "18:57.10",
+        "secs": 1137.1,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "kit",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
         "t": "19:30.67",
         "secs": 1170.67,
         "user": "天蛙",
         "userSteam": "76561199082399836",
         "item": "pipebomb"
+      },
+      {
+        "t": "22:34.47",
+        "secs": 1354.47,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "adrenaline",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 25.024437
       },
       {
         "t": "22:40.80",
@@ -50120,6 +48963,42 @@ const DEMOS = [
         "prop": "m_iHealth",
         "before": 5.0,
         "after": 81.0
+      },
+      {
+        "t": "26:36.70",
+        "secs": 1596.7,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 25.024437,
+        "after": 50.048874
+      },
+      {
+        "t": "27:13.40",
+        "secs": 1633.4,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 27.174976,
+        "after": 76.05083
+      },
+      {
+        "t": "28:11.63",
+        "secs": 1691.63,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 34.017597,
+        "after": 83.284454
       },
       {
         "t": "31:28.70",
@@ -50202,11 +49081,32 @@ const DEMOS = [
         "event": "hang_release"
       },
       {
+        "t": "07:18.77",
+        "secs": 438.77,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "respawn"
+      },
+      {
+        "t": "08:39.70",
+        "secs": 519.7,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
         "t": "09:04.13",
         "secs": 544.13,
         "player": "无限",
         "steam": "76561199471080415",
         "event": "incap"
+      },
+      {
+        "t": "09:38.00",
+        "secs": 578.0,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "revive"
       },
       {
         "t": "10:01.17",
@@ -50230,13 +49130,6 @@ const DEMOS = [
         "event": "revive"
       },
       {
-        "t": "16:05.60",
-        "secs": 965.6,
-        "player": "无限",
-        "steam": "76561199471080415",
-        "event": "death"
-      },
-      {
         "t": "22:28.93",
         "secs": 1348.93,
         "player": "天蛙",
@@ -50249,6 +49142,13 @@ const DEMOS = [
         "player": "天蛙",
         "steam": "76561199082399836",
         "event": "revive"
+      },
+      {
+        "t": "31:02.37",
+        "secs": 1862.37,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
       },
       {
         "t": "31:13.50",
@@ -50265,6 +49165,20 @@ const DEMOS = [
         "event": "revive"
       },
       {
+        "t": "31:55.83",
+        "secs": 1915.83,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "death"
+      },
+      {
+        "t": "32:21.07",
+        "secs": 1941.07,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "respawn"
+      },
+      {
         "t": "33:17.27",
         "secs": 1997.27,
         "player": "天蛙",
@@ -50279,6 +49193,20 @@ const DEMOS = [
         "event": "death"
       },
       {
+        "t": "34:52.63",
+        "secs": 2092.63,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "35:09.27",
+        "secs": 2109.27,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "death"
+      },
+      {
         "t": "35:11.87",
         "secs": 2111.87,
         "player": "远洋 钻石湾",
@@ -50288,10 +49216,10 @@ const DEMOS = [
     ],
     "deaths": [
       {
-        "t": "03:13.10",
-        "player": "Ellis",
-        "steam": "",
-        "weapon": "worldspawn",
+        "t": "31:55.80",
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "weapon": "infected",
         "headshot": false
       },
       {
@@ -50299,6 +49227,13 @@ const DEMOS = [
         "player": "天蛙",
         "steam": "76561199082399836",
         "weapon": "insect_swarm",
+        "headshot": false
+      },
+      {
+        "t": "35:09.23",
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "weapon": "infected",
         "headshot": false
       }
     ],
@@ -50372,7 +49307,8 @@ const DEMOS = [
         "player": "无限",
         "steam": "76561199471080415",
         "kind": "smoker",
-        "end": "10:37.13"
+        "end": "10:37.13",
+        "rescuer": "76561198999242989"
       },
       {
         "t": "10:37.70",
@@ -50380,7 +49316,17 @@ const DEMOS = [
         "player": "无限",
         "steam": "76561199471080415",
         "kind": "smoker",
-        "end": "10:39.40"
+        "end": "10:39.40",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "11:54.97",
+        "secs": 714.9669967949998,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "11:56.87",
+        "rescuer": "天蛙"
       },
       {
         "t": "12:22.37",
@@ -50406,7 +49352,8 @@ const DEMOS = [
         "player": "天蛙",
         "steam": "76561199082399836",
         "kind": "charger",
-        "end": "13:06.60"
+        "end": "13:06.60",
+        "rescuer": "76561198999242989"
       },
       {
         "t": "13:07.37",
@@ -50414,7 +49361,8 @@ const DEMOS = [
         "player": "天蛙",
         "steam": "76561199082399836",
         "kind": "charger",
-        "end": "13:08.43"
+        "end": "13:08.43",
+        "rescuer": "76561198999242989"
       },
       {
         "t": "13:31.63",
@@ -50444,6 +49392,58 @@ const DEMOS = [
         "rescuer": "天蛙"
       },
       {
+        "t": "14:17.93",
+        "secs": 857.9336706099997,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "14:20.20",
+        "rescuer": "无限"
+      },
+      {
+        "t": "14:36.53",
+        "secs": 876.5336715399998,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "14:36.60",
+        "rescuer": "无限"
+      },
+      {
+        "t": "17:53.30",
+        "secs": 1073.3003480449997,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "hunter",
+        "end": "17:53.37"
+      },
+      {
+        "t": "19:04.87",
+        "secs": 1144.8670182899998,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "charger",
+        "end": "19:04.97",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "19:42.17",
+        "secs": 1182.1670201549998,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "jockey",
+        "end": "19:43.87",
+        "rescuer": "天蛙"
+      },
+      {
+        "t": "21:10.67",
+        "secs": 1270.6670245799996,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "21:12.13"
+      },
+      {
         "t": "22:25.03",
         "secs": 1345.0336949649998,
         "player": "远洋 钻石湾",
@@ -50466,7 +49466,7 @@ const DEMOS = [
         "steam": "76561199082399836",
         "kind": "jockey",
         "end": "23:52.03",
-        "rescuer": "远洋 钻石湾"
+        "rescuer": "76561198999242989"
       },
       {
         "t": "24:12.93",
@@ -50475,7 +49475,7 @@ const DEMOS = [
         "steam": "76561199082399836",
         "kind": "smoker",
         "end": "24:14.50",
-        "rescuer": "天蛙"
+        "rescuer": "76561198999242989"
       },
       {
         "t": "24:53.93",
@@ -50492,7 +49492,8 @@ const DEMOS = [
         "player": "远洋 钻石湾",
         "steam": "76561198873643294",
         "kind": "jockey",
-        "end": "25:17.47"
+        "end": "25:17.47",
+        "rescuer": "76561198999242989"
       },
       {
         "t": "26:46.00",
@@ -50518,13 +49519,34 @@ const DEMOS = [
         "player": "远洋 钻石湾",
         "steam": "76561198873643294",
         "kind": "hunter",
-        "end": "34:07.40"
+        "end": "34:07.40",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "34:15.87",
+        "secs": 2055.86706384,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "jockey",
+        "end": "34:21.40",
+        "rescuer": "远洋 钻石湾"
+      },
+      {
+        "t": "34:46.97",
+        "secs": 2086.9670653949997,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "34:48.20",
+        "rescuer": "76561198999242989"
       }
     ],
     "damage": {
       "76561199082399836": 1700,
       "76561198873643294": 296,
-      "76561199471080415": 5669
+      "76561199471080415": 430,
+      "76561198999242989": 1119,
+      "76561199388080214": 1
     },
     "revives": [
       {
@@ -50535,6 +49557,16 @@ const DEMOS = [
         "target": "天蛙",
         "targetSteam": "76561199082399836",
         "end": "00:34.10",
+        "success": true
+      },
+      {
+        "t": "09:33.00",
+        "secs": 573.0003230299998,
+        "rescuer": "远洋 钻石湾",
+        "rescuerSteam": "76561198873643294",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "end": "09:38.00",
         "success": true
       },
       {
@@ -50560,8 +49592,8 @@ const DEMOS = [
       {
         "t": "22:34.90",
         "secs": 1354.9003621249997,
-        "rescuer": "slot12",
-        "rescuerSteam": "",
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
         "target": "天蛙",
         "targetSteam": "76561199082399836",
         "end": "22:37.47",
@@ -51308,7 +50340,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 165
+      "76561198369320985": 165,
+      "76561198411370935": 1
     },
     "revives": []
   }
@@ -54099,27 +53132,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "10:46.20",
-        "secs": 646.2,
-        "player": "slot12",
-        "steam": "",
-        "event": "death"
-      },
-      {
-        "t": "13:44.67",
-        "secs": 824.67,
-        "player": "slot12",
-        "steam": "",
-        "event": "incap"
-      },
-      {
-        "t": "13:47.90",
-        "secs": 827.9,
-        "player": "slot12",
-        "steam": "",
-        "event": "revive"
-      },
-      {
         "t": "23:31.90",
         "secs": 1411.9,
         "player": "No_Name_NoNa",
@@ -54434,7 +53446,10 @@ const DEMOS = [
       "76561199657798865": 609,
       "76561198298190742": 440,
       "76561199822355417": 832,
-      "76561198411370935": 775
+      "76561198411370935": 775,
+      "76561199213385289": 1,
+      "76561198345088577": 1,
+      "76561199757657404": 1
     },
     "revives": [
       {
@@ -54831,83 +53846,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "01:43.03",
-        "secs": 103.03,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "death"
-      },
-      {
-        "t": "02:20.27",
-        "secs": 140.27,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "incap"
-      },
-      {
-        "t": "02:21.73",
-        "secs": 141.73,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "revive"
-      },
-      {
-        "t": "03:19.30",
-        "secs": 199.3,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "incap"
-      },
-      {
-        "t": "03:22.53",
-        "secs": 202.53,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "revive"
-      },
-      {
-        "t": "10:38.07",
-        "secs": 638.07,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "incap"
-      },
-      {
-        "t": "10:39.50",
-        "secs": 639.5,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "revive"
-      },
-      {
-        "t": "15:46.47",
-        "secs": 946.47,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "incap"
-      },
-      {
-        "t": "15:49.70",
-        "secs": 949.7,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "revive"
-      },
-      {
-        "t": "22:25.73",
-        "secs": 1345.73,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "incap"
-      },
-      {
-        "t": "22:29.03",
-        "secs": 1349.03,
-        "player": "Phoenix",
-        "steam": "76561198298190742",
-        "event": "revive"
-      },
-      {
         "t": "23:25.33",
         "secs": 1405.33,
         "player": "符炫",
@@ -55069,9 +54007,10 @@ const DEMOS = [
     ],
     "damage": {
       "76561198411370935": 337,
-      "76561198298190742": 50338,
       "76561198617985078": 164,
+      "76561198873643294": 1,
       "76561199757657404": 183,
+      "76561198369320985": 1,
       "76561198708233956": 378
     },
     "revives": []
@@ -56232,9 +55171,13 @@ const DEMOS = [
     ],
     "damage": {
       "76561198999242989": 1342,
+      "76561198293307156": 2,
       "76561198873643294": 610,
       "76561199124185453": 858,
-      "76561199757657404": 621
+      "76561199757657404": 621,
+      "76561199805488324": 1,
+      "76561199707535542": 1,
+      "76561198369320985": 1
     },
     "revives": [
       {
@@ -56968,6 +55911,8 @@ const DEMOS = [
     "damage": {
       "76561199805488324": 459,
       "76561199757657404": 619,
+      "76561198369320985": 1,
+      "76561199707535542": 2,
       "76561199082399836": 398,
       "76561198999242989": 329
     },
@@ -57436,111 +56381,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "01:41.97",
-        "secs": 101.97,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "death"
-      },
-      {
-        "t": "05:50.97",
-        "secs": 350.97,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "05:54.17",
-        "secs": 354.17,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "08:39.43",
-        "secs": 519.43,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "08:42.63",
-        "secs": 522.63,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "13:47.33",
-        "secs": 827.33,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "13:50.57",
-        "secs": 830.57,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "16:02.17",
-        "secs": 962.17,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "16:05.37",
-        "secs": 965.37,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "16:39.20",
-        "secs": 999.2,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "16:40.60",
-        "secs": 1000.6,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "17:27.37",
-        "secs": 1047.37,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "17:30.60",
-        "secs": 1050.6,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "23:35.30",
-        "secs": 1415.3,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "23:36.70",
-        "secs": 1416.7,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
         "t": "23:42.70",
         "secs": 1422.7,
         "player": "小龙虾",
@@ -57744,10 +56584,12 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198708233956": 74252,
       "76561199076925118": 381,
+      "76561198369320985": 1,
       "76561198411370935": 450,
+      "76561198873643294": 1,
       "76561199213385289": 367,
+      "76561199007992814": 1,
       "76561199802535334": 309
     },
     "revives": []
@@ -58373,7 +57215,15 @@ const DEMOS = [
         "headshot": false
       }
     ],
-    "bots": [],
+    "bots": [
+      {
+        "t": "49:42.00",
+        "ent": 14,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
     "control": [
       {
         "t": "12:13.47",
@@ -58582,9 +57432,15 @@ const DEMOS = [
     ],
     "damage": {
       "76561199802535334": 684,
+      "76561199707535542": 1,
       "76561198411370935": 461,
       "76561199213385289": 247,
-      "76561199076925118": 398
+      "76561199076925118": 398,
+      "76561199472908675": 1,
+      "76561198369320985": 1,
+      "76561199208744812": 1,
+      "76561198708233956": 3,
+      "76561199805488324": 1
     },
     "revives": []
   }
@@ -58938,34 +57794,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "05:46.77",
-        "secs": 346.77,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "incap"
-      },
-      {
-        "t": "05:50.00",
-        "secs": 350.0,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "death"
-      },
-      {
-        "t": "16:04.43",
-        "secs": 964.43,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "incap"
-      },
-      {
-        "t": "16:05.87",
-        "secs": 965.87,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "revive"
-      },
-      {
         "t": "22:49.80",
         "secs": 1369.8,
         "player": "天蛙",
@@ -59240,7 +58068,6 @@ const DEMOS = [
     ],
     "damage": {
       "76561198999242989": 304,
-      "76561198369320985": 24649,
       "76561199757657404": 309,
       "76561199707535542": 294,
       "76561199082399836": 398
@@ -59943,97 +58770,6 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "04:36.97",
-        "secs": 276.97,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "death"
-      },
-      {
-        "t": "16:42.03",
-        "secs": 1002.03,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "16:45.23",
-        "secs": 1005.23,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "21:33.07",
-        "secs": 1293.07,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "21:36.30",
-        "secs": 1296.3,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "25:39.23",
-        "secs": 1539.23,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "25:40.67",
-        "secs": 1540.67,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "28:02.83",
-        "secs": 1682.83,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "28:06.10",
-        "secs": 1686.1,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "29:16.47",
-        "secs": 1756.47,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "29:17.93",
-        "secs": 1757.93,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "37:49.10",
-        "secs": 2269.1,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "37:50.57",
-        "secs": 2270.57,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
         "t": "38:17.80",
         "secs": 2297.8,
         "player": "Vanilla",
@@ -60048,34 +58784,6 @@ const DEMOS = [
         "event": "revive"
       },
       {
-        "t": "42:01.30",
-        "secs": 2521.3,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "42:04.60",
-        "secs": 2524.6,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "43:59.63",
-        "secs": 2639.63,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "44:02.83",
-        "secs": 2642.83,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
         "t": "48:24.10",
         "secs": 2904.1,
         "player": "Vanilla",
@@ -60087,48 +58795,6 @@ const DEMOS = [
         "secs": 2911.5,
         "player": "Vanilla",
         "steam": "76561199208744812",
-        "event": "revive"
-      },
-      {
-        "t": "50:31.77",
-        "secs": 3031.77,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "50:33.23",
-        "secs": 3033.23,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "51:57.30",
-        "secs": 3117.3,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "52:00.53",
-        "secs": 3120.53,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "56:00.53",
-        "secs": 3360.53,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "56:03.73",
-        "secs": 3363.73,
-        "player": "Celester",
-        "steam": "76561198708233956",
         "event": "revive"
       },
       {
@@ -60200,20 +58866,6 @@ const DEMOS = [
         "player": "Vanilla",
         "steam": "76561199208744812",
         "event": "death"
-      },
-      {
-        "t": "66:01.83",
-        "secs": 3961.83,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "66:05.03",
-        "secs": 3965.03,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
       },
       {
         "t": "66:11.77",
@@ -60307,104 +58959,6 @@ const DEMOS = [
         "event": "hang_release"
       },
       {
-        "t": "75:26.23",
-        "secs": 4526.23,
-        "player": "鍛借繍涓殑鐢蜂汉",
-        "steam": "76561199093916719",
-        "event": "death"
-      },
-      {
-        "t": "78:48.53",
-        "secs": 4728.53,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "78:49.93",
-        "secs": 4729.93,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "80:50.97",
-        "secs": 4850.97,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "80:54.20",
-        "secs": 4854.2,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "83:31.47",
-        "secs": 5011.47,
-        "player": "銉颁笘鐣屾儏绶?",
-        "steam": "76561199076925118",
-        "event": "death"
-      },
-      {
-        "t": "83:39.10",
-        "secs": 5019.1,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "83:40.57",
-        "secs": 5020.57,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "84:11.83",
-        "secs": 5051.83,
-        "player": "鍛借繍涓殑鐢蜂汉",
-        "steam": "76561199093916719",
-        "event": "incap"
-      },
-      {
-        "t": "84:13.23",
-        "secs": 5053.23,
-        "player": "鍛借繍涓殑鐢蜂汉",
-        "steam": "76561199093916719",
-        "event": "revive"
-      },
-      {
-        "t": "84:34.53",
-        "secs": 5074.53,
-        "player": "鍛借繍涓殑鐢蜂汉",
-        "steam": "76561199093916719",
-        "event": "incap"
-      },
-      {
-        "t": "84:37.77",
-        "secs": 5077.77,
-        "player": "鍛借繍涓殑鐢蜂汉",
-        "steam": "76561199093916719",
-        "event": "revive"
-      },
-      {
-        "t": "84:58.03",
-        "secs": 5098.03,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "84:59.47",
-        "secs": 5099.47,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
         "t": "85:14.13",
         "secs": 5114.13,
         "player": "No_Name_NoNa",
@@ -60416,34 +58970,6 @@ const DEMOS = [
         "secs": 5123.3,
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
-        "event": "revive"
-      },
-      {
-        "t": "86:25.07",
-        "secs": 5185.07,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "86:26.47",
-        "secs": 5186.47,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      },
-      {
-        "t": "86:56.60",
-        "secs": 5216.6,
-        "player": "鍛借繍涓殑鐢蜂汉",
-        "steam": "76561199093916719",
-        "event": "incap"
-      },
-      {
-        "t": "86:58.00",
-        "secs": 5218.0,
-        "player": "鍛借繍涓殑鐢蜂汉",
-        "steam": "76561199093916719",
         "event": "revive"
       },
       {
@@ -60557,20 +59083,6 @@ const DEMOS = [
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
         "event": "hang_release"
-      },
-      {
-        "t": "90:00.57",
-        "secs": 5400.57,
-        "player": "鍛借繍涓殑鐢蜂汉",
-        "steam": "76561199093916719",
-        "event": "incap"
-      },
-      {
-        "t": "90:02.03",
-        "secs": 5402.03,
-        "player": "鍛借繍涓殑鐢蜂汉",
-        "steam": "76561199093916719",
-        "event": "revive"
       },
       {
         "t": "90:41.63",
@@ -61047,12 +59559,15 @@ const DEMOS = [
     ],
     "damage": {
       "76561198411370935": 762,
-      "76561198708233956": 170318,
       "76561199802535334": 775,
       "76561199442123532": 1849,
       "76561199208744812": 2037,
-      "76561199093916719": 41199,
-      "76561199076925118": 1239
+      "76561198708233956": 3,
+      "76561199795201945": 1,
+      "76561198342333945": 2,
+      "76561199757657404": 1,
+      "76561198113264042": 1,
+      "76561199076925118": 1
     },
     "revives": [
       {
@@ -61991,6 +60506,7 @@ const DEMOS = [
     "damage": {
       "76561199082399836": 1198,
       "76561199707535542": 578,
+      "76561198342333945": 1,
       "76561198999242989": 395,
       "76561199757657404": 398
     },
@@ -62744,7 +61260,8 @@ const DEMOS = [
       "76561198708233956": 1356,
       "76561199757657404": 347,
       "76561199805488324": 378,
-      "76561198411370935": 159
+      "76561198411370935": 159,
+      "76561198293307156": 2
     },
     "revives": [
       {
@@ -64244,6 +62761,7 @@ const DEMOS = [
     ],
     "damage": {
       "76561199757657404": 648,
+      "76561199213385289": 1,
       "76561199805488324": 457,
       "76561199795201945": 1125,
       "76561198349423029": 561
@@ -64818,7 +63336,22 @@ const DEMOS = [
         "headshot": false
       }
     ],
-    "bots": [],
+    "bots": [
+      {
+        "t": "03:33.50",
+        "ent": 8,
+        "owner": "ヰ世界情緒",
+        "ownerSteam": "76561199076925118",
+        "takeover": true
+      },
+      {
+        "t": "06:12.10",
+        "ent": 8,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
     "control": [
       {
         "t": "01:27.40",
@@ -64985,7 +63518,8 @@ const DEMOS = [
       "76561199076925118": 727,
       "76561198804785099": 741,
       "76561199472908675": 249,
-      "76561198873643294": 371
+      "76561198873643294": 371,
+      "76561199213385289": 1
     },
     "revives": [
       {
@@ -65614,62 +64148,6 @@ const DEMOS = [
         "event": "hang_release"
       },
       {
-        "t": "10:15.00",
-        "secs": 615.0,
-        "player": "涓庡皬鐚负浼?",
-        "steam": "76561199213385289",
-        "event": "incap"
-      },
-      {
-        "t": "10:18.23",
-        "secs": 618.23,
-        "player": "涓庡皬鐚负浼?",
-        "steam": "76561199213385289",
-        "event": "death"
-      },
-      {
-        "t": "10:56.47",
-        "secs": 656.47,
-        "player": "涓庡皬鐚负浼?",
-        "steam": "76561199213385289",
-        "event": "incap"
-      },
-      {
-        "t": "10:59.73",
-        "secs": 659.73,
-        "player": "涓庡皬鐚负浼?",
-        "steam": "76561199213385289",
-        "event": "revive"
-      },
-      {
-        "t": "13:03.73",
-        "secs": 783.73,
-        "player": "涓庡皬鐚负浼?",
-        "steam": "76561199213385289",
-        "event": "incap"
-      },
-      {
-        "t": "13:05.20",
-        "secs": 785.2,
-        "player": "涓庡皬鐚负浼?",
-        "steam": "76561199213385289",
-        "event": "revive"
-      },
-      {
-        "t": "16:21.60",
-        "secs": 981.6,
-        "player": "涓庡皬鐚负浼?",
-        "steam": "76561199213385289",
-        "event": "incap"
-      },
-      {
-        "t": "16:23.00",
-        "secs": 983.0,
-        "player": "涓庡皬鐚负浼?",
-        "steam": "76561199213385289",
-        "event": "revive"
-      },
-      {
         "t": "17:00.73",
         "secs": 1020.73,
         "player": "BOOMER",
@@ -66135,7 +64613,10 @@ const DEMOS = [
       "76561199795201945": 1071,
       "76561199757657404": 787,
       "76561199805488324": 903,
-      "76561199213385289": 37595
+      "76561199213385289": 2,
+      "76561198708233956": 1,
+      "76561198873643294": 1,
+      "76561199489185788": 1
     },
     "revives": [
       {
@@ -67855,7 +66336,11 @@ const DEMOS = [
       "76561198873643294": 1439,
       "76561198411370935": 834,
       "76561198999242989": 745,
-      "76561199757657404": 532
+      "76561199757657404": 532,
+      "76561199007992814": 1,
+      "76561199472908675": 1,
+      "76561199707535542": 1,
+      "76561199805488324": 1
     },
     "revives": [
       {
@@ -69580,6 +68065,13 @@ const DEMOS = [
   "events": {
     "items": [
       {
+        "t": "16:13.60",
+        "secs": 973.6,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
         "t": "18:59.93",
         "secs": 1139.93,
         "user": "No_Name_NoNa",
@@ -69598,6 +68090,13 @@ const DEMOS = [
         "secs": 1168.4,
         "user": "符炫",
         "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "20:38.40",
+        "secs": 1238.4,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
         "item": "molotov"
       },
       {
@@ -69627,6 +68126,18 @@ const DEMOS = [
         "item": "pill"
       },
       {
+        "t": "22:00.03",
+        "secs": 1320.03,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "kit",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_iHealth",
+        "before": 12.0,
+        "after": 82.0
+      },
+      {
         "t": "22:07.67",
         "secs": 1327.67,
         "user": "No_Name_NoNa",
@@ -69639,6 +68150,13 @@ const DEMOS = [
         "after": 80.0
       },
       {
+        "t": "22:26.53",
+        "secs": 1346.53,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
         "t": "22:27.50",
         "secs": 1347.5,
         "user": "No_Name_NoNa",
@@ -69646,11 +68164,51 @@ const DEMOS = [
         "item": "molotov"
       },
       {
+        "t": "22:34.90",
+        "secs": 1354.9,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pill"
+      },
+      {
+        "t": "22:50.63",
+        "secs": 1370.63,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pipebomb"
+      },
+      {
         "t": "23:18.63",
         "secs": 1398.63,
         "user": "No_Name_NoNa",
         "userSteam": "76561198411370935",
         "item": "molotov"
+      },
+      {
+        "t": "23:21.57",
+        "secs": 1401.57,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "adrenaline",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 50.0
+      },
+      {
+        "t": "23:35.70",
+        "secs": 1415.7,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pipebomb"
+      },
+      {
+        "t": "23:47.50",
+        "secs": 1427.5,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pipebomb"
       },
       {
         "t": "24:28.13",
@@ -69670,15 +68228,27 @@ const DEMOS = [
         "prop": "m_iHealth",
         "before": 26.0,
         "after": 85.0
+      },
+      {
+        "t": "25:03.47",
+        "secs": 1503.47,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pill",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_healthBuffer",
+        "before": 10.948192,
+        "after": 60.801567
       }
     ],
     "states": [
       {
-        "t": "12:13.87",
-        "secs": 733.87,
+        "t": "12:12.23",
+        "secs": 732.23,
         "player": "求生小小生",
         "steam": "76561199707535542",
-        "event": "death"
+        "event": "respawn"
       },
       {
         "t": "18:49.17",
@@ -69692,20 +68262,6 @@ const DEMOS = [
         "secs": 1161.4,
         "player": "符炫",
         "steam": "76561199757657404",
-        "event": "revive"
-      },
-      {
-        "t": "20:24.10",
-        "secs": 1224.1,
-        "player": "求生小小生",
-        "steam": "76561199707535542",
-        "event": "incap"
-      },
-      {
-        "t": "20:25.57",
-        "secs": 1225.57,
-        "player": "求生小小生",
-        "steam": "76561199707535542",
         "event": "revive"
       },
       {
@@ -69744,6 +68300,13 @@ const DEMOS = [
         "event": "respawn"
       },
       {
+        "t": "25:11.37",
+        "secs": 1511.37,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
         "t": "25:21.87",
         "secs": 1521.87,
         "player": "符炫",
@@ -69763,6 +68326,13 @@ const DEMOS = [
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
         "event": "incap"
+      },
+      {
+        "t": "25:50.10",
+        "secs": 1550.1,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "death"
       }
     ],
     "deaths": [
@@ -69786,9 +68356,38 @@ const DEMOS = [
         "steam": "76561199757657404",
         "weapon": "tank_claw",
         "headshot": false
+      },
+      {
+        "t": "25:50.07",
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "weapon": "infected",
+        "headshot": false
       }
     ],
-    "bots": [],
+    "bots": [
+      {
+        "t": "11:47.50",
+        "ent": 6,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "12:11.70",
+        "ent": 6,
+        "owner": "求生小小生",
+        "ownerSteam": "76561199707535542",
+        "takeover": true
+      },
+      {
+        "t": "12:12.23",
+        "ent": 6,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
     "control": [
       {
         "t": "11:27.23",
@@ -69862,6 +68461,15 @@ const DEMOS = [
         "rescuer": "Cxzstar"
       },
       {
+        "t": "18:55.80",
+        "secs": 1135.80011282,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "jockey",
+        "end": "18:57.33",
+        "rescuer": "No_Name_NoNa"
+      },
+      {
         "t": "19:37.80",
         "secs": 1177.8001149200002,
         "player": "符炫",
@@ -69889,13 +68497,39 @@ const DEMOS = [
         "rescuer": "No_Name_NoNa"
       },
       {
+        "t": "21:34.40",
+        "secs": 1294.40012075,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "21:34.50",
+        "rescuer": "求生小小生"
+      },
+      {
         "t": "21:37.27",
         "secs": 1297.26678756,
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
         "kind": "hunter",
         "end": "21:38.17",
+        "rescuer": "求生小小生"
+      },
+      {
+        "t": "21:38.30",
+        "secs": 1298.3001209450001,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "hunter",
+        "end": "21:40.90",
         "rescuer": "Cxzstar"
+      },
+      {
+        "t": "22:44.03",
+        "secs": 1364.0334575650002,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "22:44.17"
       },
       {
         "t": "23:41.07",
@@ -69904,6 +68538,31 @@ const DEMOS = [
         "steam": "76561198411370935",
         "kind": "smoker",
         "end": "23:41.67",
+        "rescuer": "符炫"
+      },
+      {
+        "t": "24:30.90",
+        "secs": 1470.9001295750002,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "24:31.00"
+      },
+      {
+        "t": "24:56.30",
+        "secs": 1496.300130845,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "24:56.40"
+      },
+      {
+        "t": "25:04.50",
+        "secs": 1504.500131255,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "hunter",
+        "end": "25:06.97",
         "rescuer": "符炫"
       },
       {
@@ -69918,8 +68577,11 @@ const DEMOS = [
     ],
     "damage": {
       "76561198411370935": 367,
+      "76561198369320985": 1,
+      "76561198804785099": 1,
+      "76561198293307156": 1,
       "76561198999242989": 470,
-      "76561199707535542": 11918,
+      "76561199707535542": 469,
       "76561199757657404": 1096
     },
     "revives": [
@@ -71417,10 +70079,17 @@ const DEMOS = [
       }
     ],
     "damage": {
+      "76561199472908675": 1,
       "76561199076925118": 1067,
       "76561199208744812": 1286,
+      "76561198804785099": 1,
+      "76561198369320985": 1,
       "76561199802535334": 472,
-      "76561199213385289": 398
+      "76561198293307156": 5,
+      "76561198708233956": 2,
+      "76561199213385289": 398,
+      "76561198342333945": 1,
+      "76561199093916719": 1
     },
     "revives": [
       {
@@ -78820,7 +77489,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198369320985": 349
+      "76561198369320985": 349,
+      "76561199884815913": 1
     },
     "revives": []
   }
@@ -79402,14 +78072,14 @@ const DEMOS = [
       {
         "t": "17:51.00",
         "secs": 1071.0,
-        "player": "绂诲潥鐧?",
+        "player": "离坚白",
         "steam": "76561199202486717",
         "event": "incap"
       },
       {
         "t": "17:54.23",
         "secs": 1074.23,
-        "player": "绂诲潥鐧?",
+        "player": "离坚白",
         "steam": "76561199202486717",
         "event": "death"
       }
