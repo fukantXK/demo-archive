@@ -385,7 +385,8 @@ function openDetail(id) {
   // 玩家统计
   html += `<div class="panel"><h3>玩家统计（SI% / CI% / Tank%）</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">SI%</th><th class="num">CI%</th><th class="num">Tank%</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
-    html += `<tr><td>${playerCell(p)}</td><td class="num">${(s.si && s.si[i] !== undefined ? fmtNum(s.si[i]) : "-")}%</td><td class="num">${(s.ci && s.ci[i] !== undefined ? fmtNum(s.ci[i]) : "-")}%</td><td class="num">${(s.tank && s.tank[i] !== undefined ? fmtNum(s.tank[i]) : "-")}%</td></tr>`;
+    const estTitle = p.estimated ? ' title="该玩家终局前离开、统计报告无个人段落；数值按统计缺口估算"' : "";
+    html += `<tr><td>${playerCell(p)}</td><td class="num"${estTitle}>${(s.si && s.si[i] !== undefined ? fmtNum(s.si[i]) : "-")}%</td><td class="num"${estTitle}>${(s.ci && s.ci[i] !== undefined ? fmtNum(s.ci[i]) : "-")}%</td><td class="num"${estTitle}>${(s.tank && s.tank[i] !== undefined ? fmtNum(s.tank[i]) : "-")}%</td></tr>`;
   });
   // 统计报告之外的剩余份额（挂机/统计口径取整等）：显著剩余时才补一行，避免表格列加和差太多
   const sumOf = (arr) => (arr || []).reduce((acc, v) => acc + (typeof v === "number" ? v : 0), 0);
