@@ -855,7 +855,7 @@ function globalRankOf(steam64) {
 function playerAbilityRaw(steam64) {
   const p = playerIndex().find((x) => x.steam === steam64);
   if (!p) return null;
-  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, aliveN = 0, supportActs = 0, util = 0, form = 0, hit = 0, hitN = 0, dmgPerMin = 0, dmgN = 0;
+  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, aliveN = 0, supportActs = 0, util = 0, formSum = 0, formN = 0, hit = 0, hitN = 0, dmgPerMin = 0, dmgN = 0;
   for (const d of p.recs) {
     const idx = (d.players || []).findIndex((x) => x.steam === steam64);
     if (idx < 0) continue;
@@ -885,12 +885,15 @@ function playerAbilityRaw(steam64) {
     if (dmg != null && tm) { dmgPerMin += dmg / (tm / 60); dmgN++; }
     const th = (d.stats && d.stats.throwables && d.stats.throwables[idx]) || {};
     util += (th.m || 0) + (th.p || 0) + (th.b || 0);
-    form += d.siMin || 0;
+    // 状态：个人每分钟特感击杀（个人 kills.si ÷ 场时长；只用有击杀数据的场次）
+    const k = pl.kills;
+    if (k && typeof k.si === "number" && tm > 0) { formSum += k.si / (tm / 60); formN++; }
   }
   const avg = (x) => (n ? x / n : 0);
   return {
     firepower: hitN ? hit / hitN : avg(si), precision: accN ? acc / accN : 0, headshot: hsN ? hs / hsN : 0,
-    survival: aliveN ? alive / aliveN : null, support: avg(supportActs), utility: avg(util), form: avg(form),
+    survival: aliveN ? alive / aliveN : null, support: avg(supportActs), utility: avg(util),
+    form: formN ? formSum / formN : null,
     steady: dmgN ? dmgPerMin / dmgN : null,
     n,
   };
@@ -903,7 +906,7 @@ const ABILITY_META = [
   ["survival", "生存", "平均存活时长"],
   ["support", "支援", "给队友治疗/药/电击 + 解控救援（每场次数）"],
   ["utility", "投掷", "投掷物使用量"],
-  ["form", "状态", "平均 SI/min"],
+  ["form", "状态", "个人平均每分钟特感击杀（SI/min）"],
   ["steady", "稳健", "平均每分钟掉血量（越少越好）"],
 ];
 
