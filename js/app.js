@@ -870,7 +870,7 @@ function playerAbilityRaw(steam64) {
   return {
     firepower: hitN ? hit / hitN : avg(si), precision: accN ? acc / accN : 0, headshot: hsN ? hs / hsN : 0,
     survival: avg(alive), support: avg(supportActs), utility: avg(util), form: avg(form),
-    steady: dmgN ? dmgPerMin / dmgN : 9999,
+    steady: dmgN ? dmgPerMin / dmgN : null,
   };
 }
 
@@ -891,7 +891,10 @@ function abilityMax() {
   if (_abilityMaxCache) return _abilityMaxCache;
   const rows = playerIndex().map((p) => playerAbilityRaw(p.steam)).filter(Boolean);
   const max = {};
-  for (const [key] of ABILITY_META) max[key] = Math.max(1, ...rows.map((r) => r[key] || 0));
+  for (const [key] of ABILITY_META) {
+    const vals = rows.map((r) => r[key]).filter((v) => v != null);
+    max[key] = vals.length ? Math.max(1, ...vals) : 1;
+  }
   _abilityMaxCache = max;
   return max;
 }
@@ -917,14 +920,17 @@ function abilityAvg() {
   const rows = playerIndex().map((p) => playerAbilityRaw(p.steam)).filter(Boolean);
   const avg = {};
   for (const [key] of ABILITY_META) {
-    avg[key] = rows.length ? rows.reduce((s, r) => s + (r[key] || 0), 0) / rows.length : 0;
+    // 无该能力数据的玩家（如稳健无伤血数据 → null）不参与平均，避免 9999 之类占位值污染
+    const vals = rows.map((r) => r[key]).filter((v) => v != null);
+    avg[key] = vals.length ? vals.reduce((s, v) => s + v, 0) / vals.length : 0;
   }
   _abilityAvgCache = avg;
   return avg;
 }
 
-// 能力 0-100 分（按全站最大值线性归一化；稳健反向）
+// 能力 0-100 分（按全站最大值线性归一化；稳健反向）；无数据返回 null
 function abilityScore(key, v, max) {
+  if (v == null) return null;
   if (!max || !(max > 0)) return 0;
   const r = key === "steady" ? 100 * (1 - v / max) : (100 * v) / max;
   return Math.max(0, Math.min(100, Math.round(r)));
@@ -935,8 +941,9 @@ function abilityRadarSvg(steam64) {
   const ab = playerAbilityRaw(steam64);
   const max = abilityMax();
   const items = ABILITY_META.map(([key, label]) => {
-    const v = ab ? ab[key] || 0 : 0;
-    return { key, label, score: abilityScore(key, v, max[key]) };
+    const v = ab ? ab[key] : null;
+    const score = v == null ? 0 : abilityScore(key, v, max[key]);
+    return { key, label, score };
   });
   const n = items.length;
   const cx = 180, cy = 160, R = 118;
@@ -974,10 +981,11 @@ function abilityCardsHtml(steam64) {
   const max = abilityMax();
   let html = `<div class="ability-cards">`;
   for (const [key, label, desc] of ABILITY_META) {
-    const v = ab ? ab[key] || 0 : 0;
+    const v = ab ? ab[key] : null;
     const score = abilityScore(key, v, max[key]);
-    const cls = score >= 70 ? "good" : score >= 40 ? "mid" : "bad";
-    html += `<div class="ability-card"><span class="ac-icon">${ABILITY_ICONS[key] || "•"}</span><div class="ac-body"><div class="ac-title">${esc(label)}<span class="ac-real">${esc(fmtAbility(key, v))}</span></div><div class="ac-sub">${esc(desc)}</div><div class="ac-bar"><i class="${cls}" style="width:${score}%"></i></div></div><span class="ac-score">${score}<small>/100</small></span></div>`;
+    const noData = score == null;
+    const cls = noData ? "none" : score >= 70 ? "good" : score >= 40 ? "mid" : "bad";
+    html += `<div class="ability-card"><span class="ac-icon">${ABILITY_ICONS[key] || "•"}</span><div class="ac-body"><div class="ac-title">${esc(label)}<span class="ac-real">${esc(fmtAbility(key, v))}</span></div><div class="ac-sub">${esc(desc)}</div><div class="ac-bar"><i class="${cls}" style="width:${noData ? 0 : score}%"></i></div></div><span class="ac-score">${noData ? "-" : score}<small>/100</small></span></div>`;
   }
   return html + `</div>`;
 }
@@ -988,8 +996,9 @@ function abilityPercentile(steam64) {
     const rows = playerIndex().map((p) => ({ steam: p.steam, a: playerAbilityRaw(p.steam) })).filter((r) => r.a);
     const keys = ABILITY_META.map((x) => x[0]);
     const sorted = {};
-    for (const k of keys) sorted[k] = rows.map((r) => r.a[k]).sort((x, y) => x - y);
+    for (const k of keys) sorted[k] = rows.map((r) => r.a[k]).filter((v) => v != null).sort((x, y) => x - y);
     const pct = (k, v) => {
+      if (v == null) return null;
       const arr = sorted[k];
       if (!arr.length) return 0;
       return Math.round((100 * arr.filter((x) => x < v).length) / Math.max(arr.length - 1, 1));
@@ -998,7 +1007,8 @@ function abilityPercentile(steam64) {
     for (const r of rows) {
       _abilityPctCache[r.steam] = {};
       for (const k of keys) _abilityPctCache[r.steam][k] = pct(k, r.a[k]);
-      _abilityPctCache[r.steam].steady = 100 - _abilityPctCache[r.steam].steady;
+      const sp = _abilityPctCache[r.steam].steady;
+      _abilityPctCache[r.steam].steady = sp == null ? null : 100 - sp;
     }
   }
   return _abilityPctCache[steam64] || null;
@@ -1121,8 +1131,8 @@ function playerStatsHtml(steam64, recs) {
   const avgs = abilityAvg();
   let html = `<div class="panel"><h3>能力（实际数据）</h3><div class="ability-list">`;
   for (const [key, label, desc] of ABILITY_META) {
-    const v = ab ? (ab[key] || 0) : 0;
-    const ratio = key === "steady"
+    const v = ab ? ab[key] : null;
+    const ratio = v == null ? 0 : key === "steady"
       ? (max[key] > 0 ? Math.max(0, 100 * (1 - v / max[key])) : 0)
       : (max[key] > 0 ? Math.min(100, (100 * v) / max[key]) : 0);
     const avg = avgs[key] || 0;

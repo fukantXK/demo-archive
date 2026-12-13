@@ -328,6 +328,7 @@ td.time, .time { font-family: "SFMono-Regular", Consolas, "Liberation Mono", mon
 .ability-card .ac-bar i.good { background: #68c98a; }
 .ability-card .ac-bar i.mid { background: #e8b339; }
 .ability-card .ac-bar i.bad { background: #e0655c; }
+.ability-card .ac-bar i.none { background: #4a5568; }
 .ability-card .ac-score { font-family: Consolas, monospace; font-size: 22px; font-weight: 700; color: var(--text); flex: 0 0 auto; }
 .ability-card .ac-score small { font-size: 11px; color: var(--text-dim); font-weight: 400; }
 .recent-list { display: flex; flex-direction: column; }
