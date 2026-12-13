@@ -885,7 +885,7 @@ const ABILITY_META = [
   ["steady", "稳健", "平均每分钟掉血量（越少越好）"],
 ];
 
-// 能力条实际值格式化 + 全站最大值（条宽用）
+// 能力条实际值格式化 + 全站最大/最小值（条宽与评分用）
 let _abilityMaxCache = null;
 function abilityMax() {
   if (_abilityMaxCache) return _abilityMaxCache;
@@ -897,6 +897,18 @@ function abilityMax() {
   }
   _abilityMaxCache = max;
   return max;
+}
+let _abilityMinCache = null;
+function abilityMin() {
+  if (_abilityMinCache) return _abilityMinCache;
+  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam)).filter(Boolean);
+  const min = {};
+  for (const [key] of ABILITY_META) {
+    const vals = rows.map((r) => r[key]).filter((v) => v != null);
+    min[key] = vals.length ? Math.min(...vals) : 0;
+  }
+  _abilityMinCache = min;
+  return min;
 }
 function fmtAbility(key, v) {
   if (v == null || !isFinite(v)) return "-";
@@ -928,11 +940,12 @@ function abilityAvg() {
   return avg;
 }
 
-// 能力 0-100 分（按全站最大值线性归一化；稳健反向）；无数据返回 null
-function abilityScore(key, v, max) {
+// 能力 0-100 分（以全站最好玩家为基准的 min-max 线性映射；稳健反向）；无数据返回 null
+function abilityScore(key, v, min, max) {
   if (v == null) return null;
-  if (!max || !(max > 0)) return 0;
-  const r = key === "steady" ? 100 * (1 - v / max) : (100 * v) / max;
+  const span = max - min;
+  if (!(span > 0)) return v >= max ? 100 : 0;
+  const r = key === "steady" ? (100 * (max - v)) / span : (100 * (v - min)) / span;
   return Math.max(0, Math.min(100, Math.round(r)));
 }
 
@@ -940,9 +953,10 @@ function abilityScore(key, v, max) {
 function abilityRadarSvg(steam64) {
   const ab = playerAbilityRaw(steam64);
   const max = abilityMax();
+  const min = abilityMin();
   const items = ABILITY_META.map(([key, label]) => {
     const v = ab ? ab[key] : null;
-    const score = v == null ? 0 : abilityScore(key, v, max[key]);
+    const score = v == null ? 0 : abilityScore(key, v, min[key], max[key]);
     return { key, label, score };
   });
   const n = items.length;
@@ -979,10 +993,11 @@ const ABILITY_ICONS = { firepower: "🔫", precision: "🎯", headshot: "💥", 
 function abilityCardsHtml(steam64) {
   const ab = playerAbilityRaw(steam64);
   const max = abilityMax();
+  const min = abilityMin();
   let html = `<div class="ability-cards">`;
   for (const [key, label, desc] of ABILITY_META) {
     const v = ab ? ab[key] : null;
-    const score = abilityScore(key, v, max[key]);
+    const score = abilityScore(key, v, min[key], max[key]);
     const noData = score == null;
     const cls = noData ? "none" : score >= 70 ? "good" : score >= 40 ? "mid" : "bad";
     html += `<div class="ability-card"><span class="ac-icon">${ABILITY_ICONS[key] || "•"}</span><div class="ac-body"><div class="ac-title">${esc(label)}<span class="ac-real">${esc(fmtAbility(key, v))}</span></div><div class="ac-sub">${esc(desc)}</div><div class="ac-bar"><i class="${cls}" style="width:${noData ? 0 : score}%"></i></div></div><span class="ac-score">${noData ? "-" : score}<small>/100</small></span></div>`;
@@ -1128,23 +1143,28 @@ function playerTabHtml(steam64, tab, recs) {
 function playerStatsHtml(steam64, recs) {
   const ab = playerAbilityRaw(steam64);
   const max = abilityMax();
+  const min = abilityMin();
   const avgs = abilityAvg();
+  // 以全站最好玩家为基准的 min-max 映射（稳健反向）
+  const toRatio = (key, v) => {
+    if (v == null) return 0;
+    const span = max[key] - min[key];
+    if (!(span > 0)) return v >= max[key] ? 100 : 0;
+    const r = key === "steady" ? (100 * (max[key] - v)) / span : (100 * (v - min[key])) / span;
+    return Math.max(0, Math.min(100, r));
+  };
   let html = `<div class="panel"><h3>能力（实际数据）</h3><div class="ability-list">`;
   for (const [key, label, desc] of ABILITY_META) {
     const v = ab ? ab[key] : null;
-    const ratio = v == null ? 0 : key === "steady"
-      ? (max[key] > 0 ? Math.max(0, 100 * (1 - v / max[key])) : 0)
-      : (max[key] > 0 ? Math.min(100, (100 * v) / max[key]) : 0);
+    const ratio = toRatio(key, v);
     const avg = avgs[key] || 0;
-    const avgRatio = key === "steady"
-      ? (max[key] > 0 ? Math.max(0, 100 * (1 - avg / max[key])) : 0)
-      : (max[key] > 0 ? Math.min(100, (100 * avg) / max[key]) : 0);
+    const avgRatio = toRatio(key, avg);
     html += `<div class="ability-row" title="${esc(desc)}　全站平均：${esc(fmtAbility(key, avg))}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${ratio}%"></div><i class="ability-avg" style="left:${avgRatio}%"></i></div><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
   }
   html += `</div><div class="ability-legend">竖线 = 全站玩家平均值（对照标准）</div></div>`;
 
   // 能力雷达图（参考对战资料五边形/多边形）
-  html += `<div class="panel"><h3>能力雷达图</h3><div class="radar-wrap">${abilityRadarSvg(steam64)}</div><div class="ability-legend">各轴 0-100 分（按全站最高值归一化）</div></div>`;
+  html += `<div class="panel"><h3>能力雷达图</h3><div class="radar-wrap">${abilityRadarSvg(steam64)}</div><div class="ability-legend">各轴 0-100 分（以全站最好玩家为基准）</div></div>`;
   // 能力卡片（参考统计卡：图标 + 名称 + 分数/100）
   html += `<div class="panel"><h3>能力卡片（0-100 分）</h3>${abilityCardsHtml(steam64)}</div>`;
 
