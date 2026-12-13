@@ -312,6 +312,16 @@ td.time, .time { font-family: "SFMono-Regular", Consolas, "Liberation Mono", mon
   padding: 9px 16px; cursor: pointer; border-bottom: 2px solid transparent;
 }
 .ptab.active { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+
+/* 阵容类别切换（排行榜 / 能力排行 / 玩家统计页） */
+.lb-tabs { display: flex; gap: 8px; margin: 0 0 16px; flex-wrap: wrap; }
+.lb-tabs .tab {
+  padding: 6px 14px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--bg-panel); color: var(--text-dim); cursor: pointer;
+  font: inherit; font-size: 13px; line-height: 1.4;
+}
+.lb-tabs .tab:hover { color: var(--text); border-color: var(--accent); }
+.lb-tabs .tab.active { color: var(--text); border-color: var(--accent); background: var(--bg-hover); font-weight: 600; }
 .player-two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 0 14px; }
 .ability-list { display: flex; flex-direction: column; gap: 9px; }
 .ability-row { display: flex; align-items: center; gap: 10px; font-size: 13px; }

@@ -851,12 +851,19 @@ function globalRankOf(steam64) {
   return i >= 0 ? i + 1 : null;
 }
 
-// 玩家能力原始值（每场平均）
-function playerAbilityRaw(steam64) {
+// 能力榜/玩家页统计的阵容类别（满编/三人/双人/单人分别计算，互不混合）
+let abilityCat = "full-team";
+let playerStatsCat = "full-team";
+const ABILITY_CATS = ["full-team", "trio", "duo", "solo"];
+const ABILITY_MIN_GAMES = 5; // 上榜门槛：该类别有 demo 的场次至少 5 场
+
+// 玩家能力原始值（按阵容类别平均；cat 为空时按全部场次）
+function playerAbilityRaw(steam64, cat) {
   const p = playerIndex().find((x) => x.steam === steam64);
   if (!p) return null;
+  const recs = cat ? p.recs.filter((d) => d.category === cat) : p.recs;
   let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, aliveN = 0, supportActs = 0, util = 0, formSum = 0, formN = 0, hit = 0, hitN = 0, dmgPerMin = 0, dmgN = 0;
-  for (const d of p.recs) {
+  for (const d of recs) {
     const idx = (d.players || []).findIndex((x) => x.steam === steam64);
     if (idx < 0) continue;
     n++;
@@ -910,29 +917,31 @@ const ABILITY_META = [
   ["steady", "稳健", "平均每分钟掉血量（越少越好）"],
 ];
 
-// 能力条实际值格式化 + 全站最大/最小值（条宽与评分用）
-let _abilityMaxCache = null;
-function abilityMax() {
-  if (_abilityMaxCache) return _abilityMaxCache;
-  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam)).filter(Boolean);
+// 能力条实际值格式化 + 全站最大/最小值（条宽与评分用；按阵容类别分别统计）
+const _abilityMaxCache = new Map();
+function abilityMax(cat) {
+  const ck = cat || "all";
+  if (_abilityMaxCache.has(ck)) return _abilityMaxCache.get(ck);
+  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam, cat)).filter(Boolean);
   const max = {};
   for (const [key] of ABILITY_META) {
     const vals = rows.map((r) => r[key]).filter((v) => v != null);
     max[key] = vals.length ? Math.max(1, ...vals) : 1;
   }
-  _abilityMaxCache = max;
+  _abilityMaxCache.set(ck, max);
   return max;
 }
-let _abilityMinCache = null;
-function abilityMin() {
-  if (_abilityMinCache) return _abilityMinCache;
-  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam)).filter(Boolean);
+const _abilityMinCache = new Map();
+function abilityMin(cat) {
+  const ck = cat || "all";
+  if (_abilityMinCache.has(ck)) return _abilityMinCache.get(ck);
+  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam, cat)).filter(Boolean);
   const min = {};
   for (const [key] of ABILITY_META) {
     const vals = rows.map((r) => r[key]).filter((v) => v != null);
     min[key] = vals.length ? Math.min(...vals) : 0;
   }
-  _abilityMinCache = min;
+  _abilityMinCache.set(ck, min);
   return min;
 }
 function fmtAbility(key, v) {
@@ -950,18 +959,19 @@ function fmtAbility(key, v) {
   }
 }
 
-// 全站平均（作为能力条对照标准）
-let _abilityAvgCache = null;
-function abilityAvg() {
-  if (_abilityAvgCache) return _abilityAvgCache;
-  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam)).filter(Boolean);
+// 全站平均（作为能力条对照标准；按阵容类别）
+const _abilityAvgCache = new Map();
+function abilityAvg(cat) {
+  const ck = cat || "all";
+  if (_abilityAvgCache.has(ck)) return _abilityAvgCache.get(ck);
+  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam, cat)).filter(Boolean);
   const avg = {};
   for (const [key] of ABILITY_META) {
-    // 无该能力数据的玩家（如稳健无伤血数据 → null）不参与平均，避免 9999 之类占位值污染
+    // 无该能力数据的玩家（如稳健无伤血数据 → null）不参与平均，避免占位值污染
     const vals = rows.map((r) => r[key]).filter((v) => v != null);
     avg[key] = vals.length ? vals.reduce((s, v) => s + v, 0) / vals.length : 0;
   }
-  _abilityAvgCache = avg;
+  _abilityAvgCache.set(ck, avg);
   return avg;
 }
 
@@ -974,11 +984,11 @@ function abilityScore(key, v, min, max) {
   return Math.max(0, Math.min(100, Math.round(r)));
 }
 
-// 雷达图（8 轴 SVG）
-function abilityRadarSvg(steam64) {
-  const ab = playerAbilityRaw(steam64);
-  const max = abilityMax();
-  const min = abilityMin();
+// 雷达图（8 轴 SVG；按阵容类别）
+function abilityRadarSvg(steam64, cat) {
+  const ab = playerAbilityRaw(steam64, cat);
+  const max = abilityMax(cat);
+  const min = abilityMin(cat);
   const items = ABILITY_META.map(([key, label]) => {
     const v = ab ? ab[key] : null;
     const score = v == null ? 0 : abilityScore(key, v, min[key], max[key]);
@@ -1015,10 +1025,10 @@ function abilityRadarSvg(steam64) {
 
 // 能力卡片（图标 + 名称 + 说明 + 0-100 分）
 const ABILITY_ICONS = { firepower: "🔫", precision: "🎯", headshot: "💥", survival: "🛡️", support: "🤝", utility: "🧨", form: "📊", steady: "❤️" };
-function abilityCardsHtml(steam64) {
-  const ab = playerAbilityRaw(steam64);
-  const max = abilityMax();
-  const min = abilityMin();
+function abilityCardsHtml(steam64, cat) {
+  const ab = playerAbilityRaw(steam64, cat);
+  const max = abilityMax(cat);
+  const min = abilityMin(cat);
   let html = `<div class="ability-cards">`;
   for (const [key, label, desc] of ABILITY_META) {
     const v = ab ? ab[key] : null;
@@ -1030,27 +1040,51 @@ function abilityCardsHtml(steam64) {
   return html + `</div>`;
 }
 
-// 能力排行：8 项能力各 Top 10（点能力名进入完整榜单）
+// 阵容类别切换条（能力排行页/完整榜单共用）
+function abilityCatTabsHtml() {
+  return ABILITY_CATS.map((c) =>
+    `<button class="tab ${c === abilityCat ? "active" : ""}" data-ability-cat="${esc(c)}">${esc(catLabel(c))}</button>`
+  ).join("");
+}
+
+function bindAbilityCatTabs(box, onChange) {
+  box.querySelectorAll("[data-ability-cat]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      abilityCat = btn.dataset.abilityCat;
+      onChange();
+    });
+  });
+}
+
+// 能力排行：按阵容类别分别计算，8 项能力各 Top 10（点能力名进入完整榜单）
 function renderAbilities() {
   const box = $("#abilityRankGrid");
   if (!box) return;
+  const tabs = $("#abilityCatTabs");
+  if (tabs) {
+    tabs.innerHTML = abilityCatTabsHtml();
+    bindAbilityCatTabs(tabs, renderAbilities);
+  }
+  const cat = abilityCat;
   const players = playerIndex()
-    .map((p) => ({ steam: p.steam, name: p.name, a: playerAbilityRaw(p.steam) }))
-    .filter((p) => p.a);
+    .map((p) => ({ steam: p.steam, name: p.name, a: playerAbilityRaw(p.steam, cat) }))
+    .filter((p) => p.a && p.a.n >= ABILITY_MIN_GAMES);
   box.innerHTML = ABILITY_META.map(([key, label, desc]) => {
     const valid = players.filter((p) => p.a[key] != null);
     const rows = valid
       .slice()
       .sort((x, y) => (key === "steady" ? x.a[key] - y.a[key] : y.a[key] - x.a[key]))
       .slice(0, 10);
-    const list = rows.map((p, i) =>
-      `<li class="ar-row"><span class="ar-rank">${i + 1}</span><a class="ar-name" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a><span class="ar-games">${p.a.n || 0} 场</span><span class="ar-val">${esc(fmtAbility(key, p.a[key]))}</span></li>`
-    ).join("");
-    return `<div class="ar-card"><div class="ar-head"><div class="ar-head-row"><a class="ar-title-link" href="#ability=${key}" data-ability="${esc(key)}" title="查看${esc(label)}完整榜单">${esc(label)}</a><a class="ar-more" href="#ability=${key}" data-ability="${esc(key)}">完整榜单 →</a></div><span class="ar-desc">${esc(desc)}</span></div><ol class="ar-list">${list}</ol><div class="ar-foot">共 ${valid.length} 位玩家有数据</div></div>`;
+    const list = rows.length
+      ? rows.map((p, i) =>
+        `<li class="ar-row"><span class="ar-rank">${i + 1}</span><a class="ar-name" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a><span class="ar-games">${p.a.n || 0} 场</span><span class="ar-val">${esc(fmtAbility(key, p.a[key]))}</span></li>`
+      ).join("")
+      : `<li class="ar-row muted">该类别暂无满足 ${ABILITY_MIN_GAMES} 场门槛的玩家</li>`;
+    return `<div class="ar-card"><div class="ar-head"><div class="ar-head-row"><a class="ar-title-link" href="#ability=${key}" data-ability="${esc(key)}" title="查看${esc(label)}完整榜单">${esc(label)}</a><a class="ar-more" href="#ability=${key}" data-ability="${esc(key)}">完整榜单 →</a></div><span class="ar-desc">${esc(desc)}</span></div><ol class="ar-list">${list}</ol><div class="ar-foot">${esc(catLabel(cat))} · 共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据）</div></div>`;
   }).join("");
 }
 
-// 单项能力完整榜单（点击能力名进入）
+// 单项能力完整榜单（点击能力名进入；按阵容类别过滤）
 function renderAbilityDetail(key) {
   const box = $("#abilityDetailContent");
   if (!box) return;
@@ -1060,19 +1094,26 @@ function renderAbilityDetail(key) {
     return;
   }
   const label = meta[1], desc = meta[2];
+  const cat = abilityCat;
   const players = playerIndex()
-    .map((p) => ({ steam: p.steam, name: p.name, a: playerAbilityRaw(p.steam) }))
-    .filter((p) => p.a);
+    .map((p) => ({ steam: p.steam, name: p.name, a: playerAbilityRaw(p.steam, cat) }))
+    .filter((p) => p.a && p.a.n >= ABILITY_MIN_GAMES);
   const valid = players.filter((p) => p.a[key] != null);
   const reverse = key === "steady";
   valid.sort((x, y) => (reverse ? x.a[key] - y.a[key] : y.a[key] - x.a[key]));
-  const avgs = abilityAvg();
+  const avgs = abilityAvg(cat);
   const avgVal = avgs[key];
-  const best = valid.length ? valid[0].a[key] : null;
-  const worst = valid.length ? valid[valid.length - 1].a[key] : null;
 
-  let html = `<h1 class="page-title">${esc(label)}排行榜</h1>`;
-  html += `<p class="page-desc">${esc(desc)}　共 ${valid.length} 位玩家有数据（按生涯平均，${reverse ? "越低越好" : "越高越好"}）。全站平均：<b>${esc(fmtAbility(key, avgVal))}</b></p>`;
+  let html = `<h1 class="page-title">${esc(label)}排行榜 · ${esc(catLabel(cat))}</h1>`;
+  html += `<div class="lb-tabs" id="abilityDetailTabs">${abilityCatTabsHtml()}</div>`;
+  html += `<p class="page-desc">${esc(desc)}　${esc(catLabel(cat))}类别共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据；按该类别生涯平均，${reverse ? "越低越好" : "越高越好"}）。全站平均：<b>${esc(fmtAbility(key, avgVal))}</b></p>`;
+  if (!valid.length) {
+    html += `<div class="panel empty-state">该类别暂无满足 ${ABILITY_MIN_GAMES} 场门槛的玩家</div>`;
+    box.innerHTML = html;
+    const tabs = $("#abilityDetailTabs");
+    if (tabs) bindAbilityCatTabs(tabs, () => renderAbilityDetail(key));
+    return;
+  }
   html += `<div class="panel"><div class="table-wrap"><table><thead><tr><th class="num">#</th><th>玩家</th><th class="num">场次</th><th class="num">${esc(label)}</th></tr></thead><tbody>`;
   for (let i = 0; i < valid.length; i++) {
     const p = valid[i];
@@ -1080,6 +1121,8 @@ function renderAbilityDetail(key) {
   }
   html += `</tbody></table></div></div>`;
   box.innerHTML = html;
+  const tabs = $("#abilityDetailTabs");
+  if (tabs) bindAbilityCatTabs(tabs, () => renderAbilityDetail(key));
 }
 
 function openAbility(key) {
@@ -1167,15 +1210,30 @@ function renderPlayerProfile(box, steam64, tab = "profile") {
       btn.classList.add("active");
       playerProfileTab.tab = btn.dataset.ptab;
       box.querySelector("#playerTabBody").innerHTML = playerTabHtml(steam64, btn.dataset.ptab, recs);
+      bindStatsCatTabs(box, steam64, recs);
       bindQueryRows(box);
     });
   });
+  bindStatsCatTabs(box, steam64, recs);
   bindQueryRows(box);
+}
+
+// 统计页的阵容类别切换按钮（满编/三人/双人/单人）
+function bindStatsCatTabs(box, steam64, recs) {
+  box.querySelectorAll("[data-stats-cat]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      playerStatsCat = btn.dataset.statsCat;
+      const body = box.querySelector("#playerTabBody");
+      if (body) body.innerHTML = playerStatsHtml(steam64, recs, playerStatsCat);
+      bindStatsCatTabs(box, steam64, recs);
+      bindQueryRows(box);
+    });
+  });
 }
 
 function playerTabHtml(steam64, tab, recs) {
   const catOrder = ["full-team", "trio", "duo", "solo"];
-  if (tab === "stats") return playerStatsHtml(steam64, recs);
+  if (tab === "stats") return playerStatsHtml(steam64, recs, playerStatsCat);
   if (tab === "records") {
     let html = `<div class="panel"><h3>全部记录（${recs.length}）</h3><div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>日期</th><th>地图</th><th>阵容</th><th class="num">最终时间</th><th class="num">SI/min</th><th>下载</th></tr></thead><tbody>`;
     recs.forEach((d, i) => {
@@ -1221,12 +1279,22 @@ function playerTabHtml(steam64, tab, recs) {
   return html;
 }
 
-// 统计 tab：能力条 + 详细数据
-function playerStatsHtml(steam64, recs) {
-  const ab = playerAbilityRaw(steam64);
-  const max = abilityMax();
-  const min = abilityMin();
-  const avgs = abilityAvg();
+// 统计 tab：能力条 + 详细数据（按阵容类别分别统计；成绩/排名不分类）
+function playerStatsHtml(steam64, recs, cat) {
+  cat = cat || playerStatsCat;
+  const catCount = {};
+  for (const d of recs) catCount[d.category] = (catCount[d.category] || 0) + 1;
+  const use = cat ? recs.filter((d) => d.category === cat) : recs;
+  let html = `<div class="lb-tabs" id="playerStatsCats">` + ABILITY_CATS.map((c) =>
+    `<button class="tab ${c === cat ? "active" : ""}" data-stats-cat="${esc(c)}">${esc(catLabel(c))} · ${catCount[c] || 0} 场</button>`
+  ).join("") + `</div>`;
+  if (!use.length) {
+    return html + `<div class="panel empty-state">${esc(catLabel(cat))}暂无记录（该玩家没有这个阵容的有 demo 记录）</div>`;
+  }
+  const ab = playerAbilityRaw(steam64, cat);
+  const max = abilityMax(cat);
+  const min = abilityMin(cat);
+  const avgs = abilityAvg(cat);
   // 以全站最好玩家为基准的 min-max 映射（稳健反向）
   const toRatio = (key, v) => {
     if (v == null) return 0;
@@ -1235,7 +1303,7 @@ function playerStatsHtml(steam64, recs) {
     const r = key === "steady" ? (100 * (max[key] - v)) / span : (100 * (v - min[key])) / span;
     return Math.max(0, Math.min(100, r));
   };
-  let html = `<div class="panel"><h3>能力（实际数据）</h3><div class="ability-list">`;
+  html += `<div class="panel"><h3>能力（实际数据）</h3><div class="ability-list">`;
   for (const [key, label, desc] of ABILITY_META) {
     const v = ab ? ab[key] : null;
     const ratio = toRatio(key, v);
@@ -1246,18 +1314,17 @@ function playerStatsHtml(steam64, recs) {
   html += `</div><div class="ability-legend">竖线 = 全站玩家平均值（对照标准）</div></div>`;
 
   // 能力雷达图（参考对战资料五边形/多边形）
-  html += `<div class="panel"><h3>能力雷达图</h3><div class="radar-wrap">${abilityRadarSvg(steam64)}</div><div class="ability-legend">各轴 0-100 分（以全站最好玩家为基准）</div></div>`;
+  html += `<div class="panel"><h3>能力雷达图</h3><div class="radar-wrap">${abilityRadarSvg(steam64, cat)}</div><div class="ability-legend">各轴 0-100 分（以全站最好玩家为基准）</div></div>`;
   // 能力卡片（参考统计卡：图标 + 名称 + 分数/100）
-  html += `<div class="panel"><h3>能力卡片（0-100 分）</h3>${abilityCardsHtml(steam64)}</div>`;
+  html += `<div class="panel"><h3>能力卡片（0-100 分）</h3>${abilityCardsHtml(steam64, cat)}</div>`;
 
   let nValid = 0, totalAlive = 0, siMinSum = 0, siMinMax = 0, accSum = 0, accCnt = 0, hsSum = 0, hsCnt = 0;
   let ffGiven = 0, ffTaken = 0;
   const med = { kits: 0, pills: 0, defibs: 0, defibUsed: 0, adr: 0 };
   const thr = { m: 0, p: 0, b: 0 };
-  const catCount = {};
   const mapCount = new Map();
   let bestSecs = 0, bestRec = null;
-  for (const d of recs) {
+  for (const d of use) {
     const idx = (d.players || []).findIndex((x) => x.steam === steam64);
     if (idx < 0) continue;
     nValid++;
@@ -1273,7 +1340,6 @@ function playerStatsHtml(steam64, recs) {
     med.kits += m.kits || 0; med.pills += m.pills || 0; med.defibs += m.defibs || 0; med.defibUsed += m.defibUsed || 0; med.adr += m.adr || 0;
     const th = (d.stats && d.stats.throwables && d.stats.throwables[idx]) || {};
     thr.m += th.m || 0; thr.p += th.p || 0; thr.b += th.b || 0;
-    catCount[d.category] = (catCount[d.category] || 0) + 1;
     mapCount.set(d.map, (mapCount.get(d.map) || 0) + 1);
     const secs = timeToSeconds(d.time);
     if (secs > bestSecs) { bestSecs = secs; bestRec = d; }
@@ -1293,7 +1359,7 @@ function playerStatsHtml(steam64, recs) {
   const killTotals = { hunter: 0, smoker: 0, boomer: 0, charger: 0, jockey: 0, spitter: 0, si: 0, common: 0, tank: 0, total: 0 };
   let killRecs = 0;
   let tankDmgTotal = 0;
-  for (const d of recs) {
+  for (const d of use) {
     const idx = (d.players || []).findIndex((x) => x.steam === steam64);
     if (idx < 0) continue;
     const pl = d.players[idx];
@@ -1307,7 +1373,7 @@ function playerStatsHtml(steam64, recs) {
     html += `<div class="panel"><h3>敌怪击杀（${killRecs} 场有数据）</h3><div class="kv">`;
     html += `<div class="item">特感击杀：<b>${killTotals.si}</b>　小僵尸击杀：<b>${killTotals.common}</b>　坦克击杀：<b>${killTotals.tank}</b></div>`;
     html += `<div class="item">总击杀：<b>${killTotals.total}</b>　平均每场 <b>${fmtNum(killTotals.total / killRecs)}</b></div>`;
-    html += `<div class="item">累计对坦克造成的伤害：<b>${tankDmgTotal.toLocaleString()}</b>（平均每场 ${fmtNum(tankDmgTotal / Math.max(recs.length, 1))}）</div>`;
+    html += `<div class="item">累计对坦克造成的伤害：<b>${tankDmgTotal.toLocaleString()}</b>（平均每场 ${fmtNum(tankDmgTotal / Math.max(use.length, 1))}）</div>`;
     html += `<div class="item">Hunter <b>${killTotals.hunter}</b>　Smoker <b>${killTotals.smoker}</b>　Boomer <b>${killTotals.boomer}</b></div>`;
     html += `<div class="item">Charger <b>${killTotals.charger}</b>　Jockey <b>${killTotals.jockey}</b>　Spitter <b>${killTotals.spitter}</b></div>`;
     html += `</div></div>`;
@@ -1315,7 +1381,7 @@ function playerStatsHtml(steam64, recs) {
 
   // 事件统计（支援行为 + 状态）
   const evStat = { rescueMate: 0, controlled: 0, rescued: 0, healMate: 0, healed: 0, givePill: 0, gotPill: 0, defib: 0, gotDefib: 0, incap: 0, revive: 0, thirdstrike: 0, death: 0, botTakeover: 0, reviveRescue: 0, reviveGot: 0 };
-  for (const d of recs) {
+  for (const d of use) {
     const ev = d.events;
     if (!ev) continue;
     for (const it of ev.items || []) {
