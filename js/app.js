@@ -1005,6 +1005,26 @@ function abilityCardsHtml(steam64) {
   return html + `</div>`;
 }
 
+// 能力排行：8 项能力各 Top 10（玩家生涯平均；稳健反向）
+function renderAbilities() {
+  const box = $("#abilityRankGrid");
+  if (!box) return;
+  const players = playerIndex()
+    .map((p) => ({ steam: p.steam, name: p.name, a: playerAbilityRaw(p.steam) }))
+    .filter((p) => p.a);
+  box.innerHTML = ABILITY_META.map(([key, label, desc]) => {
+    const valid = players.filter((p) => p.a[key] != null);
+    const rows = valid
+      .slice()
+      .sort((x, y) => (key === "steady" ? x.a[key] - y.a[key] : y.a[key] - x.a[key]))
+      .slice(0, 10);
+    const list = rows.map((p, i) =>
+      `<li class="ar-row"><span class="ar-rank">${i + 1}</span><a class="ar-name" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a><span class="ar-val">${esc(fmtAbility(key, p.a[key]))}</span></li>`
+    ).join("");
+    return `<div class="ar-card"><div class="ar-head"><span class="ar-title">${esc(label)}</span><span class="ar-desc">${esc(desc)}</span></div><ol class="ar-list">${list}</ol><div class="ar-foot">共 ${valid.length} 位玩家有数据</div></div>`;
+  }).join("");
+}
+
 // 能力百分位（跨全站玩家）
 function abilityPercentile(steam64) {
   if (!_abilityPctCache) {
@@ -1526,6 +1546,7 @@ function bindNav() {
         lbRegion = item.dataset.region || "verified";
         renderLeaderboard();
       }
+      if (view === "abilities") renderAbilities();
       if (view === "stats") renderStats();
       if (view === "rules") renderRules();
       if (view === "history") renderHistory();
