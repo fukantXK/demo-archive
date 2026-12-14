@@ -418,10 +418,24 @@ function playerCell(p) {
   return s;
 }
 
-function openDetail(id) {
+async function openDetail(id) {
   const d = DEMOS.find((x) => x.id === id);
   if (!d) return;
   currentDetailId = id;
+  // 详情数据（events + connections）按需加载：首页 data-list.js 里不含这些字段
+  if (!d._detailLoaded) {
+    try {
+      const r = await fetch("data/detail/" + id + ".json");
+      if (r.ok) {
+        const det = await r.json();
+        d.events = det.events || null;
+        d.stats = d.stats || {};
+        d.stats.connections = det.connections || {};
+      }
+    } catch (e) { /* 失败时事件时间线与连接摘要为空 */ }
+    d._detailLoaded = true;
+  }
+  if (currentDetailId !== id) return; // 等待期间已点开别的记录
   const map = mapById(d.map);
   const s = d.stats;
 
@@ -947,53 +961,12 @@ let playerStatsCat = "full-team";
 const ABILITY_CATS = ["full-team", "trio", "duo", "solo"];
 const ABILITY_MIN_GAMES = 5; // 上榜门槛：该类别有 demo 的场次至少 5 场
 
-// 玩家能力原始值（按阵容类别平均；cat 为空时按全部场次）
+// 玩家能力原始值：读取 build_site_data.py 预计算的能力数据（按阵容类别；cat 为空/「all」为全部场次）
 function playerAbilityRaw(steam64, cat) {
-  const p = playerIndex().find((x) => x.steam === steam64);
-  if (!p) return null;
-  const recs = cat ? p.recs.filter((d) => d.category === cat) : p.recs;
-  let n = 0, si = 0, acc = 0, accN = 0, hs = 0, hsN = 0, alive = 0, aliveN = 0, supportActs = 0, util = 0, formSum = 0, formN = 0, hit = 0, hitN = 0, dmgPerMin = 0, dmgN = 0;
-  for (const d of recs) {
-    const idx = (d.players || []).findIndex((x) => x.steam === steam64);
-    if (idx < 0) continue;
-    n++;
-    const pl = d.players[idx];
-    si += pl.si || 0;
-    if (pl.acc) { acc += pl.acc; accN++; }
-    if (pl.hs) { hs += pl.hs; hsN++; }
-    if (pl.hitPerMin) { hit += pl.hitPerMin; hitN++; }
-    // 中途加入/离开的玩家没有完整存活时间（"-"），不计入「生存」平均
-    if (pl.alive && pl.alive !== "-") { alive += timeToSeconds(pl.alive); aliveN++; }
-    const ev = d.events || {};
-    // 支援行为：给队友治疗/给药/电击复活 + 解控救援
-    for (const it of ev.items || []) {
-      if (it.userSteam === steam64 && it.targetSteam && it.targetSteam !== steam64
-          && ["kit", "pill", "adrenaline", "defibrillator"].includes(it.item)) supportActs++;
-    }
-    for (const c of ev.control || []) {
-      if (c.rescuer === steam64) supportActs++;
-    }
-    for (const r of ev.revives || []) {
-      if (r.rescuerSteam === steam64 && r.success) supportActs++;
-    }
-    // 稳健：平均每分钟掉血量（越低越好）
-    const dmg = (ev.damage || {})[steam64];
-    const tm = timeToSeconds(d.time);
-    if (dmg != null && tm) { dmgPerMin += dmg / (tm / 60); dmgN++; }
-    const th = (d.stats && d.stats.throwables && d.stats.throwables[idx]) || {};
-    util += (th.m || 0) + (th.p || 0) + (th.b || 0);
-    // 状态：个人每分钟特感击杀（个人 kills.si ÷ 场时长；只用有击杀数据的场次）
-    const k = pl.kills;
-    if (k && typeof k.si === "number" && tm > 0) { formSum += k.si / (tm / 60); formN++; }
-  }
-  const avg = (x) => (n ? x / n : 0);
-  return {
-    firepower: hitN ? hit / hitN : avg(si), precision: accN ? acc / accN : 0, headshot: hsN ? hs / hsN : 0,
-    survival: aliveN ? alive / aliveN : null, support: avg(supportActs), utility: avg(util),
-    form: formN ? formSum / formN : null,
-    steady: dmgN ? dmgPerMin / dmgN : null,
-    n,
-  };
+  if (typeof PLAYER_ABILITIES === "undefined") return null;
+  const all = PLAYER_ABILITIES[steam64];
+  if (!all) return null;
+  return all[cat || "all"] || null;
 }
 
 const ABILITY_META = [
@@ -1473,47 +1446,9 @@ function playerStatsHtml(steam64, recs, cat) {
     html += `</div></div>`;
   }
 
-  // 事件统计（支援行为 + 状态）
-  const evStat = { rescueMate: 0, controlled: 0, rescued: 0, healMate: 0, healed: 0, givePill: 0, gotPill: 0, defib: 0, gotDefib: 0, incap: 0, revive: 0, thirdstrike: 0, death: 0, botTakeover: 0, reviveRescue: 0, reviveGot: 0 };
-  for (const d of use) {
-    const ev = d.events;
-    if (!ev) continue;
-    for (const it of ev.items || []) {
-      const isMate = it.userSteam === steam64 && it.targetSteam && it.targetSteam !== steam64;
-      const isTarget = it.targetSteam === steam64 && it.userSteam !== steam64;
-      if (isMate) {
-        if (it.item === "kit") evStat.healMate++;
-        else if (it.item === "pill" || it.item === "adrenaline") evStat.givePill++;
-        else if (it.item === "defibrillator") evStat.defib++;
-      }
-      if (isTarget) {
-        if (it.item === "kit") evStat.healed++;
-        else if (it.item === "pill" || it.item === "adrenaline") evStat.gotPill++;
-        else if (it.item === "defibrillator") evStat.gotDefib++;
-      }
-    }
-    for (const c of ev.control || []) {
-      if (c.rescuer === steam64) evStat.rescueMate++;
-      if (c.steam === steam64) {
-        evStat.controlled++;
-        if (c.rescuer) evStat.rescued++;
-      }
-    }
-    for (const r of ev.revives || []) {
-      if (r.rescuerSteam === steam64 && r.success) evStat.reviveRescue++;
-      if (r.targetSteam === steam64 && r.success) evStat.reviveGot++;
-    }
-    for (const s of ev.states || []) {
-      if (s.steam !== steam64) continue;
-      if (s.event === "incap") evStat.incap++;
-      else if (s.event === "revive") evStat.revive++;
-      else if (s.event === "thirdstrike") evStat.thirdstrike++;
-      else if (s.event === "death") evStat.death++;
-    }
-    for (const b of ev.bots || []) {
-      if ((b.ownerSteam || "") === steam64 && b.takeover) evStat.botTakeover++;
-    }
-  }
+  // 事件统计（支援行为 + 状态）：读取构建时预计算的 PLAYER_EVENT_STATS（按阵容类别）
+  const evStat = (typeof PLAYER_EVENT_STATS !== "undefined" && (PLAYER_EVENT_STATS[steam64] || {})[cat || "all"]) ||
+    { rescueMate: 0, controlled: 0, rescued: 0, healMate: 0, healed: 0, givePill: 0, gotPill: 0, defib: 0, gotDefib: 0, incap: 0, revive: 0, thirdstrike: 0, death: 0, botTakeover: 0, reviveRescue: 0, reviveGot: 0 };
   if (evStat.healMate || evStat.healed || evStat.incap || evStat.revive || evStat.thirdstrike || evStat.death || evStat.rescueMate || evStat.controlled) {
     html += `<div class="panel"><h3>${L("事件统计（累计）", "Event stats (total)")}</h3><div class="kv">`;
     html += `<div class="item">${L("救起队友", "Teammates revived")}：<b>${evStat.reviveRescue}</b> ${L("次", "times")}　${L("被队友救起", "Revived by teammates")}：<b>${evStat.reviveGot}</b> ${L("次", "times")}</div>`;
