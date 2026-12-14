@@ -147,35 +147,35 @@
 
       <!-- 规则 -->
       <section class="view hidden" id="view-rules">
-        <h1 class="page-title">规则</h1>
+        <h1 class="page-title" data-en="Rules">规则</h1>
         <div class="panel prose">
-          <h2>提交要求</h2>
+          <h2 data-en="Submission requirements">提交要求</h2>
           <ol>
-            <li>从所有玩家处获得带 SI Posing 的记分板截图</li>
-            <li>SourceTV Demo 或所有玩家手动录制的 demo</li>
-            <li>观察名单玩家需额外直播游戏过程</li>
-            <li>被封禁玩家无权提交任何回合</li>
+            <li data-en="A scoreboard screenshot with SI posing from every player">从所有玩家处获得带 SI Posing 的记分板截图</li>
+            <li data-en="A SourceTV demo, or manually recorded demos from every player">SourceTV Demo 或所有玩家手动录制的 demo</li>
+            <li data-en="Watchlist players must additionally livestream their gameplay">观察名单玩家需额外直播游戏过程</li>
+            <li data-en="Banned players may not submit any round">被封禁玩家无权提交任何回合</li>
           </ol>
-          <h2>验证要求</h2>
+          <h2 data-en="Verification requirements">验证要求</h2>
           <ol>
-            <li>所有时间需由管理员通过观看 demo 或在服务器旁观全程来验证</li>
-            <li>涉及管理员的回合需由另一位未参与的管理员复核</li>
+            <li data-en="All times must be verified by an admin, either by watching the demo or spectating the whole round on the server">所有时间需由管理员通过观看 demo 或在服务器旁观全程来验证</li>
+            <li data-en="Rounds involving an admin must be reviewed by another admin who did not take part">涉及管理员的回合需由另一位未参与的管理员复核</li>
           </ol>
-          <h2>轻微违规</h2>
+          <h2 data-en="Minor violations">轻微违规</h2>
           <ol>
-            <li>回合必须达到当地图/阵容的最低 SI/min 要求</li>
-            <li>不允许卡住的特感；需主动解除（击杀/移动/诱导导演清除）</li>
-            <li>禁止用弹药包制造坦克爬墙或卡感染者路径</li>
-            <li>禁止在梯顶堵路</li>
-            <li>禁止使用 God Spot（站着不动可被攻击的位置除外）</li>
-            <li>提交的回合不允许中途换人，所有玩家必须从开局在场</li>
+            <li data-en="The round must meet the minimum SI/min requirement for its map/category">回合必须达到当地图/阵容的最低 SI/min 要求</li>
+            <li data-en="Stuck special infected are not allowed; they must be actively resolved (killed / moved / lured out by the director)">不允许卡住的特感；需主动解除（击杀/移动/诱导导演清除）</li>
+            <li data-en="Using ammo packs to make tanks climb walls or to block infected paths is forbidden">禁止用弹药包制造坦克爬墙或卡感染者路径</li>
+            <li data-en="Blocking the top of ladders is forbidden">禁止在梯顶堵路</li>
+            <li data-en="God spots are forbidden (a spot that can still be hit while standing still is fine)">禁止使用 God Spot（站着不动可被攻击的位置除外）</li>
+            <li data-en="Player substitution is not allowed in submitted rounds; every player must be present from the start">提交的回合不允许中途换人，所有玩家必须从开局在场</li>
           </ol>
-          <h2>最低 SI 要求</h2>
+          <h2 data-en="Minimum SI requirements">最低 SI 要求</h2>
           <div id="siReqTable" class="table-wrap"></div>
 
-          <h2>GM 社区规则（Gold Miners Community Guidelines）</h2>
-          <p class="muted">以下为 Gold Miners 社区规则的<b>中文翻译</b>（原文：<a href="https://www.goldminersl4d.com/home/community-guidelines" target="_blank" rel="noopener">goldminersl4d.com</a>）。翻译已尽量贴合国服习惯（SI=特感、CI=普通感染者、连跳、引怪、卡怪等）。</p>
-          <div class="gm-rules-cn">
+          <h2 data-en="GM Community Rules (Gold Miners Community Guidelines)">GM 社区规则（Gold Miners Community Guidelines）</h2>
+          <p class="muted" data-en-html="Below is the <b>English original</b> of the Gold Miners community guidelines (<a href=&quot;https://www.goldminersl4d.com/home/community-guidelines&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>goldminersl4d.com</a>).">以下为 Gold Miners 社区规则的<b>中文翻译</b>（原文：<a href="https://www.goldminersl4d.com/home/community-guidelines" target="_blank" rel="noopener">goldminersl4d.com</a>）。翻译已尽量贴合国服习惯（SI=特感、CI=普通感染者、连跳、引怪、卡怪等）。</p>
+          <div class="gm-rules-cn" data-en-hide>
 
 <h3>以下所有规则可能因需要或认为合适而随时变更</h3>
 <p>如果你不喜欢逐条看规则，核心思想是：如果你在回合中的所作所为不公平地影响了回合结果，那多半就是违规。但我们仍强烈建议你至少浏览一遍，以防万一！显然，低延迟、拥有自己的服务器、硬件比别人好、运气好（除非刷怪点出现 bug）等等，都是允许的。每个人都会有微小的优势/劣势。</p>
@@ -574,18 +574,18 @@
       <section class="view hidden" id="view-faq">
         <h1 class="page-title" data-en="FAQ">常见问题</h1>
         <div class="panel prose">
-          <h2>这些录像从哪里来？</h2>
-          <p>CSS 服务器的 SourceTV 自动录制每局存活 demo，服务器插件（!stats2）输出玩家统计。本站流水线自动下载、解析并归档，无需手动提交。</p>
-          <h2>为什么我的记录没有显示？</h2>
-          <p>常见原因：① 该局 SI/min 未达到地图/阵容最低要求；② 阵容判定（单人/双人/三人/满编）与预期不同；③ 自动流程每 30 分钟运行一轮，刚打完的局可能要等一会儿；④ 录像不完整（服务器中途重启等）会被跳过。</p>
-          <h2>存档里的"存活时间"怎么算？</h2>
-          <p>取玩家在本局的首次死亡时刻；如果被除颤仪救起后继续战斗，会同时显示"首次 → 最终"两个时间，并标注阵亡次数。</p>
-          <h2>下载链接打不开 / 很慢？</h2>
-          <p>demo 托管在 GitHub Release，国内访问可能较慢，请使用"下载 demo"（镜像 ghfast.top）；"原始链接"为 GitHub 直链。</p>
-          <h2>数据有误怎么办？</h2>
-          <p>请联系服务器管理员反馈，附上记录 ID（详情页 URL 里的数字）以便核对原始 demo。</p>
-          <h2>规则里的 GM 是什么？</h2>
-          <p>GM = Gold Miners 社区，本站规则参考其 <a href="https://www.goldminersl4d.com/home/community-guidelines" target="_blank" rel="noopener">Community Guidelines</a>，完整内容见「规则」页。</p>
+          <h2 data-en="Where do these recordings come from?">这些录像从哪里来？</h2>
+          <p data-en="The CSS servers' SourceTV automatically records every survival demo, and the server plugin (!stats2) outputs player stats. Our pipeline automatically downloads, parses and archives them — no manual submission needed.">CSS 服务器的 SourceTV 自动录制每局存活 demo，服务器插件（!stats2）输出玩家统计。本站流水线自动下载、解析并归档，无需手动提交。</p>
+          <h2 data-en="Why is my record not showing up?">为什么我的记录没有显示？</h2>
+          <p data-en="Common reasons: ① the game's SI/min did not meet the map/category minimum; ② the category (solo/duo/trio/full team) was determined differently than expected; ③ the automation runs every 30 minutes, so a fresh game may take a while; ④ incomplete recordings (e.g. the server restarted mid-game) are skipped.">常见原因：① 该局 SI/min 未达到地图/阵容最低要求；② 阵容判定（单人/双人/三人/满编）与预期不同；③ 自动流程每 30 分钟运行一轮，刚打完的局可能要等一会儿；④ 录像不完整（服务器中途重启等）会被跳过。</p>
+          <h2 data-en="How is the &quot;survival time&quot; in the archive calculated?">存档里的"存活时间"怎么算？</h2>
+          <p data-en="It uses the player's first death in that game; if they are defibbed and keep fighting, both times are shown as &quot;first → final&quot;, along with the death count.">取玩家在本局的首次死亡时刻；如果被除颤仪救起后继续战斗，会同时显示"首次 → 最终"两个时间，并标注阵亡次数。</p>
+          <h2 data-en="Download link not working / very slow?">下载链接打不开 / 很慢？</h2>
+          <p data-en="Demos are hosted on GitHub Releases, which may be slow from mainland China — use the &quot;Download demo&quot; link (ghfast.top mirror); the &quot;Direct link&quot; is the plain GitHub URL.">demo 托管在 GitHub Release，国内访问可能较慢，请使用"下载 demo"（镜像 ghfast.top）；"原始链接"为 GitHub 直链。</p>
+          <h2 data-en="What if the data is wrong?">数据有误怎么办？</h2>
+          <p data-en="Please contact a server admin and include the record ID (the number in the detail page URL) so the original demo can be checked.">请联系服务器管理员反馈，附上记录 ID（详情页 URL 里的数字）以便核对原始 demo。</p>
+          <h2 data-en="What is GM in the rules?">规则里的 GM 是什么？</h2>
+          <p data-en-html="GM = the Gold Miners community; our rules reference their <a href=&quot;https://www.goldminersl4d.com/home/community-guidelines&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>Community Guidelines</a>; see the Rules page for the full text.">GM = Gold Miners 社区，本站规则参考其 <a href="https://www.goldminersl4d.com/home/community-guidelines" target="_blank" rel="noopener">Community Guidelines</a>，完整内容见「规则」页。</p>
         </div>
       </section>
 

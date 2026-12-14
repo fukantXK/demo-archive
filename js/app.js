@@ -12,6 +12,10 @@ function applyStaticI18n() {
     if (!el.dataset.zh) el.dataset.zh = el.textContent;
     el.textContent = siteLang === "en" ? el.dataset.en : el.dataset.zh;
   });
+  $$("[data-en-html]").forEach((el) => {
+    if (!el.dataset.zhHtml) el.dataset.zhHtml = el.innerHTML;
+    el.innerHTML = siteLang === "en" ? el.dataset.enHtml : el.dataset.zhHtml;
+  });
   $$("[data-placeholder-en]").forEach((el) => {
     if (!el.dataset.placeholderZh) el.dataset.placeholderZh = el.getAttribute("placeholder") || "";
     el.setAttribute("placeholder", siteLang === "en" ? el.dataset.placeholderEn : el.dataset.placeholderZh);
@@ -20,6 +24,8 @@ function applyStaticI18n() {
     if (!el.dataset.titleZh) el.dataset.titleZh = el.getAttribute("title") || "";
     el.setAttribute("title", siteLang === "en" ? el.dataset.titleEn : el.dataset.titleZh);
   });
+  // 规则页：英文模式直接展开 GM 英文原文（中文翻译块由 CSS 隐藏）
+  $$("details.gm-rules").forEach((d) => { d.open = siteLang === "en"; });
 }
 
 function setLang(lang) {
@@ -743,11 +749,11 @@ function renderStats() {
 function renderRules() {
   const maps = [];
   for (const c of MAPS) for (const m of c.maps) maps.push(m);
-  let html = '<table><thead><tr><th>地图</th><th class="num">满编</th><th class="num">三人</th><th class="num">双人</th><th class="num">单人</th></tr></thead><tbody>';
+  let html = `<table><thead><tr><th>${L("地图", "Map")}</th><th class="num">${L("满编", "Full Team")}</th><th class="num">${L("三人", "Trio")}</th><th class="num">${L("双人", "Duo")}</th><th class="num">${L("单人", "Solo")}</th></tr></thead><tbody>`;
   for (const m of maps) {
     const req = SI_REQUIREMENTS[m.id];
     if (!req) continue;
-    html += `<tr><td>${esc(m.name)}</td><td class="num">${req.full}</td><td class="num">${req.trio}</td><td class="num">${req.duo}</td><td class="num">${req.solo}</td></tr>`;
+    html += `<tr><td>${esc(mapById(m.id).name)}</td><td class="num">${req.full}</td><td class="num">${req.trio}</td><td class="num">${req.duo}</td><td class="num">${req.solo}</td></tr>`;
   }
   html += "</tbody></table>";
   $("#siReqTable").innerHTML = html;

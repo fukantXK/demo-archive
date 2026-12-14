@@ -239,6 +239,10 @@ td.time, .time { font-family: "SFMono-Regular", Consolas, "Liberation Mono", mon
 .prose li { margin-bottom: 6px; }
 .prose h2 { border-bottom: 1px solid var(--border-soft); padding-bottom: 6px; }
 
+/* 英文模式：隐藏中文翻译块，直接展开英文原文（details 的 open 由 JS 设置） */
+html[lang="en"] [data-en-hide] { display: none !important; }
+html[lang="en"] details.gm-rules > summary { display: none; }
+
 /* ===================== 空状态 / 页脚 ===================== */
 .empty-state { text-align: center; color: var(--text-dim); padding: 40px 16px; }
 .footer {
