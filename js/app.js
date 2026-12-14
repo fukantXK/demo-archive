@@ -542,7 +542,9 @@ async function openDetail(id) {
     for (const b of ev.bots || []) {
       rows.push({ t: b.t, desc: b.takeover ? L(`BOT 接管 <b>${esc(b.owner)}</b>`, `BOT takeover: <b>${esc(b.owner)}</b>`) : L("BOT 释放（玩家回来）", "BOT released (player returned)"), cls: "ev-bot" });
     }
-    rows.sort((a, b) => a.t.localeCompare(b.t));
+    // 时间线排序必须按数值（"M:SS.SS"），不能用字符串比较——超过 10 分钟后
+    // 字符串顺序会错（如 "102:08.80" 会排在 "11:03.53" 前面）
+    rows.sort((a, b) => timeToSeconds(a.t) - timeToSeconds(b.t));
     html += `<div class="panel"><h3>${L("事件时间线", "Event timeline")}</h3><div class="event-list">`;
     for (const r of rows) html += `<div class="event-row ${r.cls}"><span class="event-time">${r.t}</span><span class="event-desc">${r.desc}</span></div>`;
     html += `</div></div>`;
