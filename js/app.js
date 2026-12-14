@@ -35,6 +35,8 @@ function setLang(lang) {
   const btn = $("#langToggle");
   if (btn) btn.textContent = siteLang === "en" ? "中文" : "EN";
   applyStaticI18n();
+  // 地图下拉框的战役/地图名按语言重建
+  try { fillMapSelect(); } catch (e) { /* 初始化顺序下可能尚未填充 */ }
   rerenderCurrentView();
 }
 
@@ -219,6 +221,8 @@ function showView(name, keepNav = false) {
     }
   }
   window.scrollTo({ top: 0 });
+  // 存档页每次显示都重渲染：保证筛选状态、排序和当前语言（切换语言后回到存档页不会残留旧文案）
+  if (name === "archive") renderArchive();
 }
 
 /* ===================== Archive ===================== */
@@ -227,17 +231,21 @@ const archiveState = { map: "", category: "", min: "", max: "", sort: "newest", 
 function fillMapSelect() {
   for (const sel of [$("#filterMap"), $("#historyMap")]) {
     if (!sel) continue;
+    const prev = sel.value;
+    // 重建（保留第一个「全部地图 / 选择地图」选项），语言切换时同步地图名
+    while (sel.children.length > 1) sel.removeChild(sel.children[1]);
     for (const c of MAPS) {
       const og = document.createElement("optgroup");
-      og.label = c.campaign;
+      og.label = L(c.campaign, c.campaignEn || c.campaign);
       for (const m of c.maps) {
         const o = document.createElement("option");
         o.value = m.id;
-        o.textContent = m.name;
+        o.textContent = L(m.name, m.nameEn || m.name);
         og.appendChild(o);
       }
       sel.appendChild(og);
     }
+    if (prev) sel.value = prev;
   }
 }
 
@@ -1792,8 +1800,7 @@ function bindNav() {
       if (view === "history") renderHistory();
       if (view === "honours") renderHonours();
       if (view === "servers") renderServers();
-      showView(view, true);
-    });
+      showView(view, true);    });
   });
   $("#backToArchive").addEventListener("click", () => goBack());
 }
