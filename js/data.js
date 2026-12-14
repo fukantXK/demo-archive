@@ -112483,6 +112483,755 @@ const DEMOS = [
   },
   "recorded": "2026-12-14 16:42:03",
   "id": 338
+},
+{
+  "map": "c5m2_park",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "06:03.26",
+  "siMin": 6.771884,
+  "date": "2026-12-14",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 52.47,
+      "hs": 4.65,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "06:03.26",
+      "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 61.44,
+      "kills": {
+        "hunter": 7,
+        "smoker": 6,
+        "boomer": 7,
+        "charger": 6,
+        "jockey": 8,
+        "spitter": 7,
+        "si": 41,
+        "common": 314,
+        "tank": 4,
+        "total": 359
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      52.47
+    ],
+    "hs": [
+      4.65
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 6,
+        "p": 2,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 7,
+      "smokers": 6,
+      "hunters": 7,
+      "jockeys": 8,
+      "chargers": 6,
+      "spitters": 7,
+      "totalSI": 41,
+      "siMin": 6.771884,
+      "tanks": 4,
+      "tankMin": 0.660671,
+      "commons": 314,
+      "ciMin": 51.862728
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "06:03.26"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:09.73",
+        "secs": 129.73,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pipebomb"
+      },
+      {
+        "t": "03:17.17",
+        "secs": 197.17,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pipebomb"
+      },
+      {
+        "t": "03:24.37",
+        "secs": 204.37,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "04:06.33",
+        "secs": 246.33,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "04:12.70",
+        "secs": 252.7,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "kit",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_iHealth",
+        "before": 51.0,
+        "after": 90.0
+      },
+      {
+        "t": "04:31.63",
+        "secs": 271.63,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "05:19.03",
+        "secs": 319.03,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "05:25.50",
+        "secs": 325.5,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "kit",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_iHealth",
+        "before": 43.0,
+        "after": 88.0
+      },
+      {
+        "t": "05:37.90",
+        "secs": 337.9,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "05:44.63",
+        "secs": 344.63,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "05:49.30",
+        "secs": 349.3,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "bile"
+      }
+    ],
+    "states": [
+      {
+        "t": "06:02.77",
+        "secs": 362.77,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "05:10.10",
+        "secs": 310.0999906750001,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "05:10.17"
+      },
+      {
+        "t": "05:50.77",
+        "secs": 350.7666593750001,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "jockey",
+        "end": "06:02.77",
+        "rescuer": "76561199213385289"
+      }
+    ],
+    "damage": {
+      "76561199213385289": 245
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-14 16:24:52",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-162452-c5m2_park/auto-20261214-162452-c5m2_park.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-162452-c5m2_park/auto-20261214-162452-c5m2_park.dem",
+  "id": 339
+},
+{
+  "map": "c7m3_port",
+  "category": "trio",
+  "bots": [
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [
+    "Zoey"
+  ],
+  "substitution": {
+    "left": [
+      "ele walker"
+    ],
+    "joined": []
+  },
+  "server": "[CSS] Nanjing 1",
+  "time": "11:17.40",
+  "siMin": 7.794506,
+  "date": "2026-12-14",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "ele walker",
+      "steam": "76561199884815913",
+      "si": 1,
+      "ci": 3,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "11:17.40",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": null,
+      "left": "0:29.37",
+      "estimated": true
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 50,
+      "ci": 32,
+      "tank": 51,
+      "acc": 44.13,
+      "hs": 3.72,
+      "ffGiven": 2,
+      "ffTaken": 7,
+      "alive": "11:17.40",
+      "deaths": 0,
+      "tankDmg": 18252,
+      "hitPerMin": 47.3,
+      "kills": {
+        "hunter": 8,
+        "smoker": 9,
+        "boomer": 10,
+        "charger": 4,
+        "jockey": 5,
+        "spitter": 8,
+        "si": 44,
+        "common": 190,
+        "tank": 6,
+        "total": 240
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 49,
+      "ci": 65,
+      "tank": 49,
+      "acc": 44.35,
+      "hs": 3.87,
+      "ffGiven": 7,
+      "ffTaken": 2,
+      "alive": "11:17.40",
+      "deaths": 1,
+      "tankDmg": 17195,
+      "hitPerMin": 63.95,
+      "kills": {
+        "hunter": 9,
+        "smoker": 3,
+        "boomer": 2,
+        "charger": 15,
+        "jockey": 10,
+        "spitter": 4,
+        "si": 43,
+        "common": 385,
+        "tank": 3,
+        "total": 431
+      }
+    },
+    {
+      "name": "Zoey",
+      "steam": "",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 11.11,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 0.09,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 1,
+        "tank": 0,
+        "total": 1
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      1,
+      50,
+      49,
+      0
+    ],
+    "ci": [
+      3,
+      32,
+      65,
+      0
+    ],
+    "tank": [
+      0,
+      51,
+      49,
+      0
+    ],
+    "acc": [
+      0,
+      44.13,
+      44.35,
+      11.11
+    ],
+    "hs": [
+      0,
+      3.72,
+      3.87,
+      0.0
+    ],
+    "ffGiven": [
+      0,
+      2,
+      7,
+      0
+    ],
+    "ffTaken": [
+      0,
+      7,
+      2,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 12,
+      "smokers": 12,
+      "hunters": 18,
+      "jockeys": 15,
+      "chargers": 19,
+      "spitters": 12,
+      "totalSI": 88,
+      "siMin": 7.794506,
+      "tanks": 9,
+      "tankMin": 0.797165,
+      "commons": 594,
+      "ciMin": 52.612918
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "11:17.40",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:29.37",
+          "steam": "U:1:1924550185",
+          "name": "ele walker",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "3:05.37",
+          "steam": "U:1:1122134108",
+          "name": "天蛙",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "3:05.37",
+          "steam": "U:1:1122134108",
+          "name": "天蛙",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "3:25.43",
+          "steam": "U:1:1122134108",
+          "name": "天蛙",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "5:13.83",
+          "steam": "U:1:1122134108",
+          "name": "天蛙",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "11:17.40",
+          "steam": "U:1:344582814",
+          "name": "海源Ockun",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "11:19.47",
+          "steam": "U:1:344582814",
+          "name": "海源Ockun",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:07.30",
+        "secs": 67.3,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "07:43.57",
+        "secs": 463.57,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "08:26.57",
+        "secs": 506.57,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "10:10.63",
+        "secs": 610.63,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pill"
+      },
+      {
+        "t": "10:37.10",
+        "secs": 637.1,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "11:09.30",
+        "secs": 669.3,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "03:05.40",
+        "secs": 185.4,
+        "player": "天蛙",
+        "steam": "76561199082399836",
+        "event": "charSwitch",
+        "from": "1",
+        "to": "3"
+      },
+      {
+        "t": "10:53.47",
+        "secs": 653.47,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "11:16.53",
+        "secs": 676.53,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "11:18.30",
+        "secs": 678.3,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "11:18.27",
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:59.03",
+        "secs": 179.03345841499998,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "jockey",
+        "end": "03:01.73",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "03:45.13",
+        "secs": 225.13346072,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "03:45.53",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "08:16.30",
+        "secs": 496.30014094499995,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "hunter",
+        "end": "08:17.60",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "08:41.37",
+        "secs": 521.3668088649999,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "08:41.47",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "09:12.40",
+        "secs": 552.40014375,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "09:12.60",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "09:34.53",
+        "secs": 574.53347819,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "charger",
+        "end": "09:35.87",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "09:51.47",
+        "secs": 591.46681237,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "09:53.47",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "10:27.97",
+        "secs": 627.966814195,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "jockey",
+        "end": "10:29.07",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "10:41.60",
+        "secs": 641.6001482099999,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "10:43.00",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "10:54.23",
+        "secs": 654.233482175,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "10:58.23"
+      },
+      {
+        "t": "11:02.87",
+        "secs": 662.8668159399999,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "11:06.17"
+      }
+    ],
+    "damage": {
+      "76561199884815913": 2,
+      "76561199707535542": 379,
+      "76561199082399836": 1,
+      "76561198369320985": 398
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-14 16:35:01",
+  "id": 340
 }
 ];
 
