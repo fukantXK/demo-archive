@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CSS Demo Archive · 生存纪录</title>
+  <title data-en="CSS Demo Archive · Survival Records">CSS Demo Archive · 生存纪录</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -11,76 +11,77 @@
     <div class="brand">
       <span class="logo">◆</span>
       <span class="brand-text">CSS Demo Archive</span>
-      <span class="brand-sub">Chinese Survival Server · 生存纪录</span>
+      <span class="brand-sub" data-en="Chinese Survival Server · Records">Chinese Survival Server · 生存纪录</span>
     </div>
     <div class="topbar-right">
-      <button class="btn ghost" id="themeToggle" title="切换深浅色">🌓</button>
-      <button class="btn primary" disabled title="登录功能待接入">Steam 登录</button>
+      <button class="btn ghost" id="themeToggle" title="切换深浅色" data-title-en="Toggle theme">🌓</button>
+      <button class="btn ghost" id="langToggle" title="切换到英文">EN</button>
+      <button class="btn primary" disabled title="登录功能待接入" data-title-en="Login is not available yet" data-en="Steam Login">Steam 登录</button>
     </div>
   </header>
 
   <div class="layout">
     <nav class="sidebar">
       <div class="nav-group">
-        <div class="nav-group-title">存档</div>
-        <a class="nav-item active" data-view="archive">录像存档</a>
+        <div class="nav-group-title" data-en="Archive">存档</div>
+        <a class="nav-item active" data-view="archive" data-en="Recordings">录像存档</a>
       </div>
       <div class="nav-group">
-        <div class="nav-group-title">排行榜</div>
-        <a class="nav-item" data-view="leaderboard" data-region="verified">认证榜</a>
-        <a class="nav-item" data-view="leaderboard" data-region="all">服务器榜</a>
-        <a class="nav-item" data-view="leaderboard" data-region="North America">北美</a>
-        <a class="nav-item" data-view="leaderboard" data-region="South America">南美</a>
-        <a class="nav-item" data-view="leaderboard" data-region="Europe">欧洲</a>
-        <a class="nav-item" data-view="leaderboard" data-region="Asia &amp; Oceania">亚洲及大洋洲</a>
-        <a class="nav-item" data-view="abilities">能力排行</a>
-        <a class="nav-item" data-view="history">记录历史</a>
+        <div class="nav-group-title" data-en="Leaderboards">排行榜</div>
+        <a class="nav-item" data-view="leaderboard" data-region="verified" data-en="Verified">认证榜</a>
+        <a class="nav-item" data-view="leaderboard" data-region="all" data-en="Server board">服务器榜</a>
+        <a class="nav-item" data-view="leaderboard" data-region="North America" data-en="North America">北美</a>
+        <a class="nav-item" data-view="leaderboard" data-region="South America" data-en="South America">南美</a>
+        <a class="nav-item" data-view="leaderboard" data-region="Europe" data-en="Europe">欧洲</a>
+        <a class="nav-item" data-view="leaderboard" data-region="Asia &amp; Oceania" data-en="Asia &amp; Oceania">亚洲及大洋洲</a>
+        <a class="nav-item" data-view="abilities" data-en="Abilities">能力排行</a>
+        <a class="nav-item" data-view="history" data-en="History">记录历史</a>
       </div>
       <div class="nav-group">
-        <div class="nav-group-title">荣誉</div>
-        <a class="nav-item" data-view="honours">荣誉榜</a>
+        <div class="nav-group-title" data-en="Honours">荣誉</div>
+        <a class="nav-item" data-view="honours" data-en="Honours">荣誉榜</a>
       </div>
       <div class="nav-group">
-        <div class="nav-group-title">个人</div>
-        <a class="nav-item" data-view="besttimes">最佳时间</a>
-        <a class="nav-item" data-view="playerstats">玩家统计</a>
+        <div class="nav-group-title" data-en="Personal">个人</div>
+        <a class="nav-item" data-view="besttimes" data-en="Best Times">最佳时间</a>
+        <a class="nav-item" data-view="playerstats" data-en="Player Stats">玩家统计</a>
       </div>
       <div class="nav-group">
-        <div class="nav-group-title">链接</div>
-        <a class="nav-item" data-view="rules">规则</a>
-        <a class="nav-item" data-view="faq">常见问题</a>
-        <a class="nav-item" data-view="stats">统计</a>
-        <a class="nav-item" data-view="personal">提交录像</a>
-        <a class="nav-item" data-view="servers">服务器</a>
+        <div class="nav-group-title" data-en="Links">链接</div>
+        <a class="nav-item" data-view="rules" data-en="Rules">规则</a>
+        <a class="nav-item" data-view="faq" data-en="FAQ">常见问题</a>
+        <a class="nav-item" data-view="stats" data-en="Statistics">统计</a>
+        <a class="nav-item" data-view="personal" data-en="Submit">提交录像</a>
+        <a class="nav-item" data-view="servers" data-en="Servers">服务器</a>
       </div>
     </nav>
 
     <main class="main">
       <!-- 存档 -->
       <section class="view" id="view-archive">
-        <h1 class="page-title">录像存档</h1>
+        <h1 class="page-title" data-en="Recordings">录像存档</h1>
         <div class="filters">
-          <select id="filterMap"><option value="">全部地图</option></select>
+          <select id="filterMap"><option value="" data-en="All maps">全部地图</option></select>
           <select id="filterCategory">
-            <option value="">全部阵容</option>
-            <option value="full-team">满编（full-team）</option>
-            <option value="trio">三人（trio）</option>
-            <option value="duo">双人（duo）</option>
-            <option value="solo">单人（solo）</option>
+            <option value="" data-en="All categories">全部阵容</option>
+            <option value="full-team" data-en="Full Team (full-team)">满编（full-team）</option>
+            <option value="trio" data-en="Trio (trio)">三人（trio）</option>
+            <option value="duo" data-en="Duo (duo)">双人（duo）</option>
+            <option value="solo" data-en="Solo (solo)">单人（solo）</option>
           </select>
-          <input type="number" id="filterMin" placeholder="最短时间（分钟）" min="0" step="1">
-          <input type="number" id="filterMax" placeholder="最长时间（分钟）" min="0" step="1">
+          <input type="number" id="filterMin" placeholder="最短时间（分钟）" data-placeholder-en="Min time (min)" min="0" step="1">
+          <input type="number" id="filterMax" placeholder="最长时间（分钟）" data-placeholder-en="Max time (min)" min="0" step="1">
           <select id="filterSort">
-            <option value="newest">最新提交</option>
-            <option value="oldest">最早提交</option>
-            <option value="highest">成绩最高</option>
+            <option value="newest" data-en="Newest">最新提交</option>
+            <option value="oldest" data-en="Oldest">最早提交</option>
+            <option value="highest" data-en="Highest time">成绩最高</option>
           </select>
-          <input type="text" id="filterPlayer" placeholder="玩家搜索">
+          <input type="text" id="filterPlayer" placeholder="玩家搜索" data-placeholder-en="Player search">
           <select id="filterView">
-            <option value="grouped">分组视图</option>
-            <option value="flat">平铺视图</option>
+            <option value="grouped" data-en="Grouped">分组视图</option>
+            <option value="flat" data-en="Flat">平铺视图</option>
           </select>
-          <button class="btn" id="filterReset">重置</button>
+          <button class="btn" id="filterReset" data-en="Reset">重置</button>
         </div>
 
         <div id="archiveResults" class="archive-results"></div>
@@ -90,56 +91,56 @@
       <section class="view hidden" id="view-leaderboard">
         <h1 class="page-title" id="lbTitle">认证排行榜</h1>
         <div class="lb-tabs" id="lbTabs">
-          <button class="tab active" data-cat="full-team">满编</button>
-          <button class="tab" data-cat="trio">三人</button>
-          <button class="tab" data-cat="duo">双人</button>
-          <button class="tab" data-cat="solo">单人</button>
+          <button class="tab active" data-cat="full-team" data-en="Full Team">满编</button>
+          <button class="tab" data-cat="trio" data-en="Trio">三人</button>
+          <button class="tab" data-cat="duo" data-en="Duo">双人</button>
+          <button class="tab" data-cat="solo" data-en="Solo">单人</button>
         </div>
         <div id="lbContent"></div>
       </section>
 
       <!-- 能力排行 -->
       <section class="view hidden" id="view-abilities">
-        <h1 class="page-title">能力排行</h1>
-        <p class="page-desc">按所选阵容类别分别计算（满编/三人/双人/单人互不混合，各 8 项能力）；稳健为平均每分钟掉血量，越少越好。至少 5 场该类别有 demo 记录的玩家才上榜。点能力名看完整榜单，点玩家名看个人页。</p>
+        <h1 class="page-title" data-en="Ability Rankings">能力排行</h1>
+        <p class="page-desc" data-en="Calculated separately per team category (Full Team / Trio / Duo / Solo, 8 abilities each); Steady = average damage taken per minute, lower is better. Only players with at least 5 demos in that category are ranked. Click an ability for the full list, a player name for their profile.">按所选阵容类别分别计算（满编/三人/双人/单人互不混合，各 8 项能力）；稳健为平均每分钟掉血量，越少越好。至少 5 场该类别有 demo 记录的玩家才上榜。点能力名看完整榜单，点玩家名看个人页。</p>
         <div class="lb-tabs" id="abilityCatTabs"></div>
         <div class="ability-rank-grid" id="abilityRankGrid"></div>
       </section>
 
       <!-- 单项能力完整榜单 -->
       <section class="view hidden" id="view-ability">
-        <button class="btn ghost back-btn" id="backFromAbility">← 返回</button>
+        <button class="btn ghost back-btn" id="backFromAbility" data-en="← Back">← 返回</button>
         <div id="abilityDetailContent"></div>
       </section>
 
       <!-- 录像详情 -->
       <section class="view hidden" id="view-detail">
-        <button class="btn ghost back-btn" id="backToArchive">← 返回</button>
+        <button class="btn ghost back-btn" id="backToArchive" data-en="← Back">← 返回</button>
         <div id="detailContent"></div>
       </section>
 
       <!-- 玩家页 -->
       <section class="view hidden" id="view-player">
-        <button class="btn ghost back-btn" id="backFromPlayer">← 返回</button>
+        <button class="btn ghost back-btn" id="backFromPlayer" data-en="← Back">← 返回</button>
         <div id="playerContent"></div>
       </section>
 
       <!-- 地图页 -->
       <section class="view hidden" id="view-map">
-        <button class="btn ghost back-btn" id="backFromMap">← 返回</button>
+        <button class="btn ghost back-btn" id="backFromMap" data-en="← Back">← 返回</button>
         <div id="mapContent"></div>
       </section>
 
       <!-- 统计 -->
       <section class="view hidden" id="view-stats">
-        <h1 class="page-title">档案统计</h1>
+        <h1 class="page-title" data-en="Archive Statistics">档案统计</h1>
         <div class="stat-cards" id="statCards"></div>
         <div class="panel">
-          <h2>地图热度</h2>
+          <h2 data-en="Map popularity">地图热度</h2>
           <div id="mapPopularity" class="bars"></div>
         </div>
         <div class="panel">
-          <h2>各阵容平均 SI/min</h2>
+          <h2 data-en="Average SI/min per category">各阵容平均 SI/min</h2>
           <div id="siAverages" class="bars"></div>
         </div>
       </section>
@@ -536,42 +537,42 @@
 
       <!-- 记录历史 -->
       <section class="view hidden" id="view-history">
-        <h1 class="page-title">记录历史</h1>
+        <h1 class="page-title" data-en="History">记录历史</h1>
         <div class="filters">
-          <select id="historyMap"><option value="">选择地图</option></select>
+          <select id="historyMap"><option value="" data-en="Select map">选择地图</option></select>
           <select id="historyCategory">
-            <option value="">选择阵容</option>
-            <option value="full-team">满编（full-team）</option>
-            <option value="trio">三人（trio）</option>
-            <option value="duo">双人（duo）</option>
-            <option value="solo">单人（solo）</option>
+            <option value="" data-en="Select category">选择阵容</option>
+            <option value="full-team" data-en="Full Team (full-team)">满编（full-team）</option>
+            <option value="trio" data-en="Trio (trio)">三人（trio）</option>
+            <option value="duo" data-en="Duo (duo)">双人（duo）</option>
+            <option value="solo" data-en="Solo (solo)">单人（solo）</option>
           </select>
-          <button class="btn" id="historySearch">搜索</button>
+          <button class="btn" id="historySearch" data-en="Search">搜索</button>
         </div>
         <div id="historyResults" class="archive-results"></div>
       </section>
 
       <!-- 荣誉榜 -->
       <section class="view hidden" id="view-honours">
-        <h1 class="page-title">荣誉榜</h1>
+        <h1 class="page-title" data-en="Honours">荣誉榜</h1>
         <div class="lb-tabs" id="honourTabs">
-          <button class="tab active" data-cat="full-team">满编</button>
-          <button class="tab" data-cat="trio">三人</button>
-          <button class="tab" data-cat="duo">双人</button>
-          <button class="tab" data-cat="solo">单人</button>
+          <button class="tab active" data-cat="full-team" data-en="Full Team">满编</button>
+          <button class="tab" data-cat="trio" data-en="Trio">三人</button>
+          <button class="tab" data-cat="duo" data-en="Duo">双人</button>
+          <button class="tab" data-cat="solo" data-en="Solo">单人</button>
         </div>
         <div id="honourContent"></div>
       </section>
 
       <!-- 服务器 -->
       <section class="view hidden" id="view-servers">
-        <h1 class="page-title">服务器</h1>
+        <h1 class="page-title" data-en="Servers">服务器</h1>
         <div id="serverList"></div>
       </section>
 
       <!-- 常见问题 -->
       <section class="view hidden" id="view-faq">
-        <h1 class="page-title">常见问题</h1>
+        <h1 class="page-title" data-en="FAQ">常见问题</h1>
         <div class="panel prose">
           <h2>这些录像从哪里来？</h2>
           <p>CSS 服务器的 SourceTV 自动录制每局存活 demo，服务器插件（!stats2）输出玩家统计。本站流水线自动下载、解析并归档，无需手动提交。</p>
@@ -590,42 +591,42 @@
 
       <!-- 最佳时间（玩家查询） -->
       <section class="view hidden" id="view-besttimes">
-        <h1 class="page-title">最佳时间</h1>
+        <h1 class="page-title" data-en="Best Times">最佳时间</h1>
         <div class="filters">
-          <input type="text" id="bestTimesInput" placeholder="Steam 昵称 / SteamID64 / Steam 个人资料链接" style="flex:1;min-width:260px" autocomplete="off">
-          <button class="btn primary" id="bestTimesSearch">查询</button>
+          <input type="text" id="bestTimesInput" placeholder="Steam 昵称 / SteamID64 / Steam 个人资料链接" data-placeholder-en="Steam nickname / SteamID64 / Steam profile link" style="flex:1;min-width:260px" autocomplete="off">
+          <button class="btn primary" id="bestTimesSearch" data-en="Search">查询</button>
         </div>
         <div id="bestTimesResults">
-          <div class="panel empty-state"><p>输入玩家的 Steam 昵称、SteamID64 或 Steam 个人资料链接，查询他的各阵容/各地图最佳成绩。</p></div>
+          <div class="panel empty-state"><p data-en="Enter a player's Steam nickname, SteamID64 or Steam profile link to look up their best times per category and per map.">输入玩家的 Steam 昵称、SteamID64 或 Steam 个人资料链接，查询他的各阵容/各地图最佳成绩。</p></div>
         </div>
       </section>
 
       <!-- 玩家统计（玩家查询） -->
       <section class="view hidden" id="view-playerstats">
-        <h1 class="page-title">玩家统计</h1>
+        <h1 class="page-title" data-en="Player Stats">玩家统计</h1>
         <div class="filters">
-          <input type="text" id="playerStatsInput" placeholder="Steam 昵称 / SteamID64 / Steam 个人资料链接" style="flex:1;min-width:260px" autocomplete="off">
-          <button class="btn primary" id="playerStatsSearch">查询</button>
+          <input type="text" id="playerStatsInput" placeholder="Steam 昵称 / SteamID64 / Steam 个人资料链接" data-placeholder-en="Steam nickname / SteamID64 / Steam profile link" style="flex:1;min-width:260px" autocomplete="off">
+          <button class="btn primary" id="playerStatsSearch" data-en="Search">查询</button>
         </div>
         <div id="playerStatsResults">
-          <div class="panel empty-state"><p>输入玩家的 Steam 昵称、SteamID64 或 Steam 个人资料链接，查看综合统计（场次、存活时长、SI/min、物品使用等）。</p></div>
+          <div class="panel empty-state"><p data-en="Enter a player's Steam nickname, SteamID64 or Steam profile link to view their overall stats (games, survival time, SI/min, items used, etc.).">输入玩家的 Steam 昵称、SteamID64 或 Steam 个人资料链接，查看综合统计（场次、存活时长、SI/min、物品使用等）。</p></div>
         </div>
       </section>
 
       <!-- 个人（占位） -->
       <section class="view hidden" id="view-personal">
-        <h1 class="page-title">个人</h1>
+        <h1 class="page-title" data-en="Personal">个人</h1>
         <div class="panel empty-state">
-          <p>登录 Steam 后可以查看你的个人最佳时间、玩家统计与提交记录。</p>
-          <p class="muted">（登录功能待接入 Steam OpenID）</p>
+          <p data-en="After signing in with Steam you can view your personal best times, player stats and submissions.">登录 Steam 后可以查看你的个人最佳时间、玩家统计与提交记录。</p>
+          <p class="muted" data-en="(Steam OpenID login is not available yet)">（登录功能待接入 Steam OpenID）</p>
         </div>
       </section>
     </main>
   </div>
 
   <footer class="footer">
-    <span>CSS Demo Archive · 示例数据</span>
-    <span class="muted">参考 GM Demo Archive 结构 · 中文界面</span>
+    <span data-en="CSS Demo Archive · Sample data">CSS Demo Archive · 示例数据</span>
+    <span class="muted" data-en="Based on GM Demo Archive structure">参考 GM Demo Archive 结构 · 中文界面</span>
   </footer>
 
   <script src="js/data.js"></script>

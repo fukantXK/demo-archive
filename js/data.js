@@ -4,115 +4,129 @@
 const MAPS = [
   {
     campaign: "死亡中心",
+    campaignEn: "Dead Center",
     maps: [
-      { id: "c1m2_streets", name: "街头枪店" },
-      { id: "c1m4_atrium", name: "购物中心" }
+      { id: "c1m2_streets", name: "街头枪店", nameEn: "Gun Shop" },
+      { id: "c1m4_atrium", name: "购物中心", nameEn: "Mall Atrium" }
     ]
   },
   {
     campaign: "黑色狂欢节",
+    campaignEn: "Dark Carnival",
     maps: [
-      { id: "c2m1_highway", name: "汽车旅馆" },
-      { id: "c2m4_barns", name: "体育场大门" },
-      { id: "c2m5_concert", name: "音乐会" }
+      { id: "c2m1_highway", name: "汽车旅馆", nameEn: "Motel" },
+      { id: "c2m4_barns", name: "体育场大门", nameEn: "Stadium Gate" },
+      { id: "c2m5_concert", name: "音乐会", nameEn: "Concert" }
     ]
   },
   {
     campaign: "沼泽激战",
+    campaignEn: "Swamp Fever",
     maps: [
-      { id: "c3m1_plankcountry", name: "鳄鱼村庄" },
-      { id: "c3m3_shantytown", name: "贫民窟" },
-      { id: "c3m4_plantation", name: "种植园" }
+      { id: "c3m1_plankcountry", name: "鳄鱼村庄", nameEn: "Gator Village" },
+      { id: "c3m3_shantytown", name: "贫民窟", nameEn: "Shanty Town" },
+      { id: "c3m4_plantation", name: "种植园", nameEn: "Plantation" }
     ]
   },
   {
     campaign: "暴风骤雨",
+    campaignEn: "Hard Rain",
     maps: [
-      { id: "c4m1_milltown_a", name: "Burger Tank" },
-      { id: "c4m2_sugarmill_a", name: "糖厂" },
-      { id: "c4m3_sugarmill_b", name: "甘蔗田" }
+      { id: "c4m1_milltown_a", name: "Burger Tank", nameEn: "Burger Tank" },
+      { id: "c4m2_sugarmill_a", name: "糖厂", nameEn: "Sugar Mill" },
+      { id: "c4m3_sugarmill_b", name: "甘蔗田", nameEn: "Cane Field" }
     ]
   },
   {
     campaign: "教区",
+    campaignEn: "The Parish",
     maps: [
-      { id: "c5m1_waterfront", name: "码头" },
-      { id: "c5m2_park", name: "公交车停车场" },
-      { id: "c5m3_cemetery", name: "墓地" },
-      { id: "c5m4_quarter", name: "游行" },
-      { id: "c5m5_bridge", name: "桥（教区）" }
+      { id: "c5m1_waterfront", name: "码头", nameEn: "Waterfront" },
+      { id: "c5m2_park", name: "公交车停车场", nameEn: "Bus Depot" },
+      { id: "c5m3_cemetery", name: "墓地", nameEn: "Cemetery" },
+      { id: "c5m4_quarter", name: "游行", nameEn: "Float" },
+      { id: "c5m5_bridge", name: "桥（教区）", nameEn: "Bridge" }
     ]
   },
   {
     campaign: "短暂时刻",
+    campaignEn: "The Passing",
     maps: [
-      { id: "c6m1_riverbank", name: "河畔" },
-      { id: "c6m2_bedlam", name: "地下通道" },
-      { id: "c6m3_port", name: "港口" }
+      { id: "c6m1_riverbank", name: "河畔", nameEn: "Riverbank" },
+      { id: "c6m2_bedlam", name: "地下通道", nameEn: "Underground" },
+      { id: "c6m3_port", name: "港口", nameEn: "Port Passing" }
     ]
   },
   {
     campaign: "牺牲",
+    campaignEn: "The Sacrifice",
     maps: [
-      { id: "c7m1_docks", name: "列车车厢" },
-      { id: "c7m2_barge", name: "驳船" },
-      { id: "c7m3_port", name: "港口（牺牲）" }
+      { id: "c7m1_docks", name: "列车车厢", nameEn: "Traincar" },
+      { id: "c7m2_barge", name: "驳船", nameEn: "Barge" },
+      { id: "c7m3_port", name: "港口（牺牲）", nameEn: "Port Sacrifice" }
     ]
   },
   {
     campaign: "毫不留情",
+    campaignEn: "No Mercy",
     maps: [
-      { id: "c8m2_subway", name: "发电机房" },
-      { id: "c8m3_sewers", name: "加油站" },
-      { id: "c8m4_interior", name: "医院" },
-      { id: "c8m5_rooftop", name: "屋顶" }
+      { id: "c8m2_subway", name: "发电机房", nameEn: "Generator Room" },
+      { id: "c8m3_sewers", name: "加油站", nameEn: "Gas Station" },
+      { id: "c8m4_interior", name: "医院", nameEn: "Hospital" },
+      { id: "c8m5_rooftop", name: "屋顶", nameEn: "Rooftop" }
     ]
   },
   {
     campaign: "坠机险途",
+    campaignEn: "Crash Course",
     maps: [
-      { id: "c9m1_alleys", name: "桥" },
-      { id: "c9m2_lots", name: "卡车停车场" }
+      { id: "c9m1_alleys", name: "桥", nameEn: "The Bridge(cc)" },
+      { id: "c9m2_lots", name: "卡车停车场", nameEn: "Truck Depot" }
     ]
   },
   {
     campaign: "死亡丧钟",
+    campaignEn: "Death Toll",
     maps: [
-      { id: "c10m2_drainage", name: "水沟" },
-      { id: "c10m3_ranchhouse", name: "教堂" },
-      { id: "c10m4_mainstreet", name: "街道" },
-      { id: "c10m5_houseboat", name: "码头" }
+      { id: "c10m2_drainage", name: "水沟", nameEn: "Drains" },
+      { id: "c10m3_ranchhouse", name: "教堂", nameEn: "Church" },
+      { id: "c10m4_mainstreet", name: "街道", nameEn: "Street" },
+      { id: "c10m5_houseboat", name: "码头", nameEn: "Boathouse" }
     ]
   },
   {
     campaign: "静寂时分",
+    campaignEn: "Dead Air",
     maps: [
-      { id: "c11m2_offices", name: "起重机" },
-      { id: "c11m3_garage", name: "建筑工地" },
-      { id: "c11m4_terminal", name: "航空机场" },
-      { id: "c11m5_runway", name: "飞机跑道" }
+      { id: "c11m2_offices", name: "起重机", nameEn: "Crane" },
+      { id: "c11m3_garage", name: "建筑工地", nameEn: "Construction Site" },
+      { id: "c11m4_terminal", name: "航空机场", nameEn: "Terminal" },
+      { id: "c11m5_runway", name: "飞机跑道", nameEn: "Runway" }
     ]
   },
   {
     campaign: "血腥收获",
+    campaignEn: "Blood Harvest",
     maps: [
-      { id: "c12m2_traintunnel", name: "仓库" },
-      { id: "c12m3_bridge", name: "桥" },
-      { id: "c12m5_cornfield", name: "农舍" }
+      { id: "c12m2_traintunnel", name: "仓库", nameEn: "Warehouse" },
+      { id: "c12m3_bridge", name: "桥", nameEn: "The Bridge(BH)" },
+      { id: "c12m5_cornfield", name: "农舍", nameEn: "Farmhouse" }
     ]
   },
   {
     campaign: "刺骨寒溪",
+    campaignEn: "Cold Stream",
     maps: [
-      { id: "c13m3_memorialbridge", name: "资源回收站" },
-      { id: "c13m4_cutthroatcreek", name: "东方自来水厂" }
+      { id: "c13m3_memorialbridge", name: "资源回收站", nameEn: "Junkyard(CS)" },
+      { id: "c13m4_cutthroatcreek", name: "东方自来水厂", nameEn: "Waterworks" }
     ]
   },
   {
     campaign: "临死一搏",
+    campaignEn: "The Last Stand",
     maps: [
-      { id: "c14m1_junkyard", name: "废物场" },
-      { id: "c14m2_lighthouse", name: "灯塔" }
+      { id: "c14m1_junkyard", name: "废物场", nameEn: "Junkyard(LS)" },
+      { id: "c14m2_lighthouse", name: "灯塔", nameEn: "Lighthouse" }
     ]
   }
 ];

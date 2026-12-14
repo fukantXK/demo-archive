@@ -2,6 +2,68 @@
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => Array.from(document.querySelectorAll(sel));
 
+/* ===================== 多语言（默认中文，可切英文） ===================== */
+let siteLang = "zh";
+function L(zh, en) { return siteLang === "en" ? en : zh; }
+
+// 静态文案：带 data-en 的元素按语言切换（data-zh 在首次时从 textContent 保存）
+function applyStaticI18n() {
+  $$("[data-en]").forEach((el) => {
+    if (!el.dataset.zh) el.dataset.zh = el.textContent;
+    el.textContent = siteLang === "en" ? el.dataset.en : el.dataset.zh;
+  });
+  $$("[data-placeholder-en]").forEach((el) => {
+    if (!el.dataset.placeholderZh) el.dataset.placeholderZh = el.getAttribute("placeholder") || "";
+    el.setAttribute("placeholder", siteLang === "en" ? el.dataset.placeholderEn : el.dataset.placeholderZh);
+  });
+  $$("[data-title-en]").forEach((el) => {
+    if (!el.dataset.titleZh) el.dataset.titleZh = el.getAttribute("title") || "";
+    el.setAttribute("title", siteLang === "en" ? el.dataset.titleEn : el.dataset.titleZh);
+  });
+}
+
+function setLang(lang) {
+  siteLang = lang === "en" ? "en" : "zh";
+  localStorage.setItem("da-lang", siteLang);
+  document.documentElement.setAttribute("lang", siteLang === "en" ? "en" : "zh-CN");
+  const btn = $("#langToggle");
+  if (btn) btn.textContent = siteLang === "en" ? "中文" : "EN";
+  applyStaticI18n();
+  rerenderCurrentView();
+}
+
+function initLang() {
+  const saved = localStorage.getItem("da-lang");
+  siteLang = saved === "en" ? "en" : "zh";
+  document.documentElement.setAttribute("lang", siteLang === "en" ? "en" : "zh-CN");
+  const btn = $("#langToggle");
+  if (btn) {
+    btn.textContent = siteLang === "en" ? "中文" : "EN";
+    btn.title = L("切换到英文", "Switch to Chinese");
+    btn.addEventListener("click", () => setLang(siteLang === "en" ? "zh" : "en"));
+  }
+  applyStaticI18n();
+}
+
+// 切换语言后重渲染当前视图（hash 路由 → 当前详情 → 当前导航页）
+function rerenderCurrentView() {
+  if (applyRoute()) return;
+  if (typeof currentDetailId !== "undefined" && currentDetailId != null) {
+    const dv = $("#view-detail");
+    if (dv && !dv.classList.contains("hidden")) { openDetail(currentDetailId); return; }
+  }
+  const active = document.querySelector(".nav-item.active");
+  const view = active ? active.dataset.view : "archive";
+  if (view === "archive") renderArchive();
+  else if (view === "leaderboard") renderLeaderboard();
+  else if (view === "abilities") renderAbilities();
+  else if (view === "stats") renderStats();
+  else if (view === "history") renderHistory();
+  else if (view === "honours") renderHonours();
+  else if (view === "servers") renderServers();
+  else if (view === "rules") renderRules();
+}
+
 function esc(s) {
   return String(s)
     .replace(/&/g, "&amp;")
@@ -19,9 +81,9 @@ function fmtNum(v) {
 function mapById(id) {
   for (const c of MAPS) {
     const m = c.maps.find((x) => x.id === id);
-    if (m) return { campaign: c.campaign, name: m.name, id: m.id };
+    if (m) return { campaign: L(c.campaign, c.campaignEn || c.campaign), name: L(m.name, m.nameEn || m.name), id: m.id };
   }
-  return { campaign: "未知", name: id, id };
+  return { campaign: L("未知", "Unknown"), name: id, id };
 }
 
 // 地图缩略图（img/maps/<id>.jpg，缺失时回退 generic.jpg）
@@ -64,13 +126,15 @@ function formatDateTime(d) {
 }
 
 function catLabel(c) {
-  return { "full-team": "满编", trio: "三人", duo: "双人", solo: "单人" }[c] || c;
+  const zh = { "full-team": "满编", trio: "三人", duo: "双人", solo: "单人" }[c] || c;
+  const en = { "full-team": "Full Team", trio: "Trio", duo: "Duo", solo: "Solo" }[c] || c;
+  return L(zh, en);
 }
 
 function playerLinks(players) {
   return (players || [])
     .map((p) => {
-      if (p.bot) return `${esc(p.name)}<span class="ptag ptag-bot" title="机器人（BOT）">BOT</span>`;
+      if (p.bot) return `${esc(p.name)}<span class="ptag ptag-bot" title="${esc(L("机器人（BOT）", "Bot"))}">BOT</span>`;
       if (!p.steam) return esc(p.name);
       return `<a class="player-link" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a>`;
     })
@@ -194,8 +258,8 @@ function filteredDemos() {
 }
 
 function downloadCell(d) {
-  if (!d.demoUrl) return '<span class="muted">未存档</span>';
-  return `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>`;
+  if (!d.demoUrl) return `<span class="muted">${L("未存档", "Not archived")}</span>`;
+  return `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载", "Download")}</a>`;
 }
 
 function groupedHtml(list) {
@@ -216,7 +280,7 @@ function groupedHtml(list) {
     html += `<h2 class="campaign-title">${esc(campaign)}</h2>`;
     for (const [mapId, cats] of maps) {
       const map = mapById(mapId);
-      html += `<div class="map-block"><h3 class="map-title" data-map="${esc(mapId)}" style="cursor:pointer" title="查看地图页">${esc(map.name)}</h3>`;
+      html += `<div class="map-block"><h3 class="map-title" data-map="${esc(mapId)}" style="cursor:pointer" title="${esc(L("查看地图页", "View map page"))}">${esc(map.name)}</h3>`;
       for (const cat of catOrder) {
         if (!cats.has(cat)) continue;
         const rows = cats.get(cat).sort((a, b) => {
@@ -230,7 +294,7 @@ function groupedHtml(list) {
         });
         html += `<div class="cat-title">${esc(catLabel(cat))}</div>`;
         html += '<div class="table-wrap"><table><thead><tr>';
-        html += '<th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th>';
+        html += `<th class="rank">#</th><th>${L("玩家", "Player")}</th><th class="num">${L("最终时间", "Time")}</th><th class="num">SI/min</th><th>${L("日期", "Date")}</th><th>${L("下载", "Download")}</th>`;
         html += "</tr></thead><tbody>";
         rows.forEach((d, i) => {
           html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
@@ -252,13 +316,13 @@ function groupedHtml(list) {
 
 function flatHtml(list) {
   let html = '<div class="table-wrap"><table><thead><tr>';
-  html += '<th class="rank">#</th><th>地图</th><th>阵容</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th>';
+  html += `<th class="rank">#</th><th>${L("地图", "Map")}</th><th>${L("阵容", "Category")}</th><th>${L("玩家", "Player")}</th><th class="num">${L("最终时间", "Time")}</th><th class="num">SI/min</th><th>${L("日期", "Date")}</th><th>${L("下载", "Download")}</th>`;
   html += "</tr></thead><tbody>";
   list.forEach((d, i) => {
     const m = mapById(d.map);
     html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
     html += `<td class="rank">${i + 1}</td>`;
-    html += `<td data-map="${esc(d.map)}" style="cursor:pointer" title="查看地图页">${esc(m.name)}</td>`;
+    html += `<td data-map="${esc(d.map)}" style="cursor:pointer" title="${esc(L("查看地图页", "View map page"))}">${esc(m.name)}</td>`;
     html += `<td>${esc(catLabel(d.category))}</td>`;
     html += `<td>${playerLinks(d.players)}</td>`;
     html += `<td class="num time">${esc(d.time)}</td>`;
@@ -274,12 +338,12 @@ function flatHtml(list) {
 function renderArchive() {
   const box = $("#archiveResults");
   if (!DEMOS.length) {
-    box.innerHTML = '<div class="panel empty-state">暂无数据，等待第一份提交</div>';
+    box.innerHTML = `<div class="panel empty-state">${L("暂无数据，等待第一份提交", "No data yet — waiting for the first submission")}</div>`;
     return;
   }
   const list = filteredDemos();
   if (!list.length) {
-    box.innerHTML = '<div class="panel empty-state">没有匹配的记录</div>';
+    box.innerHTML = `<div class="panel empty-state">${L("没有匹配的记录", "No matching records")}</div>`;
     return;
   }
   box.innerHTML = archiveState.view === "flat" ? flatHtml(list) : groupedHtml(list);
@@ -291,14 +355,14 @@ function renderArchive() {
       e.stopPropagation();
       if (!a.dataset.id) return;
       e.preventDefault();
-      alert("该记录暂无 demo 文件。\n记录 ID: " + a.dataset.id);
+      alert(L("该记录暂无 demo 文件。", "This record has no demo file.") + "\n" + L("记录 ID: ", "Record ID: ") + a.dataset.id);
     });
   });
 }
 
 function formatDate(iso) {
   const d = new Date(iso + "T00:00:00");
-  return d.toLocaleDateString("zh-CN", { year: "numeric", month: "long", day: "numeric" });
+  return d.toLocaleDateString(siteLang === "en" ? "en-US" : "zh-CN", { year: "numeric", month: "long", day: "numeric" });
 }
 
 function bindFilters() {
@@ -333,10 +397,10 @@ let currentDetailId = null;
 function playerCell(p) {
   if (!p) return "-";
   let s = esc(p.name || "-");
-  if (p.bot) s += ' <span class="ptag ptag-bot" title="机器人（BOT）">BOT</span>';
-  if (p.mid) s += ` <span class="ptag ptag-mid" title="中途加入的生还者">中途加入 ${esc(p.mid)}</span>`;
-  if (p.reconnect) s += ` <span class="ptag ptag-reconnect" title="断线重连（中途回来）">重连 ${esc(p.reconnect)}</span>`;
-  if (p.left) s += ` <span class="ptag ptag-left" title="中途离开生还者阵营">中途离开 ${esc(p.left)}</span>`;
+  if (p.bot) s += ` <span class="ptag ptag-bot" title="${esc(L("机器人（BOT）", "Bot"))}">BOT</span>`;
+  if (p.mid) s += ` <span class="ptag ptag-mid" title="${esc(L("中途加入的生还者", "Joined the survivors mid-game"))}">${L("中途加入", "Joined")} ${esc(p.mid)}</span>`;
+  if (p.reconnect) s += ` <span class="ptag ptag-reconnect" title="${esc(L("断线重连（中途回来）", "Reconnected mid-game"))}">${L("重连", "Reconnected")} ${esc(p.reconnect)}</span>`;
+  if (p.left) s += ` <span class="ptag ptag-left" title="${esc(L("中途离开生还者阵营", "Left the survivors mid-game"))}">${L("中途离开", "Left")} ${esc(p.left)}</span>`;
   return s;
 }
 
@@ -346,13 +410,6 @@ function openDetail(id) {
   currentDetailId = id;
   const map = mapById(d.map);
   const s = d.stats;
-  const rows = (arr, fmt) =>
-    d.players
-      .map((p, i) => {
-        const v = arr && arr[i] !== undefined ? fmt(arr[i]) : "-";
-        return `<tr><td>${esc(p.name)}</td><td class="num">${v}</td></tr>`;
-      })
-      .join("");
 
   let html = "";
   html += `<div class="detail-head">`;
@@ -362,9 +419,9 @@ function openDetail(id) {
   let botNote = "";
   if (d.bots && d.bots.length) {
     if (d.category === "full-team") {
-      botNote = `（含 ${d.bots.length} BOT 补位）`;
+      botNote = L(`（含 ${d.bots.length} BOT 补位）`, ` (${d.bots.length} BOT filling)`);
     } else if (d.botsAlive && d.botsAlive.length) {
-      botNote = `（<span class="text-warn">⚠ BOT 未处死：${d.botsAlive.map((x) => esc(x)).join("、")}</span>）`;
+      botNote = `（<span class="text-warn">⚠ ${L("BOT 未处死", "BOT not executed")}：${d.botsAlive.map((x) => esc(x)).join(L("、", ", "))}</span>）`;
     }
   }
   // 中途换人：Survivor(s) 名单与统计报告实际参与者不一致
@@ -372,20 +429,20 @@ function openDetail(id) {
   let subNote = "";
   if ((sub.left && sub.left.length) || (sub.joined && sub.joined.length)) {
     const parts = [];
-    if (sub.left && sub.left.length) parts.push(`${sub.left.map((x) => esc(x)).join("、")} 离开`);
-    if (sub.joined && sub.joined.length) parts.push(`${sub.joined.map((x) => esc(x)).join("、")} 加入`);
-    subNote = `（<span class="text-warn">⚠ 中途换人：${parts.join("，")}（按规则本局无效）</span>）`;
+    if (sub.left && sub.left.length) parts.push(L(`${sub.left.map((x) => esc(x)).join("、")} 离开`, `${sub.left.map((x) => esc(x)).join(", ")} left`));
+    if (sub.joined && sub.joined.length) parts.push(L(`${sub.joined.map((x) => esc(x)).join("、")} 加入`, `${sub.joined.map((x) => esc(x)).join(", ")} joined`));
+    subNote = `（<span class="text-warn">⚠ ${L("中途换人", "Mid-game substitution")}：${parts.join(L("，", "; "))}${L("（按规则本局无效）", " (invalid under the rules)")}</span>）`;
   }
-  html += `<div class="detail-meta"><span class="map-link" data-map="${esc(d.map)}" style="cursor:pointer" title="查看地图页">${esc(map.campaign)} / ${esc(map.name)}</span> · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · 录制时间 ${formatDateTime(d)}</div>`;
-  html += `<div class="detail-meta">服务器：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? "已认证" : "服务器榜"}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载 demo</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="GitHub 原始链接（可能较慢）">原始链接</a>` : ""}` : ""}</div></div>`;
+  html += `<div class="detail-meta"><span class="map-link" data-map="${esc(d.map)}" style="cursor:pointer" title="${esc(L("查看地图页", "View map page"))}">${esc(map.campaign)} / ${esc(map.name)}</span> · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · ${L("录制时间", "Recorded")} ${formatDateTime(d)}</div>`;
+  html += `<div class="detail-meta">${L("服务器", "Server")}：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? L("已认证", "Verified") : L("服务器榜", "Server")}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载 demo", "Download demo")}</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="${esc(L("GitHub 原始链接（可能较慢）", "GitHub direct link (may be slow)"))}">${L("原始链接", "Direct link")}</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
   html += mapImageHtml(d.map);
 
   html += '<div class="detail-grid">';
   // 玩家统计
-  html += `<div class="panel"><h3>玩家统计（SI% / CI% / Tank%）</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">SI%</th><th class="num">CI%</th><th class="num">Tank%</th></tr></thead><tbody>`;
+  html += `<div class="panel"><h3>${L("玩家统计", "Player stats")}（SI% / CI% / Tank%）</h3><div class="table-wrap"><table><thead><tr><th>${L("玩家", "Player")}</th><th class="num">SI%</th><th class="num">CI%</th><th class="num">Tank%</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
-    const estTitle = p.estimated ? ' title="该玩家终局前离开、统计报告无个人段落；数值按统计缺口估算"' : "";
+    const estTitle = p.estimated ? ` title="${esc(L("该玩家终局前离开、统计报告无个人段落；数值按统计缺口估算", "This player left before the round ended, so there is no personal report entry; values are estimated from the remaining share"))}"` : "";
     html += `<tr><td>${playerCell(p)}</td><td class="num"${estTitle}>${(s.si && s.si[i] !== undefined ? fmtNum(s.si[i]) : "-")}%</td><td class="num"${estTitle}>${(s.ci && s.ci[i] !== undefined ? fmtNum(s.ci[i]) : "-")}%</td><td class="num"${estTitle}>${(s.tank && s.tank[i] !== undefined ? fmtNum(s.tank[i]) : "-")}%</td></tr>`;
   });
   // 统计报告之外的剩余份额（挂机/统计口径取整等）：显著剩余时才补一行，避免表格列加和差太多
@@ -393,13 +450,13 @@ function openDetail(id) {
   const siRest = 100 - sumOf(s.si), ciRest = 100 - sumOf(s.ci), tankRest = 100 - sumOf(s.tank);
   if (siRest > 1.5 || ciRest > 1.5 || tankRest > 1.5) {
     const restCell = (rest) => (rest > 1.5 ? fmtNum(rest) + "%" : "-");
-    html += `<tr class="row-dim"><td>未统计（报告外）</td><td class="num">${restCell(siRest)}</td><td class="num">${restCell(ciRest)}</td><td class="num">${restCell(tankRest)}</td></tr>`;
+    html += `<tr class="row-dim"><td>${L("未统计（报告外）", "Unaccounted (outside report)")}</td><td class="num">${restCell(siRest)}</td><td class="num">${restCell(ciRest)}</td><td class="num">${restCell(tankRest)}</td></tr>`;
   }
   html += "</tbody></table></div></div>";
 
   // 敌怪击杀（特感细分 + 普通感染者 + 坦克）
   if (d.players.some((p) => p.kills && p.kills.total)) {
-    html += `<div class="panel"><h3>敌怪击杀</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">Hunter</th><th class="num">Smoker</th><th class="num">Boomer</th><th class="num">Charger</th><th class="num">Jockey</th><th class="num">Spitter</th><th class="num">特感</th><th class="num">小僵尸</th><th class="num">坦克</th><th class="num">坦克伤害</th><th class="num">合计</th></tr></thead><tbody>`;
+    html += `<div class="panel"><h3>${L("敌怪击杀", "Infected kills")}</h3><div class="table-wrap"><table><thead><tr><th>${L("玩家", "Player")}</th><th class="num">Hunter</th><th class="num">Smoker</th><th class="num">Boomer</th><th class="num">Charger</th><th class="num">Jockey</th><th class="num">Spitter</th><th class="num">${L("特感", "SI")}</th><th class="num">${L("小僵尸", "Commons")}</th><th class="num">${L("坦克", "Tanks")}</th><th class="num">${L("坦克伤害", "Tank dmg")}</th><th class="num">${L("合计", "Total")}</th></tr></thead><tbody>`;
     d.players.forEach((p) => {
       const k = p.kills || {};
       html += `<tr><td>${playerCell(p)}</td><td class="num">${k.hunter || 0}</td><td class="num">${k.smoker || 0}</td><td class="num">${k.boomer || 0}</td><td class="num">${k.charger || 0}</td><td class="num">${k.jockey || 0}</td><td class="num">${k.spitter || 0}</td><td class="num">${k.si || 0}</td><td class="num">${k.common || 0}</td><td class="num">${k.tank || 0}</td><td class="num">${p.tankDmg ? p.tankDmg.toLocaleString() : 0}</td><td class="num"><b>${k.total || 0}</b></td></tr>`;
@@ -410,43 +467,61 @@ function openDetail(id) {
   // 事件时间线（物品使用/治疗/倒地/三倒/死亡/BOT）
   const ev = d.events;
   if (ev && ((ev.items || []).length || (ev.states || []).length || (ev.deaths || []).length || (ev.bots || []).length)) {
-    const ITEM_LABEL = { kit: "医疗包", pill: "药丸", adrenaline: "肾上腺素", defibrillator: "电击器", molotov: "燃烧瓶", pipebomb: "土制炸弹", bile: "胆汁" };
-    const STATE_LABEL = { incap: "倒地", revive: "被救起", thirdstrike: "进入三倒", thirdstrike_clear: "三倒解除", hang: "挂边", hang_release: "挂边解除", death: "死亡", respawn: "复活", charSwitch: "换角色" };
-    const WEAPON_LABEL = { infected: "被感染者", tank_claw: "被坦克", charger_claw: "被 Charger", hunter_claw: "被 Hunter", smoker_claw: "被 Smoker", spitter_claw: "被 Spitter", jockey_claw: "被 Jockey", boomer_claw: "被 Boomer", world: "环境/摔死", worldspawn: "环境" };
+    const ITEM_LABEL = {
+      kit: L("医疗包", "Medkit"), pill: L("药丸", "Pills"), adrenaline: L("肾上腺素", "Adrenaline"),
+      defibrillator: L("电击器", "Defibrillator"), molotov: L("燃烧瓶", "Molotov"),
+      pipebomb: L("土制炸弹", "Pipe bomb"), bile: L("胆汁", "Bile"),
+    };
+    const STATE_LABEL = {
+      incap: L("倒地", "incapacitated"), revive: L("被救起", "revived"),
+      thirdstrike: L("进入三倒", "entered third strike"), thirdstrike_clear: L("三倒解除", "third strike cleared"),
+      hang: L("挂边", "hanging on ledge"), hang_release: L("挂边解除", "ledge released"),
+      death: L("死亡", "died"), respawn: L("复活", "respawned"), charSwitch: L("换角色", "switched character"),
+    };
+    const WEAPON_LABEL = {
+      infected: L("被感染者", "by infected"), tank_claw: L("被坦克", "by Tank"),
+      charger_claw: L("被 Charger", "by Charger"), hunter_claw: L("被 Hunter", "by Hunter"),
+      smoker_claw: L("被 Smoker", "by Smoker"), spitter_claw: L("被 Spitter", "by Spitter"),
+      jockey_claw: L("被 Jockey", "by Jockey"), boomer_claw: L("被 Boomer", "by Boomer"),
+      world: L("环境/摔死", "environment/fall"), worldspawn: L("环境", "environment"),
+    };
     const rows = [];
     for (const it of ev.items || []) {
-      let desc = `<b>${esc(it.user)}</b> 使用了${ITEM_LABEL[it.item] || it.item}`;
+      let desc = L(`<b>${esc(it.user)}</b> 使用了${ITEM_LABEL[it.item] || it.item}`, `<b>${esc(it.user)}</b> used ${ITEM_LABEL[it.item] || it.item}`);
       if (it.target) desc += ` → <b>${esc(it.target)}</b>`;
-      if (it.before != null && it.after != null) desc += `（${Math.round(it.before)} → ${Math.round(it.after)} 血）`;
+      if (it.before != null && it.after != null) desc += L(`（${Math.round(it.before)} → ${Math.round(it.after)} 血）`, ` (${Math.round(it.before)} → ${Math.round(it.after)} HP)`);
       rows.push({ t: it.t, desc, cls: "ev-item" });
     }
-    for (const s of ev.states || []) {
-      rows.push({ t: s.t, desc: `<b>${esc(s.player)}</b> ${STATE_LABEL[s.event] || s.event}`, cls: "ev-state" });
+    for (const st of ev.states || []) {
+      rows.push({ t: st.t, desc: `<b>${esc(st.player)}</b> ${STATE_LABEL[st.event] || st.event}`, cls: "ev-state" });
     }
-    const KIND_LABEL = { smoker: "被 Smoker 缠住", hunter: "被 Hunter 扑倒", charger: "被 Charger 抓住", jockey: "被 Jockey 骑住" };
+    const KIND_LABEL = {
+      smoker: L("被 Smoker 缠住", "grabbed by Smoker"), hunter: L("被 Hunter 扑倒", "pounced by Hunter"),
+      charger: L("被 Charger 抓住", "grabbed by Charger"), jockey: L("被 Jockey 骑住", "ridden by Jockey"),
+    };
     for (const c of ev.control || []) {
       let desc = `<b>${esc(c.player)}</b> ${KIND_LABEL[c.kind] || c.kind}`;
-      if (c.rescuer) desc += ` → <b>${esc(displayPlayerName(c.rescuer))}</b> 救出`;
-      else desc += "（自行脱困/未记录）";
+      if (c.rescuer) desc += L(` → <b>${esc(displayPlayerName(c.rescuer))}</b> 救出`, ` → rescued by <b>${esc(displayPlayerName(c.rescuer))}</b>`);
+      else desc += L("（自行脱困/未记录）", " (self-rescued / not recorded)");
       rows.push({ t: c.t, desc, cls: "ev-control" });
     }
     for (const r of ev.revives || []) {
-      rows.push({ t: r.t, desc: `<b>${esc(r.rescuer)}</b> ${r.success ? "救起" : "尝试救起（中断）"} <b>${esc(r.target)}</b>`, cls: "ev-revive" });
+      rows.push({ t: r.t, desc: `<b>${esc(r.rescuer)}</b> ${r.success ? L("救起", "revived") : L("尝试救起（中断）", "revive attempt (interrupted)")} <b>${esc(r.target)}</b>`, cls: "ev-revive" });
     }
     for (const x of ev.deaths || []) {
-      rows.push({ t: x.t, desc: `<b>${esc(x.player)}</b> 死亡（${WEAPON_LABEL[x.weapon] || x.weapon}${x.headshot ? "，爆头" : ""}）`, cls: "ev-death" });
+      rows.push({ t: x.t, desc: `<b>${esc(x.player)}</b> ${L("死亡", "died")}（${WEAPON_LABEL[x.weapon] || x.weapon}${x.headshot ? L("，爆头", ", headshot") : ""}）`, cls: "ev-death" });
     }
     for (const b of ev.bots || []) {
-      rows.push({ t: b.t, desc: b.takeover ? `BOT 接管 <b>${esc(b.owner)}</b>` : "BOT 释放（玩家回来）", cls: "ev-bot" });
+      rows.push({ t: b.t, desc: b.takeover ? L(`BOT 接管 <b>${esc(b.owner)}</b>`, `BOT takeover: <b>${esc(b.owner)}</b>`) : L("BOT 释放（玩家回来）", "BOT released (player returned)"), cls: "ev-bot" });
     }
     rows.sort((a, b) => a.t.localeCompare(b.t));
-    html += `<div class="panel"><h3>事件时间线</h3><div class="event-list">`;
+    html += `<div class="panel"><h3>${L("事件时间线", "Event timeline")}</h3><div class="event-list">`;
     for (const r of rows) html += `<div class="event-row ${r.cls}"><span class="event-time">${r.t}</span><span class="event-desc">${r.desc}</span></div>`;
     html += `</div></div>`;
   }
 
   // 武器统计
-  html += `<div class="panel"><h3>武器统计</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">命中</th><th class="num">爆头</th><th class="num">友伤出</th><th class="num">友伤受</th></tr></thead><tbody>`;
+  html += `<div class="panel"><h3>${L("武器统计", "Weapon stats")}</h3><div class="table-wrap"><table><thead><tr><th>${L("玩家", "Player")}</th><th class="num">${L("命中", "Accuracy")}</th><th class="num">${L("爆头", "Headshot")}</th><th class="num">${L("友伤出", "FF dealt")}</th><th class="num">${L("友伤受", "FF taken")}</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
     const acc = s.acc && s.acc[i] !== undefined ? fmtNum(s.acc[i]) + "%" : "-";
     const hs = s.hs && s.hs[i] !== undefined ? fmtNum(s.hs[i]) + "%" : "-";
@@ -460,7 +535,7 @@ function openDetail(id) {
   const medArr = s.med || [];
   const thrArr = s.throwables || [];
   const cell = (v) => (v === undefined || v === null ? "-" : v);
-  html += `<div class="panel"><h3>物品统计</h3><div class="table-wrap"><table><thead><tr><th>玩家</th><th class="num">医疗包</th><th class="num">药丸</th><th class="num">肾上腺素</th><th class="num">除颤仪<br><small>用/救</small></th><th class="num">燃烧瓶</th><th class="num">土雷</th><th class="num">胆汁</th></tr></thead><tbody>`;
+  html += `<div class="panel"><h3>${L("物品统计", "Item usage")}</h3><div class="table-wrap"><table><thead><tr><th>${L("玩家", "Player")}</th><th class="num">${L("医疗包", "Medkit")}</th><th class="num">${L("药丸", "Pills")}</th><th class="num">${L("肾上腺素", "Adrenaline")}</th><th class="num">${L("除颤仪", "Defib")}<br><small>${L("用/救", "used/revived")}</small></th><th class="num">${L("燃烧瓶", "Molotov")}</th><th class="num">${L("土雷", "Pipe")}</th><th class="num">${L("胆汁", "Bile")}</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
     const m = medArr[i] || {};
     const t = thrArr[i] || {};
@@ -470,12 +545,12 @@ function openDetail(id) {
 
   // Team Kill Stats
   const tk = s.teamKills || {};
-  html += `<div class="panel"><h3>击杀统计</h3><div class="kv">`;
+  html += `<div class="panel"><h3>${L("击杀统计", "Team kills")}</h3><div class="kv">`;
   const items = [
     ["Boomer", tk.boomers], ["Smoker", tk.smokers], ["Hunter", tk.hunters],
     ["Jockey", tk.jockeys], ["Charger", tk.chargers], ["Spitter", tk.spitters],
-    ["特感总数", tk.totalSI], ["SI/min", tk.siMin], ["坦克", tk.tanks],
-    ["坦克/min", tk.tankMin], ["普通感染者", tk.commons], ["CI/min", tk.ciMin]
+    [L("特感总数", "SI total"), tk.totalSI], ["SI/min", tk.siMin], [L("坦克", "Tanks"), tk.tanks],
+    [L("坦克/min", "Tanks/min"), tk.tankMin], [L("普通感染者", "Commons"), tk.commons], ["CI/min", tk.ciMin]
   ];
   for (const [k, v] of items) {
     if (v === undefined) continue;
@@ -485,12 +560,12 @@ function openDetail(id) {
 
   // 存活时间
   const ta = s.timeAlive || {};
-  html += `<div class="panel"><h3>存活时间</h3><div class="kv">`;
-  html += `<div class="item">满编：<b>${esc(ta.full || "-")}</b></div>`;
-  html += `<div class="item">三人：<b>${esc(ta.trio || "-")}</b></div>`;
-  html += `<div class="item">双人：<b>${esc(ta.duo || "-")}</b></div>`;
-  html += `<div class="item">单人：<b>${esc(ta.solo || "-")}</b></div>`;
-  html += `</div><div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>玩家</th><th class="num">存活时间</th><th class="num">阵亡</th></tr></thead><tbody>`;
+  html += `<div class="panel"><h3>${L("存活时间", "Survival time")}</h3><div class="kv">`;
+  html += `<div class="item">${L("满编", "Full Team")}：<b>${esc(ta.full || "-")}</b></div>`;
+  html += `<div class="item">${L("三人", "Trio")}：<b>${esc(ta.trio || "-")}</b></div>`;
+  html += `<div class="item">${L("双人", "Duo")}：<b>${esc(ta.duo || "-")}</b></div>`;
+  html += `<div class="item">${L("单人", "Solo")}：<b>${esc(ta.solo || "-")}</b></div>`;
+  html += `</div><div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>${L("玩家", "Player")}</th><th class="num">${L("存活时间", "Survival time")}</th><th class="num">${L("阵亡", "Deaths")}</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
     const alive = (p && p.alive) || (s.alive && s.alive[i]) || "-";
     const finalAlive = p && p.aliveFinal && p.aliveFinal !== alive ? p.aliveFinal : null;
@@ -502,16 +577,17 @@ function openDetail(id) {
 
   // 连接摘要
   const cn = s.connections || {};
-  html += `<div class="panel"><h3>连接摘要</h3><div class="kv">`;
-  for (const [k, label] of [["joins", "加入"], ["disconnects", "断线"], ["reconnects", "重连"], ["subs", "替补"], ["charSwitches", "换角色"], ["teamSwitches", "换队"]]) {
-    html += `<div class="item">${label}: <b>${cn[k] !== undefined && cn[k] !== null ? cn[k] : "-"}</b></div>`;
+  html += `<div class="panel"><h3>${L("连接摘要", "Connection summary")}</h3><div class="kv">`;
+  for (const [k, zh, en] of [["joins", "加入", "Joins"], ["disconnects", "断线", "Disconnects"], ["reconnects", "重连", "Reconnects"], ["subs", "替补", "Subs"], ["charSwitches", "换角色", "Character switches"], ["teamSwitches", "换队", "Team switches"]]) {
+    html += `<div class="item">${L(zh, en)}: <b>${cn[k] !== undefined && cn[k] !== null ? cn[k] : "-"}</b></div>`;
   }
   html += `</div>`;
   const timeline = cn.timeline || [];
   if (timeline.length) {
-    html += `<div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>时间</th><th>玩家</th><th>事件</th></tr></thead><tbody>`;
+    html += `<div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>${L("时间", "Time")}</th><th>${L("玩家", "Player")}</th><th>${L("事件", "Event")}</th></tr></thead><tbody>`;
     for (const ev of timeline) {
-      html += `<tr><td class="num">${esc(ev.time || "-")}</td><td>${esc(ev.name || "-")}</td><td>${ev.action === "leave" ? "离开" : ev.action === "switch" ? "换队" : "加入"}</td></tr>`;
+      const act = ev.action === "leave" ? L("离开", "Left") : ev.action === "switch" ? L("换队", "Switched team") : L("加入", "Joined");
+      html += `<tr><td class="num">${esc(ev.time || "-")}</td><td>${esc(ev.name || "-")}</td><td>${act}</td></tr>`;
     }
     html += `</tbody></table></div>`;
   }
@@ -519,7 +595,7 @@ function openDetail(id) {
 
   // Misc Events
   if (s.miscEvents && s.miscEvents.length) {
-    html += `<div class="panel" style="grid-column: 1 / -1"><h3>杂项事件</h3><ul class="event-list">`;
+    html += `<div class="panel" style="grid-column: 1 / -1"><h3>${L("杂项事件", "Misc events")}</h3><ul class="event-list">`;
     for (const ev of s.miscEvents) html += `<li>${esc(ev)}</li>`;
     html += `</ul></div>`;
   }
@@ -535,22 +611,22 @@ let lbCategory = "full-team";
 
 function renderLeaderboard() {
   const title = $("#lbTitle");
+  const regionEN = { "North America": "North America", "South America": "South America", "Europe": "Europe", "Asia & Oceania": "Asia & Oceania" };
   const regionCN = { "North America": "北美", "South America": "南美", "Europe": "欧洲", "Asia & Oceania": "亚洲及大洋洲" };
-  title.textContent =
-    lbRegion === "verified" ? "认证排行榜" :
-    lbRegion === "all" ? "服务器排行榜" :
-    `${regionCN[lbRegion] || lbRegion} 排行榜`;
+  if (lbRegion === "verified") title.textContent = L("认证排行榜", "Verified Leaderboard");
+  else if (lbRegion === "all") title.textContent = L("服务器排行榜", "Server Leaderboard");
+  else title.textContent = L(`${regionCN[lbRegion] || lbRegion} 排行榜`, `${regionEN[lbRegion] || lbRegion} Leaderboard`);
   let list = DEMOS.filter((d) => d.category === lbCategory);
   if (lbRegion === "verified") list = list.filter((d) => d.verified);
   else if (lbRegion !== "all") list = list.filter((d) => d.region === lbRegion);
 
   const box = $("#lbContent");
   if (!DEMOS.length) {
-    box.innerHTML = '<div class="panel empty-state">暂无数据，等待第一份提交</div>';
+    box.innerHTML = `<div class="panel empty-state">${L("暂无数据，等待第一份提交", "No data yet — waiting for the first submission")}</div>`;
     return;
   }
   if (!list.length) {
-    box.innerHTML = '<div class="panel empty-state">该筛选下暂无记录</div>';
+    box.innerHTML = `<div class="panel empty-state">${L("该筛选下暂无记录", "No records under this filter")}</div>`;
     return;
   }
   // 按地图分组，每图取前 5
@@ -564,7 +640,7 @@ function renderLeaderboard() {
     const map = mapById(mapId);
     rows.sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time));
     html += `<h2 class="campaign-title">${esc(map.campaign)} — ${esc(map.name)}</h2>`;
-    html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
+    html += `<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>${L("玩家", "Player")}</th><th class="num">${L("最终时间", "Time")}</th><th class="num">SI/min</th><th>${L("日期", "Date")}</th><th>${L("下载", "Download")}</th></tr></thead><tbody>`;
     rows.slice(0, 5).forEach((d, i) => {
       html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
       html += `<td class="rank">${i + 1}</td>`;
@@ -572,7 +648,7 @@ function renderLeaderboard() {
       html += `<td class="num time">${esc(d.time)}</td>`;
       html += `<td class="num">${fmtNum(d.siMin)}</td>`;
       html += `<td>${formatDate(d.date)}</td>`;
-      html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">下载</a>` : `<a class="download-link" href="#" data-id="${d.id}">下载</a>`}</td>`;
+      html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载", "Download")}</a>` : `<a class="download-link" href="#" data-id="${d.id}">${L("下载", "Download")}</a>`}</td>`;
       html += "</tr>";
     });
     html += "</tbody></table></div>";
@@ -586,7 +662,7 @@ function renderLeaderboard() {
       e.stopPropagation();
       if (!a.dataset.id) return;
       e.preventDefault();
-      alert("该记录暂无 demo 文件。\n记录 ID: " + a.dataset.id);
+      alert(L("该记录暂无 demo 文件。", "This record has no demo file.") + "\n" + L("记录 ID: ", "Record ID: ") + a.dataset.id);
     });
   });
 }
@@ -606,13 +682,13 @@ function bindLeaderboardTabs() {
 function renderStats() {
   if (!DEMOS.length) {
     $("#statCards").innerHTML = [
-      { label: "总玩家数", value: "0" },
-      { label: "坦克击杀", value: "0" },
-      { label: "普通感染者击杀", value: "0" },
-      { label: "特感击杀", value: "0" }
+      { label: L("总玩家数", "Total players"), value: "0" },
+      { label: L("坦克击杀", "Tanks killed"), value: "0" },
+      { label: L("普通感染者击杀", "Common infected killed"), value: "0" },
+      { label: L("特感击杀", "Special infected killed"), value: "0" }
     ].map((c) => `<div class="stat-card"><div class="value">${c.value}</div><div class="label">${c.label}</div></div>`).join("");
-    $("#mapPopularity").innerHTML = '<div class="empty-state">暂无数据</div>';
-    $("#siAverages").innerHTML = '<div class="empty-state">暂无数据</div>';
+    $("#mapPopularity").innerHTML = `<div class="empty-state">${L("暂无数据", "No data")}</div>`;
+    $("#siAverages").innerHTML = `<div class="empty-state">${L("暂无数据", "No data")}</div>`;
     return;
   }
   // 从全部记录动态聚合（原来读 data.js 里写死的 SITE_STATS 示例值）
@@ -628,10 +704,10 @@ function renderStats() {
     totalSI += tk.totalSI || 0;
   }
   const cards = [
-    { label: "总玩家数", value: playerSet.size.toLocaleString() },
-    { label: "坦克击杀", value: totalTanks.toLocaleString() },
-    { label: "普通感染者击杀", value: totalCommons.toLocaleString() },
-    { label: "特感击杀", value: totalSI.toLocaleString() }
+    { label: L("总玩家数", "Total players"), value: playerSet.size.toLocaleString() },
+    { label: L("坦克击杀", "Tanks killed"), value: totalTanks.toLocaleString() },
+    { label: L("普通感染者击杀", "Commons killed"), value: totalCommons.toLocaleString() },
+    { label: L("特感击杀", "SI killed"), value: totalSI.toLocaleString() }
   ];
   $("#statCards").innerHTML = cards
     .map((c) => `<div class="stat-card"><div class="value">${c.value}</div><div class="label">${c.label}</div></div>`)
@@ -658,7 +734,7 @@ function renderStats() {
   $("#siAverages").innerHTML = avg
     .map(
       (a) =>
-        `<div class="bar-row"><span>${esc(a.cat)} (${a.n})</span><div class="bar-track"><div class="bar-fill" style="width:${(a.val / maxAvg) * 100}%"></div></div><span class="bar-val">${fmtNum(a.val)}</span></div>`
+        `<div class="bar-row"><span>${esc(catLabel(a.cat))} (${a.n})</span><div class="bar-track"><div class="bar-fill" style="width:${(a.val / maxAvg) * 100}%"></div></div><span class="bar-val">${fmtNum(a.val)}</span></div>`
     )
     .join("");
 }
@@ -683,19 +759,19 @@ function renderHistory() {
   const cat = $("#historyCategory").value;
   const box = $("#historyResults");
   if (!mapId || !cat) {
-    box.innerHTML = '<div class="panel empty-state">请选择地图和阵容后点搜索</div>';
+    box.innerHTML = `<div class="panel empty-state">${L("请选择地图和阵容后点搜索", "Select a map and category, then click Search")}</div>`;
     return;
   }
   const rows = DEMOS.filter((d) => d.map === mapId && d.category === cat).sort(
     (a, b) => demoInstant(a) - demoInstant(b) || a.id - b.id
   );
   if (!rows.length) {
-    box.innerHTML = '<div class="panel empty-state">该地图 + 阵容暂无记录</div>';
+    box.innerHTML = `<div class="panel empty-state">${L("该地图 + 阵容暂无记录", "No records for this map + category")}</div>`;
     return;
   }
   const map = mapById(mapId);
-  let html = `<div class="panel"><h2>${esc(map.name)} · ${esc(catLabel(cat))}（${rows.length} 条）</h2>`;
-  html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
+  let html = `<div class="panel"><h2>${esc(map.name)} · ${esc(catLabel(cat))}${L(`（${rows.length} 条）`, ` (${rows.length} records)`)}</h2>`;
+  html += `<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>${L("玩家", "Player")}</th><th class="num">${L("最终时间", "Time")}</th><th class="num">SI/min</th><th>${L("日期", "Date")}</th><th>${L("下载", "Download")}</th></tr></thead><tbody>`;
   rows.forEach((d, i) => {
     html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
     html += `<td class="rank">${i + 1}</td>`;
@@ -739,7 +815,7 @@ function renderHonours() {
   }
   const box = $("#honourContent");
   if (!best.size) {
-    box.innerHTML = '<div class="panel empty-state">暂无记录</div>';
+    box.innerHTML = `<div class="panel empty-state">${L("暂无记录", "No records")}</div>`;
     return;
   }
   let maxSecs = 0;
@@ -756,10 +832,10 @@ function renderHonours() {
     const list = buckets.get(b);
     if (!list || !list.length) continue;
     list.sort((a, z) => z.secs - a.secs);
-    const title = b === 0 ? "10 分钟以下" : `${b}s（${b}~${b + 9} 分钟）`;
+    const title = b === 0 ? L("10 分钟以下", "Under 10 minutes") : L(`${b}s（${b}~${b + 9} 分钟）`, `${b}s (${b}–${b + 9} min)`);
     html += `<div class="panel"><h3>${esc(title)}</h3><div class="kv">`;
     for (const x of list) {
-      html += `<div class="item"><a class="player-link" href="#player=${encodeURIComponent(x.steam)}" data-player="${esc(x.steam)}">${esc(x.name)}</a> <span class="muted">最高 ${esc(secondsToTimeStr(x.secs))}</span></div>`;
+      html += `<div class="item"><a class="player-link" href="#player=${encodeURIComponent(x.steam)}" data-player="${esc(x.steam)}">${esc(x.name)}</a> <span class="muted">${L("最高", "Best")} ${esc(secondsToTimeStr(x.secs))}</span></div>`;
     }
     html += `</div></div>`;
   }
@@ -782,16 +858,16 @@ const SERVERS = [
   {
     name: "CSS Nanjing 1",
     region: "Asia & Oceania",
-    mode: "Survival（生还者）/ SourceTV 录制",
-    desc: "中文生还者服务器，官方规则服。demo 由服务器自动录制并归档到本站。",
+    mode: "Survival / SourceTV recording",
+    desc: "Chinese survival server (official rules server). Demos are recorded by the server and archived here.",
     archive: "https://pan.baidu.com/s/1EnM_bTsLyXhV2burmiPs0w",
     archivePwd: "1111"
   },
   {
     name: "CSS Nanjing 2",
     region: "Asia & Oceania",
-    mode: "Survival（生还者）/ SourceTV 录制",
-    desc: "中文生还者服务器。demo 由服务器自动录制并归档到本站。",
+    mode: "Survival / SourceTV recording",
+    desc: "Chinese survival server. Demos are recorded by the server and archived here.",
     archive: "https://pan.baidu.com/s/1EDePdJ88vcOPUKezfhO38A",
     archivePwd: "1111"
   }
@@ -801,15 +877,15 @@ function renderServers() {
   let html = "";
   for (const s of SERVERS) {
     html += `<div class="panel"><h2>${esc(s.name)}</h2><div class="kv">`;
-    html += `<div class="item">地区：<b>${esc(s.region)}</b></div>`;
-    html += `<div class="item">模式：<b>${esc(s.mode)}</b></div>`;
-    html += `<div class="item">说明：${esc(s.desc)}</div>`;
+    html += `<div class="item">${L("地区", "Region")}：<b>${esc(s.region)}</b></div>`;
+    html += `<div class="item">${L("模式", "Mode")}：<b>${esc(s.mode)}</b></div>`;
+    html += `<div class="item">${L("说明", "Description")}：${esc(s.desc)}</div>`;
     if (s.archive) {
-      html += `<div class="item">网盘存档：<a href="${esc(s.archive)}" target="_blank" rel="noopener">${esc(s.archive)}</a>（提取码 ${esc(s.archivePwd || "")}）</div>`;
+      html += `<div class="item">${L("网盘存档", "Baidu Netdisk archive")}：<a href="${esc(s.archive)}" target="_blank" rel="noopener">${esc(s.archive)}</a>${L(`（提取码 ${esc(s.archivePwd || "")}）`, ` (code: ${esc(s.archivePwd || "")})`)}</div>`;
     }
     html += `</div></div>`;
   }
-  $("#serverList").innerHTML = html || '<div class="panel empty-state">暂无服务器</div>';
+  $("#serverList").innerHTML = html || `<div class="panel empty-state">${L("暂无服务器", "No servers")}</div>`;
 }
 
 /* ===================== 玩家页（HLTV 风格资料卡） ===================== */
@@ -907,14 +983,14 @@ function playerAbilityRaw(steam64, cat) {
 }
 
 const ABILITY_META = [
-  ["firepower", "火力", "平均每分钟命中（Hit/min）"],
-  ["precision", "精准", "平均命中率"],
-  ["headshot", "爆头", "平均爆头率"],
-  ["survival", "生存", "平均存活时长"],
-  ["support", "支援", "给队友治疗/药/电击 + 解控救援（每场次数）"],
-  ["utility", "投掷", "投掷物使用量"],
-  ["form", "状态", "个人平均每分钟特感击杀（SI/min）"],
-  ["steady", "稳健", "平均每分钟掉血量（越少越好）"],
+  ["firepower", "火力", "平均每分钟命中（Hit/min）", "Firepower", "Average hits per minute (Hit/min)"],
+  ["precision", "精准", "平均命中率", "Precision", "Average accuracy"],
+  ["headshot", "爆头", "平均爆头率", "Headshot", "Average headshot rate"],
+  ["survival", "生存", "平均存活时长", "Survival", "Average survival time"],
+  ["support", "支援", "给队友治疗/药/电击 + 解控救援（每场次数）", "Support", "Heals / pills / defibs for teammates + control rescues (per game)"],
+  ["utility", "投掷", "投掷物使用量", "Utility", "Throwables used"],
+  ["form", "状态", "个人平均每分钟特感击杀（SI/min）", "Form", "Personal special infected kills per minute (SI/min)"],
+  ["steady", "稳健", "平均每分钟掉血量（越少越好）", "Steady", "Average damage taken per minute (lower is better)"],
 ];
 
 // 能力条实际值格式化 + 全站最大/最小值（条宽与评分用；按阵容类别分别统计）
@@ -950,9 +1026,9 @@ function fmtAbility(key, v) {
     case "firepower": return v.toFixed(1) + " /min";
     case "precision": return v.toFixed(1) + "%";
     case "headshot": return v.toFixed(2) + "%";
-    case "survival": return fmtNum(v / 60) + " 分钟";
-    case "support": return v.toFixed(2) + " 次/场";
-    case "utility": return v.toFixed(2) + " 个/场";
+    case "survival": return fmtNum(v / 60) + L(" 分钟", " min");
+    case "support": return v.toFixed(2) + L(" 次/场", " /game");
+    case "utility": return v.toFixed(2) + L(" 个/场", " /game");
     case "form": return v.toFixed(2) + " SI/min";
     case "steady": return Math.round(v) + " HP/min";
     default: return fmtNum(v);
@@ -989,14 +1065,15 @@ function abilityRadarSvg(steam64, cat) {
   const ab = playerAbilityRaw(steam64, cat);
   const max = abilityMax(cat);
   const min = abilityMin(cat);
-  const items = ABILITY_META.map(([key, label]) => {
+  const items = ABILITY_META.map(([key, zhLabel, , enLabel]) => {
+    const label = L(zhLabel, enLabel);
     const v = ab ? ab[key] : null;
     const score = v == null ? 0 : abilityScore(key, v, min[key], max[key]);
     return { key, label, score };
   });
   const n = items.length;
   const cx = 180, cy = 160, R = 118;
-  let s = `<svg viewBox="0 0 360 330" class="radar-svg" role="img" aria-label="能力雷达图">`;
+  let s = `<svg viewBox="0 0 360 330" class="radar-svg" role="img" aria-label="${esc(L("能力雷达图", "Ability radar chart"))}">`;
   for (let ring = 1; ring <= 4; ring++) {
     const r = (R * ring) / 4;
     const pts = [];
@@ -1030,7 +1107,8 @@ function abilityCardsHtml(steam64, cat) {
   const max = abilityMax(cat);
   const min = abilityMin(cat);
   let html = `<div class="ability-cards">`;
-  for (const [key, label, desc] of ABILITY_META) {
+  for (const [key, zhLabel, zhDesc, enLabel, enDesc] of ABILITY_META) {
+    const label = L(zhLabel, enLabel), desc = L(zhDesc, enDesc);
     const v = ab ? ab[key] : null;
     const score = abilityScore(key, v, min[key], max[key]);
     const noData = score == null;
@@ -1069,7 +1147,8 @@ function renderAbilities() {
   const players = playerIndex()
     .map((p) => ({ steam: p.steam, name: p.name, a: playerAbilityRaw(p.steam, cat) }))
     .filter((p) => p.a && p.a.n >= ABILITY_MIN_GAMES);
-  box.innerHTML = ABILITY_META.map(([key, label, desc]) => {
+  box.innerHTML = ABILITY_META.map(([key, zhLabel, zhDesc, enLabel, enDesc]) => {
+    const label = L(zhLabel, enLabel), desc = L(zhDesc, enDesc);
     const valid = players.filter((p) => p.a[key] != null);
     const rows = valid
       .slice()
@@ -1077,10 +1156,10 @@ function renderAbilities() {
       .slice(0, 10);
     const list = rows.length
       ? rows.map((p, i) =>
-        `<li class="ar-row"><span class="ar-rank">${i + 1}</span><a class="ar-name" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a><span class="ar-games">${p.a.n || 0} 场</span><span class="ar-val">${esc(fmtAbility(key, p.a[key]))}</span></li>`
+        `<li class="ar-row"><span class="ar-rank">${i + 1}</span><a class="ar-name" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a><span class="ar-games">${p.a.n || 0} ${L("场", "games")}</span><span class="ar-val">${esc(fmtAbility(key, p.a[key]))}</span></li>`
       ).join("")
-      : `<li class="ar-row muted">该类别暂无满足 ${ABILITY_MIN_GAMES} 场门槛的玩家</li>`;
-    return `<div class="ar-card"><div class="ar-head"><div class="ar-head-row"><a class="ar-title-link" href="#ability=${key}" data-ability="${esc(key)}" title="查看${esc(label)}完整榜单">${esc(label)}</a><a class="ar-more" href="#ability=${key}" data-ability="${esc(key)}">完整榜单 →</a></div><span class="ar-desc">${esc(desc)}</span></div><ol class="ar-list">${list}</ol><div class="ar-foot">${esc(catLabel(cat))} · 共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据）</div></div>`;
+      : `<li class="ar-row muted">${L(`该类别暂无满足 ${ABILITY_MIN_GAMES} 场门槛的玩家`, `No players with at least ${ABILITY_MIN_GAMES} games in this category`)}</li>`;
+    return `<div class="ar-card"><div class="ar-head"><div class="ar-head-row"><a class="ar-title-link" href="#ability=${key}" data-ability="${esc(key)}" title="${esc(L(`查看${label}完整榜单`, `View full ${label} ranking`))}">${esc(label)}</a><a class="ar-more" href="#ability=${key}" data-ability="${esc(key)}">${L("完整榜单 →", "Full ranking →")}</a></div><span class="ar-desc">${esc(desc)}</span></div><ol class="ar-list">${list}</ol><div class="ar-foot">${esc(catLabel(cat))} · ${L(`共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据）`, `${valid.length} ranked players (${ABILITY_MIN_GAMES}+ games with data)`)}</div></div>`;
   }).join("");
 }
 
@@ -1090,10 +1169,10 @@ function renderAbilityDetail(key) {
   if (!box) return;
   const meta = ABILITY_META.find((x) => x[0] === key);
   if (!meta) {
-    box.innerHTML = '<div class="panel empty-state">未知能力</div>';
+    box.innerHTML = `<div class="panel empty-state">${L("未知能力", "Unknown ability")}</div>`;
     return;
   }
-  const label = meta[1], desc = meta[2];
+  const label = L(meta[1], meta[3]), desc = L(meta[2], meta[4]);
   const cat = abilityCat;
   const players = playerIndex()
     .map((p) => ({ steam: p.steam, name: p.name, a: playerAbilityRaw(p.steam, cat) }))
@@ -1104,17 +1183,17 @@ function renderAbilityDetail(key) {
   const avgs = abilityAvg(cat);
   const avgVal = avgs[key];
 
-  let html = `<h1 class="page-title">${esc(label)}排行榜 · ${esc(catLabel(cat))}</h1>`;
+  let html = `<h1 class="page-title">${esc(label)} ${L("排行榜", "Ranking")} · ${esc(catLabel(cat))}</h1>`;
   html += `<div class="lb-tabs" id="abilityDetailTabs">${abilityCatTabsHtml()}</div>`;
-  html += `<p class="page-desc">${esc(desc)}　${esc(catLabel(cat))}类别共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据；按该类别生涯平均，${reverse ? "越低越好" : "越高越好"}）。全站平均：<b>${esc(fmtAbility(key, avgVal))}</b></p>`;
+  html += `<p class="page-desc">${esc(desc)}　${esc(L(`${catLabel(cat)}类别共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据；按该类别生涯平均，${reverse ? "越低越好" : "越高越好"}）。全站平均：`, `${valid.length} ranked players in ${catLabel(cat)} (${ABILITY_MIN_GAMES}+ games with data; category average, ${reverse ? "lower is better" : "higher is better"}). Site average: `))}<b>${esc(fmtAbility(key, avgVal))}</b></p>`;
   if (!valid.length) {
-    html += `<div class="panel empty-state">该类别暂无满足 ${ABILITY_MIN_GAMES} 场门槛的玩家</div>`;
+    html += `<div class="panel empty-state">${L(`该类别暂无满足 ${ABILITY_MIN_GAMES} 场门槛的玩家`, `No players with at least ${ABILITY_MIN_GAMES} games in this category`)}</div>`;
     box.innerHTML = html;
     const tabs = $("#abilityDetailTabs");
     if (tabs) bindAbilityCatTabs(tabs, () => renderAbilityDetail(key));
     return;
   }
-  html += `<div class="panel"><div class="table-wrap"><table><thead><tr><th class="num">#</th><th>玩家</th><th class="num">场次</th><th class="num">${esc(label)}</th></tr></thead><tbody>`;
+  html += `<div class="panel"><div class="table-wrap"><table><thead><tr><th class="num">#</th><th>${L("玩家", "Player")}</th><th class="num">${L("场次", "Games")}</th><th class="num">${esc(label)}</th></tr></thead><tbody>`;
   for (let i = 0; i < valid.length; i++) {
     const p = valid[i];
     html += `<tr><td class="num">${i + 1}</td><td><a class="player-link" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a></td><td class="num">${p.a.n || 0}</td><td class="num">${esc(fmtAbility(key, p.a[key]))}</td></tr>`;
@@ -1157,7 +1236,7 @@ function abilityPercentile(steam64) {
 // 玩家页（资料卡 + 页签），点击玩家名和「玩家统计」页共用
 function renderPlayerProfile(box, steam64, tab = "profile") {
   const p = playerIndex().find((x) => x.steam === steam64);
-  if (!p) { box.innerHTML = '<div class="panel empty-state">没有找到该玩家的记录</div>'; return; }
+  if (!p) { box.innerHTML = `<div class="panel empty-state">${L("没有找到该玩家的记录", "No records found for this player")}</div>`; return; }
   playerProfileTab = { steam: steam64, tab: tab };
   const recs = p.recs.slice().sort((a, b) => demoInstant(b) - demoInstant(a) || b.id - a.id);
   const catOrder = ["full-team", "trio", "duo", "solo"];
@@ -1178,29 +1257,29 @@ function renderPlayerProfile(box, steam64, tab = "profile") {
   html += `<div class="player-card">`;
   html += avatarHtml(steam64, name);
   html += `<div class="player-card-main">`;
-  html += `<div class="player-name-row"><h1>${esc(name)}</h1><a class="btn ghost" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">Steam 主页</a></div>`;
+  html += `<div class="player-name-row"><h1>${esc(name)}</h1><a class="btn ghost" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">${L("Steam 主页", "Steam Profile")}</a></div>`;
   html += `<div class="player-meta-grid">`;
-  html += `<div class="pm"><span>总场次</span><b>${recs.length}</b></div>`;
-  html += `<div class="pm"><span>最高成绩</span><b class="time">${bestRec ? esc(bestRec.time) : "-"}</b></div>`;
-  html += `<div class="pm"><span>荣誉段位</span><b>${tier ? tier.medal + " " + tier.label : "-"}</b></div>`;
-  html += `<div class="pm"><span>全站排名</span><b>${rank ? "#" + rank : "-"}</b></div>`;
-  html += `<div class="pm"><span>参与地图</span><b>${new Set(recs.map((d) => d.map)).size}</b></div>`;
-  html += `<div class="pm"><span>最近活跃</span><b>${esc(formatDateTime(recs[0]))}</b></div>`;
+  html += `<div class="pm"><span>${L("总场次", "Games")}</span><b>${recs.length}</b></div>`;
+  html += `<div class="pm"><span>${L("最高成绩", "Best time")}</span><b class="time">${bestRec ? esc(bestRec.time) : "-"}</b></div>`;
+  html += `<div class="pm"><span>${L("荣誉段位", "Honour tier")}</span><b>${tier ? tier.medal + " " + tier.label : "-"}</b></div>`;
+  html += `<div class="pm"><span>${L("全站排名", "Site rank")}</span><b>${rank ? "#" + rank : "-"}</b></div>`;
+  html += `<div class="pm"><span>${L("参与地图", "Maps played")}</span><b>${new Set(recs.map((d) => d.map)).size}</b></div>`;
+  html += `<div class="pm"><span>${L("最近活跃", "Last active")}</span><b>${esc(formatDateTime(recs[0]))}</b></div>`;
   html += `</div></div>`;
   html += `<div class="player-badges">`;
-  if (tier) html += `<div class="pbadge ${tier.cls}" title="最高成绩 ${tier.label} 段">${tier.medal}<span>${tier.label}</span></div>`;
+  if (tier) html += `<div class="pbadge ${tier.cls}" title="${esc(L(`最高成绩 ${tier.label} 段`, `Best time: ${tier.label} tier`))}">${tier.medal}<span>${tier.label}</span></div>`;
   for (const cat of catOrder) {
     const b = bestByCat[cat];
     if (!b) continue;
     const t = rankTier(b.secs);
-    html += `<div class="pbadge ${t.cls}" title="${esc(catLabel(cat))}最佳 ${esc(b.d.time)}">${t.medal}<span>${esc(catLabel(cat))} ${t.label}</span></div>`;
+    html += `<div class="pbadge ${t.cls}" title="${esc(L(`${catLabel(cat)}最佳 ${b.d.time}`, `${catLabel(cat)} best ${b.d.time}`))}">${t.medal}<span>${esc(catLabel(cat))} ${t.label}</span></div>`;
   }
   html += `</div></div>`;
   // 页签
   html += `<div class="player-tabs">`;
-  html += `<button class="ptab ${tab === "profile" ? "active" : ""}" data-ptab="profile">资料</button>`;
-  html += `<button class="ptab ${tab === "stats" ? "active" : ""}" data-ptab="stats">统计</button>`;
-  html += `<button class="ptab ${tab === "records" ? "active" : ""}" data-ptab="records">记录</button>`;
+  html += `<button class="ptab ${tab === "profile" ? "active" : ""}" data-ptab="profile">${L("资料", "Profile")}</button>`;
+  html += `<button class="ptab ${tab === "stats" ? "active" : ""}" data-ptab="stats">${L("统计", "Stats")}</button>`;
+  html += `<button class="ptab ${tab === "records" ? "active" : ""}" data-ptab="records">${L("记录", "Records")}</button>`;
   html += `</div>`;
   html += `<div id="playerTabBody">${playerTabHtml(steam64, tab, recs)}</div>`;
   box.innerHTML = html;
@@ -1235,7 +1314,7 @@ function playerTabHtml(steam64, tab, recs) {
   const catOrder = ["full-team", "trio", "duo", "solo"];
   if (tab === "stats") return playerStatsHtml(steam64, recs, playerStatsCat);
   if (tab === "records") {
-    let html = `<div class="panel"><h3>全部记录（${recs.length}）</h3><div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>日期</th><th>地图</th><th>阵容</th><th class="num">最终时间</th><th class="num">SI/min</th><th>下载</th></tr></thead><tbody>`;
+    let html = `<div class="panel"><h3>${L(`全部记录（${recs.length}）`, `All records (${recs.length})`)}</h3><div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>${L("日期", "Date")}</th><th>${L("地图", "Map")}</th><th>${L("阵容", "Category")}</th><th class="num">${L("最终时间", "Time")}</th><th class="num">SI/min</th><th>${L("下载", "Download")}</th></tr></thead><tbody>`;
     recs.forEach((d, i) => {
       const m = mapById(d.map);
       html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer"><td class="rank">${i + 1}</td><td>${formatDate(d.date)}</td><td>${esc(m.name)}</td><td>${esc(catLabel(d.category))}</td><td class="num time">${esc(d.time)}</td><td class="num">${fmtNum(d.siMin)}</td><td>${downloadCell(d)}</td></tr>`;
@@ -1254,23 +1333,23 @@ function playerTabHtml(steam64, tab, recs) {
   }
   const maps = [...bestByMap.entries()].sort((a, b) => b[1].secs - a[1].secs);
   let html = `<div class="player-two-col">`;
-  html += `<div class="panel"><h3>各阵容最佳</h3><div class="kv">`;
+  html += `<div class="panel"><h3>${L("各阵容最佳", "Best per category")}</h3><div class="kv">`;
   let anyCat = false;
   for (const cat of catOrder) {
     const b = bestByCat[cat];
     if (!b) continue;
     anyCat = true;
-    html += `<div class="item">${esc(catLabel(cat))}：<b class="time">${esc(b.d.time)}</b> <span class="muted">（${esc(mapById(b.d.map).name)} · ${formatDate(b.d.date)}）</span></div>`;
+    html += `<div class="item">${esc(catLabel(cat))}：<b class="time">${esc(b.d.time)}</b> <span class="muted">${L(`（${esc(mapById(b.d.map).name)} · ${formatDate(b.d.date)}）`, ` (${esc(mapById(b.d.map).name)} · ${formatDate(b.d.date)})`)}</span></div>`;
   }
-  if (!anyCat) html += '<div class="item muted">暂无</div>';
+  if (!anyCat) html += `<div class="item muted">${L("暂无", "None")}</div>`;
   html += `</div></div>`;
-  html += `<div class="panel recent-panel"><h3>最近比赛</h3><div class="recent-list">`;
+  html += `<div class="panel recent-panel"><h3>${L("最近比赛", "Recent games")}</h3><div class="recent-list">`;
   for (const d of recs.slice(0, 10)) {
     const m = mapById(d.map);
     html += `<div class="recent-row" data-id="${d.id}"><span class="rm-time">${esc(d.time)}</span><span class="rm-map">${esc(m.name)}</span><span class="rm-cat">${esc(catLabel(d.category))}</span><span class="rm-date">${esc(formatDate(d.date))}</span></div>`;
   }
   html += `</div></div></div>`;
-  html += `<div class="panel"><h3>各地图最佳</h3><div class="table-wrap"><table><thead><tr><th>地图</th><th class="num">最佳时间</th><th>阵容</th><th>日期</th></tr></thead><tbody>`;
+  html += `<div class="panel"><h3>${L("各地图最佳", "Best per map")}</h3><div class="table-wrap"><table><thead><tr><th>${L("地图", "Map")}</th><th class="num">${L("最佳时间", "Best time")}</th><th>${L("阵容", "Category")}</th><th>${L("日期", "Date")}</th></tr></thead><tbody>`;
   for (const [mapId, b] of maps) {
     const m = mapById(mapId);
     html += `<tr><td><a class="map-link" href="#map=${encodeURIComponent(mapId)}" data-map="${esc(mapId)}">${esc(m.name)}</a></td><td class="num time">${esc(b.d.time)}</td><td>${esc(catLabel(b.d.category))}</td><td>${formatDate(b.d.date)}</td></tr>`;
@@ -1286,10 +1365,10 @@ function playerStatsHtml(steam64, recs, cat) {
   for (const d of recs) catCount[d.category] = (catCount[d.category] || 0) + 1;
   const use = cat ? recs.filter((d) => d.category === cat) : recs;
   let html = `<div class="lb-tabs" id="playerStatsCats">` + ABILITY_CATS.map((c) =>
-    `<button class="tab ${c === cat ? "active" : ""}" data-stats-cat="${esc(c)}">${esc(catLabel(c))} · ${catCount[c] || 0} 场</button>`
+    `<button class="tab ${c === cat ? "active" : ""}" data-stats-cat="${esc(c)}">${esc(catLabel(c))} · ${catCount[c] || 0} ${L("场", "games")}</button>`
   ).join("") + `</div>`;
   if (!use.length) {
-    return html + `<div class="panel empty-state">${esc(catLabel(cat))}暂无记录（该玩家没有这个阵容的有 demo 记录）</div>`;
+    return html + `<div class="panel empty-state">${L(`${catLabel(cat)}暂无记录（该玩家没有这个阵容的有 demo 记录）`, `No ${catLabel(cat)} records (no demo games in this category)`)}</div>`;
   }
   const ab = playerAbilityRaw(steam64, cat);
   const max = abilityMax(cat);
@@ -1303,20 +1382,21 @@ function playerStatsHtml(steam64, recs, cat) {
     const r = key === "steady" ? (100 * (max[key] - v)) / span : (100 * (v - min[key])) / span;
     return Math.max(0, Math.min(100, r));
   };
-  html += `<div class="panel"><h3>能力（实际数据）</h3><div class="ability-list">`;
-  for (const [key, label, desc] of ABILITY_META) {
+  html += `<div class="panel"><h3>${L("能力（实际数据）", "Abilities (raw values)")}</h3><div class="ability-list">`;
+  for (const [key, zhLabel, zhDesc, enLabel, enDesc] of ABILITY_META) {
+    const label = L(zhLabel, enLabel), desc = L(zhDesc, enDesc);
     const v = ab ? ab[key] : null;
     const ratio = toRatio(key, v);
     const avg = avgs[key] || 0;
     const avgRatio = toRatio(key, avg);
-    html += `<div class="ability-row" title="${esc(desc)}　全站平均：${esc(fmtAbility(key, avg))}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${ratio}%"></div><i class="ability-avg" style="left:${avgRatio}%"></i></div><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
+    html += `<div class="ability-row" title="${esc(desc)} ${L("全站平均", "Site average")}：${esc(fmtAbility(key, avg))}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${ratio}%"></div><i class="ability-avg" style="left:${avgRatio}%"></i></div><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
   }
-  html += `</div><div class="ability-legend">竖线 = 全站玩家平均值（对照标准）</div></div>`;
+  html += `</div><div class="ability-legend">${L("竖线 = 全站玩家平均值（对照标准）", "White line = site average (reference)")}</div></div>`;
 
   // 能力雷达图（参考对战资料五边形/多边形）
-  html += `<div class="panel"><h3>能力雷达图</h3><div class="radar-wrap">${abilityRadarSvg(steam64, cat)}</div><div class="ability-legend">各轴 0-100 分（以全站最好玩家为基准）</div></div>`;
+  html += `<div class="panel"><h3>${L("能力雷达图", "Ability radar")}</h3><div class="radar-wrap">${abilityRadarSvg(steam64, cat)}</div><div class="ability-legend">${L("各轴 0-100 分（以全站最好玩家为基准）", "Each axis 0–100 (best player on this site = 100)")}</div></div>`;
   // 能力卡片（参考统计卡：图标 + 名称 + 分数/100）
-  html += `<div class="panel"><h3>能力卡片（0-100 分）</h3>${abilityCardsHtml(steam64, cat)}</div>`;
+  html += `<div class="panel"><h3>${L("能力卡片（0-100 分）", "Ability cards (0–100)")}</h3>${abilityCardsHtml(steam64, cat)}</div>`;
 
   let nValid = 0, totalAlive = 0, siMinSum = 0, siMinMax = 0, accSum = 0, accCnt = 0, hsSum = 0, hsCnt = 0;
   let ffGiven = 0, ffTaken = 0;
@@ -1345,14 +1425,14 @@ function playerStatsHtml(steam64, recs, cat) {
     if (secs > bestSecs) { bestSecs = secs; bestRec = d; }
   }
   const rankBand = bestSecs > 0 ? Math.floor(bestSecs / 600) * 10 : null;
-  html += `<div class="panel"><h3>详细数据</h3><div class="kv">`;
-  html += `<div class="item">参与记录：<b>${nValid}</b> 条</div>`;
-  html += `<div class="item">总存活时长：<b>${secondsToTimeStr(totalAlive)}</b></div>`;
-  html += `<div class="item">平均 SI/min：<b>${fmtNum(siMinSum / Math.max(nValid, 1))}</b>　最高 SI/min：<b>${fmtNum(siMinMax)}</b></div>`;
-  if (bestRec) html += `<div class="item">最高成绩：<b class="time">${esc(bestRec.time)}</b>（${esc(catLabel(bestRec.category))} · ${esc(mapById(bestRec.map).name)}）</div>`;
-  if (rankBand !== null) html += `<div class="item">荣誉段位：<b>${rankBand === 0 ? "10 分钟以下" : rankBand + "s 段（" + rankBand + "~" + (rankBand + 9) + " 分钟）"}</b></div>`;
-  html += `<div class="item">平均命中率：<b>${accCnt ? fmtNum(accSum / accCnt) : "-"}%</b>　平均爆头率：<b>${hsCnt ? fmtNum(hsSum / hsCnt) : "-"}%</b></div>`;
-  html += `<div class="item">友伤：造成 <b>${ffGiven}</b>　承受 <b>${ffTaken}</b></div>`;
+  html += `<div class="panel"><h3>${L("详细数据", "Detailed stats")}</h3><div class="kv">`;
+  html += `<div class="item">${L("参与记录", "Games played")}：<b>${nValid}</b> ${L("条", "records")}</div>`;
+  html += `<div class="item">${L("总存活时长", "Total survival time")}：<b>${secondsToTimeStr(totalAlive)}</b></div>`;
+  html += `<div class="item">${L("平均 SI/min", "Average SI/min")}：<b>${fmtNum(siMinSum / Math.max(nValid, 1))}</b>　${L("最高 SI/min", "Best SI/min")}：<b>${fmtNum(siMinMax)}</b></div>`;
+  if (bestRec) html += `<div class="item">${L("最高成绩", "Best time")}：<b class="time">${esc(bestRec.time)}</b>${L(`（${esc(catLabel(bestRec.category))} · ${esc(mapById(bestRec.map).name)}）`, ` (${esc(catLabel(bestRec.category))} · ${esc(mapById(bestRec.map).name)})`)}</div>`;
+  if (rankBand !== null) html += `<div class="item">${L("荣誉段位", "Honour tier")}：<b>${rankBand === 0 ? L("10 分钟以下", "Under 10 min") : L(rankBand + "s 段（" + rankBand + "~" + (rankBand + 9) + " 分钟）", rankBand + "s tier (" + rankBand + "–" + (rankBand + 9) + " min)")}</b></div>`;
+  html += `<div class="item">${L("平均命中率", "Average accuracy")}：<b>${accCnt ? fmtNum(accSum / accCnt) : "-"}%</b>　${L("平均爆头率", "Average headshot rate")}：<b>${hsCnt ? fmtNum(hsSum / hsCnt) : "-"}%</b></div>`;
+  html += `<div class="item">${L("友伤", "Friendly fire")}：${L("造成", "dealt")} <b>${ffGiven}</b>　${L("承受", "taken")} <b>${ffTaken}</b></div>`;
   html += `</div></div>`;
 
   // 敌怪击杀（有 kills 数据的场次）
@@ -1370,10 +1450,10 @@ function playerStatsHtml(steam64, recs, cat) {
     for (const key of ["hunter", "smoker", "boomer", "charger", "jockey", "spitter", "si", "common", "tank", "total"]) killTotals[key] += k[key] || 0;
   }
   if (killRecs) {
-    html += `<div class="panel"><h3>敌怪击杀（${killRecs} 场有数据）</h3><div class="kv">`;
-    html += `<div class="item">特感击杀：<b>${killTotals.si}</b>　小僵尸击杀：<b>${killTotals.common}</b>　坦克击杀：<b>${killTotals.tank}</b></div>`;
-    html += `<div class="item">总击杀：<b>${killTotals.total}</b>　平均每场 <b>${fmtNum(killTotals.total / killRecs)}</b></div>`;
-    html += `<div class="item">累计对坦克造成的伤害：<b>${tankDmgTotal.toLocaleString()}</b>（平均每场 ${fmtNum(tankDmgTotal / Math.max(use.length, 1))}）</div>`;
+    html += `<div class="panel"><h3>${L(`敌怪击杀（${killRecs} 场有数据）`, `Kills (${killRecs} games with data)`)}</h3><div class="kv">`;
+    html += `<div class="item">${L("特感击杀", "SI kills")}：<b>${killTotals.si}</b>　${L("小僵尸击杀", "Common kills")}：<b>${killTotals.common}</b>　${L("坦克击杀", "Tank kills")}：<b>${killTotals.tank}</b></div>`;
+    html += `<div class="item">${L("总击杀", "Total kills")}：<b>${killTotals.total}</b>　${L("平均每场", "Average per game")} <b>${fmtNum(killTotals.total / killRecs)}</b></div>`;
+    html += `<div class="item">${L("累计对坦克造成的伤害", "Total damage to tanks")}：<b>${tankDmgTotal.toLocaleString()}</b>${L(`（平均每场 ${fmtNum(tankDmgTotal / Math.max(use.length, 1))}）`, ` (avg ${fmtNum(tankDmgTotal / Math.max(use.length, 1))} per game)`)}</div>`;
     html += `<div class="item">Hunter <b>${killTotals.hunter}</b>　Smoker <b>${killTotals.smoker}</b>　Boomer <b>${killTotals.boomer}</b></div>`;
     html += `<div class="item">Charger <b>${killTotals.charger}</b>　Jockey <b>${killTotals.jockey}</b>　Spitter <b>${killTotals.spitter}</b></div>`;
     html += `</div></div>`;
@@ -1421,33 +1501,33 @@ function playerStatsHtml(steam64, recs, cat) {
     }
   }
   if (evStat.healMate || evStat.healed || evStat.incap || evStat.revive || evStat.thirdstrike || evStat.death || evStat.rescueMate || evStat.controlled) {
-    html += `<div class="panel"><h3>事件统计（累计）</h3><div class="kv">`;
-    html += `<div class="item">救起队友：<b>${evStat.reviveRescue}</b> 次　被队友救起：<b>${evStat.reviveGot}</b> 次</div>`;
-    html += `<div class="item">解控救援：<b>${evStat.rescueMate}</b> 次　被控制：<b>${evStat.controlled}</b> 次（被救出 ${evStat.rescued}）</div>`;
-    html += `<div class="item">治疗队友：<b>${evStat.healMate}</b> 次　被队友治疗：<b>${evStat.healed}</b> 次</div>`;
-    html += `<div class="item">给队友药：<b>${evStat.givePill}</b> 次　被给药：<b>${evStat.gotPill}</b> 次</div>`;
-    html += `<div class="item">电击复活队友：<b>${evStat.defib}</b> 次　被电击复活：<b>${evStat.gotDefib}</b> 次</div>`;
-    html += `<div class="item">倒地：<b>${evStat.incap}</b> 次　被救起：<b>${evStat.revive}</b> 次　三倒：<b>${evStat.thirdstrike}</b> 次</div>`;
-    html += `<div class="item">死亡：<b>${evStat.death}</b> 次${evStat.botTakeover ? `　BOT 接管：<b>${evStat.botTakeover}</b> 次` : ""}</div>`;
+    html += `<div class="panel"><h3>${L("事件统计（累计）", "Event stats (total)")}</h3><div class="kv">`;
+    html += `<div class="item">${L("救起队友", "Teammates revived")}：<b>${evStat.reviveRescue}</b> ${L("次", "times")}　${L("被队友救起", "Revived by teammates")}：<b>${evStat.reviveGot}</b> ${L("次", "times")}</div>`;
+    html += `<div class="item">${L("解控救援", "Control rescues")}：<b>${evStat.rescueMate}</b> ${L("次", "times")}　${L("被控制", "Times controlled")}：<b>${evStat.controlled}</b> ${L("次", "times")}${L(`（被救出 ${evStat.rescued}）`, ` (rescued ${evStat.rescued})`)}</div>`;
+    html += `<div class="item">${L("治疗队友", "Teammates healed")}：<b>${evStat.healMate}</b> ${L("次", "times")}　${L("被队友治疗", "Healed by teammates")}：<b>${evStat.healed}</b> ${L("次", "times")}</div>`;
+    html += `<div class="item">${L("给队友药", "Pills given")}：<b>${evStat.givePill}</b> ${L("次", "times")}　${L("被给药", "Pills received")}：<b>${evStat.gotPill}</b> ${L("次", "times")}</div>`;
+    html += `<div class="item">${L("电击复活队友", "Teammates defibbed")}：<b>${evStat.defib}</b> ${L("次", "times")}　${L("被电击复活", "Defibbed by teammates")}：<b>${evStat.gotDefib}</b> ${L("次", "times")}</div>`;
+    html += `<div class="item">${L("倒地", "Incapacitated")}：<b>${evStat.incap}</b> ${L("次", "times")}　${L("被救起", "Revived")}：<b>${evStat.revive}</b> ${L("次", "times")}　${L("三倒", "Third strike")}：<b>${evStat.thirdstrike}</b> ${L("次", "times")}</div>`;
+    html += `<div class="item">${L("死亡", "Deaths")}：<b>${evStat.death}</b> ${L("次", "times")}${evStat.botTakeover ? `　${L("BOT 接管", "BOT takeovers")}：<b>${evStat.botTakeover}</b> ${L("次", "times")}` : ""}</div>`;
     html += `</div></div>`;
   }
 
   const cats = ["full-team", "trio", "duo", "solo"].filter((c) => catCount[c]);
   if (cats.length) {
-    html += `<div class="panel"><h3>阵容分布</h3><div class="kv">`;
-    for (const c of cats) html += `<div class="item">${esc(catLabel(c))}：<b>${catCount[c]}</b> 场</div>`;
+    html += `<div class="panel"><h3>${L("阵容分布", "Category distribution")}</h3><div class="kv">`;
+    for (const c of cats) html += `<div class="item">${esc(catLabel(c))}：<b>${catCount[c]}</b> ${L("场", "games")}</div>`;
     html += `</div></div>`;
   }
-  html += `<div class="panel"><h3>物品 / 投掷物使用</h3><div class="kv">`;
-  html += `<div class="item">医疗包：<b>${med.kits}</b>　药丸：<b>${med.pills}</b>　肾上腺素：<b>${med.adr}</b></div>`;
-  html += `<div class="item">电击器：使用 <b>${med.defibUsed}</b>　被救 <b>${med.defibs}</b></div>`;
-  html += `<div class="item">投掷物：燃烧瓶 <b>${thr.m}</b>　土制 <b>${thr.p}</b>　胆汁 <b>${thr.b}</b></div>`;
+  html += `<div class="panel"><h3>${L("物品 / 投掷物使用", "Items / throwables used")}</h3><div class="kv">`;
+  html += `<div class="item">${L("医疗包", "Medkits")}：<b>${med.kits}</b>　${L("药丸", "Pills")}：<b>${med.pills}</b>　${L("肾上腺素", "Adrenaline")}：<b>${med.adr}</b></div>`;
+  html += `<div class="item">${L("电击器", "Defibrillator")}：${L("使用", "used")} <b>${med.defibUsed}</b>　${L("被救", "revived")} <b>${med.defibs}</b></div>`;
+  html += `<div class="item">${L("投掷物", "Throwables")}：${L("燃烧瓶", "Molotov")} <b>${thr.m}</b>　${L("土制", "Pipe bomb")} <b>${thr.p}</b>　${L("胆汁", "Bile")} <b>${thr.b}</b></div>`;
   html += `</div></div>`;
   if (mapCount.size) {
     const maps = [...mapCount.entries()].sort((a, b) => b[1] - a[1]);
-    html += `<div class="panel"><h3>地图场次</h3><div class="kv">`;
+    html += `<div class="panel"><h3>${L("地图场次", "Games per map")}</h3><div class="kv">`;
     for (const [mapId, n] of maps.slice(0, 12)) {
-      html += `<div class="item"><a class="map-link" href="#map=${encodeURIComponent(mapId)}" data-map="${esc(mapId)}">${esc(mapById(mapId).name)}</a>：<b>${n}</b> 场</div>`;
+      html += `<div class="item"><a class="map-link" href="#map=${encodeURIComponent(mapId)}" data-map="${esc(mapId)}">${esc(mapById(mapId).name)}</a>：<b>${n}</b> ${L("场", "games")}</div>`;
     }
     html += `</div></div>`;
   }
@@ -1465,25 +1545,25 @@ function renderMap(mapId) {
   const recs = DEMOS.filter((d) => d.map === mapId)
     .sort((a, b) => timeToSeconds(b.time) - timeToSeconds(a.time) || demoInstant(b) - demoInstant(a) || b.id - a.id);
   if (!recs.length) {
-    box.innerHTML = mapImageHtml(mapId) + '<div class="panel empty-state">该地图暂无记录</div>';
+    box.innerHTML = mapImageHtml(mapId) + `<div class="panel empty-state">${L("该地图暂无记录", "No records for this map")}</div>`;
     return;
   }
   const catOrder = ["full-team", "trio", "duo", "solo"];
   let html = "";
   html += `<div class="page-title" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span>${esc(m.name)}</span>`;
-  html += `<button class="btn ghost" data-archive-map="${esc(mapId)}">在存档中筛选此地图</button></div>`;
+  html += `<button class="btn ghost" data-archive-map="${esc(mapId)}">${L("在存档中筛选此地图", "Filter this map in the archive")}</button></div>`;
   html += mapImageHtml(mapId);
-  html += `<div class="panel"><div class="kv"><div class="item">战役：<b>${esc(m.campaign)}</b></div><div class="item">记录数：<b>${recs.length}</b> 条</div></div></div>`;
+  html += `<div class="panel"><div class="kv"><div class="item">${L("战役", "Campaign")}：<b>${esc(m.campaign)}</b></div><div class="item">${L("记录数", "Records")}：<b>${recs.length}</b> ${L("条", "records")}</div></div></div>`;
   for (const cat of catOrder) {
     const rows = recs.filter((d) => d.category === cat);
     if (!rows.length) continue;
-    html += `<div class="panel"><h2>${esc(catLabel(cat))} · 最佳 ${Math.min(rows.length, 10)}</h2>`;
-    html += '<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>玩家</th><th class="num">最终时间</th><th class="num">SI/min</th><th>日期</th><th>下载</th></tr></thead><tbody>';
+    html += `<div class="panel"><h2>${esc(catLabel(cat))} · ${L("最佳", "Best")} ${Math.min(rows.length, 10)}</h2>`;
+    html += `<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>${L("玩家", "Player")}</th><th class="num">${L("最终时间", "Time")}</th><th class="num">SI/min</th><th>${L("日期", "Date")}</th><th>${L("下载", "Download")}</th></tr></thead><tbody>`;
     rows.slice(0, 10).forEach((d, i) => {
       html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer"><td class="rank">${i + 1}</td><td>${playerLinks(d.players)}</td><td class="num time">${esc(d.time)}</td><td class="num">${fmtNum(d.siMin)}</td><td>${formatDate(d.date)}</td><td>${downloadCell(d)}</td></tr>`;
     });
     html += "</tbody></table></div>";
-    if (rows.length > 10) html += `<p class="muted">共 ${rows.length} 条，这里只列最佳 10 条。</p>`;
+    if (rows.length > 10) html += `<p class="muted">${L(`共 ${rows.length} 条，这里只列最佳 10 条。`, `${rows.length} records in total — showing the best 10.`)}</p>`;
     html += "</div>";
   }
   box.innerHTML = html;
@@ -1555,7 +1635,7 @@ function bindQueryRows(box) {
 // —— 最佳时间结果 ——
 function renderBestTimesFor(box, steam64) {
   const p = playerIndex().find((x) => x.steam === steam64);
-  if (!p) { box.innerHTML = '<div class="panel empty-state">没有找到该玩家的记录</div>'; return; }
+  if (!p) { box.innerHTML = `<div class="panel empty-state">${L("没有找到该玩家的记录", "No records found for this player")}</div>`; return; }
   const catOrder = ["full-team", "trio", "duo", "solo"];
   const bestByCat = {};
   const bestByMap = new Map();
@@ -1567,16 +1647,16 @@ function renderBestTimesFor(box, steam64) {
   }
   const maps = [...bestByMap.entries()].sort((a, b) => b[1].secs - a[1].secs);
   let html = `<div class="panel"><h2>${esc(p.name)}</h2><div class="kv">`;
-  html += `<div class="item">Steam：<a class="player-link" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">${esc(steam64)}</a></div>`;
-  html += `<div class="item">参与记录：<b>${p.recs.length}</b> 条</div>`;
+  html += `<div class="item">${L("Steam", "Steam")}：<a class="player-link" href="https://steamcommunity.com/profiles/${esc(steam64)}" target="_blank" rel="noopener">${esc(steam64)}</a></div>`;
+  html += `<div class="item">${L("参与记录", "Games played")}：<b>${p.recs.length}</b> ${L("条", "records")}</div>`;
   for (const cat of catOrder) {
     const b = bestByCat[cat];
     if (!b) continue;
-    html += `<div class="item">${esc(catLabel(cat))}最佳：<b class="time">${esc(b.d.time)}</b> <span class="muted">（${esc(mapById(b.d.map).name)} · ${formatDate(b.d.date)}）</span></div>`;
+    html += `<div class="item">${esc(catLabel(cat))} ${L("最佳", "best")}：<b class="time">${esc(b.d.time)}</b> <span class="muted">${L(`（${esc(mapById(b.d.map).name)} · ${formatDate(b.d.date)}）`, ` (${esc(mapById(b.d.map).name)} · ${formatDate(b.d.date)})`)}</span></div>`;
   }
-  html += `<div class="item"><a class="player-link" href="#player=${encodeURIComponent(steam64)}">查看完整玩家页（含全部记录）→</a></div>`;
+  html += `<div class="item"><a class="player-link" href="#player=${encodeURIComponent(steam64)}">${L("查看完整玩家页（含全部记录）→", "View full player page (all records) →")}</a></div>`;
   html += `</div></div>`;
-  html += `<div class="panel"><h2>各地图最佳</h2><div class="table-wrap"><table><thead><tr><th>地图</th><th class="num">最佳时间</th><th>阵容</th><th>日期</th><th>下载</th></tr></thead><tbody>`;
+  html += `<div class="panel"><h2>${L("各地图最佳", "Best per map")}</h2><div class="table-wrap"><table><thead><tr><th>${L("地图", "Map")}</th><th class="num">${L("最佳时间", "Best time")}</th><th>${L("阵容", "Category")}</th><th>${L("日期", "Date")}</th><th>${L("下载", "Download")}</th></tr></thead><tbody>`;
   for (const [mapId, b] of maps) {
     const m = mapById(mapId);
     html += `<tr data-id="${b.d.id}" class="demo-row" style="cursor:pointer"><td>${esc(m.name)}</td><td class="num time">${esc(b.d.time)}</td><td>${esc(catLabel(b.d.category))}</td><td>${formatDate(b.d.date)}</td><td>${downloadCell(b.d)}</td></tr>`;
@@ -1597,14 +1677,14 @@ function bindPlayerQuery(inputId, btnId, resultId, renderer) {
   const run = () => {
     const results = searchPlayers(input.value);
     if (!results.length) {
-      box.innerHTML = '<div class="panel empty-state">没有找到匹配的玩家。可输入 Steam 昵称、SteamID64（17 位数字）或 Steam 个人资料链接（/profiles/数字）。</div>';
+      box.innerHTML = `<div class="panel empty-state">${L("没有找到匹配的玩家。可输入 Steam 昵称、SteamID64（17 位数字）或 Steam 个人资料链接（/profiles/数字）。", "No matching players. Enter a Steam nickname, SteamID64 (17 digits) or a Steam profile link (/profiles/number).")}</div>`;
       return;
     }
     if (results.length === 1) { renderer(box, results[0].steam); return; }
     results.sort((a, b) => b.recs.length - a.recs.length);
-    let html = `<div class="panel"><h2>匹配到 ${results.length} 位玩家，点选查看</h2><div class="kv">`;
+    let html = `<div class="panel"><h2>${L(`匹配到 ${results.length} 位玩家，点选查看`, `${results.length} players matched — click one`)}</h2><div class="kv">`;
     for (const r of results.slice(0, 50)) {
-      html += `<div class="item"><a class="player-link" href="#" data-query-player="${esc(r.steam)}">${esc(r.name)}</a> <span class="muted">${r.recs.length} 条记录 · ${esc(r.steam)}</span></div>`;
+      html += `<div class="item"><a class="player-link" href="#" data-query-player="${esc(r.steam)}">${esc(r.name)}</a> <span class="muted">${r.recs.length} ${L("条记录", "records")} · ${esc(r.steam)}</span></div>`;
     }
     html += `</div></div>`;
     box.innerHTML = html;
@@ -1724,6 +1804,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   };
   safe(initTheme, "initTheme");
+  safe(initLang, "initLang");
   safe(fillMapSelect, "fillMapSelect");
   safe(bindFilters, "bindFilters");
   safe(bindNav, "bindNav");
