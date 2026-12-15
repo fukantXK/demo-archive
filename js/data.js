@@ -137775,6 +137775,320 @@ const DEMOS = [
   },
   "recorded": "2026-12-15 17:05:32",
   "id": 395
+},
+{
+  "map": "c5m3_cemetery",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "04:16.23",
+  "siMin": 6.088201,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 62.58,
+      "hs": 5.61,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:16.23",
+      "deaths": 0,
+      "tankDmg": 12000,
+      "hitPerMin": 70.48,
+      "kills": {
+        "hunter": 4,
+        "smoker": 4,
+        "boomer": 3,
+        "charger": 5,
+        "jockey": 7,
+        "spitter": 3,
+        "si": 26,
+        "common": 212,
+        "tank": 3,
+        "total": 241
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      62.58
+    ],
+    "hs": [
+      5.61
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 4,
+      "hunters": 4,
+      "jockeys": 7,
+      "chargers": 5,
+      "spitters": 3,
+      "totalSI": 26,
+      "siMin": 6.088201,
+      "tanks": 3,
+      "tankMin": 0.702484,
+      "commons": 212,
+      "ciMin": 49.642253
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:16.23"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:16.13",
+        "secs": 136.13,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "02:58.90",
+        "secs": 178.9,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "03:26.23",
+        "secs": 206.23,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "04:03.50",
+        "secs": 243.5,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "04:15.73",
+        "secs": 255.73,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198369320985": 249
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 20:45:52",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-204552-c5m3_cemetery/auto-20261215-204552-c5m3_cemetery.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-204552-c5m3_cemetery/auto-20261215-204552-c5m3_cemetery.dem",
+  "id": 416
+},
+{
+  "map": "c5m3_cemetery",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "03:13.66",
+  "siMin": 5.886402,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 63.01,
+      "hs": 2.74,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:13.66",
+      "deaths": 0,
+      "tankDmg": 8000,
+      "hitPerMin": 71.26,
+      "kills": {
+        "hunter": 5,
+        "smoker": 4,
+        "boomer": 2,
+        "charger": 4,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 19,
+        "common": 156,
+        "tank": 2,
+        "total": 177
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      63.01
+    ],
+    "hs": [
+      2.74
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 4,
+      "hunters": 5,
+      "jockeys": 2,
+      "chargers": 4,
+      "spitters": 2,
+      "totalSI": 19,
+      "siMin": 5.886402,
+      "tanks": 2,
+      "tankMin": 0.619621,
+      "commons": 156,
+      "ciMin": 48.330459
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:13.66"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:00.00",
+        "secs": -53.87,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -8.0000004,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 52
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 20:51:10",
+  "id": 417
 }
 ];
 
