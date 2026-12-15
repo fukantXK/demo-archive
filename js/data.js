@@ -92893,6 +92893,588 @@ const DEMOS = [
 },
 {
   "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:51.36",
+  "siMin": 2.100752,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 58.93,
+      "hs": 8.93,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:51.36",
+      "deaths": 0,
+      "tankDmg": 4289,
+      "hitPerMin": 11.55,
+      "kills": {
+        "hunter": 2,
+        "smoker": 0,
+        "boomer": 2,
+        "charger": 2,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 6,
+        "common": 60,
+        "tank": 0,
+        "total": 66
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      58.93
+    ],
+    "hs": [
+      8.93
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 0,
+      "hunters": 2,
+      "jockeys": 0,
+      "chargers": 2,
+      "spitters": 0,
+      "totalSI": 6,
+      "siMin": 2.100752,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 60,
+      "ciMin": 21.007522
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:51.36"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:00.00",
+        "secs": -66.1,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "pipebomb"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -9.1,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "molotov"
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -8.13333374,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 94
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-12 14:34:20",
+  "id": 404
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "01:48.23",
+  "siMin": 1.108705,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 53.25,
+      "hs": 5.19,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:48.23",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 22.73,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 2,
+        "common": 32,
+        "tank": 0,
+        "total": 34
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      53.25
+    ],
+    "hs": [
+      5.19
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 2,
+      "siMin": 1.108705,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 32,
+      "ciMin": 17.73928
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:48.23"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -7.60000038,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 17
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-12 14:37:28",
+  "id": 405
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:53.23",
+  "siMin": 2.770812,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 44.44,
+      "hs": 4.04,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:53.23",
+      "deaths": 0,
+      "tankDmg": 4000,
+      "hitPerMin": 15.24,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 8,
+        "common": 65,
+        "tank": 1,
+        "total": 74
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      44.44
+    ],
+    "hs": [
+      4.04
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 2,
+      "chargers": 1,
+      "spitters": 2,
+      "totalSI": 8,
+      "siMin": 2.770812,
+      "tanks": 1,
+      "tankMin": 0.346351,
+      "commons": 65,
+      "ciMin": 22.512851
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:53.23"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:00.00",
+        "secs": -67.0,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "pipebomb"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -16.03,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "molotov"
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -9.80000049,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 49
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-12 14:39:33",
+  "id": 406
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "01:32.06",
+  "siMin": 1.303406,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 36.21,
+      "hs": 3.45,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:32.06",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 13.69,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 2,
+        "common": 27,
+        "tank": 0,
+        "total": 29
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      36.21
+    ],
+    "hs": [
+      3.45
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 2,
+      "siMin": 1.303406,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 27,
+      "ciMin": 17.595994
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:32.06"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -7.866667059999999,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 61
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-12 14:43:01",
+  "id": 407
+},
+{
+  "map": "c1m4_atrium",
   "category": "trio",
   "bots": [],
   "botsAlive": [],
