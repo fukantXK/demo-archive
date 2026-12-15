@@ -139933,6 +139933,948 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-213907-c6m3_port/auto-20261215-213907-c6m3_port.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-213907-c6m3_port/auto-20261215-213907-c6m3_port.dem",
   "id": 423
+},
+{
+  "map": "c8m5_rooftop",
+  "category": "full-team",
+  "bots": [
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "substitution": {
+    "left": [
+      "Ada is ..."
+    ],
+    "joined": []
+  },
+  "server": "[CSS] Nanjing 1",
+  "time": "26:20.33",
+  "siMin": 9.7954,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 22,
+      "ci": 21,
+      "tank": 29,
+      "acc": 42.55,
+      "hs": 2.53,
+      "ffGiven": 5,
+      "ffTaken": 4,
+      "alive": "21:15.57",
+      "deaths": 1,
+      "tankDmg": 35950,
+      "hitPerMin": 41.5,
+      "kills": {
+        "hunter": 9,
+        "smoker": 6,
+        "boomer": 8,
+        "charger": 11,
+        "jockey": 15,
+        "spitter": 9,
+        "si": 58,
+        "common": 319,
+        "tank": 9,
+        "total": 386
+      }
+    },
+    {
+      "name": "圆蛤镇一把手皮特",
+      "steam": "76561199007992814",
+      "si": 16,
+      "ci": 18,
+      "tank": 21,
+      "acc": 27.83,
+      "hs": 1.21,
+      "ffGiven": 2,
+      "ffTaken": 11,
+      "alive": "20:57.87",
+      "deaths": 1,
+      "tankDmg": 25874,
+      "hitPerMin": 33.18,
+      "kills": {
+        "hunter": 2,
+        "smoker": 10,
+        "boomer": 10,
+        "charger": 7,
+        "jockey": 6,
+        "spitter": 6,
+        "si": 41,
+        "common": 284,
+        "tank": 5,
+        "total": 330
+      }
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 35,
+      "ci": 38,
+      "tank": 31,
+      "acc": 45.76,
+      "hs": 3.8,
+      "ffGiven": 8,
+      "ffTaken": 0,
+      "alive": "26:20.33",
+      "deaths": 0,
+      "tankDmg": 38352,
+      "hitPerMin": 56.72,
+      "kills": {
+        "hunter": 18,
+        "smoker": 15,
+        "boomer": 12,
+        "charger": 10,
+        "jockey": 16,
+        "spitter": 20,
+        "si": 91,
+        "common": 586,
+        "tank": 12,
+        "total": 689
+      }
+    },
+    {
+      "name": "Ada is ...",
+      "steam": "76561198369320985",
+      "si": 27,
+      "ci": 23,
+      "tank": 19,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "19:47.20",
+      "deaths": 1,
+      "tankDmg": 0,
+      "hitPerMin": null,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 0,
+        "tank": 5,
+        "total": 5
+      },
+      "left": "20:17.07",
+      "estimated": true
+    }
+  ],
+  "stats": {
+    "si": [
+      22,
+      16,
+      35,
+      27
+    ],
+    "ci": [
+      21,
+      18,
+      38,
+      23
+    ],
+    "tank": [
+      29,
+      21,
+      31,
+      19
+    ],
+    "acc": [
+      42.55,
+      27.83,
+      45.76,
+      0
+    ],
+    "hs": [
+      2.53,
+      1.21,
+      3.8,
+      0
+    ],
+    "ffGiven": [
+      5,
+      2,
+      8,
+      0
+    ],
+    "ffTaken": [
+      4,
+      11,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 3,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 38,
+      "smokers": 52,
+      "hunters": 37,
+      "jockeys": 49,
+      "chargers": 42,
+      "spitters": 40,
+      "totalSI": 258,
+      "siMin": 9.7954,
+      "tanks": 31,
+      "tankMin": 1.176966,
+      "commons": 1542,
+      "ciMin": 58.544605
+    },
+    "timeAlive": {
+      "full": "26:20.33",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "20:17.07",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "24:54.80",
+          "steam": "U:1:344582814",
+          "name": "海源Ockun",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "11:23.80",
+        "secs": 683.8,
+        "user": "圆蛤镇一把手皮特",
+        "userSteam": "76561199007992814",
+        "item": "kit",
+        "target": "圆蛤镇一把手皮特",
+        "targetSteam": "76561199007992814",
+        "prop": "m_iHealth",
+        "before": 15.0,
+        "after": 83.0
+      },
+      {
+        "t": "11:44.93",
+        "secs": 704.93,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "kit",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_iHealth",
+        "before": 12.0,
+        "after": 82.0
+      },
+      {
+        "t": "11:52.10",
+        "secs": 712.1,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "13:19.30",
+        "secs": 799.3,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "14:26.00",
+        "secs": 866.0,
+        "user": "圆蛤镇一把手皮特",
+        "userSteam": "76561199007992814",
+        "item": "pipebomb"
+      },
+      {
+        "t": "14:29.90",
+        "secs": 869.9,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "14:56.47",
+        "secs": 896.47,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 19.0,
+        "after": 83.0
+      },
+      {
+        "t": "15:04.03",
+        "secs": 904.03,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "15:18.03",
+        "secs": 918.03,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "kit",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "16:06.00",
+        "secs": 966.0,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "16:59.23",
+        "secs": 1019.23,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "pipebomb"
+      },
+      {
+        "t": "17:19.93",
+        "secs": 1039.93,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "18:05.87",
+        "secs": 1085.87,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "18:39.83",
+        "secs": 1119.83,
+        "user": "圆蛤镇一把手皮特",
+        "userSteam": "76561199007992814",
+        "item": "kit",
+        "target": "圆蛤镇一把手皮特",
+        "targetSteam": "76561199007992814",
+        "prop": "m_iHealth",
+        "before": 15.0,
+        "after": 83.0
+      },
+      {
+        "t": "19:16.27",
+        "secs": 1156.27,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "19:47.33",
+        "secs": 1187.33,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "pill",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "19:52.47",
+        "secs": 1192.47,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "kit",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_iHealth",
+        "before": 30.0,
+        "after": 86.0
+      },
+      {
+        "t": "20:02.17",
+        "secs": 1202.17,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "20:05.30",
+        "secs": 1205.3,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "20:09.20",
+        "secs": 1209.2,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "20:12.40",
+        "secs": 1212.4,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "pipebomb"
+      },
+      {
+        "t": "20:15.87",
+        "secs": 1215.87,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "pipebomb"
+      },
+      {
+        "t": "20:18.17",
+        "secs": 1218.17,
+        "user": "圆蛤镇一把手皮特",
+        "userSteam": "76561199007992814",
+        "item": "molotov"
+      },
+      {
+        "t": "20:32.13",
+        "secs": 1232.13,
+        "user": "圆蛤镇一把手皮特",
+        "userSteam": "76561199007992814",
+        "item": "pill"
+      },
+      {
+        "t": "21:31.40",
+        "secs": 1291.4,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "23:48.73",
+        "secs": 1428.73,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "14:30.60",
+        "secs": 870.6,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "14:49.50",
+        "secs": 889.5,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "revive"
+      },
+      {
+        "t": "19:47.23",
+        "secs": 1187.23,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "death"
+      },
+      {
+        "t": "20:40.13",
+        "secs": 1240.13,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "20:45.53",
+        "secs": 1245.53,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "event": "incap"
+      },
+      {
+        "t": "20:57.90",
+        "secs": 1257.9,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "event": "death"
+      },
+      {
+        "t": "21:15.60",
+        "secs": 1275.6,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "death"
+      },
+      {
+        "t": "26:19.53",
+        "secs": 1579.53,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "19:47.20",
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "20:57.87",
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "21:15.57",
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [
+      {
+        "t": "20:17.10",
+        "ent": 10,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "02:23.93",
+        "secs": 143.93342817999996,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "hunter",
+        "end": "02:25.00",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "05:51.93",
+        "secs": 351.93343858,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "jockey",
+        "end": "05:54.50",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "07:18.93",
+        "secs": 438.93344292999996,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "07:24.47",
+        "rescuer": "76561199007992814"
+      },
+      {
+        "t": "07:24.83",
+        "secs": 444.83344322499994,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "jockey",
+        "end": "07:25.70",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "08:03.53",
+        "secs": 483.53344516,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "jockey",
+        "end": "08:04.10",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "09:42.10",
+        "secs": 582.1001167549999,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "jockey",
+        "end": "09:42.83",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "10:03.20",
+        "secs": 603.2001178099999,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "10:07.70",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "10:05.80",
+        "secs": 605.80011794,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "smoker",
+        "end": "10:10.13",
+        "rescuer": "76561199007992814"
+      },
+      {
+        "t": "10:40.73",
+        "secs": 640.73345302,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "hunter",
+        "end": "10:41.80",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "11:14.87",
+        "secs": 674.86678806,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "hunter",
+        "end": "11:15.63",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "11:44.90",
+        "secs": 704.900122895,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "smoker",
+        "end": "11:46.93",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "11:45.50",
+        "secs": 705.5001229249999,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "11:49.83",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "12:16.03",
+        "secs": 736.033457785,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "charger",
+        "end": "12:17.97",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "13:01.83",
+        "secs": 781.833460075,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "13:03.70",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "13:51.37",
+        "secs": 831.366795885,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "hunter",
+        "end": "13:51.93",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "14:14.40",
+        "secs": 854.4001303699999,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "jockey",
+        "end": "14:15.40",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "14:18.67",
+        "secs": 858.66679725,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "14:20.23",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "14:41.10",
+        "secs": 881.100131705,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "14:42.93",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "15:35.43",
+        "secs": 935.4334677549999,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "15:38.33",
+        "rescuer": "76561199007992814"
+      },
+      {
+        "t": "16:44.73",
+        "secs": 1004.73347122,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "16:45.43",
+        "rescuer": "76561199007992814"
+      },
+      {
+        "t": "16:49.73",
+        "secs": 1009.7334714699999,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "smoker",
+        "end": "16:53.73",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "17:15.43",
+        "secs": 1035.433472755,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "charger",
+        "end": "17:15.87",
+        "rescuer": "76561199007992814"
+      },
+      {
+        "t": "17:16.63",
+        "secs": 1036.633472815,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "charger",
+        "end": "17:17.33",
+        "rescuer": "76561199007992814"
+      },
+      {
+        "t": "17:25.70",
+        "secs": 1045.700139935,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "17:27.40",
+        "rescuer": "76561199007992814"
+      },
+      {
+        "t": "17:33.23",
+        "secs": 1053.233473645,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "jockey",
+        "end": "17:33.83",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "17:50.40",
+        "secs": 1070.4001411699999,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "17:51.67",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "17:57.70",
+        "secs": 1077.7001415349998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "17:58.23",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "18:10.47",
+        "secs": 1090.4668088399999,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "jockey",
+        "end": "18:12.67",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "18:35.77",
+        "secs": 1115.7668101049999,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "18:38.40",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "19:00.03",
+        "secs": 1140.033477985,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "19:00.13"
+      },
+      {
+        "t": "19:15.47",
+        "secs": 1155.4668120899998,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "smoker",
+        "end": "19:16.67",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "19:27.53",
+        "secs": 1167.53347936,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "19:29.37",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "19:51.33",
+        "secs": 1191.3334805499999,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "charger",
+        "end": "19:53.30",
+        "rescuer": "76561199007992814"
+      },
+      {
+        "t": "19:54.30",
+        "secs": 1194.300147365,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "charger",
+        "end": "19:55.17",
+        "rescuer": "76561199007992814"
+      },
+      {
+        "t": "20:36.73",
+        "secs": 1236.7334828199998,
+        "player": "圆蛤镇一把手皮特",
+        "steam": "76561199007992814",
+        "kind": "jockey",
+        "end": "20:45.53"
+      },
+      {
+        "t": "26:14.13",
+        "secs": 1574.13349969,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "jockey",
+        "end": "26:19.53"
+      }
+    ],
+    "damage": {
+      "76561199757657404": 826,
+      "76561199007992814": 534,
+      "76561198369320985": 163,
+      "76561199707535542": 310
+    },
+    "revives": [
+      {
+        "t": "14:40.33",
+        "secs": 880.3334649999999,
+        "rescuer": "Ada is tryin to be better",
+        "rescuerSteam": "76561198369320985",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "14:41.10",
+        "success": true
+      },
+      {
+        "t": "14:44.43",
+        "secs": 884.433465205,
+        "rescuer": "Ada is tryin to be better",
+        "rescuerSteam": "76561198369320985",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "14:49.50",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-15 22:15:28",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-221528-c8m5_rooftop/auto-20261215-221528-c8m5_rooftop.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-221528-c8m5_rooftop/auto-20261215-221528-c8m5_rooftop.dem",
+  "id": 424
 }
 ];
 
