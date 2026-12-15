@@ -130251,6 +130251,177 @@ const DEMOS = [
   },
   "recorded": "2026-12-15 00:56:20",
   "id": 355
+},
+{
+  "map": "c5m2_park",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "04:15.56",
+  "siMin": 5.86931,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "圆蛤一把手皮特",
+      "steam": "76561199284158924",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 53.79,
+      "hs": 5.21,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:15.56",
+      "deaths": 0,
+      "tankDmg": 10823,
+      "hitPerMin": 53.29,
+      "kills": {
+        "hunter": 5,
+        "smoker": 4,
+        "boomer": 4,
+        "charger": 5,
+        "jockey": 2,
+        "spitter": 5,
+        "si": 25,
+        "common": 195,
+        "tank": 2,
+        "total": 222
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      53.79
+    ],
+    "hs": [
+      5.21
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 4,
+      "smokers": 4,
+      "hunters": 5,
+      "jockeys": 2,
+      "chargers": 5,
+      "spitters": 5,
+      "totalSI": 25,
+      "siMin": 5.86931,
+      "tanks": 2,
+      "tankMin": 0.469544,
+      "commons": 195,
+      "ciMin": 45.78062
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:15.56"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:05.40",
+        "secs": 125.4,
+        "user": "圆蛤一把手皮特",
+        "userSteam": "76561199284158924",
+        "item": "molotov"
+      },
+      {
+        "t": "03:41.00",
+        "secs": 221.0,
+        "user": "圆蛤一把手皮特",
+        "userSteam": "76561199284158924",
+        "item": "pill"
+      },
+      {
+        "t": "03:54.87",
+        "secs": 234.87,
+        "user": "圆蛤一把手皮特",
+        "userSteam": "76561199284158924",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "04:15.17",
+        "secs": 255.17,
+        "player": "圆蛤一把手皮特",
+        "steam": "76561199284158924",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:30.47",
+        "secs": 210.466647745,
+        "player": "圆蛤一把手皮特",
+        "steam": "76561199284158924",
+        "kind": "charger",
+        "end": "03:34.13",
+        "rescuer": "76561199284158924"
+      }
+    ],
+    "damage": {
+      "76561199284158924": 219
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 17:18:40",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-171840-c5m2_park/auto-20261215-171840-c5m2_park.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-171840-c5m2_park/auto-20261215-171840-c5m2_park.dem",
+  "id": 389
 }
 ];
 
