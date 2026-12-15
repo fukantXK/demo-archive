@@ -121455,6 +121455,452 @@ const DEMOS = [
   "id": 359
 },
 {
+  "map": "c1m2_streets",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "01:06.89",
+  "siMin": 2.690583,
+  "date": "2026-12-14",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 79.57,
+      "hs": 4.3,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:06.89",
+      "deaths": 0,
+      "tankDmg": 1014,
+      "hitPerMin": 66.37,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 3,
+        "common": 50,
+        "tank": 0,
+        "total": 53
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      79.57
+    ],
+    "hs": [
+      4.3
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 3,
+      "siMin": 2.690583,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 50,
+      "ciMin": 44.843051
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:06.89"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:00.83",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "0:00.83",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "0:01.40",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "1:06.90",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "1:06.90",
+          "steam": "U:1:152998314",
+          "name": "21 SKAVAGE",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "1:08.90",
+          "steam": "U:1:152998314",
+          "name": "21 SKAVAGE",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "1:08.90",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:06.77",
+        "secs": 66.77,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:57.07",
+        "secs": 57.06666017499998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "00:57.37"
+      },
+      {
+        "t": "00:58.13",
+        "secs": 58.13332689499998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "01:04.50"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 222
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-14 20:53:16",
+  "id": 360
+},
+{
+  "map": "c1m2_streets",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "04:02.60",
+  "siMin": 5.193734,
+  "date": "2026-12-14",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 85.15,
+      "hs": 13.97,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:02.60",
+      "deaths": 0,
+      "tankDmg": 11064,
+      "hitPerMin": 48.23,
+      "kills": {
+        "hunter": 3,
+        "smoker": 4,
+        "boomer": 5,
+        "charger": 4,
+        "jockey": 3,
+        "spitter": 2,
+        "si": 21,
+        "common": 220,
+        "tank": 2,
+        "total": 243
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      85.15
+    ],
+    "hs": [
+      13.97
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 4,
+      "hunters": 3,
+      "jockeys": 3,
+      "chargers": 4,
+      "spitters": 2,
+      "totalSI": 21,
+      "siMin": 5.193734,
+      "tanks": 2,
+      "tankMin": 0.494641,
+      "commons": 220,
+      "ciMin": 54.410549
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:02.60"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "4:02.60",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "4:02.60",
+          "steam": "U:1:152998314",
+          "name": "21 SKAVAGE",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "4:04.67",
+          "steam": "U:1:152998314",
+          "name": "21 SKAVAGE",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "4:04.67",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:01.00",
+        "secs": 121.0,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "03:10.37",
+        "secs": 190.37,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "03:38.33",
+        "secs": 218.33,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "03:42.47",
+        "secs": 222.47,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "04:02.23",
+        "secs": 242.23,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:15.70",
+        "secs": 75.69999165500003,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "01:16.37",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "03:40.60",
+        "secs": 220.59999890000003,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "03:40.70"
+      },
+      {
+        "t": "03:54.40",
+        "secs": 234.39999959000002,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "03:54.80"
+      },
+      {
+        "t": "03:54.80",
+        "secs": 234.79999961000004,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "04:02.23"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 197
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-14 20:54:47",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205447-c1m2_streets/auto-20261214-205447-c1m2_streets.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205447-c1m2_streets/auto-20261214-205447-c1m2_streets.dem",
+  "id": 361
+},
+{
   "map": "c12m3_bridge",
   "category": "full-team",
   "bots": [
