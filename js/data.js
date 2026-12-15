@@ -93474,6 +93474,1208 @@ const DEMOS = [
   "id": 407
 },
 {
+  "map": "c3m3_shantytown",
+  "category": "full-team",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [
+    "Coach"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "01:38.70",
+  "siMin": 3.647413,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 33,
+      "ci": 46,
+      "tank": 36,
+      "acc": 27.12,
+      "hs": 1.69,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "01:38.70",
+      "deaths": 0,
+      "tankDmg": 1449,
+      "hitPerMin": 9.73,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 2,
+        "common": 39,
+        "tank": 0,
+        "total": 41
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 0,
+      "ci": 18,
+      "tank": 36,
+      "acc": 29.59,
+      "hs": 1.02,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:38.70",
+      "deaths": 0,
+      "tankDmg": 1440,
+      "hitPerMin": 17.63,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 15,
+        "tank": 0,
+        "total": 15
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 50,
+      "ci": 26,
+      "tank": 26,
+      "acc": 37.21,
+      "hs": 2.33,
+      "ffGiven": 3,
+      "ffTaken": 0,
+      "alive": "01:38.70",
+      "deaths": 0,
+      "tankDmg": 1046,
+      "hitPerMin": 29.18,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 3,
+        "common": 22,
+        "tank": 1,
+        "total": 26
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 17,
+      "ci": 11,
+      "tank": 2,
+      "acc": 42.59,
+      "hs": 12.96,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 65,
+      "hitPerMin": 13.98,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 9,
+        "tank": 0,
+        "total": 10
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      33,
+      0,
+      50,
+      17
+    ],
+    "ci": [
+      46,
+      18,
+      26,
+      11
+    ],
+    "tank": [
+      36,
+      36,
+      26,
+      2
+    ],
+    "acc": [
+      27.12,
+      29.59,
+      37.21,
+      42.59
+    ],
+    "hs": [
+      1.69,
+      1.02,
+      2.33,
+      12.96
+    ],
+    "ffGiven": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "ffTaken": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 3,
+      "spitters": 1,
+      "totalSI": 6,
+      "siMin": 3.647413,
+      "tanks": 1,
+      "tankMin": 0.607902,
+      "commons": 85,
+      "ciMin": 51.671695
+    },
+    "timeAlive": {
+      "full": "01:38.70",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:00.00",
+        "secs": -98.03,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "molotov"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -37.3,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "00:00.00",
+        "secs": -18.6,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      },
+      {
+        "t": "00:01.03",
+        "secs": 1.03,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "revive"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -20.566667695,
+        "player": "没睡醒",
+        "steam": "76561199657798865",
+        "kind": "charger",
+        "end": "00:00.00"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -18.86666761,
+        "player": "没睡醒",
+        "steam": "76561199657798865",
+        "kind": "charger",
+        "end": "00:00.00"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 363,
+      "76561199556829954": 76,
+      "76561199657798865": 93
+    },
+    "revives": [
+      {
+        "t": "00:00.00",
+        "secs": -7.866667059999999,
+        "rescuer": "ZeYan:D",
+        "rescuerSteam": "76561199556829954",
+        "target": "y星程",
+        "targetSteam": "76561199822355417",
+        "end": "00:00.00",
+        "success": true
+      },
+      {
+        "t": "00:00.00",
+        "secs": -7.66666705,
+        "rescuer": "ZeYan:D",
+        "rescuerSteam": "76561199556829954",
+        "target": "y星程",
+        "targetSteam": "76561199822355417",
+        "end": "00:00.00",
+        "success": true
+      },
+      {
+        "t": "00:00.00",
+        "secs": -6.86666701,
+        "rescuer": "ZeYan:D",
+        "rescuerSteam": "76561199556829954",
+        "target": "y星程",
+        "targetSteam": "76561199822355417",
+        "end": "00:00.00",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-12 13:24:32",
+  "id": 408
+},
+{
+  "map": "c3m3_shantytown",
+  "category": "full-team",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [
+    "Coach"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "05:20.90",
+  "siMin": 5.796197,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 29,
+      "ci": 35,
+      "tank": 20,
+      "acc": 23.54,
+      "hs": 0.53,
+      "ffGiven": 8,
+      "ffTaken": 0,
+      "alive": "05:20.90",
+      "deaths": 1,
+      "tankDmg": 2973,
+      "hitPerMin": 16.64,
+      "kills": {
+        "hunter": 4,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 9,
+        "common": 98,
+        "tank": 0,
+        "total": 107
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 16,
+      "ci": 21,
+      "tank": 17,
+      "acc": 19.3,
+      "hs": 2.76,
+      "ffGiven": 0,
+      "ffTaken": 8,
+      "alive": "05:20.90",
+      "deaths": 0,
+      "tankDmg": 2450,
+      "hitPerMin": 14.4,
+      "kills": {
+        "hunter": 1,
+        "smoker": 2,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 5,
+        "common": 59,
+        "tank": 0,
+        "total": 64
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 29,
+      "ci": 21,
+      "tank": 57,
+      "acc": 43.33,
+      "hs": 1.87,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "5:14.63",
+      "deaths": 1,
+      "tankDmg": 8388,
+      "hitPerMin": 34.59,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 3,
+        "spitter": 1,
+        "si": 9,
+        "common": 60,
+        "tank": 3,
+        "total": 72
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 26,
+      "ci": 23,
+      "tank": 6,
+      "acc": 52.78,
+      "hs": 14.29,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 835,
+      "hitPerMin": 24.87,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 4,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 8,
+        "common": 66,
+        "tank": 0,
+        "total": 74
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      29,
+      16,
+      29,
+      26
+    ],
+    "ci": [
+      35,
+      21,
+      21,
+      23
+    ],
+    "tank": [
+      20,
+      17,
+      57,
+      6
+    ],
+    "acc": [
+      23.54,
+      19.3,
+      43.33,
+      52.78
+    ],
+    "hs": [
+      0.53,
+      2.76,
+      1.87,
+      14.29
+    ],
+    "ffGiven": [
+      8,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      8,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 4,
+      "hunters": 7,
+      "jockeys": 7,
+      "chargers": 6,
+      "spitters": 4,
+      "totalSI": 31,
+      "siMin": 5.796197,
+      "tanks": 3,
+      "tankMin": 0.560922,
+      "commons": 283,
+      "ciMin": 52.913673
+    },
+    "timeAlive": {
+      "full": "05:20.90",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:01.17",
+        "secs": 1.17,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "pipebomb"
+      },
+      {
+        "t": "04:58.53",
+        "secs": 298.53,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "kit",
+        "target": "y星程",
+        "targetSteam": "76561199822355417",
+        "prop": "m_iHealth",
+        "before": 7.0,
+        "after": 81.0
+      },
+      {
+        "t": "05:01.33",
+        "secs": 301.33,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "molotov"
+      },
+      {
+        "t": "05:03.20",
+        "secs": 303.2,
+        "user": "没睡醒",
+        "userSteam": "76561199657798865",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "04:53.53",
+        "secs": 293.53,
+        "player": "ZeYan:D",
+        "steam": "76561199556829954",
+        "event": "incap"
+      },
+      {
+        "t": "05:05.93",
+        "secs": 305.93,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      },
+      {
+        "t": "05:14.67",
+        "secs": 314.67,
+        "player": "ZeYan:D",
+        "steam": "76561199556829954",
+        "event": "death"
+      },
+      {
+        "t": "05:20.47",
+        "secs": 320.47,
+        "player": "没睡醒",
+        "steam": "76561199657798865",
+        "event": "incap"
+      },
+      {
+        "t": "05:24.17",
+        "secs": 324.17,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "05:14.63",
+        "player": "ZeYan:D",
+        "steam": "76561199556829954",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "05:24.13",
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:29.57",
+        "secs": 89.5666751,
+        "player": "ZeYan:D",
+        "steam": "76561199556829954",
+        "kind": "hunter",
+        "end": "01:32.07"
+      },
+      {
+        "t": "04:47.00",
+        "secs": 287.00001830499997,
+        "player": "没睡醒",
+        "steam": "76561199657798865",
+        "kind": "jockey",
+        "end": "04:50.67",
+        "rescuer": "76561199556829954"
+      },
+      {
+        "t": "05:11.83",
+        "secs": 311.83335288,
+        "player": "没睡醒",
+        "steam": "76561199657798865",
+        "kind": "jockey",
+        "end": "05:16.93",
+        "rescuer": "76561199822355417"
+      }
+    ],
+    "damage": {
+      "76561199556829954": 397,
+      "76561199822355417": 399,
+      "76561199657798865": 209
+    },
+    "revives": [
+      {
+        "t": "04:53.90",
+        "secs": 293.90001865,
+        "rescuer": "没睡醒",
+        "rescuerSteam": "76561199657798865",
+        "target": "ZeYan:D",
+        "targetSteam": "76561199556829954",
+        "end": "04:54.03",
+        "success": false
+      },
+      {
+        "t": "04:56.07",
+        "secs": 296.066685425,
+        "rescuer": "没睡醒",
+        "rescuerSteam": "76561199657798865",
+        "target": "ZeYan:D",
+        "targetSteam": "76561199556829954",
+        "end": "04:58.20",
+        "success": false
+      },
+      {
+        "t": "04:58.23",
+        "secs": 298.2333522,
+        "rescuer": "没睡醒",
+        "rescuerSteam": "76561199657798865",
+        "target": "ZeYan:D",
+        "targetSteam": "76561199556829954",
+        "end": "04:59.43",
+        "success": false
+      },
+      {
+        "t": "04:59.50",
+        "secs": 299.50001893,
+        "rescuer": "没睡醒",
+        "rescuerSteam": "76561199657798865",
+        "target": "ZeYan:D",
+        "targetSteam": "76561199556829954",
+        "end": "05:00.20",
+        "success": false
+      },
+      {
+        "t": "05:00.27",
+        "secs": 300.266685635,
+        "rescuer": "没睡醒",
+        "rescuerSteam": "76561199657798865",
+        "target": "ZeYan:D",
+        "targetSteam": "76561199556829954",
+        "end": "05:00.87",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-12 13:28:39",
+  "id": 409
+},
+{
+  "map": "c3m3_shantytown",
+  "category": "full-team",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [
+    "Coach"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "00:18.93",
+  "siMin": 3.169011,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 0,
+      "tank": 0,
+      "acc": 85.71,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:18.93",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 19.01,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 0,
+        "tank": 0,
+        "total": 1
+      }
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 0,
+      "ci": 67,
+      "tank": 0,
+      "acc": 50.0,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:18.93",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 19.01,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 10,
+        "tank": 0,
+        "total": 10
+      }
+    },
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:18.93",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 0.0
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 0,
+      "ci": 33,
+      "tank": 0,
+      "acc": 68.42,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 41.2,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 5,
+        "tank": 0,
+        "total": 5
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0,
+      67,
+      0,
+      33
+    ],
+    "tank": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "acc": [
+      85.71,
+      50.0,
+      0,
+      68.42
+    ],
+    "hs": [
+      0.0,
+      0.0,
+      0,
+      0.0
+    ],
+    "ffGiven": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 1,
+      "siMin": 3.169011,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 15,
+      "ciMin": 47.535167
+    },
+    "timeAlive": {
+      "full": "00:18.93",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:00.00",
+        "secs": -19.83,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "molotov"
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -10.166667174999999,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "jockey",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 70,
+      "76561199556829954": 5
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-12 13:36:06",
+  "id": 410
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "00:53.00",
+  "siMin": 2.26415,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 66.67,
+      "hs": 12.5,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:53.00",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 18.11,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 2,
+        "common": 18,
+        "tank": 0,
+        "total": 20
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      66.67
+    ],
+    "hs": [
+      12.5
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 2,
+      "siMin": 2.26415,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 18,
+      "ciMin": 20.377359
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:53.00"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:52.03",
+        "secs": 52.03,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:42.80",
+        "secs": 42.79999948999909,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "hunter",
+        "end": "00:55.07",
+        "rescuer": "76561199822355417"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 240
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-12 14:33:02",
+  "id": 411
+},
+{
   "map": "c1m4_atrium",
   "category": "trio",
   "bots": [],
