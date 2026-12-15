@@ -88802,6 +88802,775 @@ const DEMOS = [
 },
 {
   "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Rochelle",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "07:51.53",
+  "siMin": 5.725999,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 49,
+      "ci": 45,
+      "tank": 24,
+      "acc": 37.36,
+      "hs": 1.44,
+      "ffGiven": 2,
+      "ffTaken": 6,
+      "alive": "07:51.53",
+      "deaths": 0,
+      "tankDmg": 2374,
+      "hitPerMin": 16.54,
+      "kills": {
+        "hunter": 3,
+        "smoker": 6,
+        "boomer": 4,
+        "charger": 5,
+        "jockey": 0,
+        "spitter": 4,
+        "si": 22,
+        "common": 77,
+        "tank": 0,
+        "total": 99
+      }
+    },
+    {
+      "name": "Rosexi",
+      "steam": "76561199795201945",
+      "si": 51,
+      "ci": 55,
+      "tank": 76,
+      "acc": 42.2,
+      "hs": 2.42,
+      "ffGiven": 6,
+      "ffTaken": 2,
+      "alive": "07:51.53",
+      "deaths": 0,
+      "tankDmg": 7726,
+      "hitPerMin": 19.98,
+      "kills": {
+        "hunter": 7,
+        "smoker": 3,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 8,
+        "spitter": 2,
+        "si": 23,
+        "common": 96,
+        "tank": 2,
+        "total": 121
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      49,
+      51
+    ],
+    "ci": [
+      45,
+      55
+    ],
+    "tank": [
+      24,
+      76
+    ],
+    "acc": [
+      37.36,
+      42.2
+    ],
+    "hs": [
+      1.44,
+      2.42
+    ],
+    "ffGiven": [
+      2,
+      6
+    ],
+    "ffTaken": [
+      6,
+      2
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 6,
+      "smokers": 9,
+      "hunters": 10,
+      "jockeys": 8,
+      "chargers": 6,
+      "spitters": 6,
+      "totalSI": 45,
+      "siMin": 5.725999,
+      "tanks": 2,
+      "tankMin": 0.254488,
+      "commons": 173,
+      "ciMin": 22.013288
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "07:51.53",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "7:51.53",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "7:51.53",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "7:53.60",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "7:53.60",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "07:42.57",
+        "secs": 462.57,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "07:49.47",
+        "secs": 469.47,
+        "player": "Rosexi",
+        "steam": "76561199795201945",
+        "event": "incap"
+      },
+      {
+        "t": "07:51.47",
+        "secs": 471.47,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [
+      {
+        "t": "00:00.10",
+        "ent": 5,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "00:00.10",
+        "ent": 6,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "02:54.40",
+        "secs": 174.40005180999992,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "jockey",
+        "end": "02:55.77",
+        "rescuer": "76561199795201945"
+      },
+      {
+        "t": "04:09.07",
+        "secs": 249.06672220999994,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "smoker",
+        "end": "04:12.77"
+      },
+      {
+        "t": "07:31.63",
+        "secs": 451.63339900499994,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "hunter",
+        "end": "07:39.03",
+        "rescuer": "76561199795201945"
+      },
+      {
+        "t": "07:42.43",
+        "secs": 462.43339954499993,
+        "player": "Rosexi",
+        "steam": "76561199795201945",
+        "kind": "jockey",
+        "end": "07:49.47"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 229,
+      "76561199795201945": 251
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-12 17:45:22",
+  "id": 392
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Rochelle",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:48.19",
+  "siMin": 4.280619,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 75,
+      "ci": 55,
+      "tank": 67,
+      "acc": 44.66,
+      "hs": 2.91,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:48.19",
+      "deaths": 0,
+      "tankDmg": 180,
+      "hitPerMin": 16.41,
+      "kills": {
+        "hunter": 1,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 9,
+        "common": 30,
+        "tank": 0,
+        "total": 39
+      }
+    },
+    {
+      "name": "Rosexi",
+      "steam": "76561199795201945",
+      "si": 25,
+      "ci": 45,
+      "tank": 33,
+      "acc": 34.02,
+      "hs": 3.09,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "2:43.33",
+      "deaths": 1,
+      "tankDmg": 90,
+      "hitPerMin": 11.77,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 3,
+        "common": 25,
+        "tank": 0,
+        "total": 28
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      75,
+      25
+    ],
+    "ci": [
+      55,
+      45
+    ],
+    "tank": [
+      67,
+      33
+    ],
+    "acc": [
+      44.66,
+      34.02
+    ],
+    "hs": [
+      2.91,
+      3.09
+    ],
+    "ffGiven": [
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 3,
+      "hunters": 1,
+      "jockeys": 2,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 12,
+      "siMin": 4.280619,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 55,
+      "ciMin": 19.619506
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "02:48.19",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:48.20",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "2:48.20",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "2:50.27",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "2:50.27",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:49.77",
+        "secs": 109.77,
+        "user": "Rosexi",
+        "userSteam": "76561199795201945",
+        "item": "kit",
+        "target": "Rosexi",
+        "targetSteam": "76561199795201945",
+        "prop": "m_iHealth",
+        "before": 26.0,
+        "after": 85.0
+      },
+      {
+        "t": "02:27.90",
+        "secs": 147.9,
+        "user": "Rosexi",
+        "userSteam": "76561199795201945",
+        "item": "adrenaline"
+      }
+    ],
+    "states": [
+      {
+        "t": "02:33.17",
+        "secs": 153.17,
+        "player": "Rosexi",
+        "steam": "76561199795201945",
+        "event": "incap"
+      },
+      {
+        "t": "02:43.37",
+        "secs": 163.37,
+        "player": "Rosexi",
+        "steam": "76561199795201945",
+        "event": "death"
+      },
+      {
+        "t": "02:48.13",
+        "secs": 168.13,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "02:43.33",
+        "player": "Rosexi",
+        "steam": "76561199795201945",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [
+      {
+        "t": "00:00.10",
+        "ent": 5,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "00:00.10",
+        "ent": 6,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "01:15.73",
+        "secs": 75.73327871000002,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "charger",
+        "end": "01:17.00",
+        "rescuer": "76561199795201945"
+      },
+      {
+        "t": "01:18.00",
+        "secs": 77.99994549000003,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "charger",
+        "end": "01:18.37",
+        "rescuer": "76561199795201945"
+      },
+      {
+        "t": "01:30.10",
+        "secs": 90.09994609500002,
+        "player": "Rosexi",
+        "steam": "76561199795201945",
+        "kind": "jockey",
+        "end": "01:39.10",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "02:13.57",
+        "secs": 133.56661493500002,
+        "player": "Rosexi",
+        "steam": "76561199795201945",
+        "kind": "smoker",
+        "end": "02:21.97",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "02:27.83",
+        "secs": 147.83328231500002,
+        "player": "Rosexi",
+        "steam": "76561199795201945",
+        "kind": "smoker",
+        "end": "02:41.23",
+        "rescuer": "76561199822355417"
+      }
+    ],
+    "damage": {
+      "76561199795201945": 457,
+      "76561199822355417": 230
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-12 18:12:51",
+  "id": 393
+},
+{
+  "map": "c11m3_garage",
+  "category": "solo",
+  "bots": [
+    "Zoey",
+    "Louis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "03:50.56",
+  "siMin": 7.286394,
+  "date": "2026-12-12",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 54.4,
+      "hs": 6.41,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:50.56",
+      "deaths": 0,
+      "tankDmg": 12000,
+      "hitPerMin": 94.98,
+      "kills": {
+        "hunter": 5,
+        "smoker": 5,
+        "boomer": 4,
+        "charger": 6,
+        "jockey": 4,
+        "spitter": 4,
+        "si": 28,
+        "common": 206,
+        "tank": 3,
+        "total": 237
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      54.4
+    ],
+    "hs": [
+      6.41
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 4,
+      "smokers": 5,
+      "hunters": 5,
+      "jockeys": 4,
+      "chargers": 6,
+      "spitters": 4,
+      "totalSI": 28,
+      "siMin": 7.286394,
+      "tanks": 3,
+      "tankMin": 0.780685,
+      "commons": 206,
+      "ciMin": 53.607044
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:50.56"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:54.50",
+        "secs": 114.5,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit"
+      },
+      {
+        "t": "02:02.53",
+        "secs": 122.53,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "03:50.53",
+        "secs": 230.53,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:57.73",
+        "secs": 177.73337402500002,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "03:01.03",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "03:38.17",
+        "secs": 218.16670938000001,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "03:50.53"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 253
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-12 18:50:33",
+  "id": 394
+},
+{
+  "map": "c1m4_atrium",
   "category": "trio",
   "bots": [],
   "botsAlive": [],
@@ -130764,6 +131533,143 @@ const DEMOS = [
   },
   "recorded": "2026-12-15 17:14:54",
   "id": 391
+},
+{
+  "map": "c12m3_bridge",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Francis",
+    "Zoey"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "01:39.66",
+  "siMin": 3.010033,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "圆蛤一把手皮特",
+      "steam": "76561199284158924",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 76.62,
+      "hs": 14.29,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:39.66",
+      "deaths": 0,
+      "tankDmg": 363,
+      "hitPerMin": 35.52,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 5,
+        "common": 70,
+        "tank": 0,
+        "total": 75
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      76.62
+    ],
+    "hs": [
+      14.29
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 2,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 5,
+      "siMin": 3.010033,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 70,
+      "ciMin": 42.140464
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:39.66"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:39.23",
+        "secs": 99.23,
+        "player": "圆蛤一把手皮特",
+        "steam": "76561199284158924",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561199284158924": 261
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 17:05:32",
+  "id": 395
 }
 ];
 
