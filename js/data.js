@@ -138344,6 +138344,329 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-205456-c5m3_cemetery/auto-20261215-205456-c5m3_cemetery.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-205456-c5m3_cemetery/auto-20261215-205456-c5m3_cemetery.dem",
   "id": 418
+},
+{
+  "map": "c6m2_bedlam",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "04:20.26",
+  "siMin": 3.919057,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 75.33,
+      "hs": 18.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:20.26",
+      "deaths": 0,
+      "tankDmg": 3546,
+      "hitPerMin": 26.05,
+      "kills": {
+        "hunter": 3,
+        "smoker": 3,
+        "boomer": 4,
+        "charger": 1,
+        "jockey": 3,
+        "spitter": 3,
+        "si": 17,
+        "common": 135,
+        "tank": 0,
+        "total": 152
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      75.33
+    ],
+    "hs": [
+      18.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 4,
+      "smokers": 3,
+      "hunters": 3,
+      "jockeys": 3,
+      "chargers": 1,
+      "spitters": 3,
+      "totalSI": 17,
+      "siMin": 3.919057,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 135,
+      "ciMin": 31.121923
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:20.26"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:30.73",
+        "secs": 150.73,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "03:44.70",
+        "secs": 224.7,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "kit",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_iHealth",
+        "before": 64.0,
+        "after": 92.0
+      }
+    ],
+    "states": [
+      {
+        "t": "04:19.47",
+        "secs": 259.47,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:03.40",
+        "secs": 123.40002649000003,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "jockey",
+        "end": "02:05.83",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "02:34.03",
+        "secs": 154.03336135500004,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "02:34.13"
+      }
+    ],
+    "damage": {
+      "76561199213385289": 327
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 21:34:47",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-213447-c6m2_bedlam/auto-20261215-213447-c6m2_bedlam.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-213447-c6m2_bedlam/auto-20261215-213447-c6m2_bedlam.dem",
+  "id": 419
+},
+{
+  "map": "c6m2_bedlam",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:51.43",
+  "siMin": 3.149912,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 72.41,
+      "hs": 11.49,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:51.43",
+      "deaths": 0,
+      "tankDmg": 1303,
+      "hitPerMin": 22.05,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 2,
+        "charger": 2,
+        "jockey": 0,
+        "spitter": 3,
+        "si": 9,
+        "common": 97,
+        "tank": 0,
+        "total": 106
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      72.41
+    ],
+    "hs": [
+      11.49
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 2,
+      "spitters": 3,
+      "totalSI": 9,
+      "siMin": 3.149912,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 97,
+      "ciMin": 33.949054
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:51.43"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "02:50.90",
+        "secs": 170.9,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:07.80",
+        "secs": 67.80001148499996,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "01:07.87"
+      }
+    ],
+    "damage": {
+      "76561199213385289": 334
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 21:41:36",
+  "id": 420
 }
 ];
 
