@@ -900,6 +900,12 @@ const SERVERS = [
     desc: "Chinese survival server. Demos are recorded by the server and archived here.",
     archive: "https://pan.baidu.com/s/1EDePdJ88vcOPUKezfhO38A",
     archivePwd: "1111"
+  },
+  {
+    name: "friendship club",
+    region: "Asia & Oceania",
+    mode: "Survival / SourceTV recording",
+    desc: "Chinese survival server. Demos are recorded by the server and archived here."
   }
 ];
 
