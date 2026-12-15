@@ -138089,6 +138089,261 @@ const DEMOS = [
   },
   "recorded": "2026-12-15 20:51:10",
   "id": 417
+},
+{
+  "map": "c5m3_cemetery",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "05:43.66",
+  "siMin": 5.586807,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 60.46,
+      "hs": 4.08,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "05:43.66",
+      "deaths": 0,
+      "tankDmg": 16000,
+      "hitPerMin": 64.6,
+      "kills": {
+        "hunter": 6,
+        "smoker": 5,
+        "boomer": 6,
+        "charger": 4,
+        "jockey": 6,
+        "spitter": 5,
+        "si": 32,
+        "common": 335,
+        "tank": 4,
+        "total": 371
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      60.46
+    ],
+    "hs": [
+      4.08
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 4,
+        "p": 4,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 6,
+      "smokers": 5,
+      "hunters": 6,
+      "jockeys": 6,
+      "chargers": 4,
+      "spitters": 5,
+      "totalSI": 32,
+      "siMin": 5.586807,
+      "tanks": 4,
+      "tankMin": 0.69835,
+      "commons": 335,
+      "ciMin": 58.486892
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "05:43.66"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:33.40",
+          "steam": "U:1:839243157",
+          "name": "Will L",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "3:33.40",
+          "steam": "U:1:839243157",
+          "name": "Will L",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "3:33.97",
+          "steam": "U:1:839243157",
+          "name": "Will L",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "5:43.67",
+          "steam": "U:1:839243157",
+          "name": "Will L",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "5:45.77",
+          "steam": "U:1:839243157",
+          "name": "Will L",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:01.60",
+        "secs": 61.6,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "02:17.80",
+        "secs": 137.8,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "02:37.20",
+        "secs": 157.2,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "03:00.97",
+        "secs": 180.97,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "03:22.67",
+        "secs": 202.67,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "03:41.23",
+        "secs": 221.23,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "04:30.10",
+        "secs": 270.1,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "04:41.07",
+        "secs": 281.07,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "05:43.53",
+        "secs": 343.53,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "05:32.97",
+        "secs": 332.96674946499996,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "05:34.60"
+      },
+      {
+        "t": "05:34.60",
+        "secs": 334.60008288,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "05:35.40"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 272,
+      "76561198799508885": 1
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 20:54:56",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-205456-c5m3_cemetery/auto-20261215-205456-c5m3_cemetery.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-205456-c5m3_cemetery/auto-20261215-205456-c5m3_cemetery.dem",
+  "id": 418
 }
 ];
 
