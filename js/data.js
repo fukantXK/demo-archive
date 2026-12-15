@@ -130422,6 +130422,348 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-171840-c5m2_park/auto-20261215-171840-c5m2_park.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-171840-c5m2_park/auto-20261215-171840-c5m2_park.dem",
   "id": 389
+},
+{
+  "map": "c5m2_park",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:42.76",
+  "siMin": 4.848121,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "圆蛤一把手皮特",
+      "steam": "76561199284158924",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 49.88,
+      "hs": 4.87,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:42.76",
+      "deaths": 0,
+      "tankDmg": 10310,
+      "hitPerMin": 55.21,
+      "kills": {
+        "hunter": 3,
+        "smoker": 3,
+        "boomer": 4,
+        "charger": 3,
+        "jockey": 2,
+        "spitter": 3,
+        "si": 18,
+        "common": 161,
+        "tank": 2,
+        "total": 181
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      49.88
+    ],
+    "hs": [
+      4.87
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 4,
+      "smokers": 3,
+      "hunters": 3,
+      "jockeys": 2,
+      "chargers": 3,
+      "spitters": 3,
+      "totalSI": 18,
+      "siMin": 4.848121,
+      "tanks": 2,
+      "tankMin": 0.53868,
+      "commons": 161,
+      "ciMin": 43.36375
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:42.76"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:18.10",
+        "secs": 78.1,
+        "user": "圆蛤一把手皮特",
+        "userSteam": "76561199284158924",
+        "item": "pipebomb"
+      },
+      {
+        "t": "03:05.43",
+        "secs": 185.43,
+        "user": "圆蛤一把手皮特",
+        "userSteam": "76561199284158924",
+        "item": "kit",
+        "target": "圆蛤一把手皮特",
+        "targetSteam": "76561199284158924",
+        "prop": "m_iHealth",
+        "before": 27.0,
+        "after": 85.0
+      },
+      {
+        "t": "03:15.73",
+        "secs": 195.73,
+        "user": "圆蛤一把手皮特",
+        "userSteam": "76561199284158924",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "03:41.87",
+        "secs": 221.87,
+        "player": "圆蛤一把手皮特",
+        "steam": "76561199284158924",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:22.07",
+        "secs": 142.066695965,
+        "player": "圆蛤一把手皮特",
+        "steam": "76561199284158924",
+        "kind": "smoker",
+        "end": "02:22.23",
+        "rescuer": "76561199284158924"
+      }
+    ],
+    "damage": {
+      "76561199284158924": 322
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 17:09:25",
+  "id": 390
+},
+{
+  "map": "c5m2_park",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "02:45.33",
+  "siMin": 4.717741,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "圆蛤一把手皮特",
+      "steam": "76561199284158924",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 50.0,
+      "hs": 6.6,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:45.33",
+      "deaths": 0,
+      "tankDmg": 7330,
+      "hitPerMin": 71.49,
+      "kills": {
+        "hunter": 3,
+        "smoker": 2,
+        "boomer": 1,
+        "charger": 3,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 13,
+        "common": 135,
+        "tank": 1,
+        "total": 149
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      50.0
+    ],
+    "hs": [
+      6.6
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 2,
+      "hunters": 3,
+      "jockeys": 2,
+      "chargers": 3,
+      "spitters": 2,
+      "totalSI": 13,
+      "siMin": 4.717741,
+      "tanks": 1,
+      "tankMin": 0.362903,
+      "commons": 135,
+      "ciMin": 48.991935
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:45.33"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:10.37",
+        "secs": 70.37,
+        "user": "圆蛤一把手皮特",
+        "userSteam": "76561199284158924",
+        "item": "pipebomb"
+      },
+      {
+        "t": "02:18.37",
+        "secs": 138.37,
+        "user": "圆蛤一把手皮特",
+        "userSteam": "76561199284158924",
+        "item": "pipebomb"
+      },
+      {
+        "t": "02:29.80",
+        "secs": 149.8,
+        "user": "圆蛤一把手皮特",
+        "userSteam": "76561199284158924",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "02:44.90",
+        "secs": 164.9,
+        "player": "圆蛤一把手皮特",
+        "steam": "76561199284158924",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:44.20",
+        "secs": 164.20000660999997,
+        "player": "圆蛤一把手皮特",
+        "steam": "76561199284158924",
+        "kind": "jockey",
+        "end": "02:44.90"
+      }
+    ],
+    "damage": {
+      "76561199284158924": 237
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 17:14:54",
+  "id": 391
 }
 ];
 
