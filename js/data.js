@@ -124864,6 +124864,324 @@ const DEMOS = [
   "id": 377
 },
 {
+  "map": "c2m5_concert",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:34.80",
+  "siMin": 1.16279,
+  "date": "2026-12-14",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 81.69,
+      "hs": 12.68,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:34.80",
+      "deaths": 0,
+      "tankDmg": 249,
+      "hitPerMin": 22.48,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 3,
+        "common": 81,
+        "tank": 0,
+        "total": 84
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      81.69
+    ],
+    "hs": [
+      12.68
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 3,
+      "siMin": 1.16279,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 81,
+      "ciMin": 31.395347
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:34.80"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:13.07",
+        "secs": 133.07,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "02:34.30",
+        "secs": 154.3,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:23.30",
+        "secs": 143.299999425,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "jockey",
+        "end": "02:34.30"
+      }
+    ],
+    "damage": {
+      "76561199213385289": 247
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-14 15:55:47",
+  "id": 378
+},
+{
+  "map": "c7m3_port",
+  "category": "solo",
+  "bots": [
+    "Louis",
+    "Zoey",
+    "Francis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:29.33",
+  "siMin": 4.872611,
+  "date": "2026-12-14",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "还是个妹子",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 42.08,
+      "hs": 3.46,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:29.33",
+      "deaths": 0,
+      "tankDmg": 5676,
+      "hitPerMin": 66.21,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 3,
+        "charger": 4,
+        "jockey": 3,
+        "spitter": 3,
+        "si": 17,
+        "common": 155,
+        "tank": 1,
+        "total": 173
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      42.08
+    ],
+    "hs": [
+      3.46
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 3,
+      "chargers": 4,
+      "spitters": 3,
+      "totalSI": 17,
+      "siMin": 4.872611,
+      "tanks": 1,
+      "tankMin": 0.286624,
+      "commons": 155,
+      "ciMin": 44.42675
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:29.33"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:01.60",
+        "secs": 61.6,
+        "user": "还是个妹子",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "03:28.77",
+        "secs": 208.77,
+        "player": "还是个妹子",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:21.10",
+        "secs": 81.10000025500001,
+        "player": "还是个妹子",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "01:21.53",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "03:11.13",
+        "secs": 191.13333909,
+        "player": "还是个妹子",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "03:14.93",
+        "rescuer": "76561198369320985"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 345
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-14 15:58:46",
+  "id": 379
+},
+{
   "map": "c12m3_bridge",
   "category": "full-team",
   "bots": [
