@@ -145060,6 +145060,91 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem",
   "id": 438
+},
+{
+  "map": "c2m1_highway",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "",
+  "time": "00:06.46",
+  "siMin": 0.0,
+  "date": "2026-12-16",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [],
+  "stats": {
+    "si": [],
+    "ci": [],
+    "tank": [],
+    "acc": [],
+    "hs": [],
+    "ffGiven": [],
+    "ffTaken": [],
+    "med": [],
+    "throwables": [],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 0,
+      "siMin": 0.0,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 0,
+      "ciMin": 0.0
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:06.23",
+        "secs": 6.23,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "00:06.20",
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "weapon": "world",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198298190742": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-16 20:49:04",
+  "id": 439
 }
 ];
 
