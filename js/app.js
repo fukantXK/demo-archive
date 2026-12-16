@@ -912,6 +912,12 @@ const SERVERS = [
     region: "Asia & Oceania",
     mode: "Survival / SourceTV recording",
     desc: "Chinese survival server. Demos are recorded by the server and archived here."
+  },
+  {
+    name: "CSS Hong Kong 2",
+    region: "Asia & Oceania",
+    mode: "Survival / SourceTV recording",
+    desc: "Chinese survival server. Demos are recorded by the server and archived here."
   }
 ];
 
