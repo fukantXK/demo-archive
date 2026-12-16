@@ -145800,28 +145800,234 @@ const DEMOS = [
   "id": 438
 },
 {
+  "id": 439,
   "map": "c2m1_highway",
   "category": "full-team",
-  "bots": [],
-  "botsAlive": [],
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
   "substitution": null,
-  "server": "",
+  "server": "Friendship Club",
   "time": "04:06.16",
   "siMin": 7.312118,
   "date": "2026-12-16",
   "region": "Asia & Oceania",
   "verified": true,
-  "players": [],
+  "players": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "si": 73,
+      "ci": 43,
+      "tank": 52,
+      "acc": 61.42,
+      "hs": 4.15,
+      "ffGiven": 3,
+      "ffTaken": 0,
+      "alive": "04:06.16",
+      "deaths": 1,
+      "tankDmg": 6226,
+      "hitPerMin": 50.45,
+      "kills": {
+        "hunter": 4,
+        "smoker": 3,
+        "boomer": 2,
+        "charger": 3,
+        "jockey": 6,
+        "spitter": 4,
+        "si": 22,
+        "common": 101,
+        "tank": 1,
+        "total": 124
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 13,
+      "ci": 23,
+      "tank": 15,
+      "acc": 41.41,
+      "hs": 3.91,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1758,
+      "hitPerMin": 38.75,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 4,
+        "common": 54,
+        "tank": 0,
+        "total": 58
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 7,
+      "ci": 14,
+      "tank": 14,
+      "acc": 59.63,
+      "hs": 11.01,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1705,
+      "hitPerMin": 15.84,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 2,
+        "common": 33,
+        "tank": 0,
+        "total": 35
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 7,
+      "ci": 20,
+      "tank": 19,
+      "acc": 72.92,
+      "hs": 14.58,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2311,
+      "hitPerMin": 25.59,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 2,
+        "common": 46,
+        "tank": 0,
+        "total": 48
+      }
+    }
+  ],
   "stats": {
-    "si": [],
-    "ci": [],
-    "tank": [],
-    "acc": [],
-    "hs": [],
-    "ffGiven": [],
-    "ffTaken": [],
-    "med": [],
-    "throwables": [],
+    "si": [
+      73,
+      13,
+      7,
+      7
+    ],
+    "ci": [
+      43,
+      23,
+      14,
+      20
+    ],
+    "tank": [
+      52,
+      15,
+      14,
+      19
+    ],
+    "acc": [
+      61.42,
+      41.41,
+      59.63,
+      72.92
+    ],
+    "hs": [
+      4.15,
+      3.91,
+      11.01,
+      14.58
+    ],
+    "ffGiven": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
     "teamKills": {
       "boomers": 2,
       "smokers": 4,
@@ -145837,7 +146043,7 @@ const DEMOS = [
       "ciMin": 57.034519
     },
     "timeAlive": {
-      "full": "-",
+      "full": "04:06.16",
       "trio": "-",
       "duo": "-",
       "solo": "-"
@@ -145881,8 +146087,7 @@ const DEMOS = [
     },
     "revives": []
   },
-  "recorded": "2026-12-16 20:55:30",
-  "id": 439
+  "recorded": "2026-12-16 20:55:30"
 },
 {
   "map": "c1m4_atrium",
