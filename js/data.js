@@ -142544,6 +142544,1252 @@ const DEMOS = [
   "map": "c5m3_cemetery",
   "category": "solo",
   "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "02:37.76",
+  "siMin": 3.042467,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "RAY",
+      "steam": "76561199489185788",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 81.34,
+      "hs": 16.42,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:37.76",
+      "deaths": 0,
+      "tankDmg": 473,
+      "hitPerMin": 41.45,
+      "kills": {
+        "hunter": 2,
+        "smoker": 0,
+        "boomer": 2,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 8,
+        "common": 71,
+        "tank": 0,
+        "total": 79
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      81.34
+    ],
+    "hs": [
+      16.42
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 0,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 2,
+      "spitters": 1,
+      "totalSI": 8,
+      "siMin": 3.042467,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 71,
+      "ciMin": 27.001899
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:37.76"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -5.66666695,
+        "player": "RAY",
+        "steam": "76561199489185788",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199489185788": 53
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:03:56",
+  "id": 442
+},
+{
+  "map": "c5m3_cemetery",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "00:49.13",
+  "siMin": 1.221166,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "RAY",
+      "steam": "76561199489185788",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 95.92,
+      "hs": 6.12,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:49.13",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 57.39,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 1,
+        "common": 50,
+        "tank": 0,
+        "total": 51
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      95.92
+    ],
+    "hs": [
+      6.12
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 1,
+      "siMin": 1.221166,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 50,
+      "ciMin": 61.058349
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:49.13"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -5.366666935,
+        "player": "RAY",
+        "steam": "76561199489185788",
+        "kind": "hunter",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199489185788": 61
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:06:48",
+  "id": 443
+},
+{
+  "map": "c3m4_plantation",
+  "category": "trio",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "16:19.83",
+  "siMin": 9.368939,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Sugar Maple",
+      "steam": "76561199005109295",
+      "si": 32,
+      "ci": 28,
+      "tank": 37,
+      "acc": 57.55,
+      "hs": 5.84,
+      "ffGiven": 28,
+      "ffTaken": 6,
+      "alive": "16:19.83",
+      "deaths": 0,
+      "tankDmg": 26526,
+      "hitPerMin": 38.03,
+      "kills": {
+        "hunter": 7,
+        "smoker": 10,
+        "boomer": 2,
+        "charger": 11,
+        "jockey": 11,
+        "spitter": 8,
+        "si": 49,
+        "common": 236,
+        "tank": 7,
+        "total": 292
+      }
+    },
+    {
+      "name": "nubie gip",
+      "steam": "76561199033960717",
+      "si": 46,
+      "ci": 32,
+      "tank": 17,
+      "acc": 71.89,
+      "hs": 12.18,
+      "ffGiven": 3,
+      "ffTaken": 4,
+      "alive": "14:56.43",
+      "deaths": 1,
+      "tankDmg": 12190,
+      "hitPerMin": 32.88,
+      "kills": {
+        "hunter": 13,
+        "smoker": 18,
+        "boomer": 6,
+        "charger": 11,
+        "jockey": 15,
+        "spitter": 8,
+        "si": 71,
+        "common": 277,
+        "tank": 0,
+        "total": 348
+      }
+    },
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "si": 22,
+      "ci": 40,
+      "tank": 46,
+      "acc": 79.2,
+      "hs": 7.08,
+      "ffGiven": 3,
+      "ffTaken": 24,
+      "alive": "15:50.93",
+      "deaths": 1,
+      "tankDmg": 32826,
+      "hitPerMin": 43.84,
+      "kills": {
+        "hunter": 7,
+        "smoker": 7,
+        "boomer": 5,
+        "charger": 10,
+        "jockey": 3,
+        "spitter": 1,
+        "si": 33,
+        "common": 340,
+        "tank": 11,
+        "total": 384
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      32,
+      46,
+      22
+    ],
+    "ci": [
+      28,
+      32,
+      40
+    ],
+    "tank": [
+      37,
+      17,
+      46
+    ],
+    "acc": [
+      57.55,
+      71.89,
+      79.2
+    ],
+    "hs": [
+      5.84,
+      12.18,
+      7.08
+    ],
+    "ffGiven": [
+      28,
+      3,
+      3
+    ],
+    "ffTaken": [
+      6,
+      4,
+      24
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 13,
+      "smokers": 35,
+      "hunters": 27,
+      "jockeys": 29,
+      "chargers": 32,
+      "spitters": 17,
+      "totalSI": 153,
+      "siMin": 9.368939,
+      "tanks": 18,
+      "tankMin": 1.102228,
+      "commons": 853,
+      "ciMin": 52.233367
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "16:19.83",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "6:16.93",
+          "steam": "U:1:92989364",
+          "name": "\\ N.Y.S.S.A. \\",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "6:16.93",
+          "steam": "U:1:92989364",
+          "name": "\\ N.Y.S.S.A. \\",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "15:34.93",
+          "steam": "U:1:92989364",
+          "name": "\\ N.Y.S.S.A. \\",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "16:19.83",
+          "steam": "U:1:92989364",
+          "name": "\\ N.Y.S.S.A. \\",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "16:21.87",
+          "steam": "U:1:92989364",
+          "name": "\\ N.Y.S.S.A. \\",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "14:41.50",
+        "secs": 881.5,
+        "user": "Hamutaro",
+        "userSteam": "76561198817703612",
+        "item": "pipebomb"
+      },
+      {
+        "t": "14:49.30",
+        "secs": 889.3,
+        "user": "Hamutaro",
+        "userSteam": "76561198817703612",
+        "item": "pill",
+        "target": "Hamutaro",
+        "targetSteam": "76561198817703612",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 76.83284
+      },
+      {
+        "t": "15:27.10",
+        "secs": 927.1,
+        "user": "Sugar Maple",
+        "userSteam": "76561199005109295",
+        "item": "molotov"
+      },
+      {
+        "t": "15:38.20",
+        "secs": 938.2,
+        "user": "Sugar Maple",
+        "userSteam": "76561199005109295",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "14:28.23",
+        "secs": 868.23,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "event": "incap"
+      },
+      {
+        "t": "14:30.57",
+        "secs": 870.57,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "event": "incap"
+      },
+      {
+        "t": "14:37.33",
+        "secs": 877.33,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "event": "revive"
+      },
+      {
+        "t": "14:56.47",
+        "secs": 896.47,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "event": "death"
+      },
+      {
+        "t": "15:35.30",
+        "secs": 935.3,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "event": "incap"
+      },
+      {
+        "t": "15:50.97",
+        "secs": 950.97,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "event": "death"
+      },
+      {
+        "t": "16:18.90",
+        "secs": 978.9,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "14:56.43",
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "15:50.93",
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "11:01.50",
+        "secs": 661.50009075,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "kind": "hunter",
+        "end": "11:04.50",
+        "rescuer": "76561199005109295"
+      },
+      {
+        "t": "14:25.67",
+        "secs": 865.666767625,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "kind": "charger",
+        "end": "14:29.67",
+        "rescuer": "76561199005109295"
+      },
+      {
+        "t": "14:25.93",
+        "secs": 865.933434305,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "kind": "jockey",
+        "end": "14:27.70",
+        "rescuer": "76561199005109295"
+      },
+      {
+        "t": "15:14.80",
+        "secs": 914.800103415,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "kind": "hunter",
+        "end": "15:15.93"
+      },
+      {
+        "t": "15:27.73",
+        "secs": 927.733437395,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "kind": "jockey",
+        "end": "15:35.30",
+        "rescuer": "76561199005109295"
+      }
+    ],
+    "damage": {
+      "76561199005109295": 329,
+      "76561198817703612": 694,
+      "76561198053255092": 1,
+      "76561199033960717": 393
+    },
+    "revives": [
+      {
+        "t": "14:32.33",
+        "secs": 872.333434625,
+        "rescuer": "Sugar Maple",
+        "rescuerSteam": "76561199005109295",
+        "target": "Hamutaro",
+        "targetSteam": "76561198817703612",
+        "end": "14:37.33",
+        "success": true
+      },
+      {
+        "t": "14:53.37",
+        "secs": 893.36676901,
+        "rescuer": "Sugar Maple",
+        "rescuerSteam": "76561199005109295",
+        "target": "nubie gip",
+        "targetSteam": "76561199033960717",
+        "end": "14:53.60",
+        "success": false
+      },
+      {
+        "t": "14:53.63",
+        "secs": 893.63343569,
+        "rescuer": "Sugar Maple",
+        "rescuerSteam": "76561199005109295",
+        "target": "nubie gip",
+        "targetSteam": "76561199033960717",
+        "end": "14:53.90",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-15 23:32:43",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-233243-c3m4_plantation/auto-20261215-233243-c3m4_plantation.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-233243-c3m4_plantation/auto-20261215-233243-c3m4_plantation.dem",
+  "id": 444
+},
+{
+  "map": "c3m4_plantation",
+  "category": "trio",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "22:44.86",
+  "siMin": 9.715233,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Sugar Maple",
+      "steam": "76561199005109295",
+      "si": 30,
+      "ci": 30,
+      "tank": 36,
+      "acc": 61.6,
+      "hs": 5.52,
+      "ffGiven": 12,
+      "ffTaken": 4,
+      "alive": "22:44.86",
+      "deaths": 0,
+      "tankDmg": 51080,
+      "hitPerMin": 46.11,
+      "kills": {
+        "hunter": 17,
+        "smoker": 15,
+        "boomer": 7,
+        "charger": 7,
+        "jockey": 15,
+        "spitter": 6,
+        "si": 67,
+        "common": 380,
+        "tank": 15,
+        "total": 462
+      }
+    },
+    {
+      "name": "nubie gip",
+      "steam": "76561199033960717",
+      "si": 32,
+      "ci": 41,
+      "tank": 32,
+      "acc": 73.05,
+      "hs": 5.76,
+      "ffGiven": 9,
+      "ffTaken": 9,
+      "alive": "22:06.73",
+      "deaths": 1,
+      "tankDmg": 45409,
+      "hitPerMin": 44.58,
+      "kills": {
+        "hunter": 8,
+        "smoker": 20,
+        "boomer": 7,
+        "charger": 11,
+        "jockey": 18,
+        "spitter": 7,
+        "si": 71,
+        "common": 523,
+        "tank": 11,
+        "total": 605
+      }
+    },
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "si": 38,
+      "ci": 29,
+      "tank": 31,
+      "acc": 70.55,
+      "hs": 8.28,
+      "ffGiven": 1,
+      "ffTaken": 9,
+      "alive": "22:41.27",
+      "deaths": 1,
+      "tankDmg": 44107,
+      "hitPerMin": 42.33,
+      "kills": {
+        "hunter": 16,
+        "smoker": 19,
+        "boomer": 6,
+        "charger": 7,
+        "jockey": 20,
+        "spitter": 15,
+        "si": 83,
+        "common": 373,
+        "tank": 8,
+        "total": 464
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      30,
+      32,
+      38
+    ],
+    "ci": [
+      30,
+      41,
+      29
+    ],
+    "tank": [
+      36,
+      32,
+      31
+    ],
+    "acc": [
+      61.6,
+      73.05,
+      70.55
+    ],
+    "hs": [
+      5.52,
+      5.76,
+      8.28
+    ],
+    "ffGiven": [
+      12,
+      9,
+      1
+    ],
+    "ffTaken": [
+      4,
+      9,
+      9
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 20,
+      "smokers": 54,
+      "hunters": 41,
+      "jockeys": 53,
+      "chargers": 25,
+      "spitters": 28,
+      "totalSI": 221,
+      "siMin": 9.715233,
+      "tanks": 34,
+      "tankMin": 1.494651,
+      "commons": 1276,
+      "ciMin": 56.093387
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "22:44.86",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:27.90",
+          "steam": "U:1:257920349",
+          "name": "unlocksth",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "8:27.90",
+          "steam": "U:1:257920349",
+          "name": "unlocksth",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "8:40.37",
+          "steam": "U:1:257920349",
+          "name": "unlocksth",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "22:44.87",
+          "steam": "U:1:92989364",
+          "name": "\\ N.Y.S.S.A. \\",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "22:44.87",
+          "steam": "U:1:257920349",
+          "name": "unlocksth",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "22:46.97",
+          "steam": "U:1:257920349",
+          "name": "unlocksth",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "22:46.97",
+          "steam": "U:1:92989364",
+          "name": "\\ N.Y.S.S.A. \\",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "15:32.77",
+        "secs": 932.77,
+        "user": "nubie gip",
+        "userSteam": "76561199033960717",
+        "item": "pill"
+      },
+      {
+        "t": "17:36.33",
+        "secs": 1056.33,
+        "user": "nubie gip",
+        "userSteam": "76561199033960717",
+        "item": "kit",
+        "target": "nubie gip",
+        "targetSteam": "76561199033960717",
+        "prop": "m_iHealth",
+        "before": 25.0,
+        "after": 85.0
+      },
+      {
+        "t": "17:42.57",
+        "secs": 1062.57,
+        "user": "Sugar Maple",
+        "userSteam": "76561199005109295",
+        "item": "kit",
+        "target": "Sugar Maple",
+        "targetSteam": "76561199005109295",
+        "prop": "m_iHealth",
+        "before": 17.0,
+        "after": 83.0
+      },
+      {
+        "t": "20:55.17",
+        "secs": 1255.17,
+        "user": "Hamutaro",
+        "userSteam": "76561198817703612",
+        "item": "kit",
+        "target": "Hamutaro",
+        "targetSteam": "76561198817703612",
+        "prop": "m_iHealth",
+        "before": 15.0,
+        "after": 83.0
+      },
+      {
+        "t": "21:11.90",
+        "secs": 1271.9,
+        "user": "nubie gip",
+        "userSteam": "76561199033960717",
+        "item": "molotov"
+      },
+      {
+        "t": "21:58.53",
+        "secs": 1318.53,
+        "user": "Hamutaro",
+        "userSteam": "76561198817703612",
+        "item": "pipebomb"
+      },
+      {
+        "t": "21:58.93",
+        "secs": 1318.93,
+        "user": "Sugar Maple",
+        "userSteam": "76561199005109295",
+        "item": "pill"
+      },
+      {
+        "t": "22:24.17",
+        "secs": 1344.17,
+        "user": "Sugar Maple",
+        "userSteam": "76561199005109295",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "21:54.33",
+        "secs": 1314.33,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "event": "incap"
+      },
+      {
+        "t": "22:06.77",
+        "secs": 1326.77,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "event": "death"
+      },
+      {
+        "t": "22:27.17",
+        "secs": 1347.17,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "event": "incap"
+      },
+      {
+        "t": "22:41.30",
+        "secs": 1361.3,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "event": "death"
+      },
+      {
+        "t": "22:44.17",
+        "secs": 1364.17,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "22:06.73",
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "22:41.27",
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "08:26.40",
+        "secs": 506.40009040999996,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "kind": "jockey",
+        "end": "08:28.47",
+        "rescuer": "76561198817703612"
+      },
+      {
+        "t": "08:30.73",
+        "secs": 510.73342396,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "kind": "smoker",
+        "end": "08:31.43",
+        "rescuer": "76561199033960717"
+      },
+      {
+        "t": "08:59.17",
+        "secs": 539.166758715,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "kind": "jockey",
+        "end": "09:01.53",
+        "rescuer": "76561199033960717"
+      },
+      {
+        "t": "09:31.90",
+        "secs": 571.900093685,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "kind": "smoker",
+        "end": "09:32.43",
+        "rescuer": "76561199005109295"
+      },
+      {
+        "t": "11:20.87",
+        "secs": 680.8667657999999,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "kind": "charger",
+        "end": "11:22.67",
+        "rescuer": "76561199033960717"
+      },
+      {
+        "t": "11:23.43",
+        "secs": 683.433432595,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "kind": "charger",
+        "end": "11:23.60",
+        "rescuer": "76561199033960717"
+      },
+      {
+        "t": "15:18.67",
+        "secs": 918.66677769,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "kind": "jockey",
+        "end": "15:21.57",
+        "rescuer": "76561199005109295"
+      },
+      {
+        "t": "15:25.97",
+        "secs": 925.966778055,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "kind": "smoker",
+        "end": "15:29.67",
+        "rescuer": "76561199005109295"
+      },
+      {
+        "t": "18:56.10",
+        "secs": 1136.100121895,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "kind": "jockey",
+        "end": "18:58.53",
+        "rescuer": "76561198817703612"
+      },
+      {
+        "t": "20:55.17",
+        "secs": 1255.166794515,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "kind": "smoker",
+        "end": "20:58.00",
+        "rescuer": "76561199033960717"
+      },
+      {
+        "t": "20:58.17",
+        "secs": 1258.166794665,
+        "player": "Sugar Maple",
+        "steam": "76561199005109295",
+        "kind": "smoker",
+        "end": "21:00.20",
+        "rescuer": "76561199033960717"
+      },
+      {
+        "t": "21:48.67",
+        "secs": 1308.66679719,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "kind": "charger",
+        "end": "21:51.00",
+        "rescuer": "76561198817703612"
+      },
+      {
+        "t": "21:53.07",
+        "secs": 1313.06679741,
+        "player": "nubie gip",
+        "steam": "76561199033960717",
+        "kind": "jockey",
+        "end": "21:54.33",
+        "rescuer": "76561199005109295"
+      },
+      {
+        "t": "22:19.77",
+        "secs": 1339.766798745,
+        "player": "Hamutaro",
+        "steam": "76561198817703612",
+        "kind": "charger",
+        "end": "22:41.30"
+      }
+    ],
+    "damage": {
+      "76561199033960717": 457,
+      "76561198817703612": 464,
+      "76561198218186077": 1,
+      "76561199005109295": 335
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:51:12",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-235112-c3m4_plantation/auto-20261215-235112-c3m4_plantation.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-235112-c3m4_plantation/auto-20261215-235112-c3m4_plantation.dem",
+  "id": 445
+},
+{
+  "map": "c5m3_cemetery",
+  "category": "solo",
+  "bots": [
     "Coach",
     "Ellis",
     "Rochelle"
@@ -146297,6 +147543,701 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-213838-c1m4_atrium/auto-20261216-213838-c1m4_atrium.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-213838-c1m4_atrium/auto-20261216-213838-c1m4_atrium.dem",
   "id": 441
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "01:38.16",
+  "siMin": 2.444886,
+  "date": "2026-12-16",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "ED",
+      "steam": "76561198875379959",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 44.62,
+      "hs": 13.85,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:38.16",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 17.73,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 2,
+        "spitter": 0,
+        "si": 4,
+        "common": 32,
+        "tank": 0,
+        "total": 36
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      44.62
+    ],
+    "hs": [
+      13.85
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 2,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 4,
+      "siMin": 2.444886,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 32,
+      "ciMin": 19.559091
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:38.16"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -7.26666703,
+        "player": "ED",
+        "steam": "76561198875379959",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198875379959": 42
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-16 14:33:30",
+  "id": 446
+},
+{
+  "map": "c3m4_plantation",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "Friendship Club",
+  "time": "31:30.10",
+  "siMin": 11.491455,
+  "date": "2026-12-16",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 16,
+      "ci": 22,
+      "tank": 32,
+      "acc": 71.57,
+      "hs": 6.56,
+      "ffGiven": 8,
+      "ffTaken": 43,
+      "alive": "31:30.10",
+      "deaths": 1,
+      "tankDmg": 77373,
+      "hitPerMin": 42.92,
+      "kills": {
+        "hunter": 10,
+        "smoker": 7,
+        "boomer": 4,
+        "charger": 16,
+        "jockey": 14,
+        "spitter": 8,
+        "si": 59,
+        "common": 450,
+        "tank": 20,
+        "total": 529
+      }
+    },
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "si": 38,
+      "ci": 30,
+      "tank": 16,
+      "acc": 64.63,
+      "hs": 8.52,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "29:24.70",
+      "deaths": 1,
+      "tankDmg": 39349,
+      "hitPerMin": 41.65,
+      "kills": {
+        "hunter": 20,
+        "smoker": 39,
+        "boomer": 15,
+        "charger": 13,
+        "jockey": 30,
+        "spitter": 19,
+        "si": 136,
+        "common": 610,
+        "tank": 5,
+        "total": 751
+      }
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "si": 26,
+      "ci": 18,
+      "tank": 26,
+      "acc": 66.84,
+      "hs": 6.47,
+      "ffGiven": 0,
+      "ffTaken": 5,
+      "alive": "30:49.30",
+      "deaths": 1,
+      "tankDmg": 62838,
+      "hitPerMin": 40.0,
+      "kills": {
+        "hunter": 25,
+        "smoker": 24,
+        "boomer": 3,
+        "charger": 11,
+        "jockey": 17,
+        "spitter": 13,
+        "si": 93,
+        "common": 366,
+        "tank": 15,
+        "total": 474
+      }
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "si": 20,
+      "ci": 30,
+      "tank": 27,
+      "acc": 76.13,
+      "hs": 6.06,
+      "ffGiven": 43,
+      "ffTaken": 3,
+      "alive": "31:30.10",
+      "deaths": 0,
+      "tankDmg": 65851,
+      "hitPerMin": 43.84,
+      "kills": {
+        "hunter": 19,
+        "smoker": 11,
+        "boomer": 11,
+        "charger": 14,
+        "jockey": 11,
+        "spitter": 8,
+        "si": 74,
+        "common": 608,
+        "tank": 21,
+        "total": 703
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      16,
+      38,
+      26,
+      20
+    ],
+    "ci": [
+      22,
+      30,
+      18,
+      30
+    ],
+    "tank": [
+      32,
+      16,
+      26,
+      27
+    ],
+    "acc": [
+      71.57,
+      64.63,
+      66.84,
+      76.13
+    ],
+    "hs": [
+      6.56,
+      8.52,
+      6.47,
+      6.06
+    ],
+    "ffGiven": [
+      8,
+      0,
+      0,
+      43
+    ],
+    "ffTaken": [
+      43,
+      0,
+      5,
+      3
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 33,
+      "smokers": 81,
+      "hunters": 74,
+      "jockeys": 72,
+      "chargers": 54,
+      "spitters": 48,
+      "totalSI": 362,
+      "siMin": 11.491455,
+      "tanks": 61,
+      "tankMin": 1.936405,
+      "commons": 2034,
+      "ciMin": 64.568008
+    },
+    "timeAlive": {
+      "full": "31:30.10",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "29:10.70",
+        "secs": 1750.7,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "pill"
+      },
+      {
+        "t": "29:46.47",
+        "secs": 1786.47,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "pill"
+      },
+      {
+        "t": "29:59.63",
+        "secs": 1799.63,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "pipebomb"
+      },
+      {
+        "t": "30:16.33",
+        "secs": 1816.33,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "pill"
+      },
+      {
+        "t": "30:18.90",
+        "secs": 1818.9,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "bile"
+      },
+      {
+        "t": "30:55.63",
+        "secs": 1855.63,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "molotov"
+      },
+      {
+        "t": "30:57.20",
+        "secs": 1857.2,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "pill",
+        "target": "海源Ockun",
+        "targetSteam": "76561198304848542",
+        "prop": "m_healthBuffer",
+        "before": 50.048874,
+        "after": 71.163246
+      }
+    ],
+    "states": [
+      {
+        "t": "29:14.60",
+        "secs": 1754.6,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "incap"
+      },
+      {
+        "t": "29:24.73",
+        "secs": 1764.73,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "death"
+      },
+      {
+        "t": "30:16.53",
+        "secs": 1816.53,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "incap"
+      },
+      {
+        "t": "30:49.33",
+        "secs": 1849.33,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "death"
+      },
+      {
+        "t": "31:04.70",
+        "secs": 1864.7,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "incap"
+      },
+      {
+        "t": "31:29.83",
+        "secs": 1889.83,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "event": "incap"
+      },
+      {
+        "t": "31:31.70",
+        "secs": 1891.7,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "29:24.70",
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "30:49.30",
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "31:31.67",
+        "player": "无云",
+        "steam": "76561199472908675",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "06:03.47",
+        "secs": 363.4666903350001,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "jockey",
+        "end": "06:04.67",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "06:24.47",
+        "secs": 384.46669138500016,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "06:24.63",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "12:01.17",
+        "secs": 721.1667082200001,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "12:02.20",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "16:30.17",
+        "secs": 990.1667216700001,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "16:30.87",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "17:20.73",
+        "secs": 1040.733390865,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "17:21.80",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "17:21.63",
+        "secs": 1041.6333909100001,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "17:23.23",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "18:45.67",
+        "secs": 1125.6667284450002,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "18:46.90",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "22:21.27",
+        "secs": 1341.266739225,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "22:22.47",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "24:51.73",
+        "secs": 1491.733413415,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "charger",
+        "end": "24:51.87",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "24:52.63",
+        "secs": 1492.6334134600002,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "charger",
+        "end": "24:53.60",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "25:00.87",
+        "secs": 1500.8667472050001,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "25:01.93",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "29:05.30",
+        "secs": 1745.30009276,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "jockey",
+        "end": "29:10.53",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "29:06.70",
+        "secs": 1746.7000928300001,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "hunter",
+        "end": "29:07.90",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "29:11.97",
+        "secs": 1751.96675976,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "charger",
+        "end": "29:17.20",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "29:39.43",
+        "secs": 1779.4334278000001,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "jockey",
+        "end": "29:44.07",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "30:00.53",
+        "secs": 1800.533428855,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "jockey",
+        "end": "30:16.53"
+      },
+      {
+        "t": "30:48.53",
+        "secs": 1848.533431255,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "hunter",
+        "end": "30:51.77",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "31:19.83",
+        "secs": 1879.83343282,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "jockey",
+        "end": "31:29.83",
+        "rescuer": "76561199472908675"
+      }
+    ],
+    "damage": {
+      "76561198804785099": 398,
+      "76561199472908675": 398,
+      "76561198298190742": 386,
+      "76561198304848542": 177
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-16 21:38:01",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-213801-c3m4_plantation/auto-20261216-213801-c3m4_plantation.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-213801-c3m4_plantation/auto-20261216-213801-c3m4_plantation.dem",
+  "id": 447
 }
 ];
 
