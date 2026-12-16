@@ -146830,6 +146830,7 @@ const DEMOS = [
   "id": 437
 },
 {
+  "id": 438,
   "map": "c11m3_garage",
   "category": "solo",
   "bots": [
@@ -146839,12 +146840,7 @@ const DEMOS = [
     "Bill"
   ],
   "botsAlive": [],
-  "substitution": {
-    "left": [
-      "Ada is tryin to be better"
-    ],
-    "joined": []
-  },
+  "substitution": null,
   "server": "[CSS] Nanjing 2",
   "time": "05:12.53",
   "siMin": 7.67918,
@@ -146867,18 +146863,17 @@ const DEMOS = [
       "tankDmg": 0,
       "hitPerMin": null,
       "kills": {
-        "hunter": 0,
-        "smoker": 0,
-        "boomer": 0,
-        "charger": 0,
-        "jockey": 0,
-        "spitter": 0,
-        "si": 0,
-        "common": 0,
+        "hunter": 6,
+        "smoker": 4,
+        "boomer": 5,
+        "charger": 9,
+        "jockey": 9,
+        "spitter": 7,
+        "si": 40,
+        "common": 290,
         "tank": 4,
-        "total": 4
+        "total": 334
       },
-      "left": "5:12.33",
       "estimated": true
     }
   ],
@@ -146906,7 +146901,7 @@ const DEMOS = [
     ],
     "med": [
       {
-        "kits": 0,
+        "kits": 1,
         "pills": 0,
         "defibs": 0,
         "defibUsed": 0,
@@ -146915,7 +146910,7 @@ const DEMOS = [
     ],
     "throwables": [
       {
-        "m": 0,
+        "m": 2,
         "p": 0,
         "b": 0
       }
@@ -147042,8 +147037,7 @@ const DEMOS = [
   },
   "recorded": "2026-12-16 19:25:28",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem",
-  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem",
-  "id": 438
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem"
 },
 {
   "id": 439,

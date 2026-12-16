@@ -272,7 +272,7 @@ function filteredDemos() {
 }
 
 function downloadCell(d) {
-  if (!d.demoUrl) return `<span class="muted">${L("未存档", "Not archived")}</span>`;
+  if (!d.demoUrl) return "";
   return `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载", "Download")}</a>`;
 }
 
@@ -553,10 +553,12 @@ async function openDetail(id) {
   // 武器统计
   html += `<div class="panel"><h3>${L("武器统计", "Weapon stats")}</h3><div class="table-wrap"><table><thead><tr><th>${L("玩家", "Player")}</th><th class="num">${L("命中", "Accuracy")}</th><th class="num">${L("爆头", "Headshot")}</th><th class="num">${L("友伤出", "FF dealt")}</th><th class="num">${L("友伤受", "FF taken")}</th></tr></thead><tbody>`;
   d.players.forEach((p, i) => {
-    const acc = s.acc && s.acc[i] !== undefined ? fmtNum(s.acc[i]) + "%" : "-";
-    const hs = s.hs && s.hs[i] !== undefined ? fmtNum(s.hs[i]) + "%" : "-";
-    const fg = s.ffGiven && s.ffGiven[i] !== undefined ? s.ffGiven[i] : "-";
-    const ft = s.ffTaken && s.ffTaken[i] !== undefined ? s.ffTaken[i] : "-";
+    // estimated = 统计报告无个人段落（结算前离开/退出），命中/爆头/友伤没有数据，显示 -
+    const missing = !!p.estimated;
+    const acc = !missing && s.acc && s.acc[i] !== undefined ? fmtNum(s.acc[i]) + "%" : "-";
+    const hs = !missing && s.hs && s.hs[i] !== undefined ? fmtNum(s.hs[i]) + "%" : "-";
+    const fg = !missing && s.ffGiven && s.ffGiven[i] !== undefined ? s.ffGiven[i] : "-";
+    const ft = !missing && s.ffTaken && s.ffTaken[i] !== undefined ? s.ffTaken[i] : "-";
     html += `<tr><td>${playerCell(p)}</td><td class="num">${acc}</td><td class="num">${hs}</td><td class="num">${fg}</td><td class="num">${ft}</td></tr>`;
   });
   html += "</tbody></table></div></div>";
@@ -678,7 +680,7 @@ function renderLeaderboard() {
       html += `<td class="num time">${esc(d.time)}</td>`;
       html += `<td class="num">${fmtNum(d.siMin)}</td>`;
       html += `<td>${formatDate(d.date)}</td>`;
-      html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载", "Download")}</a>` : `<a class="download-link" href="#" data-id="${d.id}">${L("下载", "Download")}</a>`}</td>`;
+      html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载", "Download")}</a>` : ""}</td>`;
       html += "</tr>";
     });
     html += "</tbody></table></div>";
@@ -889,17 +891,13 @@ const SERVERS = [
     name: "CSS Nanjing 1",
     region: "Asia & Oceania",
     mode: "Survival / SourceTV recording",
-    desc: "Chinese survival server (official rules server). Demos are recorded by the server and archived here.",
-    archive: "https://pan.baidu.com/s/1EnM_bTsLyXhV2burmiPs0w",
-    archivePwd: "1111"
+    desc: "Chinese survival server (official rules server). Demos are recorded by the server and archived here."
   },
   {
     name: "CSS Nanjing 2",
     region: "Asia & Oceania",
     mode: "Survival / SourceTV recording",
-    desc: "Chinese survival server. Demos are recorded by the server and archived here.",
-    archive: "https://pan.baidu.com/s/1EDePdJ88vcOPUKezfhO38A",
-    archivePwd: "1111"
+    desc: "Chinese survival server. Demos are recorded by the server and archived here."
   },
   {
     name: "friendship club",
