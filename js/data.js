@@ -145060,6 +145060,91 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem",
   "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem",
   "id": 438
+},
+{
+  "map": "c2m1_highway",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "",
+  "time": "04:06.16",
+  "siMin": 7.312118,
+  "date": "2026-12-16",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [],
+  "stats": {
+    "si": [],
+    "ci": [],
+    "tank": [],
+    "acc": [],
+    "hs": [],
+    "ffGiven": [],
+    "ffTaken": [],
+    "med": [],
+    "throwables": [],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 4,
+      "hunters": 6,
+      "jockeys": 6,
+      "chargers": 7,
+      "spitters": 5,
+      "totalSI": 30,
+      "siMin": 7.312118,
+      "tanks": 3,
+      "tankMin": 0.731211,
+      "commons": 234,
+      "ciMin": 57.034519
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "04:05.43",
+        "secs": 245.43,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "04:05.40",
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "weapon": "world",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198298190742": 180
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-16 20:55:30",
+  "id": 439
 }
 ];
 
