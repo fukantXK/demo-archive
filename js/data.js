@@ -148433,6 +148433,2288 @@ const DEMOS = [
   "id": 464
 },
 {
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:53.60",
+  "siMin": 1.584498,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 50.0,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:53.60",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 13.73,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 3,
+        "common": 28,
+        "tank": 0,
+        "total": 31
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      50.0
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 3,
+      "siMin": 1.584498,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 28,
+      "ciMin": 14.788656
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:53.60"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "0:00.90",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:00.30",
+        "secs": 0.3,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "event": "incap"
+      },
+      {
+        "t": "00:01.03",
+        "secs": 1.03,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "event": "revive"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -12.20000061,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 295
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 21:23:01",
+  "id": 475
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "03:51.50",
+  "siMin": 2.073434,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 36.07,
+      "hs": 0.82,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:51.50",
+      "deaths": 0,
+      "tankDmg": 7980,
+      "hitPerMin": 11.4,
+      "kills": {
+        "hunter": 2,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 8,
+        "common": 58,
+        "tank": 2,
+        "total": 68
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      36.07
+    ],
+    "hs": [
+      0.82
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 2,
+      "jockeys": 2,
+      "chargers": 2,
+      "spitters": 1,
+      "totalSI": 8,
+      "siMin": 2.073434,
+      "tanks": 2,
+      "tankMin": 0.518358,
+      "commons": 58,
+      "ciMin": 15.032397
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:51.50"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:00.00",
+        "secs": -116.73,
+        "user": "Celester",
+        "userSteam": "76561198708233956",
+        "item": "pill"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -110.83,
+        "user": "Celester",
+        "userSteam": "76561198708233956",
+        "item": "pipebomb"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -90.73,
+        "user": "Celester",
+        "userSteam": "76561198708233956",
+        "item": "kit",
+        "target": "Celester",
+        "targetSteam": "76561198708233956",
+        "prop": "m_iHealth",
+        "before": 40.0,
+        "after": 88.0
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -6.500000324999999,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "jockey",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 135
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 21:25:12",
+  "id": 476
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "03:17.93",
+  "siMin": 2.425055,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 50.0,
+      "hs": 2.59,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:17.93",
+      "deaths": 0,
+      "tankDmg": 5076,
+      "hitPerMin": 17.58,
+      "kills": {
+        "hunter": 2,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 8,
+        "common": 64,
+        "tank": 1,
+        "total": 73
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      50.0
+    ],
+    "hs": [
+      2.59
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 2,
+      "totalSI": 8,
+      "siMin": 2.425055,
+      "tanks": 1,
+      "tankMin": 0.303131,
+      "commons": 64,
+      "ciMin": 19.400445
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:17.93"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:08.20",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "3:08.20",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "3:11.93",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "03:17.33",
+        "secs": 197.33,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:05.57",
+        "secs": 185.56693271500058,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "hunter",
+        "end": "03:13.60",
+        "rescuer": "76561198708233956"
+      },
+      {
+        "t": "03:15.17",
+        "secs": 195.16693319500058,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "smoker",
+        "end": "03:19.10",
+        "rescuer": "76561198708233956"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 139,
+      "76561198342333945": 1
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 21:29:52",
+  "id": 477
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "00:17.26",
+  "siMin": 0.0,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Konjic",
+      "steam": "76561199213664919",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 33.33,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:17.26",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 3.47
+    }
+  ],
+  "stats": {
+    "si": [
+      0
+    ],
+    "ci": [
+      0
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      33.33
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 0,
+      "siMin": 0.0,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 0,
+      "ciMin": 0.0
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:17.26"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -6.0000003,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "hunter",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199213664919": 89
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 22:37:57",
+  "id": 478
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:18.13",
+  "siMin": 3.839592,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 56.0,
+      "hs": 4.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:18.13",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 21.5,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 5,
+        "common": 22,
+        "tank": 0,
+        "total": 27
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      56.0
+    ],
+    "hs": [
+      4.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 5,
+      "siMin": 3.839592,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 22,
+      "ciMin": 16.894205
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:18.13"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -52.633335965,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "smoker",
+        "end": "00:00.00"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -5.2666669299999995,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "jockey",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 43
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:29:10",
+  "id": 479
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:52.63",
+  "siMin": 2.66351,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 49.33,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:52.63",
+      "deaths": 0,
+      "tankDmg": 90,
+      "hitPerMin": 19.71,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 2,
+        "si": 5,
+        "common": 33,
+        "tank": 0,
+        "total": 38
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      49.33
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 2,
+      "totalSI": 5,
+      "siMin": 2.66351,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 33,
+      "ciMin": 17.57917
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:52.63"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -5.2333335949999995,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "charger",
+        "end": "00:00.00"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -4.40000022,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "charger",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 86
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:31:03",
+  "id": 480
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:22.63",
+  "siMin": 2.178298,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 51.43,
+      "hs": 2.86,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:22.63",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 13.07,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 3,
+        "common": 18,
+        "tank": 0,
+        "total": 21
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      51.43
+    ],
+    "hs": [
+      2.86
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 3,
+      "siMin": 2.178298,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 18,
+      "ciMin": 13.06979
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:22.63"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -5.1333335899999994,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "hunter",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 59
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:33:13",
+  "id": 481
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:14.59",
+  "siMin": 0.0,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 0,
+      "ci": 100,
+      "tank": 0,
+      "acc": 40.54,
+      "hs": 2.7,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:14.59",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 12.06,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 18,
+        "tank": 0,
+        "total": 18
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      0
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      40.54
+    ],
+    "hs": [
+      2.7
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 0,
+      "siMin": 0.0,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 18,
+      "ciMin": 14.47724
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:14.59"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -6.7333336699999995,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 66
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:34:53",
+  "id": 482
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "02:36.76",
+  "siMin": 1.913672,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 44.55,
+      "hs": 2.97,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:36.76",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 17.22,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 0,
+        "spitter": 2,
+        "si": 5,
+        "common": 38,
+        "tank": 0,
+        "total": 43
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      44.55
+    ],
+    "hs": [
+      2.97
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 5,
+      "siMin": 1.913672,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 38,
+      "ciMin": 14.543913
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:36.76"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:00.00",
+        "secs": -0.57,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "event": "incap"
+      },
+      {
+        "t": "00:01.03",
+        "secs": 1.03,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "event": "revive"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -5.53333361,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "charger",
+        "end": "00:00.00"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -4.73333357,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "charger",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 293
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:36:30",
+  "id": 483
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "00:45.39",
+  "siMin": 0.0,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 0,
+      "ci": 100,
+      "tank": 0,
+      "acc": 34.48,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:45.39",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 13.22,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 13,
+        "tank": 0,
+        "total": 13
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      0
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      34.48
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 0,
+      "siMin": 0.0,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 13,
+      "ciMin": 17.180652
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:45.39"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -5.066666919999999,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "jockey",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 28
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:39:24",
+  "id": 484
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "03:35.46",
+  "siMin": 3.06312,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 44.0,
+      "hs": 2.4,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:35.46",
+      "deaths": 0,
+      "tankDmg": 8000,
+      "hitPerMin": 15.32,
+      "kills": {
+        "hunter": 2,
+        "smoker": 1,
+        "boomer": 2,
+        "charger": 2,
+        "jockey": 3,
+        "spitter": 1,
+        "si": 11,
+        "common": 57,
+        "tank": 2,
+        "total": 70
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      44.0
+    ],
+    "hs": [
+      2.4
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 1,
+      "hunters": 2,
+      "jockeys": 3,
+      "chargers": 2,
+      "spitters": 1,
+      "totalSI": 11,
+      "siMin": 3.06312,
+      "tanks": 2,
+      "tankMin": 0.55693,
+      "commons": 57,
+      "ciMin": 15.872532
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:35.46"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:00.37",
+        "secs": 0.37,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "event": "incap"
+      },
+      {
+        "t": "00:01.03",
+        "secs": 1.03,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "event": "revive"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -4.966666915,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "hunter",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 294
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:40:32",
+  "id": 485
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:20.16",
+  "siMin": 2.245326,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 48.28,
+      "hs": 5.17,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:20.16",
+      "deaths": 0,
+      "tankDmg": 1216,
+      "hitPerMin": 20.96,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 3,
+        "common": 28,
+        "tank": 0,
+        "total": 31
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      48.28
+    ],
+    "hs": [
+      5.17
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 3,
+      "siMin": 2.245326,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 28,
+      "ciMin": 20.956382
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:20.16"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -6.600000329999999,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 51
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:44:35",
+  "id": 486
+},
+{
+  "map": "c1m4_atrium",
+  "category": "full-team",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Coach"
+  ],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "00:10.23",
+  "siMin": 5.863295,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:10.23",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 0.0
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 100,
+      "ci": 0,
+      "tank": 0,
+      "acc": 100.0,
+      "hs": 100.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 5.86,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 1,
+        "common": 0,
+        "tank": 0,
+        "total": 1
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      0,
+      100
+    ],
+    "ci": [
+      0,
+      0
+    ],
+    "tank": [
+      0,
+      0
+    ],
+    "acc": [
+      0,
+      100.0
+    ],
+    "hs": [
+      0,
+      100.0
+    ],
+    "ffGiven": [
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 1,
+      "siMin": 5.863295,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 0,
+      "ciMin": 0.0
+    },
+    "timeAlive": {
+      "full": "00:10.23",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198708233956": 88
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:46:52",
+  "id": 487
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:43.53",
+  "siMin": 2.318096,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 43.18,
+      "hs": 3.41,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:43.53",
+      "deaths": 0,
+      "tankDmg": 2074,
+      "hitPerMin": 22.02,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 4,
+        "common": 42,
+        "tank": 0,
+        "total": 46
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      43.18
+    ],
+    "hs": [
+      3.41
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 2,
+      "totalSI": 4,
+      "siMin": 2.318096,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 42,
+      "ciMin": 24.340017
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:43.53"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -6.7333336699999995,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 19
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:47:21",
+  "id": 488
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:35.96",
+  "siMin": 3.751297,
+  "date": "2026-12-15",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 46.48,
+      "hs": 1.41,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:35.96",
+      "deaths": 0,
+      "tankDmg": 1867,
+      "hitPerMin": 20.63,
+      "kills": {
+        "hunter": 0,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 6,
+        "common": 34,
+        "tank": 0,
+        "total": 40
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      46.48
+    ],
+    "hs": [
+      1.41
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 2,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 6,
+      "siMin": 3.751297,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 34,
+      "ciMin": 21.25735
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:35.96"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:00.63",
+        "secs": 0.63,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "event": "incap"
+      },
+      {
+        "t": "00:01.03",
+        "secs": 1.03,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "event": "revive"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -32.93333498,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "jockey",
+        "end": "00:00.00"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -4.900000245,
+        "player": "Celester",
+        "steam": "76561198708233956",
+        "kind": "hunter",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 298
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-15 23:49:34",
+  "id": 489
+},
+{
   "map": "c5m3_cemetery",
   "category": "solo",
   "bots": [
@@ -155217,6 +157499,1151 @@ const DEMOS = [
   },
   "recorded": "2026-12-16 22:46:08",
   "id": 474
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "03:47.26",
+  "siMin": 3.432107,
+  "date": "2026-12-16",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "ED",
+      "steam": "76561198875379959",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 60.26,
+      "hs": 8.33,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:47.26",
+      "deaths": 0,
+      "tankDmg": 450,
+      "hitPerMin": 24.82,
+      "kills": {
+        "hunter": 2,
+        "smoker": 3,
+        "boomer": 3,
+        "charger": 1,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 13,
+        "common": 72,
+        "tank": 0,
+        "total": 85
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      60.26
+    ],
+    "hs": [
+      8.33
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 3,
+      "hunters": 2,
+      "jockeys": 2,
+      "chargers": 1,
+      "spitters": 2,
+      "totalSI": 13,
+      "siMin": 3.432107,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 72,
+      "ciMin": 19.008594
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:47.26"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -6.8000003399999995,
+        "player": "ED",
+        "steam": "76561198875379959",
+        "kind": "jockey",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198875379959": 50
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-16 14:43:12",
+  "id": 490
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "05:30.76",
+  "siMin": 4.172138,
+  "date": "2026-12-16",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "ED",
+      "steam": "76561198875379959",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 56.16,
+      "hs": 10.05,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "05:30.76",
+      "deaths": 0,
+      "tankDmg": 90,
+      "hitPerMin": 22.31,
+      "kills": {
+        "hunter": 5,
+        "smoker": 4,
+        "boomer": 5,
+        "charger": 3,
+        "jockey": 2,
+        "spitter": 4,
+        "si": 23,
+        "common": 108,
+        "tank": 0,
+        "total": 131
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      56.16
+    ],
+    "hs": [
+      10.05
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 4,
+      "hunters": 5,
+      "jockeys": 2,
+      "chargers": 3,
+      "spitters": 4,
+      "totalSI": 23,
+      "siMin": 4.172138,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 108,
+      "ciMin": 19.590909
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "05:30.76"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:00.00",
+        "secs": -14.43,
+        "user": "ED",
+        "userSteam": "76561198875379959",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "00:00.00",
+        "secs": -0.2,
+        "player": "ED",
+        "steam": "76561198875379959",
+        "event": "incap"
+      },
+      {
+        "t": "00:01.03",
+        "secs": 1.03,
+        "player": "ED",
+        "steam": "76561198875379959",
+        "event": "revive"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -5.633333615,
+        "player": "ED",
+        "steam": "76561198875379959",
+        "kind": "jockey",
+        "end": "00:00.00"
+      }
+    ],
+    "damage": {
+      "76561198875379959": 296
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-16 14:47:13",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-144713-c1m4_atrium/auto-20261216-144713-c1m4_atrium.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-144713-c1m4_atrium/auto-20261216-144713-c1m4_atrium.dem",
+  "id": 491
+},
+{
+  "map": "c6m3_port",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "36:51.30",
+  "siMin": 14.027947,
+  "date": "2026-12-16",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 24,
+      "ci": 20,
+      "tank": 37,
+      "acc": 52.22,
+      "hs": 2.87,
+      "ffGiven": 8,
+      "ffTaken": 0,
+      "alive": "36:51.30",
+      "deaths": 0,
+      "tankDmg": 114494,
+      "hitPerMin": 80.37,
+      "kills": {
+        "hunter": 29,
+        "smoker": 7,
+        "boomer": 11,
+        "charger": 35,
+        "jockey": 31,
+        "spitter": 10,
+        "si": 123,
+        "common": 583,
+        "tank": 24,
+        "total": 730
+      }
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 25,
+      "ci": 31,
+      "tank": 20,
+      "acc": 46.44,
+      "hs": 3.22,
+      "ffGiven": 0,
+      "ffTaken": 17,
+      "alive": "33:44.77",
+      "deaths": 1,
+      "tankDmg": 63197,
+      "hitPerMin": 66.61,
+      "kills": {
+        "hunter": 25,
+        "smoker": 18,
+        "boomer": 20,
+        "charger": 21,
+        "jockey": 19,
+        "spitter": 24,
+        "si": 127,
+        "common": 895,
+        "tank": 13,
+        "total": 1035
+      }
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 25,
+      "ci": 30,
+      "tank": 22,
+      "acc": 42.13,
+      "hs": 2.58,
+      "ffGiven": 1,
+      "ffTaken": 0,
+      "alive": "34:02.73",
+      "deaths": 1,
+      "tankDmg": 66632,
+      "hitPerMin": 69.6,
+      "kills": {
+        "hunter": 34,
+        "smoker": 19,
+        "boomer": 21,
+        "charger": 22,
+        "jockey": 15,
+        "spitter": 19,
+        "si": 130,
+        "common": 865,
+        "tank": 18,
+        "total": 1013
+      }
+    },
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "si": 26,
+      "ci": 19,
+      "tank": 21,
+      "acc": 66.21,
+      "hs": 8.82,
+      "ffGiven": 9,
+      "ffTaken": 0,
+      "alive": "33:52.90",
+      "deaths": 1,
+      "tankDmg": 65358,
+      "hitPerMin": 39.29,
+      "kills": {
+        "hunter": 35,
+        "smoker": 22,
+        "boomer": 14,
+        "charger": 27,
+        "jockey": 23,
+        "spitter": 16,
+        "si": 137,
+        "common": 564,
+        "tank": 22,
+        "total": 723
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      24,
+      25,
+      25,
+      26
+    ],
+    "ci": [
+      20,
+      31,
+      30,
+      19
+    ],
+    "tank": [
+      37,
+      20,
+      22,
+      21
+    ],
+    "acc": [
+      52.22,
+      46.44,
+      42.13,
+      66.21
+    ],
+    "hs": [
+      2.87,
+      3.22,
+      2.58,
+      8.82
+    ],
+    "ffGiven": [
+      8,
+      0,
+      1,
+      9
+    ],
+    "ffTaken": [
+      0,
+      17,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 3,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 2
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 7,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 66,
+      "smokers": 66,
+      "hunters": 123,
+      "jockeys": 88,
+      "chargers": 105,
+      "spitters": 69,
+      "totalSI": 517,
+      "siMin": 14.027947,
+      "tanks": 77,
+      "tankMin": 2.089268,
+      "commons": 2907,
+      "ciMin": 78.876678
+    },
+    "timeAlive": {
+      "full": "36:51.30",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "5:52.17",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "7:55.07",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "17:59.40",
+        "secs": 1079.4,
+        "user": "金毛",
+        "userSteam": "76561199124185453",
+        "item": "pill"
+      },
+      {
+        "t": "20:10.50",
+        "secs": 1210.5,
+        "user": "金毛",
+        "userSteam": "76561199124185453",
+        "item": "kit",
+        "target": "金毛",
+        "targetSteam": "76561199124185453",
+        "prop": "m_iHealth",
+        "before": 6.0,
+        "after": 81.0
+      },
+      {
+        "t": "20:12.77",
+        "secs": 1212.77,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "24:25.00",
+        "secs": 1465.0,
+        "user": "金毛",
+        "userSteam": "76561199124185453",
+        "item": "molotov"
+      },
+      {
+        "t": "24:28.03",
+        "secs": 1468.03,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "kit",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_iHealth",
+        "before": 3.0,
+        "after": 80.0
+      },
+      {
+        "t": "25:32.33",
+        "secs": 1532.33,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "26:49.73",
+        "secs": 1609.73,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "27:05.90",
+        "secs": 1625.9,
+        "user": "No_Name_NoNa",
+        "userSteam": "76561198411370935",
+        "item": "pill"
+      },
+      {
+        "t": "29:47.80",
+        "secs": 1787.8,
+        "user": "No_Name_NoNa",
+        "userSteam": "76561198411370935",
+        "item": "kit",
+        "target": "No_Name_NoNa",
+        "targetSteam": "76561198411370935",
+        "prop": "m_iHealth",
+        "before": 2.0,
+        "after": 80.0
+      },
+      {
+        "t": "30:14.20",
+        "secs": 1814.2,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "31:49.90",
+        "secs": 1909.9,
+        "user": "No_Name_NoNa",
+        "userSteam": "76561198411370935",
+        "item": "molotov"
+      },
+      {
+        "t": "32:12.60",
+        "secs": 1932.6,
+        "user": "金毛",
+        "userSteam": "76561199124185453",
+        "item": "pipebomb"
+      },
+      {
+        "t": "32:18.40",
+        "secs": 1938.4,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "33:00.17",
+        "secs": 1980.17,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pill",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_healthBuffer",
+        "before": 14.858261,
+        "after": 61.58358
+      },
+      {
+        "t": "33:01.73",
+        "secs": 1981.73,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 4.0,
+        "after": 80.0
+      },
+      {
+        "t": "33:33.53",
+        "secs": 2013.53,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pipebomb"
+      },
+      {
+        "t": "33:37.37",
+        "secs": 2017.37,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "33:40.50",
+        "secs": 2020.5,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "kit",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "33:43.70",
+        "secs": 2023.7,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "33:58.17",
+        "secs": 2038.17,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 21.0,
+        "after": 84.0
+      },
+      {
+        "t": "34:37.63",
+        "secs": 2077.63,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "34:40.70",
+        "secs": 2080.7,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "35:19.57",
+        "secs": 2119.57,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 32.0,
+        "after": 86.0
+      },
+      {
+        "t": "35:27.27",
+        "secs": 2127.27,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 32.0,
+        "after": 86.0
+      },
+      {
+        "t": "35:31.90",
+        "secs": 2131.9,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "35:36.77",
+        "secs": 2136.77,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "36:03.50",
+        "secs": 2163.5,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "36:24.67",
+        "secs": 2184.67,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "01:13.83",
+        "secs": 73.83,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "event": "incap"
+      },
+      {
+        "t": "01:15.53",
+        "secs": 75.53,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "event": "revive"
+      },
+      {
+        "t": "31:24.67",
+        "secs": 1884.67,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "32:10.80",
+        "secs": 1930.8,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "revive"
+      },
+      {
+        "t": "33:22.00",
+        "secs": 2002.0,
+        "player": "金毛",
+        "steam": "76561199124185453",
+        "event": "incap"
+      },
+      {
+        "t": "33:31.20",
+        "secs": 2011.2,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "event": "incap"
+      },
+      {
+        "t": "33:44.80",
+        "secs": 2024.8,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "event": "death"
+      },
+      {
+        "t": "33:52.93",
+        "secs": 2032.93,
+        "player": "金毛",
+        "steam": "76561199124185453",
+        "event": "death"
+      },
+      {
+        "t": "33:54.80",
+        "secs": 2034.8,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "34:02.77",
+        "secs": 2042.77,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "death"
+      },
+      {
+        "t": "36:50.43",
+        "secs": 2210.43,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "33:44.77",
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "33:52.90",
+        "player": "金毛",
+        "steam": "76561199124185453",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "34:02.73",
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "weapon": "hunter_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "06:49.90",
+        "secs": 409.89990993000043,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "smoker",
+        "end": "06:50.97",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "11:48.63",
+        "secs": 708.6332582000005,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "smoker",
+        "end": "11:51.50",
+        "rescuer": "76561199124185453"
+      },
+      {
+        "t": "14:02.43",
+        "secs": 842.4332648900005,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "smoker",
+        "end": "14:03.03",
+        "rescuer": "76561199124185453"
+      },
+      {
+        "t": "18:03.53",
+        "secs": 1083.5332769450004,
+        "player": "金毛",
+        "steam": "76561199124185453",
+        "kind": "charger",
+        "end": "18:04.37",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "18:17.57",
+        "secs": 1097.5666109800004,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "18:18.13",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "19:58.23",
+        "secs": 1198.2332826800005,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "19:59.27",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "19:60.00",
+        "secs": 1199.9999494350004,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "charger",
+        "end": "20:00.47",
+        "rescuer": "76561199124185453"
+      },
+      {
+        "t": "20:21.47",
+        "secs": 1221.4666171750005,
+        "player": "金毛",
+        "steam": "76561199124185453",
+        "kind": "hunter",
+        "end": "20:23.30",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "21:11.87",
+        "secs": 1271.8666196950005,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "hunter",
+        "end": "21:12.73",
+        "rescuer": "76561198411370935"
+      },
+      {
+        "t": "22:04.43",
+        "secs": 1324.4332889900004,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "smoker",
+        "end": "22:04.67",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "22:12.70",
+        "secs": 1332.6999560700003,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "22:14.13",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "24:08.53",
+        "secs": 1448.5332951950004,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "24:17.07",
+        "rescuer": "76561199124185453"
+      },
+      {
+        "t": "25:56.83",
+        "secs": 1556.8333006100004,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "26:00.60",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "29:38.23",
+        "secs": 1778.2333116800005,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "29:39.73",
+        "rescuer": "76561199124185453"
+      },
+      {
+        "t": "30:59.03",
+        "secs": 1859.0333157200005,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "hunter",
+        "end": "31:00.60",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "31:39.30",
+        "secs": 1899.2999844000003,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "jockey",
+        "end": "31:44.23",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "33:16.03",
+        "secs": 1996.0333225700003,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "33:20.77",
+        "rescuer": "76561198411370935"
+      },
+      {
+        "t": "33:18.40",
+        "secs": 1998.3999893550003,
+        "player": "金毛",
+        "steam": "76561199124185453",
+        "kind": "hunter",
+        "end": "33:24.47",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "33:47.77",
+        "secs": 2027.7666574900004,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "hunter",
+        "end": "34:02.77",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "36:40.43",
+        "secs": 2200.4333327900003,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "36:50.43"
+      }
+    ],
+    "damage": {
+      "76561199707535542": 846,
+      "76561198411370935": 747,
+      "76561198369320985": 461,
+      "76561199124185453": 472,
+      "76561199757657404": 1
+    },
+    "revives": [
+      {
+        "t": "32:05.73",
+        "secs": 1925.7333190550005,
+        "rescuer": "金毛",
+        "rescuerSteam": "76561199124185453",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "end": "32:10.80",
+        "success": true
+      },
+      {
+        "t": "33:48.37",
+        "secs": 2028.3666575200004,
+        "rescuer": "Ada is tryin to be better",
+        "rescuerSteam": "76561198369320985",
+        "target": "金毛",
+        "targetSteam": "76561199124185453",
+        "end": "33:50.13",
+        "success": false
+      },
+      {
+        "t": "33:51.20",
+        "secs": 2031.1999909950005,
+        "rescuer": "Ada is tryin to be better",
+        "rescuerSteam": "76561198369320985",
+        "target": "金毛",
+        "targetSteam": "76561199124185453",
+        "end": "33:51.93",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-16 22:50:20",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-225020-c6m3_port/auto-20261216-225020-c6m3_port.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-225020-c6m3_port/auto-20261216-225020-c6m3_port.dem",
+  "id": 492
 }
 ];
 
