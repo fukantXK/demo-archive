@@ -215,7 +215,7 @@ function showView(name, keepNav = false) {
   $("#view-" + name).classList.remove("hidden");
   if (!keepNav) {
     $$(".nav-item").forEach((n) => n.classList.remove("active"));
-    // 排行榜有多个入口（认证/服务器/各区域），active 由点击时具体指定，这里只处理单入口视图
+    // 排行榜有多个入口（服务器/各区域），active 由点击时具体指定，这里只处理单入口视图
     if (name !== "leaderboard") {
       $$('.nav-item[data-view="' + name + '"]').forEach((n) => n.classList.add("active"));
     }
@@ -418,6 +418,15 @@ function playerCell(p) {
   return s;
 }
 
+// 该记录的地图/阵容最低 SI/min 要求（来自规则页同一张 SI_REQUIREMENTS 表）
+function siRequirementFor(d) {
+  const row = (typeof SI_REQUIREMENTS !== "undefined" && SI_REQUIREMENTS[d.map]) || null;
+  const fallback = d.category === "trio" ? 4 : d.category === "duo" ? 3 : d.category === "solo" ? 2 : null;
+  if (!row) return fallback;
+  const key = d.category === "full-team" ? "full" : d.category;
+  return typeof row[key] === "number" ? row[key] : fallback;
+}
+
 async function openDetail(id) {
   const d = DEMOS.find((x) => x.id === id);
   if (!d) return;
@@ -438,6 +447,8 @@ async function openDetail(id) {
   if (currentDetailId !== id) return; // 等待期间已点开别的记录
   const map = mapById(d.map);
   const s = d.stats;
+  const siReq = siRequirementFor(d);
+  const siPass = siReq !== null && typeof d.siMin === "number" && d.siMin >= siReq;
 
   let html = "";
   html += `<div class="detail-head">`;
@@ -462,8 +473,16 @@ async function openDetail(id) {
     subNote = `（<span class="text-warn">⚠ ${L("中途换人", "Mid-game substitution")}：${parts.join(L("，", "; "))}${L("（按规则本局无效）", " (invalid under the rules)")}</span>）`;
   }
   html += `<div class="detail-meta"><span class="map-link" data-map="${esc(d.map)}" style="cursor:pointer" title="${esc(L("查看地图页", "View map page"))}">${esc(map.campaign)} / ${esc(map.name)}</span> · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · ${L("录制时间", "Recorded")} ${formatDateTime(d)}</div>`;
-  html += `<div class="detail-meta">${L("服务器", "Server")}：${esc(d.server)} · ID：${d.id} · <span class="badge ${d.verified ? "verified" : ""}">${d.verified ? L("已认证", "Verified") : L("服务器榜", "Server")}</span>${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载 demo", "Download demo")}</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="${esc(L("GitHub 原始链接（可能较慢）", "GitHub direct link (may be slow)"))}">${L("原始链接", "Direct link")}</a>` : ""}` : ""}</div></div>`;
+  html += `<div class="detail-meta">${L("服务器", "Server")}：${esc(d.server)} · ID：${d.id}${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载 demo", "Download demo")}</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="${esc(L("GitHub 原始链接（可能较慢）", "GitHub direct link (may be slow)"))}">${L("原始链接", "Direct link")}</a>` : ""}` : ""}</div></div>`;
   html += `</div>`;
+  if (siReq !== null && typeof d.siMin === "number") {
+    const siPrefix = L(
+      `SI/min 达标判定：本局 ${fmtNum(d.siMin)} / ${map.name} · ${catLabel(d.category)} 最低要求 ${fmtNum(siReq)} → `,
+      `SI/min requirement: this run ${fmtNum(d.siMin)} / minimum ${fmtNum(siReq)} for ${catLabel(d.category)} on ${map.name} → `
+    );
+    const siVerdict = siPass ? L("达标", "Pass") : L("未达标", "Fail");
+    html += `<div class="si-judge ${siPass ? "ok" : "bad"}">${esc(siPrefix)}<b class="${siPass ? "si-pass" : "si-fail"}">${esc(siVerdict)}</b></div>`;
+  }
   html += mapImageHtml(d.map);
 
   html += '<div class="detail-grid">';
@@ -638,19 +657,72 @@ async function openDetail(id) {
 }
 
 /* ===================== Leaderboard ===================== */
-let lbRegion = "verified";
+let lbRegion = "all"; // all = 服务器榜（按服务器分类）；其余值是区域榜
 let lbCategory = "full-team";
+let lbServer = "";
+
+// 服务器榜的服务器顺序：优先按服务器页 SERVERS 的顺序，其它出现的服务器补在后面
+function lbServerKey(s) {
+  return String(s || "").toLowerCase()
+    .replace(/^\s*\[css\]\s*/, "")
+    .replace(/^\s*css\s+/, "")
+    .replace(/\s+/g, " ").trim();
+}
+
+function leaderboardServers() {
+  const present = [];
+  for (const d of DEMOS) {
+    const s = d.server || "";
+    if (s && !present.includes(s)) present.push(s);
+  }
+  const ordered = [];
+  for (const s of SERVERS) {
+    const key = lbServerKey(s.name);
+    for (const p of present) {
+      if (lbServerKey(p) === key && !ordered.includes(p)) ordered.push(p);
+    }
+  }
+  for (const p of present) if (!ordered.includes(p)) ordered.push(p);
+  return ordered;
+}
+
+function renderLeaderboardServers(servers, show) {
+  const row = $("#lbServerRow");
+  const tabs = $("#lbServerTabs");
+  if (!row || !tabs) return;
+  if (!show || !servers.length) {
+    row.hidden = true;
+    tabs.innerHTML = "";
+    return;
+  }
+  row.hidden = false;
+  tabs.innerHTML = servers
+    .map((s) => `<button class="tab${s === lbServer ? " active" : ""}" data-server="${esc(s)}" title="${esc(L("只看此服务器的记录", "Show records from this server only"))}">${esc(s)}</button>`)
+    .join("");
+  $$("#lbServerTabs .tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      lbServer = btn.dataset.server;
+      renderLeaderboard();
+    });
+  });
+}
 
 function renderLeaderboard() {
   const title = $("#lbTitle");
   const regionEN = { "North America": "North America", "South America": "South America", "Europe": "Europe", "Asia & Oceania": "Asia & Oceania" };
   const regionCN = { "North America": "北美", "South America": "南美", "Europe": "欧洲", "Asia & Oceania": "亚洲及大洋洲" };
-  if (lbRegion === "verified") title.textContent = L("认证排行榜", "Verified Leaderboard");
-  else if (lbRegion === "all") title.textContent = L("服务器排行榜", "Server Leaderboard");
+  const isServerBoard = lbRegion === "all";
+  const servers = isServerBoard ? leaderboardServers() : [];
+  if (isServerBoard && !servers.includes(lbServer)) lbServer = servers[0] || "";
+  renderLeaderboardServers(servers, isServerBoard);
+  if (isServerBoard) title.textContent = L("服务器排行榜", "Server Leaderboard");
   else title.textContent = L(`${regionCN[lbRegion] || lbRegion} 排行榜`, `${regionEN[lbRegion] || lbRegion} Leaderboard`);
   let list = DEMOS.filter((d) => d.category === lbCategory);
-  if (lbRegion === "verified") list = list.filter((d) => d.verified);
-  else if (lbRegion !== "all") list = list.filter((d) => d.region === lbRegion);
+  if (isServerBoard) {
+    if (lbServer) list = list.filter((d) => d.server === lbServer);
+  } else {
+    list = list.filter((d) => d.region === lbRegion);
+  }
 
   const box = $("#lbContent");
   if (!DEMOS.length) {
@@ -1744,7 +1816,7 @@ function bindNav() {
       $$(".nav-item").forEach((n) => n.classList.remove("active"));
       item.classList.add("active");
       if (view === "leaderboard") {
-        lbRegion = item.dataset.region || "verified";
+        lbRegion = item.dataset.region || "all";
         renderLeaderboard();
       }
       if (view === "abilities") renderAbilities();

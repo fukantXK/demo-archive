@@ -278,6 +278,15 @@ html[lang="en"] details.gm-rules > summary { display: none; }
 
 /* 详情页警告文字（如 BOT 未处死） */
 .text-warn { color: #e5484d; font-weight: 600; }
+.si-judge {
+  margin: 0 0 14px; padding: 8px 11px;
+  border: 1px solid var(--border); border-left-width: 3px; border-radius: 6px;
+  background: var(--bg-panel); color: var(--text-dim); font-size: 13px;
+}
+.si-judge.ok { border-left-color: var(--good); }
+.si-judge.bad { border-left-color: var(--bad); }
+.si-pass { color: var(--good); font-weight: 600; }
+.si-fail { color: var(--bad); font-weight: 600; }
 
 /* ===================== 玩家资料卡（HLTV 风格） ===================== */
 .player-card {
@@ -326,6 +335,10 @@ html[lang="en"] details.gm-rules > summary { display: none; }
 }
 .lb-tabs .tab:hover { color: var(--text); border-color: var(--accent); }
 .lb-tabs .tab.active { color: var(--text); border-color: var(--accent); background: var(--bg-hover); font-weight: 600; }
+.lb-server-row { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; flex-wrap: wrap; }
+.lb-server-row[hidden] { display: none; }
+.lb-server-row .lb-tabs { margin: 0; }
+.lb-server-label { color: var(--text-dim); font-size: 13px; }
 .player-two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 0 14px; }
 .ability-list { display: flex; flex-direction: column; gap: 9px; }
 .ability-row { display: flex; align-items: center; gap: 10px; font-size: 13px; }
