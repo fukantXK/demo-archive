@@ -145883,6 +145883,215 @@ const DEMOS = [
   },
   "recorded": "2026-12-16 20:55:30",
   "id": 439
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "15:46.36",
+  "siMin": 1.648409,
+  "date": "2026-12-16",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "i来来来哦shadow",
+      "steam": "76561198982126794",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 44.76,
+      "hs": 4.09,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "15:46.36",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 11.1,
+      "kills": {
+        "hunter": 5,
+        "smoker": 7,
+        "boomer": 5,
+        "charger": 3,
+        "jockey": 5,
+        "spitter": 1,
+        "si": 26,
+        "common": 109,
+        "tank": 0,
+        "total": 135
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      44.76
+    ],
+    "hs": [
+      4.09
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 7,
+      "hunters": 5,
+      "jockeys": 5,
+      "chargers": 3,
+      "spitters": 1,
+      "totalSI": 26,
+      "siMin": 1.648409,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 109,
+      "ciMin": 6.91064
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "15:46.36"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "15:46.37",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "15:48.43",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "07:30.47",
+        "secs": 450.47,
+        "user": "i来来来哦shadow",
+        "userSteam": "76561198982126794",
+        "item": "kit",
+        "target": "i来来来哦shadow",
+        "targetSteam": "76561198982126794",
+        "prop": "m_iHealth",
+        "before": 44.0,
+        "after": 88.0
+      },
+      {
+        "t": "10:33.20",
+        "secs": 633.2,
+        "user": "i来来来哦shadow",
+        "userSteam": "76561198982126794",
+        "item": "pill"
+      },
+      {
+        "t": "11:28.10",
+        "secs": 688.1,
+        "user": "i来来来哦shadow",
+        "userSteam": "76561198982126794",
+        "item": "pill",
+        "target": "i来来来哦shadow",
+        "targetSteam": "76561198982126794",
+        "prop": "m_healthBuffer",
+        "before": 32.844578,
+        "after": 82.111435
+      },
+      {
+        "t": "12:38.13",
+        "secs": 758.13,
+        "user": "i来来来哦shadow",
+        "userSteam": "76561198982126794",
+        "item": "kit",
+        "target": "i来来来哦shadow",
+        "targetSteam": "76561198982126794",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      }
+    ],
+    "states": [
+      {
+        "t": "15:45.87",
+        "secs": 945.87,
+        "player": "i来来来哦shadow",
+        "steam": "76561198982126794",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "15:37.77",
+        "secs": 937.76669957,
+        "player": "i来来来哦shadow",
+        "steam": "76561198982126794",
+        "kind": "jockey",
+        "end": "15:45.87"
+      }
+    ],
+    "damage": {
+      "76561198982126794": 299
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-16 21:38:38",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-213838-c1m4_atrium/auto-20261216-213838-c1m4_atrium.dem",
+  "demoMirror": "https://ghfast.top/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-213838-c1m4_atrium/auto-20261216-213838-c1m4_atrium.dem",
+  "id": 441
 }
 ];
 
