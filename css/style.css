@@ -120,6 +120,15 @@ h2 { font-size: 16px; margin: 20px 0 10px; }
 }
 .filters input[type="number"] { width: 130px; }
 .filters input[type="text"] { width: 160px; }
+.filters .download-only {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 36px; padding: 0 2px;
+  color: var(--text-dim); font-size: 13px; white-space: nowrap;
+  cursor: pointer; user-select: none;
+}
+.filters .download-only input[type="checkbox"] {
+  width: 16px; height: 16px; margin: 0; accent-color: var(--accent, #4f8cff); cursor: pointer;
+}
 /* 移动端/触摸设备加固：确保原生下拉可点、触摸目标够大 */
 .filters select {
   min-height: 36px; min-width: 110px; cursor: pointer;

@@ -76,6 +76,10 @@
             <option value="highest" data-en="Highest time">成绩最高</option>
           </select>
           <input type="text" id="filterPlayer" placeholder="玩家搜索" data-placeholder-en="Player search">
+          <label class="download-only" title="只显示有 GitHub 存档直链的记录（达到时长门槛）；不含网盘/Google Drive 备用文件夹" data-title-en="Only records with a direct demo archive link above the duration threshold (excludes netdisk/Google Drive backup folders)">
+            <input type="checkbox" id="filterHasDownload">
+            <span data-en="Downloadable only">只看有下载链接</span>
+          </label>
           <select id="filterView">
             <option value="grouped" data-en="Grouped">分组视图</option>
             <option value="flat" data-en="Flat">平铺视图</option>
@@ -105,7 +109,7 @@
       <!-- 能力排行 -->
       <section class="view hidden" id="view-abilities">
         <h1 class="page-title" data-en="Ability Rankings">能力排行</h1>
-        <p class="page-desc" data-en="Calculated separately per team category (Full Team / Trio / Duo / Solo, 8 abilities each); Steady = average damage taken per minute, lower is better. Only players with at least 5 demos in that category are ranked. Click an ability for the full list, a player name for their profile.">按所选阵容类别分别计算（满编/三人/双人/单人互不混合，各 8 项能力）；稳健为平均每分钟掉血量，越少越好。至少 5 场该类别有 demo 记录的玩家才上榜。点能力名看完整榜单，点玩家名看个人页。</p>
+        <p class="page-desc" data-en="Calculated separately per team category (Full Team / Trio / Duo / Solo, 8 abilities each); Steady = average damage taken per minute, lower is better. Ability data counts only rounds above the release duration threshold; at least 5 qualified rounds in that category are required to be ranked. Click an ability for the full list, a player name for their profile.">按所选阵容类别分别计算（满编/三人/双人/单人互不混合，各 8 项能力）；稳健为平均每分钟掉血量，越少越好。能力数据只统计达到发布时长门槛的场次；该类别至少 5 场达标记录才上榜。点能力名看完整榜单，点玩家名看个人页。</p>
         <div class="lb-tabs" id="abilityCatTabs"></div>
         <div class="ability-rank-grid" id="abilityRankGrid"></div>
       </section>

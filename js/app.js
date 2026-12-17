@@ -226,7 +226,7 @@ function showView(name, keepNav = false) {
 }
 
 /* ===================== Archive ===================== */
-const archiveState = { map: "", category: "", min: "", max: "", sort: "newest", player: "", view: "grouped" };
+const archiveState = { map: "", category: "", min: "", max: "", sort: "newest", player: "", view: "grouped", hasDownload: false };
 
 function fillMapSelect() {
   for (const sel of [$("#filterMap"), $("#historyMap")]) {
@@ -253,6 +253,7 @@ function filteredDemos() {
   let list = DEMOS.slice();
   if (archiveState.map) list = list.filter((d) => d.map === archiveState.map);
   if (archiveState.category) list = list.filter((d) => d.category === archiveState.category);
+  if (archiveState.hasDownload) list = list.filter((d) => !!d.demoUrl);
   if (archiveState.player) {
     const q = archiveState.player.toLowerCase();
     list = list.filter((d) => d.players.some((p) => p.name.toLowerCase().includes(q)));
@@ -271,8 +272,25 @@ function filteredDemos() {
   return list;
 }
 
+function serverBackupsFor(d) {
+  if (d.demoUrl) return [];
+  const key = lbServerKey(d.server);
+  const s = SERVERS.find((x) => lbServerKey(x.name) === key);
+  return (s && s.backups) || [];
+}
+
+function backupLinksHtml(d) {
+  const backups = serverBackupsFor(d);
+  if (!backups.length) return "";
+  const title = L("低门槛录像存档：到文件夹里找同名 demo", "Below-threshold demo archive: find the same-named demo in the folder");
+  return backups.map((b) => {
+    const code = b.code ? ` <span class="muted">${L("提取码", "code")} ${esc(b.code)}</span>` : "";
+    return `<a class="download-link" href="${esc(b.url)}" target="_blank" rel="noopener" title="${esc(title)}">${esc(b.label)}</a>${code}`;
+  }).join(L(" · ", " · "));
+}
+
 function downloadCell(d) {
-  if (!d.demoUrl) return "";
+  if (!d.demoUrl) return backupLinksHtml(d);
   return `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载", "Download")}</a>`;
 }
 
@@ -382,6 +400,7 @@ function formatDate(iso) {
 function bindFilters() {
   $("#filterMap").addEventListener("change", (e) => { archiveState.map = e.target.value; renderArchive(); });
   $("#filterCategory").addEventListener("change", (e) => { archiveState.category = e.target.value; renderArchive(); });
+  $("#filterHasDownload").addEventListener("change", (e) => { archiveState.hasDownload = e.target.checked; renderArchive(); });
   $("#filterMin").addEventListener("input", (e) => { archiveState.min = e.target.value; renderArchive(); });
   $("#filterMax").addEventListener("input", (e) => { archiveState.max = e.target.value; renderArchive(); });
   $("#filterSort").addEventListener("change", (e) => { archiveState.sort = e.target.value; renderArchive(); });
@@ -394,12 +413,14 @@ function bindFilters() {
     archiveState.max = "";
     archiveState.sort = "newest";
     archiveState.player = "";
+    archiveState.hasDownload = false;
     $("#filterMap").value = "";
     $("#filterCategory").value = "";
     $("#filterMin").value = "";
     $("#filterMax").value = "";
     $("#filterSort").value = "newest";
     $("#filterPlayer").value = "";
+    $("#filterHasDownload").checked = false;
     renderArchive();
   });
 }
@@ -473,7 +494,7 @@ async function openDetail(id) {
     subNote = `（<span class="text-warn">⚠ ${L("中途换人", "Mid-game substitution")}：${parts.join(L("，", "; "))}${L("（按规则本局无效）", " (invalid under the rules)")}</span>）`;
   }
   html += `<div class="detail-meta"><span class="map-link" data-map="${esc(d.map)}" style="cursor:pointer" title="${esc(L("查看地图页", "View map page"))}">${esc(map.campaign)} / ${esc(map.name)}</span> · ${esc(catLabel(d.category))}${botNote}${subNote} · SI/min ${fmtNum(d.siMin)} · ${L("录制时间", "Recorded")} ${formatDateTime(d)}</div>`;
-  html += `<div class="detail-meta">${L("服务器", "Server")}：${esc(d.server)} · ID：${d.id}${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载 demo", "Download demo")}</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="${esc(L("GitHub 原始链接（可能较慢）", "GitHub direct link (may be slow)"))}">${L("原始链接", "Direct link")}</a>` : ""}` : ""}</div></div>`;
+  html += `<div class="detail-meta">${L("服务器", "Server")}：${esc(d.server)} · ID：${d.id}${d.demoUrl ? ` · <a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载 demo", "Download demo")}</a>${d.demoMirror && d.demoMirror !== d.demoUrl ? ` / <a class="download-link" href="${esc(d.demoUrl)}" target="_blank" rel="noopener" title="${esc(L("GitHub 原始链接（可能较慢）", "GitHub direct link (may be slow)"))}">${L("原始链接", "Direct link")}</a>` : ""}` : (backupLinksHtml(d) ? ` · ${L("低门槛存档", "Below-threshold archive")}：${backupLinksHtml(d)}` : "")}</div></div>`;
   html += `</div>`;
   if (siReq !== null && typeof d.siMin === "number") {
     const siPrefix = L(
@@ -752,7 +773,7 @@ function renderLeaderboard() {
       html += `<td class="num time">${esc(d.time)}</td>`;
       html += `<td class="num">${fmtNum(d.siMin)}</td>`;
       html += `<td>${formatDate(d.date)}</td>`;
-      html += `<td>${d.demoUrl ? `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载", "Download")}</a>` : ""}</td>`;
+    html += `<td>${downloadCell(d)}</td>`;
       html += "</tr>";
     });
     html += "</tbody></table></div>";
@@ -963,13 +984,15 @@ const SERVERS = [
     name: "CSS Nanjing 1",
     region: "Asia & Oceania",
     mode: "Survival / SourceTV recording",
-    desc: "Chinese survival server (official rules server). Demos are recorded by the server and archived here."
+    desc: "Chinese survival server (official rules server). Demos are recorded by the server and archived here.",
+    backups: [{ label: "百度网盘", url: "https://pan.baidu.com/s/1EnM_bTsLyXhV2burmiPs0w", code: "1111" }]
   },
   {
     name: "CSS Nanjing 2",
     region: "Asia & Oceania",
     mode: "Survival / SourceTV recording",
-    desc: "Chinese survival server. Demos are recorded by the server and archived here."
+    desc: "Chinese survival server. Demos are recorded by the server and archived here.",
+    backups: [{ label: "百度网盘", url: "https://pan.baidu.com/s/1EDePdJ88vcOPUKezfhO38A", code: "1111" }]
   },
   {
     name: "friendship club",
@@ -981,13 +1004,15 @@ const SERVERS = [
     name: "CSS Singapore 2",
     region: "Asia & Oceania",
     mode: "Survival / SourceTV recording",
-    desc: "Chinese survival server. Demos are recorded by the server and archived here."
+    desc: "Chinese survival server. Demos are recorded by the server and archived here.",
+    backups: [{ label: "Google Drive", url: "https://drive.google.com/drive/folders/1Pj775do7s5vr5zMlR6lEIGvOsNGgHmG-?usp=sharing" }]
   },
   {
     name: "CSS Hong Kong 2",
     region: "Asia & Oceania",
     mode: "Survival / SourceTV recording",
-    desc: "Chinese survival server. Demos are recorded by the server and archived here."
+    desc: "Chinese survival server. Demos are recorded by the server and archived here.",
+    backups: [{ label: "Google Drive", url: "https://drive.google.com/drive/folders/16Rke5mC0AqJpmmxNxncRQrXiSbUvhY0t?usp=sharing" }]
   }
 ];
 
@@ -1049,9 +1074,19 @@ function globalRankOf(steam64) {
 let abilityCat = "full-team";
 let playerStatsCat = "full-team";
 const ABILITY_CATS = ["full-team", "trio", "duo", "solo"];
-const ABILITY_MIN_GAMES = 5; // 上榜门槛：该类别有 demo 的场次至少 5 场
+const ABILITY_MIN_GAMES = 5; // 上榜门槛：该类别达到时长门槛的场次至少 5 场
 
-// 玩家能力原始值：读取 build_site_data.py 预计算的能力数据（按阵容类别；cat 为空/「all」为全部场次）
+// 发布时长门槛（由 build_site_data.py 从 auto_update_config.json 写入 data-list.js）
+function releaseThresholdSummary() {
+  if (typeof RELEASE_MIN_SECONDS === "undefined" || !RELEASE_MIN_SECONDS) return "";
+  return ABILITY_CATS.map((c) => {
+    const t = RELEASE_MIN_SECONDS[c];
+    if (typeof t !== "number") return "";
+    return `${catLabel(c)} >${fmtNum(t / 60)} ${L("分钟", "min")}`;
+  }).filter(Boolean).join(L("，", ", "));
+}
+
+// 玩家能力原始值：读取 build_site_data.py 预计算的能力数据（按阵容类别；cat 为空/「all」为达标场次合计）
 function playerAbilityRaw(steam64, cat) {
   if (typeof PLAYER_ABILITIES === "undefined") return null;
   const all = PLAYER_ABILITIES[steam64];
@@ -1235,7 +1270,7 @@ function renderAbilities() {
       ? rows.map((p, i) =>
         `<li class="ar-row"><span class="ar-rank">${i + 1}</span><a class="ar-name" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a><span class="ar-games">${p.a.n || 0} ${L("场", "games")}</span><span class="ar-val">${esc(fmtAbility(key, p.a[key]))}</span></li>`
       ).join("")
-      : `<li class="ar-row muted">${L(`该类别暂无满足 ${ABILITY_MIN_GAMES} 场门槛的玩家`, `No players with at least ${ABILITY_MIN_GAMES} games in this category`)}</li>`;
+      : `<li class="ar-row muted">${L(`该类别暂无至少 ${ABILITY_MIN_GAMES} 场达标记录的玩家`, `No players with at least ${ABILITY_MIN_GAMES} qualified games in this category`)}</li>`;
     return `<div class="ar-card"><div class="ar-head"><div class="ar-head-row"><a class="ar-title-link" href="#ability=${key}" data-ability="${esc(key)}" title="${esc(L(`查看${label}完整榜单`, `View full ${label} ranking`))}">${esc(label)}</a><a class="ar-more" href="#ability=${key}" data-ability="${esc(key)}">${L("完整榜单 →", "Full ranking →")}</a></div><span class="ar-desc">${esc(desc)}</span></div><ol class="ar-list">${list}</ol><div class="ar-foot">${esc(catLabel(cat))} · ${L(`共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据）`, `${valid.length} ranked players (${ABILITY_MIN_GAMES}+ games with data)`)}</div></div>`;
   }).join("");
 }
@@ -1264,7 +1299,7 @@ function renderAbilityDetail(key) {
   html += `<div class="lb-tabs" id="abilityDetailTabs">${abilityCatTabsHtml()}</div>`;
   html += `<p class="page-desc">${esc(desc)}　${esc(L(`${catLabel(cat)}类别共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据；按该类别生涯平均，${reverse ? "越低越好" : "越高越好"}）。全站平均：`, `${valid.length} ranked players in ${catLabel(cat)} (${ABILITY_MIN_GAMES}+ games with data; category average, ${reverse ? "lower is better" : "higher is better"}). Site average: `))}<b>${esc(fmtAbility(key, avgVal))}</b></p>`;
   if (!valid.length) {
-    html += `<div class="panel empty-state">${L(`该类别暂无满足 ${ABILITY_MIN_GAMES} 场门槛的玩家`, `No players with at least ${ABILITY_MIN_GAMES} games in this category`)}</div>`;
+    html += `<div class="panel empty-state">${L(`该类别暂无至少 ${ABILITY_MIN_GAMES} 场达标记录的玩家`, `No players with at least ${ABILITY_MIN_GAMES} qualified games in this category`)}</div>`;
     box.innerHTML = html;
     const tabs = $("#abilityDetailTabs");
     if (tabs) bindAbilityCatTabs(tabs, () => renderAbilityDetail(key));
@@ -1448,6 +1483,13 @@ function playerStatsHtml(steam64, recs, cat) {
     return html + `<div class="panel empty-state">${L(`${catLabel(cat)}暂无记录（该玩家没有这个阵容的有 demo 记录）`, `No ${catLabel(cat)} records (no demo games in this category)`)}</div>`;
   }
   const ab = playerAbilityRaw(steam64, cat);
+  const abCount = ab ? (ab.n || 0) : 0;
+  const thresholdText = releaseThresholdSummary();
+  const qualifyNote = L(
+    `能力数据仅统计达到发布时长门槛的场次${thresholdText ? `（${thresholdText}）` : ""}；下方详细数据 / 事件统计仍统计全部场次。当前阵容：达标 ${abCount} 场 / 全部 ${use.length} 场。`,
+    `Ability data counts only rounds above the release duration threshold${thresholdText ? ` (${thresholdText})` : ""}; detailed stats / events below still cover all rounds. This category: ${abCount} qualified / ${use.length} total.`
+  );
+  html += `<p class="muted" style="margin:8px 0 12px">${esc(qualifyNote)}</p>`;
   const max = abilityMax(cat);
   const min = abilityMin(cat);
   const avgs = abilityAvg(cat);
@@ -1459,7 +1501,8 @@ function playerStatsHtml(steam64, recs, cat) {
     const r = key === "steady" ? (100 * (max[key] - v)) / span : (100 * (v - min[key])) / span;
     return Math.max(0, Math.min(100, r));
   };
-  html += `<div class="panel"><h3>${L("能力（实际数据）", "Abilities (raw values)")}</h3><div class="ability-list">`;
+  if (abCount > 0) {
+  html += `<div class="panel"><h3>${L("能力（实际数据，仅达标场次）", "Abilities (raw values, qualified rounds only)")}</h3><div class="ability-list">`;
   for (const [key, zhLabel, zhDesc, enLabel, enDesc] of ABILITY_META) {
     const label = L(zhLabel, enLabel), desc = L(zhDesc, enDesc);
     const v = ab ? ab[key] : null;
@@ -1474,6 +1517,9 @@ function playerStatsHtml(steam64, recs, cat) {
   html += `<div class="panel"><h3>${L("能力雷达图", "Ability radar")}</h3><div class="radar-wrap">${abilityRadarSvg(steam64, cat)}</div><div class="ability-legend">${L("各轴 0-100 分（以全站最好玩家为基准）", "Each axis 0–100 (best player on this site = 100)")}</div></div>`;
   // 能力卡片（参考统计卡：图标 + 名称 + 分数/100）
   html += `<div class="panel"><h3>${L("能力卡片（0-100 分）", "Ability cards (0–100)")}</h3>${abilityCardsHtml(steam64, cat)}</div>`;
+  } else {
+    html += `<div class="panel empty-state">${L("该阵容暂无达到时长门槛的场次，能力数据不统计；下方详细数据仍按全部场次统计。", "No qualified rounds in this category — ability data is not counted. Detailed stats below still cover all rounds.")}</div>`;
+  }
 
   let nValid = 0, totalAlive = 0, siMinSum = 0, siMinMax = 0, accSum = 0, accCnt = 0, hsSum = 0, hsCnt = 0;
   let ffGiven = 0, ffTaken = 0;
@@ -1502,7 +1548,7 @@ function playerStatsHtml(steam64, recs, cat) {
     if (secs > bestSecs) { bestSecs = secs; bestRec = d; }
   }
   const rankBand = bestSecs > 0 ? Math.floor(bestSecs / 600) * 10 : null;
-  html += `<div class="panel"><h3>${L("详细数据", "Detailed stats")}</h3><div class="kv">`;
+  html += `<div class="panel"><h3>${L("详细数据（全部场次）", "Detailed stats (all games)")}</h3><div class="kv">`;
   html += `<div class="item">${L("参与记录", "Games played")}：<b>${nValid}</b> ${L("条", "records")}</div>`;
   html += `<div class="item">${L("总存活时长", "Total survival time")}：<b>${secondsToTimeStr(totalAlive)}</b></div>`;
   html += `<div class="item">${L("平均 SI/min", "Average SI/min")}：<b>${fmtNum(siMinSum / Math.max(nValid, 1))}</b>　${L("最高 SI/min", "Best SI/min")}：<b>${fmtNum(siMinMax)}</b></div>`;
@@ -1772,7 +1818,7 @@ function openMap(mapId) {
   applyRoute();
 }
 
-// 全局委托：玩家名/地图名的点击（避免每处重复绑定）
+// 全局委托：玩家名/地图名等内部链接用捕获阶段处理，避免整行的点击监听先打开详情
 document.addEventListener("click", (e) => {
   const pa = e.target.closest("a[data-player]");
   if (pa) {
@@ -1806,7 +1852,7 @@ document.addEventListener("click", (e) => {
     showView("archive");
     return;
   }
-});
+}, true);
 
 /* ===================== 导航绑定 ===================== */
 function bindNav() {
