@@ -165248,6 +165248,650 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-134142-c5m3_cemetery/auto-20261217-134142-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-134142-c5m3_cemetery/auto-20261217-134142-c5m3_cemetery.dem",
   "id": 514
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Nick",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "00:28.06",
+  "siMin": 2.137767,
+  "date": "2026-12-17",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 59.09,
+      "hs": 4.55,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:28.06",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 27.79,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 1,
+        "common": 11,
+        "tank": 0,
+        "total": 12
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      59.09
+    ],
+    "hs": [
+      4.55
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 1,
+      "siMin": 2.137767,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 11,
+      "ciMin": 23.515438
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:28.06"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -4.900000245,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "charger",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198411370935": 72
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-17 15:00:21",
+  "id": 515
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "04:18.23",
+  "siMin": 3.48522,
+  "date": "2026-12-17",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 42.5,
+      "hs": 6.88,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:18.23",
+      "deaths": 0,
+      "tankDmg": 90,
+      "hitPerMin": 15.8,
+      "kills": {
+        "hunter": 2,
+        "smoker": 4,
+        "boomer": 3,
+        "charger": 1,
+        "jockey": 3,
+        "spitter": 2,
+        "si": 15,
+        "common": 45,
+        "tank": 0,
+        "total": 60
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      42.5
+    ],
+    "hs": [
+      6.88
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 4,
+      "hunters": 2,
+      "jockeys": 3,
+      "chargers": 1,
+      "spitters": 2,
+      "totalSI": 15,
+      "siMin": 3.48522,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 45,
+      "ciMin": 10.45566
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:18.23"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -37.13333519,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "smoker",
+        "end": "00:00.00"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -5.966666965,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "smoker",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198411370935": 80
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-17 15:09:36",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-150936-c1m4_atrium/auto-20261217-150936-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-150936-c1m4_atrium/auto-20261217-150936-c1m4_atrium.dem",
+  "id": 516
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Nick",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "00:53.23",
+  "siMin": 0.0,
+  "date": "2026-12-17",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 0,
+      "ci": 100,
+      "tank": 0,
+      "acc": 51.43,
+      "hs": 5.71,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:53.23",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 20.29,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 21,
+        "tank": 0,
+        "total": 21
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      0
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      51.43
+    ],
+    "hs": [
+      5.71
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 0,
+      "siMin": 0.0,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 21,
+      "ciMin": 23.669378
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:53.23"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 3,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "0:00.00",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "0:01.03",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:01.13",
+        "secs": 1.13,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "death"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -5.40000027,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "charger",
+        "end": "00:00.00"
+      },
+      {
+        "t": "00:00.00",
+        "secs": -3.66666685,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "kind": "charger",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561198411370935": 60,
+      "76561199757657404": 249
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-17 15:14:19",
+  "id": 517
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Nick",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "12:05.50",
+  "siMin": 5.458303,
+  "date": "2026-12-17",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 56.06,
+      "hs": 7.24,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "12:05.50",
+      "deaths": 0,
+      "tankDmg": 5980,
+      "hitPerMin": 27.54,
+      "kills": {
+        "hunter": 15,
+        "smoker": 11,
+        "boomer": 8,
+        "charger": 10,
+        "jockey": 15,
+        "spitter": 7,
+        "si": 66,
+        "common": 188,
+        "tank": 1,
+        "total": 255
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      56.06
+    ],
+    "hs": [
+      7.24
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 8,
+      "smokers": 11,
+      "hunters": 15,
+      "jockeys": 15,
+      "chargers": 10,
+      "spitters": 7,
+      "totalSI": 66,
+      "siMin": 5.458303,
+      "tanks": 1,
+      "tankMin": 0.082701,
+      "commons": 188,
+      "ciMin": 15.547894
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "12:05.50"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "12:05.50",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "12:07.60",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "06:53.63",
+        "secs": 413.63,
+        "user": "No_Name_NoNa",
+        "userSteam": "76561198411370935",
+        "item": "pipebomb"
+      },
+      {
+        "t": "09:40.03",
+        "secs": 580.03,
+        "user": "No_Name_NoNa",
+        "userSteam": "76561198411370935",
+        "item": "molotov"
+      },
+      {
+        "t": "11:49.33",
+        "secs": 709.33,
+        "user": "No_Name_NoNa",
+        "userSteam": "76561198411370935",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "12:05.50",
+        "secs": 725.5,
+        "player": "No_Name_NoNa",
+        "steam": "76561198411370935",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198411370935": 369
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-17 15:15:30",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-151530-c1m4_atrium/auto-20261217-151530-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-151530-c1m4_atrium/auto-20261217-151530-c1m4_atrium.dem",
+  "id": 518
 }
 ];
 
