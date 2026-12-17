@@ -290,7 +290,7 @@ function backupLinksHtml(d) {
 }
 
 function downloadCell(d) {
-  if (!d.demoUrl) return backupLinksHtml(d);
+  if (!d.demoUrl) return "";
   return `<a class="download-link" href="${esc(d.demoMirror || d.demoUrl)}" target="_blank" rel="noopener">${L("下载", "Download")}</a>`;
 }
 
