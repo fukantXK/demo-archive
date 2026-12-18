@@ -189998,6 +189998,324 @@ const DEMOS = [
   },
   "recorded": "2026-12-18 06:59:35",
   "id": 569
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "03:02.13",
+  "siMin": 2.635439,
+  "date": "2026-12-18",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 47.2,
+      "hs": 5.6,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:02.13",
+      "deaths": 0,
+      "tankDmg": 90,
+      "hitPerMin": 19.44,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 8,
+        "common": 65,
+        "tank": 0,
+        "total": 73
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      47.2
+    ],
+    "hs": [
+      5.6
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 2,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 8,
+      "siMin": 2.635439,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 65,
+      "ciMin": 21.412946
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:02.13"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:00.00",
+        "secs": -0.3,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "00:01.03",
+        "secs": 1.03,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "revive"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -4.166666875,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199502452029": 299
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-18 14:13:40",
+  "id": 570
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "06:25.89",
+  "siMin": 3.57607,
+  "date": "2026-12-18",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 52.87,
+      "hs": 8.43,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "06:25.89",
+      "deaths": 0,
+      "tankDmg": 810,
+      "hitPerMin": 21.46,
+      "kills": {
+        "hunter": 7,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 5,
+        "jockey": 3,
+        "spitter": 4,
+        "si": 23,
+        "common": 113,
+        "tank": 0,
+        "total": 136
+      },
+      "left": "0:03.33"
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      52.87
+    ],
+    "hs": [
+      8.43
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 2,
+      "hunters": 7,
+      "jockeys": 3,
+      "chargers": 5,
+      "spitters": 4,
+      "totalSI": 23,
+      "siMin": 3.57607,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 113,
+      "ciMin": 17.569389
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "06:25.89"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:03.33",
+          "steam": "U:1:1542186301",
+          "name": "Xexon",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:00.00",
+        "secs": -0.43,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "00:01.03",
+        "secs": 1.03,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "revive"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:00.00",
+        "secs": -8.233333745,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "hunter",
+        "end": "00:01.03"
+      }
+    ],
+    "damage": {
+      "76561199502452029": 298
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-18 14:16:59",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-141659-c1m4_atrium/auto-20261218-141659-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-141659-c1m4_atrium/auto-20261218-141659-c1m4_atrium.dem",
+  "id": 571
 }
 ];
 
