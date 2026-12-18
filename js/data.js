@@ -194334,6 +194334,376 @@ const DEMOS = [
   },
   "recorded": "2026-12-18 18:10:40",
   "id": 583
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "06:09.96",
+  "siMin": 5.189627,
+  "date": "2026-12-18",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "BakaBaka",
+      "steam": "76561199021040164",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 62.63,
+      "hs": 6.57,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "06:09.96",
+      "deaths": 0,
+      "tankDmg": 4270,
+      "hitPerMin": 29.35,
+      "kills": {
+        "hunter": 6,
+        "smoker": 10,
+        "boomer": 3,
+        "charger": 4,
+        "jockey": 4,
+        "spitter": 5,
+        "si": 32,
+        "common": 132,
+        "tank": 1,
+        "total": 165
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      62.63
+    ],
+    "hs": [
+      6.57
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 10,
+      "hunters": 6,
+      "jockeys": 4,
+      "chargers": 4,
+      "spitters": 5,
+      "totalSI": 32,
+      "siMin": 5.189627,
+      "tanks": 1,
+      "tankMin": 0.162175,
+      "commons": 132,
+      "ciMin": 21.407213
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "06:09.96"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "06:09.64",
+        "secs": 369.64,
+        "player": "BakaBaka",
+        "steam": "76561199021040164",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561199021040164": 349
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-18 18:42:04",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-184204-c1m4_atrium/auto-20261218-184204-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-184204-c1m4_atrium/auto-20261218-184204-c1m4_atrium.dem",
+  "id": 584
+},
+{
+  "map": "c5m3_cemetery",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "20:39.83",
+  "siMin": 1.451807,
+  "date": "2026-12-18",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "BakaBaka",
+      "steam": "76561199021040164",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 84.28,
+      "hs": 11.21,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "20:39.83",
+      "deaths": 1,
+      "tankDmg": 10760,
+      "hitPerMin": 28.02,
+      "kills": {
+        "hunter": 10,
+        "smoker": 3,
+        "boomer": 5,
+        "charger": 4,
+        "jockey": 6,
+        "spitter": 2,
+        "si": 30,
+        "common": 556,
+        "tank": 2,
+        "total": 588
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      84.28
+    ],
+    "hs": [
+      11.21
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 4,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 3,
+      "hunters": 10,
+      "jockeys": 6,
+      "chargers": 4,
+      "spitters": 2,
+      "totalSI": 30,
+      "siMin": 1.451807,
+      "tanks": 2,
+      "tankMin": 0.096787,
+      "commons": 556,
+      "ciMin": 26.906839
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "20:39.83"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "15:11.17",
+        "secs": 911.17,
+        "user": "BakaBaka",
+        "userSteam": "76561199021040164",
+        "item": "molotov"
+      },
+      {
+        "t": "15:13.87",
+        "secs": 913.87,
+        "user": "BakaBaka",
+        "userSteam": "76561199021040164",
+        "item": "molotov"
+      },
+      {
+        "t": "15:17.60",
+        "secs": 917.6,
+        "user": "BakaBaka",
+        "userSteam": "76561199021040164",
+        "item": "molotov"
+      },
+      {
+        "t": "15:19.27",
+        "secs": 919.27,
+        "user": "BakaBaka",
+        "userSteam": "76561199021040164",
+        "item": "pill"
+      },
+      {
+        "t": "16:04.40",
+        "secs": 964.4,
+        "user": "BakaBaka",
+        "userSteam": "76561199021040164",
+        "item": "pill",
+        "target": "BakaBaka",
+        "targetSteam": "76561199021040164",
+        "prop": "m_healthBuffer",
+        "before": 50.048874,
+        "after": 87.78104
+      },
+      {
+        "t": "16:48.90",
+        "secs": 1008.9,
+        "user": "BakaBaka",
+        "userSteam": "76561199021040164",
+        "item": "molotov"
+      },
+      {
+        "t": "16:56.27",
+        "secs": 1016.27,
+        "user": "BakaBaka",
+        "userSteam": "76561199021040164",
+        "item": "kit",
+        "target": "BakaBaka",
+        "targetSteam": "76561199021040164",
+        "prop": "m_iHealth",
+        "before": 8.0,
+        "after": 81.0
+      }
+    ],
+    "states": [
+      {
+        "t": "20:39.27",
+        "secs": 1239.27,
+        "player": "BakaBaka",
+        "steam": "76561199021040164",
+        "event": "incap"
+      },
+      {
+        "t": "20:44.77",
+        "secs": 1244.77,
+        "player": "BakaBaka",
+        "steam": "76561199021040164",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "20:44.73",
+        "player": "BakaBaka",
+        "steam": "76561199021040164",
+        "weapon": "hunter_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "15:42.87",
+        "secs": 942.866818485,
+        "player": "BakaBaka",
+        "steam": "76561199021040164",
+        "kind": "smoker",
+        "end": "15:43.00"
+      },
+      {
+        "t": "20:33.73",
+        "secs": 1233.7334996949999,
+        "player": "BakaBaka",
+        "steam": "76561199021040164",
+        "kind": "hunter",
+        "end": "20:44.77"
+      }
+    ],
+    "damage": {
+      "76561199021040164": 466
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-18 18:50:21",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-185021-c5m3_cemetery/auto-20261218-185021-c5m3_cemetery.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-185021-c5m3_cemetery/auto-20261218-185021-c5m3_cemetery.dem",
+  "id": 585
 }
 ];
 
