@@ -102623,7 +102623,7 @@ const DEMOS = [
         {
           "time": "19:09.13",
           "steam": "U:1:1852759828",
-          "name": "鏃?",
+          "name": "无",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -102631,7 +102631,7 @@ const DEMOS = [
         {
           "time": "25:23.27",
           "steam": "U:1:1852759828",
-          "name": "鏃?",
+          "name": "无",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -102639,7 +102639,7 @@ const DEMOS = [
         {
           "time": "25:25.30",
           "steam": "U:1:1852759828",
-          "name": "鏃?",
+          "name": "无",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -126483,7 +126483,7 @@ const DEMOS = [
         {
           "time": "0:46.10",
           "steam": "U:1:774966052",
-          "name": "澶滄櫄鐨勬槦绌?",
+          "name": "夜晚的星空",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -181220,7 +181220,7 @@ const DEMOS = [
         {
           "time": "4:39.53",
           "steam": "U:1:1323893196",
-          "name": "鐗规湕鏅殑閬垮瓡濂?",
+          "name": "特朗普的避孕套",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -181228,7 +181228,7 @@ const DEMOS = [
         {
           "time": "7:13.63",
           "steam": "U:1:1323893196",
-          "name": "鐗规湕鏅殑閬垮瓡濂?",
+          "name": "特朗普的避孕套",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -182394,7 +182394,7 @@ const DEMOS = [
       {
         "t": "23:39.90",
         "secs": 1419.9,
-        "user": "銉颁笘鐣屾儏绶?",
+        "user": "ヰ世界情緒",
         "userSteam": "76561199076925118",
         "item": "pill"
       },
@@ -182450,14 +182450,14 @@ const DEMOS = [
       {
         "t": "24:03.70",
         "secs": 1443.7,
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "event": "incap"
       },
       {
         "t": "24:25.53",
         "secs": 1465.53,
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "event": "death"
       },
@@ -182493,7 +182493,7 @@ const DEMOS = [
     "deaths": [
       {
         "t": "24:25.50",
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "weapon": "infected",
         "headshot": false
@@ -182529,7 +182529,7 @@ const DEMOS = [
       {
         "t": "16:38.80",
         "secs": 998.8000377499999,
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "kind": "smoker",
         "end": "16:42.37",
@@ -182538,7 +182538,7 @@ const DEMOS = [
       {
         "t": "17:49.00",
         "secs": 1069.00004126,
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "kind": "smoker",
         "end": "17:49.80",
@@ -182547,7 +182547,7 @@ const DEMOS = [
       {
         "t": "19:46.83",
         "secs": 1186.833380485,
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "kind": "smoker",
         "end": "19:50.47",
@@ -182565,7 +182565,7 @@ const DEMOS = [
       {
         "t": "19:52.17",
         "secs": 1192.166714085,
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "kind": "smoker",
         "end": "19:54.13",
@@ -182574,7 +182574,7 @@ const DEMOS = [
       {
         "t": "22:54.30",
         "secs": 1374.300056525,
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "kind": "smoker",
         "end": "22:58.83",
@@ -182583,7 +182583,7 @@ const DEMOS = [
       {
         "t": "23:49.43",
         "secs": 1429.4333926149998,
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "kind": "smoker",
         "end": "23:49.60",
@@ -182592,7 +182592,7 @@ const DEMOS = [
       {
         "t": "24:01.13",
         "secs": 1441.1333931999998,
-        "player": "銉颁笘鐣屾儏绶?",
+        "player": "ヰ世界情緒",
         "steam": "76561199076925118",
         "kind": "charger",
         "end": "24:07.63",
@@ -182654,7 +182654,7 @@ const DEMOS = [
         "secs": 1458.6333940749998,
         "rescuer": "海源Ockun",
         "rescuerSteam": "76561198304848542",
-        "target": "銉颁笘鐣屾儏绶?",
+        "target": "ヰ世界情緒",
         "targetSteam": "76561199076925118",
         "end": "24:19.57",
         "success": false

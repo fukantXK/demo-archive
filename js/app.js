@@ -1043,7 +1043,8 @@ function avatarHtml(steam64, name, cls = "player-avatar") {
   for (const ch of String(steam64 || name)) h = (h * 31 + ch.charCodeAt(0)) % 360;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"><rect width="160" height="160" fill="hsl(${h},42%,34%)"/><text x="80" y="88" font-size="72" fill="#fff" font-family="sans-serif" text-anchor="middle" dominant-baseline="middle">${esc(initial)}</text></svg>`;
   const fallback = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
-  return `<img class="${cls}" src="img/avatars/${esc(steam64)}.jpg" alt="${esc(name)}" onerror="this.onerror=null;this.src='${fallback}';" loading="lazy">`;
+  // GitHub Pages 对图片有 10 分钟浏览器缓存；换头像后要能立刻看到新图，这里带缓存戳。
+  return `<img class="${cls}" src="img/avatars/${esc(steam64)}.jpg?v=${Date.now()}" alt="${esc(name)}" onerror="this.onerror=null;this.src='${fallback}';" loading="lazy">`;
 }
 
 // 段位：按最高成绩每 10 分钟一档
