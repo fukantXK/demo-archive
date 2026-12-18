@@ -182262,43 +182262,77 @@ const DEMOS = [
         "tank": 14,
         "total": 458
       }
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "si": 35,
+      "ci": 21,
+      "tank": 22,
+      "acc": 46.0,
+      "hs": 4.03,
+      "ffGiven": 1,
+      "ffTaken": 70,
+      "alive": "24:25.50",
+      "deaths": 1,
+      "tankDmg": 47287,
+      "hitPerMin": 69.96,
+      "kills": {
+        "hunter": 38,
+        "smoker": 34,
+        "boomer": 21,
+        "charger": 12,
+        "jockey": 18,
+        "spitter": 21,
+        "si": 144,
+        "common": 439,
+        "tank": 12,
+        "total": 595
+      }
     }
   ],
   "stats": {
     "si": [
       25,
       20,
-      20
+      20,
+      35
     ],
     "ci": [
       38,
       24,
-      17
+      17,
+      21
     ],
     "tank": [
       15,
       25,
-      38
+      38,
+      22
     ],
     "acc": [
       63.76,
       59.37,
-      60.01
+      60.01,
+      46.0
     ],
     "hs": [
       5.73,
       5.59,
-      5.75
+      5.75,
+      4.03
     ],
     "ffGiven": [
       11,
       74,
-      6
+      6,
+      1
     ],
     "ffTaken": [
       6,
       2,
-      14
+      14,
+      70
     ],
     "med": [
       {
@@ -182321,6 +182355,13 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
       }
     ],
     "throwables": [
@@ -182336,6 +182377,11 @@ const DEMOS = [
       },
       {
         "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
         "p": 0,
         "b": 0
       }
