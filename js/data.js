@@ -233098,6 +233098,1919 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-205824-c5m3_cemetery/auto-20261219-205824-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-205824-c5m3_cemetery/auto-20261219-205824-c5m3_cemetery.dem",
   "id": 696
+},
+{
+  "map": "c13m4_cutthroatcreek",
+  "category": "trio",
+  "bots": [
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "25:43.13",
+  "siMin": 14.075255,
+  "date": "2026-12-19",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 23,
+      "ci": 62,
+      "tank": 37,
+      "acc": 60.62,
+      "hs": 13.1,
+      "ffGiven": 2,
+      "ffTaken": 76,
+      "alive": "25:12.20",
+      "deaths": 1,
+      "tankDmg": 65731,
+      "hitPerMin": 64.23,
+      "kills": {
+        "hunter": 19,
+        "smoker": 10,
+        "boomer": 9,
+        "charger": 20,
+        "jockey": 14,
+        "spitter": 10,
+        "si": 82,
+        "common": 1006,
+        "tank": 28,
+        "total": 1116
+      }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 57,
+      "ci": 26,
+      "tank": 35,
+      "acc": 42.03,
+      "hs": 4.88,
+      "ffGiven": 83,
+      "ffTaken": 13,
+      "alive": "25:43.13",
+      "deaths": 0,
+      "tankDmg": 61785,
+      "hitPerMin": 58.25,
+      "kills": {
+        "hunter": 39,
+        "smoker": 50,
+        "boomer": 25,
+        "charger": 21,
+        "jockey": 36,
+        "spitter": 34,
+        "si": 205,
+        "common": 425,
+        "tank": 6,
+        "total": 636
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 21,
+      "ci": 11,
+      "tank": 28,
+      "acc": 37.18,
+      "hs": 2.61,
+      "ffGiven": 21,
+      "ffTaken": 17,
+      "alive": "25:43.13",
+      "deaths": 1,
+      "tankDmg": 48672,
+      "hitPerMin": 33.79,
+      "kills": {
+        "hunter": 15,
+        "smoker": 14,
+        "boomer": 10,
+        "charger": 13,
+        "jockey": 16,
+        "spitter": 7,
+        "si": 75,
+        "common": 180,
+        "tank": 9,
+        "total": 264
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      23,
+      57,
+      21
+    ],
+    "ci": [
+      62,
+      26,
+      11
+    ],
+    "tank": [
+      37,
+      35,
+      28
+    ],
+    "acc": [
+      60.62,
+      42.03,
+      37.18
+    ],
+    "hs": [
+      13.1,
+      4.88,
+      2.61
+    ],
+    "ffGiven": [
+      2,
+      83,
+      21
+    ],
+    "ffTaken": [
+      76,
+      13,
+      17
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 44,
+      "smokers": 74,
+      "hunters": 73,
+      "jockeys": 66,
+      "chargers": 54,
+      "spitters": 51,
+      "totalSI": 362,
+      "siMin": 14.075255,
+      "tanks": 43,
+      "tankMin": 1.671922,
+      "commons": 1611,
+      "ciMin": 62.638774
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "25:43.13",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "25:43.13",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "25:45.23",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "14:09.80",
+        "secs": 849.8,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      },
+      {
+        "t": "17:37.23",
+        "secs": 1057.23,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "molotov"
+      },
+      {
+        "t": "19:57.50",
+        "secs": 1197.5,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "molotov"
+      },
+      {
+        "t": "20:25.73",
+        "secs": 1225.73,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "20:29.77",
+        "secs": 1229.77,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "kit",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "22:01.77",
+        "secs": 1321.77,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 6.0,
+        "after": 81.0
+      },
+      {
+        "t": "24:52.13",
+        "secs": 1492.13,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      },
+      {
+        "t": "25:18.73",
+        "secs": 1518.73,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill"
+      },
+      {
+        "t": "25:19.93",
+        "secs": 1519.93,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "20:01.90",
+        "secs": 1201.9,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "20:18.60",
+        "secs": 1218.6,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "revive"
+      },
+      {
+        "t": "24:42.97",
+        "secs": 1482.97,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "25:12.23",
+        "secs": 1512.23,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "death"
+      },
+      {
+        "t": "25:28.87",
+        "secs": 1528.87,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "25:42.27",
+        "secs": 1542.27,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "25:12.20",
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "weapon": "tank_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "10:42.10",
+        "secs": 642.1001216149999,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "10:42.57",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "15:40.53",
+        "secs": 940.5334698699999,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "15:40.83",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "17:43.10",
+        "secs": 1063.1001426649998,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "17:43.90",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "20:21.00",
+        "secs": 1221.0001505599998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "20:22.00",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "24:39.00",
+        "secs": 1479.0001634599998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "jockey",
+        "end": "24:42.97",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "25:08.27",
+        "secs": 1508.2668315899998,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "25:08.33",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "25:09.10",
+        "secs": 1509.100164965,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "25:11.20",
+        "rescuer": "76561198999242989"
+      }
+    ],
+    "damage": {
+      "76561199502452029": 761,
+      "76561198999242989": 117,
+      "76561198090965362": 473
+    },
+    "revives": [
+      {
+        "t": "20:10.57",
+        "secs": 1210.5668167049998,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "20:11.17",
+        "success": true
+      },
+      {
+        "t": "20:11.53",
+        "secs": 1211.5334834199998,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "20:12.57",
+        "success": true
+      },
+      {
+        "t": "20:13.53",
+        "secs": 1213.53348352,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "20:18.60",
+        "success": true
+      },
+      {
+        "t": "24:49.77",
+        "secs": 1489.7668306649998,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "24:50.07",
+        "success": false
+      },
+      {
+        "t": "24:51.43",
+        "secs": 1491.433497415,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "24:51.53",
+        "success": false
+      },
+      {
+        "t": "24:51.67",
+        "secs": 1491.6668307599998,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "24:53.30",
+        "success": false
+      },
+      {
+        "t": "25:05.73",
+        "secs": 1505.7334981299998,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "25:10.23",
+        "success": false
+      },
+      {
+        "t": "25:10.77",
+        "secs": 1510.7668317149999,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "25:10.83",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-19 20:17:06",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-201706-c13m4_cutthroatcreek/auto-20261219-201706-c13m4_cutthroatcreek.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-201706-c13m4_cutthroatcreek/auto-20261219-201706-c13m4_cutthroatcreek.dem",
+  "id": 697
+},
+{
+  "map": "c1m4_atrium",
+  "category": "trio",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "11:15.00",
+  "siMin": 6.488888,
+  "date": "2026-12-19",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 33,
+      "ci": 41,
+      "tank": 42,
+      "acc": 41.14,
+      "hs": 3.86,
+      "ffGiven": 3,
+      "ffTaken": 40,
+      "alive": "10:17.00",
+      "deaths": 1,
+      "tankDmg": 1890,
+      "hitPerMin": 16.09,
+      "kills": {
+        "hunter": 5,
+        "smoker": 6,
+        "boomer": 5,
+        "charger": 3,
+        "jockey": 2,
+        "spitter": 3,
+        "si": 24,
+        "common": 116,
+        "tank": 0,
+        "total": 140
+      }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 42,
+      "ci": 33,
+      "tank": 18,
+      "acc": 42.59,
+      "hs": 4.63,
+      "ffGiven": 0,
+      "ffTaken": 6,
+      "alive": "11:15.00",
+      "deaths": 0,
+      "tankDmg": 810,
+      "hitPerMin": 16.36,
+      "kills": {
+        "hunter": 6,
+        "smoker": 3,
+        "boomer": 4,
+        "charger": 4,
+        "jockey": 7,
+        "spitter": 7,
+        "si": 31,
+        "common": 95,
+        "tank": 0,
+        "total": 126
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 25,
+      "ci": 26,
+      "tank": 39,
+      "acc": 27.63,
+      "hs": 2.27,
+      "ffGiven": 43,
+      "ffTaken": 0,
+      "alive": "10:29.23",
+      "deaths": 1,
+      "tankDmg": 1753,
+      "hitPerMin": 11.91,
+      "kills": {
+        "hunter": 4,
+        "smoker": 4,
+        "boomer": 2,
+        "charger": 5,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 18,
+        "common": 74,
+        "tank": 0,
+        "total": 92
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      33,
+      42,
+      25
+    ],
+    "ci": [
+      41,
+      33,
+      26
+    ],
+    "tank": [
+      42,
+      18,
+      39
+    ],
+    "acc": [
+      41.14,
+      42.59,
+      27.63
+    ],
+    "hs": [
+      3.86,
+      4.63,
+      2.27
+    ],
+    "ffGiven": [
+      3,
+      0,
+      43
+    ],
+    "ffTaken": [
+      40,
+      6,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 11,
+      "smokers": 13,
+      "hunters": 15,
+      "jockeys": 10,
+      "chargers": 12,
+      "spitters": 12,
+      "totalSI": 73,
+      "siMin": 6.488888,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 285,
+      "ciMin": 25.333332
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "11:15.00",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "4:38.47",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "4:38.47",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "4:44.67",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "4:54.17",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "4:38.47",
+      "leave": "4:44.67"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "06:47.17",
+        "secs": 407.17,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pipebomb"
+      },
+      {
+        "t": "06:47.77",
+        "secs": 407.77,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "pill"
+      },
+      {
+        "t": "07:54.07",
+        "secs": 474.07,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "kit",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "09:50.47",
+        "secs": 590.47,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "09:53.23",
+        "secs": 593.23,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "06:29.80",
+        "secs": 389.8,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "06:37.70",
+        "secs": 397.7,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "revive"
+      },
+      {
+        "t": "09:25.60",
+        "secs": 565.6,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "09:38.50",
+        "secs": 578.5,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "death"
+      },
+      {
+        "t": "09:53.17",
+        "secs": 593.17,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "09:56.57",
+        "secs": 596.57,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "10:17.03",
+        "secs": 617.03,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "death"
+      },
+      {
+        "t": "10:29.27",
+        "secs": 629.27,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "death"
+      },
+      {
+        "t": "11:14.47",
+        "secs": 674.47,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "09:38.47",
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "10:17.00",
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "10:29.23",
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:43.23",
+        "secs": 103.233364745,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "jockey",
+        "end": "01:45.43",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "03:00.90",
+        "secs": 180.900035295,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "03:02.23",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "04:08.90",
+        "secs": 248.900038695,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "hunter",
+        "end": "04:11.83",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "05:39.13",
+        "secs": 339.13337654,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "05:39.40",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "06:22.80",
+        "secs": 382.80004539,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "charger",
+        "end": "06:23.07",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "06:23.83",
+        "secs": 383.83337877499997,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "charger",
+        "end": "06:30.07",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "06:41.30",
+        "secs": 401.300046315,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "06:44.17",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "09:23.13",
+        "secs": 563.13338774,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "09:25.60"
+      },
+      {
+        "t": "09:46.80",
+        "secs": 586.8000555899999,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "09:46.97",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "09:47.73",
+        "secs": 587.73338897,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "09:48.07",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "09:49.17",
+        "secs": 589.166722375,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "09:49.80",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "09:50.57",
+        "secs": 590.566722445,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "10:00.67",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "11:03.47",
+        "secs": 663.46672609,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "jockey",
+        "end": "11:14.47"
+      }
+    ],
+    "damage": {
+      "76561198999242989": 475,
+      "76561199502452029": 395,
+      "76561198090965362": 395,
+      "76561198342333945": 1,
+      "76561198617985078": 347
+    },
+    "revives": [
+      {
+        "t": "06:32.70",
+        "secs": 392.700045885,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "end": "06:37.70",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-19 20:48:35",
+  "id": 698
+},
+{
+  "map": "c11m5_runway",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "27:03.96",
+  "siMin": 10.788397,
+  "date": "2026-12-19",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 24,
+      "ci": 20,
+      "tank": 24,
+      "acc": 36.38,
+      "hs": 1.89,
+      "ffGiven": 5,
+      "ffTaken": 6,
+      "alive": "26:02.67",
+      "deaths": 1,
+      "tankDmg": 50160,
+      "hitPerMin": 60.37,
+      "kills": {
+        "hunter": 17,
+        "smoker": 16,
+        "boomer": 6,
+        "charger": 10,
+        "jockey": 10,
+        "spitter": 10,
+        "si": 69,
+        "common": 389,
+        "tank": 10,
+        "total": 468
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 28,
+      "ci": 31,
+      "tank": 22,
+      "acc": 47.35,
+      "hs": 3.44,
+      "ffGiven": 3,
+      "ffTaken": 3,
+      "alive": "27:03.96",
+      "deaths": 0,
+      "tankDmg": 45645,
+      "hitPerMin": 62.48,
+      "kills": {
+        "hunter": 22,
+        "smoker": 15,
+        "boomer": 9,
+        "charger": 6,
+        "jockey": 14,
+        "spitter": 16,
+        "si": 82,
+        "common": 601,
+        "tank": 11,
+        "total": 694
+      }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 28,
+      "ci": 23,
+      "tank": 37,
+      "acc": 47.12,
+      "hs": 2.81,
+      "ffGiven": 10,
+      "ffTaken": 7,
+      "alive": "27:03.96",
+      "deaths": 0,
+      "tankDmg": 78375,
+      "hitPerMin": 86.64,
+      "kills": {
+        "hunter": 14,
+        "smoker": 20,
+        "boomer": 7,
+        "charger": 21,
+        "jockey": 14,
+        "spitter": 5,
+        "si": 81,
+        "common": 456,
+        "tank": 18,
+        "total": 555
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 21,
+      "ci": 26,
+      "tank": 17,
+      "acc": 27.9,
+      "hs": 0.71,
+      "ffGiven": 4,
+      "ffTaken": 6,
+      "alive": "27:03.96",
+      "deaths": 0,
+      "tankDmg": 35780,
+      "hitPerMin": 55.31,
+      "kills": {
+        "hunter": 8,
+        "smoker": 3,
+        "boomer": 15,
+        "charger": 15,
+        "jockey": 7,
+        "spitter": 12,
+        "si": 60,
+        "common": 503,
+        "tank": 14,
+        "total": 577
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      24,
+      28,
+      28,
+      21
+    ],
+    "ci": [
+      20,
+      31,
+      23,
+      26
+    ],
+    "tank": [
+      24,
+      22,
+      37,
+      17
+    ],
+    "acc": [
+      36.38,
+      47.35,
+      47.12,
+      27.9
+    ],
+    "hs": [
+      1.89,
+      3.44,
+      2.81,
+      0.71
+    ],
+    "ffGiven": [
+      5,
+      3,
+      10,
+      4
+    ],
+    "ffTaken": [
+      6,
+      3,
+      7,
+      6
+    ],
+    "med": [
+      {
+        "kits": 3,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 37,
+      "smokers": 54,
+      "hunters": 61,
+      "jockeys": 45,
+      "chargers": 52,
+      "spitters": 43,
+      "totalSI": 292,
+      "siMin": 10.788397,
+      "tanks": 53,
+      "tankMin": 1.958168,
+      "commons": 1949,
+      "ciMin": 72.008865
+    },
+    "timeAlive": {
+      "full": "27:03.96",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "22:02.63",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "27:03.97",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "27:06.03",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "22:02.63",
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "12:27.37",
+        "secs": 747.37,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "kit",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "14:37.30",
+        "secs": 877.3,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 11.0,
+        "after": 82.0
+      },
+      {
+        "t": "16:48.50",
+        "secs": 1008.5,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      },
+      {
+        "t": "16:55.03",
+        "secs": 1015.03,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill"
+      },
+      {
+        "t": "17:43.87",
+        "secs": 1063.87,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "molotov"
+      },
+      {
+        "t": "18:16.10",
+        "secs": 1096.1,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "18:31.17",
+        "secs": 1111.17,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "18:31.83",
+        "secs": 1111.83,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "molotov"
+      },
+      {
+        "t": "18:34.80",
+        "secs": 1114.8,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "kit",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "22:11.00",
+        "secs": 1331.0,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "pill",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "prop": "m_healthBuffer",
+        "before": 9.775171,
+        "after": 55.131966
+      },
+      {
+        "t": "23:49.37",
+        "secs": 1429.37,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "kit",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "26:00.33",
+        "secs": 1560.33,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      },
+      {
+        "t": "26:26.67",
+        "secs": 1586.67,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pill",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 25.024437
+      },
+      {
+        "t": "26:31.27",
+        "secs": 1591.27,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "adrenaline",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 25.024437
+      },
+      {
+        "t": "26:56.07",
+        "secs": 1616.07,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "11:57.73",
+        "secs": 717.73,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "12:21.20",
+        "secs": 741.2,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "revive"
+      },
+      {
+        "t": "18:04.40",
+        "secs": 1084.4,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "18:22.00",
+        "secs": 1102.0,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "revive"
+      },
+      {
+        "t": "21:07.00",
+        "secs": 1267.0,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "21:15.90",
+        "secs": 1275.9,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "revive"
+      },
+      {
+        "t": "25:51.33",
+        "secs": 1551.33,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "26:02.70",
+        "secs": 1562.7,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "death"
+      },
+      {
+        "t": "26:41.83",
+        "secs": 1601.83,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "26:51.03",
+        "secs": 1611.03,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "27:03.53",
+        "secs": 1623.53,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "26:02.67",
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:55.47",
+        "secs": 235.4667305749999,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "03:57.30",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "06:05.03",
+        "secs": 365.03340371999985,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "06:05.60",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "06:05.73",
+        "secs": 365.73340375499987,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "hunter",
+        "end": "06:07.00",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "07:02.10",
+        "secs": 422.10007323999986,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "07:03.17",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "08:25.47",
+        "secs": 505.4667440749999,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "08:25.60",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "10:49.50",
+        "secs": 649.5000846099998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "hunter",
+        "end": "10:52.53",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "11:37.07",
+        "secs": 697.0667536549998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "11:38.40",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "12:27.53",
+        "secs": 747.5334228449999,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "12:27.57",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "13:42.87",
+        "secs": 822.8667599449999,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "13:43.77",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "13:44.53",
+        "secs": 824.5334266949999,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "13:45.83",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "13:56.20",
+        "secs": 836.2000939449998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "14:06.70"
+      },
+      {
+        "t": "14:11.40",
+        "secs": 851.4000947049999,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "14:12.27",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "14:59.50",
+        "secs": 899.5000971099998,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "15:01.23",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "15:53.90",
+        "secs": 953.9000998299998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "15:54.63",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "16:12.13",
+        "secs": 972.1334340749999,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "16:13.53",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "17:54.40",
+        "secs": 1074.4001058549998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "17:56.83",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "18:03.40",
+        "secs": 1083.4001063049998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "18:04.73",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "18:24.60",
+        "secs": 1104.6001073649998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "18:24.73",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "18:25.50",
+        "secs": 1105.5001074099998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "18:25.60",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "19:26.00",
+        "secs": 1166.000110435,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "19:26.43",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "19:27.43",
+        "secs": 1167.4334438399999,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "19:28.27",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "20:11.43",
+        "secs": 1211.4334460399998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "20:13.73",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "23:37.10",
+        "secs": 1417.1001229899998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "23:37.23",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "23:38.00",
+        "secs": 1418.000123035,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "23:38.83",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "23:39.27",
+        "secs": 1419.2667897649999,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "jockey",
+        "end": "23:39.87",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "23:51.70",
+        "secs": 1431.7001237199997,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "jockey",
+        "end": "23:52.20",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "24:59.80",
+        "secs": 1499.8001271249998,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "hunter",
+        "end": "25:00.53",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "26:31.93",
+        "secs": 1591.9334650649998,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "26:40.23"
+      },
+      {
+        "t": "26:45.10",
+        "secs": 1605.1001323899998,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "26:45.80",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "26:48.40",
+        "secs": 1608.4001325549998,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "26:51.03"
+      }
+    ],
+    "damage": {
+      "76561198999242989": 238,
+      "76561199502452029": 1478,
+      "76561198090965362": 259,
+      "76561198617985078": 264,
+      "76561198342333945": 1
+    },
+    "revives": [
+      {
+        "t": "12:09.77",
+        "secs": 729.7667552899999,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "12:13.23",
+        "success": true
+      },
+      {
+        "t": "12:16.17",
+        "secs": 736.1667556099999,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "12:21.20",
+        "success": true
+      },
+      {
+        "t": "18:11.17",
+        "secs": 1091.1667733599998,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "18:12.10",
+        "success": true
+      },
+      {
+        "t": "18:12.13",
+        "secs": 1092.133440075,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "18:13.00",
+        "success": true
+      },
+      {
+        "t": "18:13.03",
+        "secs": 1093.0334401199998,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "18:13.57",
+        "success": true
+      },
+      {
+        "t": "18:16.97",
+        "secs": 1096.9667736499998,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "18:22.00",
+        "success": true
+      },
+      {
+        "t": "21:10.90",
+        "secs": 1270.9001156799998,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "21:15.90",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-19 21:07:17",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-210717-c11m5_runway/auto-20261219-210717-c11m5_runway.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-210717-c11m5_runway/auto-20261219-210717-c11m5_runway.dem",
+  "id": 699
 }
 ];
 
