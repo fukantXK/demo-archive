@@ -39234,36 +39234,36 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -265.67,
+        "t": "01:06.80",
+        "secs": 66.8,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -213.17,
+        "t": "01:59.30",
+        "secs": 119.3,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -157.27,
+        "t": "02:55.20",
+        "secs": 175.2,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -104.3,
+        "t": "03:48.17",
+        "secs": 228.17,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -94.57,
+        "t": "03:57.90",
+        "secs": 237.9,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "kit",
@@ -39274,8 +39274,8 @@ const DEMOS = [
         "after": 92.0
       },
       {
-        "t": "00:00.00",
-        "secs": -67.3,
+        "t": "04:25.17",
+        "secs": 265.17,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
@@ -39286,35 +39286,38 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -321.86668276,
+        "t": "00:10.60",
+        "secs": 10.600017290000036,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "00:10.93",
+        "rescuer": "76561198369320985"
       },
       {
-        "t": "00:00.00",
-        "secs": -208.76667710499999,
+        "t": "02:03.70",
+        "secs": 123.70002294500003,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "02:04.07",
+        "rescuer": "76561198369320985"
       },
       {
-        "t": "00:00.00",
-        "secs": -15.26666743,
+        "t": "05:17.20",
+        "secs": 317.20003262,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "05:33.50"
       }
     ],
     "damage": {
-      "76561198369320985": 97
+      "76561198369320985": 90
     },
     "revives": []
-  }
+  },
+  "substitution": null
 },
 {
   "map": "c5m4_quarter",
@@ -149213,24 +149216,25 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -52.633335965,
+        "t": "00:26.50",
+        "secs": 26.499964084999792,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "00:27.53",
+        "rescuer": "76561198708233956"
       },
       {
-        "t": "00:00.00",
-        "secs": -5.2666669299999995,
+        "t": "01:13.87",
+        "secs": 73.86663311999979,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "01:20.17"
       }
     ],
     "damage": {
-      "76561198708233956": 43
+      "76561198708233956": 33
     },
     "revives": []
   },
@@ -149359,24 +149363,25 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.2333335949999995,
+        "t": "01:48.40",
+        "secs": 108.39996645500015,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "01:48.47",
+        "rescuer": "76561198708233956"
       },
       {
-        "t": "00:00.00",
-        "secs": -4.40000022,
+        "t": "01:49.23",
+        "secs": 109.23329983000015,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "01:54.67"
       }
     ],
     "damage": {
-      "76561198708233956": 86
+      "76561198708233956": 69
     },
     "revives": []
   },
@@ -149505,16 +149510,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.1333335899999994,
+        "t": "01:18.50",
+        "secs": 78.49996646000001,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "hunter",
-        "end": "00:01.03"
+        "end": "01:24.67"
       }
     ],
     "damage": {
-      "76561198708233956": 59
+      "76561198708233956": 43
     },
     "revives": []
   },
@@ -149643,16 +149648,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.7333336699999995,
+        "t": "01:08.87",
+        "secs": 68.86651637999995,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "01:16.63"
       }
     ],
     "damage": {
-      "76561198708233956": 66
+      "76561198708233956": 37
     },
     "revives": []
   },
@@ -149778,42 +149783,35 @@ const DEMOS = [
     "items": [],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -0.57,
+        "t": "02:37.20",
+        "secs": 157.2,
         "player": "Celester",
         "steam": "76561198708233956",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.53333361,
+        "t": "02:32.23",
+        "secs": 152.23326643999988,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "02:32.27"
       },
       {
-        "t": "00:00.00",
-        "secs": -4.73333357,
+        "t": "02:33.03",
+        "secs": 153.03326647999987,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "02:38.80"
       }
     ],
     "damage": {
-      "76561198708233956": 293
+      "76561198708233956": 93
     },
     "revives": []
   },
@@ -149942,16 +149940,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.066666919999999,
+        "t": "00:41.33",
+        "secs": 41.33323512999982,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "00:47.43"
       }
     ],
     "damage": {
-      "76561198708233956": 28
+      "76561198708233956": 20
     },
     "revives": []
   },
@@ -150075,36 +150073,21 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:00.37",
-        "secs": 0.37,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -4.966666915,
+        "t": "03:31.50",
+        "secs": 211.49988313500015,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "hunter",
-        "end": "00:01.03"
+        "end": "03:37.50"
       }
     ],
     "damage": {
-      "76561198708233956": 294
+      "76561198708233956": 77
     },
     "revives": []
   },
@@ -150233,16 +150216,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.600000329999999,
+        "t": "01:14.57",
+        "secs": 74.56650372000017,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "01:22.20"
       }
     ],
     "damage": {
-      "76561198708233956": 51
+      "76561198708233956": 37
     },
     "revives": []
   },
@@ -150407,9 +150390,7 @@ const DEMOS = [
     "deaths": [],
     "bots": [],
     "control": [],
-    "damage": {
-      "76561198708233956": 88
-    },
+    "damage": {},
     "revives": []
   },
   "recorded": "2026-12-15 23:46:52",
@@ -150537,16 +150518,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.7333336699999995,
+        "t": "01:37.80",
+        "secs": 97.7998663800002,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "01:45.57"
       }
     ],
     "damage": {
-      "76561198708233956": 19
+      "76561198708233956": 15
     },
     "revives": []
   },
@@ -150670,44 +150651,29 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:00.63",
-        "secs": 0.63,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -32.93333498,
+        "t": "01:04.03",
+        "secs": 64.03346506999999,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "jockey",
-        "end": "00:00.00"
+        "end": "01:08.17"
       },
       {
-        "t": "00:00.00",
-        "secs": -4.900000245,
+        "t": "01:32.07",
+        "secs": 92.06679980499999,
         "player": "Celester",
         "steam": "76561198708233956",
         "kind": "hunter",
-        "end": "00:01.03"
+        "end": "01:38.00"
       }
     ],
     "damage": {
-      "76561198708233956": 298
+      "76561198708233956": 86
     },
     "revives": []
   },
@@ -150836,16 +150802,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.46666694,
+        "t": "01:40.40",
+        "secs": 100.40000311,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "01:46.90"
       }
     ],
     "damage": {
-      "76561198369320985": 72
+      "76561198369320985": 61
     },
     "revives": []
   },
@@ -150970,15 +150936,15 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -85.7,
+        "t": "01:13.53",
+        "secs": 73.53,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -35.83,
+        "t": "02:03.40",
+        "secs": 123.4,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
@@ -150989,16 +150955,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.033333635,
+        "t": "02:33.20",
+        "secs": 153.20000641500002,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "02:40.27"
       }
     ],
     "damage": {
-      "76561198369320985": 74
+      "76561198369320985": 48
     },
     "revives": []
   },
@@ -151767,7 +151733,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "0:41.37",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -151775,7 +151741,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:00.00",
+          "time": "0:41.37",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -151783,7 +151749,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.00",
+          "time": "0:43.37",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -151791,7 +151757,7 @@ const DEMOS = [
           "oldteam": 3
         },
         {
-          "time": "0:01.00",
+          "time": "0:43.37",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -151808,21 +151774,35 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -3.9333335299999996,
+        "t": "00:38.43",
+        "secs": 38.43336652000001,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "00:43.40"
       }
     ],
     "damage": {
-      "76561198369320985": 84
+      "76561198369320985": 67
     },
     "revives": []
   },
   "recorded": "2026-12-16 18:54:46",
-  "id": 430
+  "id": 430,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "No_Name...",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -154588,16 +154568,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -7.26666703,
+        "t": "01:31.90",
+        "secs": 91.89739301999734,
         "player": "ED",
         "steam": "76561198875379959",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "01:40.20"
       }
     ],
     "damage": {
-      "76561198875379959": 42
+      "76561198875379959": 26
     },
     "revives": []
   },
@@ -155662,29 +155642,29 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -121.83,
+        "t": "02:17.07",
+        "secs": 137.07,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -76.8,
+        "t": "03:02.10",
+        "secs": 182.1,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -52.7,
+        "t": "03:26.20",
+        "secs": 206.2,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -13.67,
+        "t": "04:05.23",
+        "secs": 245.23,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
@@ -155695,24 +155675,24 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -13.400000669999999,
+        "t": "04:05.50",
+        "secs": 245.50001938,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "04:14.27"
       },
       {
-        "t": "00:00.00",
-        "secs": -4.633333565,
+        "t": "04:14.27",
+        "secs": 254.266686485,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "04:19.93"
       }
     ],
     "damage": {
-      "76561198369320985": 68
+      "76561198369320985": 57
     },
     "revives": []
   },
@@ -157049,7 +157029,7 @@ const DEMOS = [
       "acc": 42.34,
       "hs": 2.82,
       "ffGiven": 0,
-      "ffTaken": 0,
+      "ffTaken": 2,
       "alive": "01:42.90",
       "deaths": 0,
       "tankDmg": 1831,
@@ -157095,7 +157075,7 @@ const DEMOS = [
     ],
     "ffTaken": [
       0,
-      0
+      2
     ],
     "med": [
       {
@@ -157156,7 +157136,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "0:22.97",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "join",
@@ -157164,7 +157144,7 @@ const DEMOS = [
           "oldteam": 0
         },
         {
-          "time": "0:00.00",
+          "time": "0:22.97",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -157172,7 +157152,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:00.00",
+          "time": "0:29.83",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -157180,7 +157160,7 @@ const DEMOS = [
           "oldteam": 2
         },
         {
-          "time": "0:00.00",
+          "time": "1:42.90",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -157188,7 +157168,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.00",
+          "time": "1:44.90",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -157201,8 +157181,8 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -26.6,
+        "t": "01:17.30",
+        "secs": 77.3,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
@@ -157210,59 +157190,54 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -5.03,
+        "t": "01:38.87",
+        "secs": 98.87,
         "player": "求生小小生",
         "steam": "76561199707535542",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "求生小小生",
-        "steam": "76561199707535542",
-        "event": "revive"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -36.700001835,
+        "t": "01:07.20",
+        "secs": 67.19999821500001,
         "player": "求生小小生",
         "steam": "76561199707535542",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "01:07.53",
+        "rescuer": "76561198369320985"
       },
       {
-        "t": "00:00.00",
-        "secs": -35.60000178,
+        "t": "01:08.30",
+        "secs": 68.29999827,
         "player": "求生小小生",
         "steam": "76561199707535542",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "01:09.70",
+        "rescuer": "76561198369320985"
       },
       {
-        "t": "00:00.00",
-        "secs": -11.60000058,
+        "t": "01:30.10",
+        "secs": 90.09999936,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "01:44.93"
+      },
+      {
+        "t": "01:32.30",
+        "secs": 92.29999947,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:01.03"
-      },
-      {
-        "t": "00:00.00",
-        "secs": -13.80000069,
-        "player": "求生小小生",
-        "steam": "76561199707535542",
-        "kind": "smoker",
-        "end": "00:01.03"
+        "end": "01:44.93"
       }
     ],
     "damage": {
-      "76561198369320985": 42,
-      "76561199707535542": 344
+      "76561198369320985": 39,
+      "76561199707535542": 292
     },
     "revives": []
   },
@@ -157622,16 +157597,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.8000003399999995,
+        "t": "03:41.47",
+        "secs": 221.46561970999713,
         "player": "ED",
         "steam": "76561198875379959",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "03:49.30"
       }
     ],
     "damage": {
-      "76561198875379959": 50
+      "76561198875379959": 44
     },
     "revives": []
   },
@@ -157756,43 +157731,28 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -14.43,
+        "t": "05:17.33",
+        "secs": 317.33,
         "user": "ED",
         "userSteam": "76561198875379959",
         "item": "pipebomb"
       }
     ],
-    "states": [
-      {
-        "t": "00:00.00",
-        "secs": -0.2,
-        "player": "ED",
-        "steam": "76561198875379959",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "ED",
-        "steam": "76561198875379959",
-        "event": "revive"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.633333615,
+        "t": "05:26.13",
+        "secs": 326.1322864350021,
         "player": "ED",
         "steam": "76561198875379959",
         "kind": "jockey",
-        "end": "00:00.00"
+        "end": "05:31.57"
       }
     ],
     "damage": {
-      "76561198875379959": 296
+      "76561198875379959": 93
     },
     "revives": []
   },
@@ -160278,8 +160238,8 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -21.97,
+        "t": "00:46.77",
+        "secs": 46.77,
         "user": "Luna",
         "userSteam": "76561198708233956",
         "item": "kit",
@@ -160295,16 +160255,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.033333584999999,
+        "t": "01:03.70",
+        "secs": 63.70006646499994,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "01:09.77"
       }
     ],
     "damage": {
-      "76561198708233956": 129
+      "76561198708233956": 121
     },
     "revives": []
   },
@@ -160612,7 +160572,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "0:39.63",
           "steam": "U:1:1845222596",
           "name": "爆刘继芬",
           "action": "switch",
@@ -160620,7 +160580,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.03",
+          "time": "0:41.67",
           "steam": "U:1:1845222596",
           "name": "爆刘继芬",
           "action": "switch",
@@ -160632,35 +160592,34 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "爆刘继芬",
-        "steam": "76561199805488324",
-        "event": "death"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.000000249999999,
+        "t": "00:35.63",
+        "secs": 35.633422800000005,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "00:41.67"
       }
     ],
     "damage": {
-      "76561198708233956": 35,
-      "76561199805488324": 249
+      "76561198708233956": 24
     },
     "revives": []
   },
   "recorded": "2026-12-16 20:47:49",
-  "id": 497
+  "id": 497,
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -160776,7 +160735,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "1:54.63",
           "steam": "U:1:1845222596",
           "name": "爆刘继芬",
           "action": "switch",
@@ -160784,7 +160743,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:00.60",
+          "time": "1:56.23",
           "steam": "U:1:1845222596",
           "name": "爆刘继芬",
           "action": "leave",
@@ -160801,21 +160760,29 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.500000324999999,
+        "t": "01:49.13",
+        "secs": 109.13341972499992,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "01:56.67"
       }
     ],
     "damage": {
-      "76561198708233956": 60
+      "76561198708233956": 46
     },
     "revives": []
   },
   "recorded": "2026-12-16 20:48:47",
-  "id": 498
+  "id": 498,
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -160860,7 +160827,7 @@ const DEMOS = [
         "tank": 2,
         "total": 78
       },
-      "left": "0:03.47"
+      "left": "4:04.90"
     }
   ],
   "stats": {
@@ -160932,7 +160899,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:03.47",
+          "time": "4:04.90",
           "steam": "U:1:747968228",
           "name": "Celester",
           "action": "leave",
@@ -160946,42 +160913,36 @@ const DEMOS = [
     "items": [],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -1.47,
-        "player": "Celester",
+        "t": "03:59.97",
+        "secs": 239.97,
+        "player": "Luna",
         "steam": "76561198708233956",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Celester",
-        "steam": "76561198708233956",
-        "event": "revive"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -54.46666939,
-        "player": "Celester",
+        "t": "03:06.97",
+        "secs": 186.96668065999995,
+        "player": "Luna",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "03:07.90",
+        "rescuer": "76561198708233956"
       },
       {
-        "t": "00:00.00",
-        "secs": -8.13333374,
-        "player": "Celester",
+        "t": "03:53.30",
+        "secs": 233.30001630999993,
+        "player": "Luna",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "04:02.47"
       }
     ],
     "damage": {
-      "76561198708233956": 291
+      "76561198708233956": 101
     },
     "revives": []
   },
@@ -163041,29 +163002,29 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -134.53,
+        "t": "01:21.70",
+        "secs": 81.7,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -95.77,
+        "t": "02:00.47",
+        "secs": 120.47,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -86.1,
+        "t": "02:10.13",
+        "secs": 130.13,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -30.83,
+        "t": "03:05.40",
+        "secs": 185.4,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "kit",
@@ -163074,51 +163035,37 @@ const DEMOS = [
         "after": 82.0
       },
       {
-        "t": "00:00.00",
-        "secs": -24.83,
+        "t": "03:11.40",
+        "secs": 191.4,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       }
     ],
-    "states": [
-      {
-        "t": "00:00.00",
-        "secs": -0.27,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "revive"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -115.23333909499999,
+        "t": "01:41.00",
+        "secs": 101.000010955,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "01:41.70",
+        "rescuer": "76561198369320985"
       },
       {
-        "t": "00:00.00",
-        "secs": -6.566666994999999,
+        "t": "03:29.67",
+        "secs": 209.666683055,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "03:37.27"
       }
     ],
     "damage": {
-      "76561198369320985": 370
+      "76561198369320985": 170
     },
     "revives": []
   },
@@ -163586,50 +163533,35 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -80.53,
+        "t": "00:57.20",
+        "secs": 57.2,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -8.57,
+        "t": "02:09.17",
+        "secs": 129.17,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       }
     ],
-    "states": [
-      {
-        "t": "00:00.87",
-        "secs": 0.87,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "revive"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.900000345,
+        "t": "02:10.83",
+        "secs": 130.83339970499992,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "02:18.77"
       }
     ],
     "damage": {
-      "76561198369320985": 294
+      "76561198369320985": 82
     },
     "revives": []
   },
@@ -164103,29 +164035,29 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -80.4,
+        "t": "02:15.20",
+        "secs": 135.2,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -40.63,
+        "t": "02:54.97",
+        "secs": 174.97,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -23.73,
+        "t": "03:11.87",
+        "secs": 191.87,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -15.2,
+        "t": "03:20.40",
+        "secs": 200.4,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "kit",
@@ -164138,34 +164070,27 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -2.13,
+        "t": "03:33.47",
+        "secs": 213.47,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "revive"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -13.900000695,
+        "t": "03:21.70",
+        "secs": 201.7000694000001,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "03:36.63"
       }
     ],
     "damage": {
-      "76561198369320985": 329
+      "76561198369320985": 139
     },
     "revives": []
   },
@@ -164617,43 +164542,28 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -15.47,
+        "t": "01:20.13",
+        "secs": 80.13,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       }
     ],
-    "states": [
-      {
-        "t": "00:00.87",
-        "secs": 0.87,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "revive"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -9.46666714,
+        "t": "01:26.13",
+        "secs": 86.13333890999999,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "01:36.63"
       }
     ],
     "damage": {
-      "76561198369320985": 296
+      "76561198369320985": 80
     },
     "revives": []
   },
@@ -164778,8 +164688,8 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -31.93,
+        "t": "01:02.03",
+        "secs": 62.03,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
@@ -164787,34 +164697,27 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -2.03,
+        "t": "01:31.93",
+        "secs": 91.93,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "revive"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -9.500000475,
+        "t": "01:24.47",
+        "secs": 84.46666628999999,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "hunter",
-        "end": "00:01.03"
+        "end": "01:35.00"
       }
     ],
     "damage": {
-      "76561198369320985": 297
+      "76561198369320985": 122
     },
     "revives": []
   },
@@ -165371,16 +165274,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -4.900000245,
+        "t": "00:24.17",
+        "secs": 24.166669804999998,
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "00:30.10"
       }
     ],
     "damage": {
-      "76561198411370935": 72
+      "76561198411370935": 57
     },
     "revives": []
   },
@@ -165509,24 +165412,25 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -37.13333519,
+        "t": "03:42.10",
+        "secs": 222.10000485999998,
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "03:43.07",
+        "rescuer": "76561198411370935"
       },
       {
-        "t": "00:00.00",
-        "secs": -5.966666965,
+        "t": "04:13.27",
+        "secs": 253.266673085,
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "04:20.27"
       }
     ],
     "damage": {
-      "76561198411370935": 80
+      "76561198411370935": 59
     },
     "revives": []
   },
@@ -165649,7 +165553,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "0:35.00",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -165657,7 +165561,7 @@ const DEMOS = [
           "oldteam": 2
         },
         {
-          "time": "0:00.00",
+          "time": "0:53.23",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -165665,7 +165569,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.03",
+          "time": "0:55.27",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -165677,38 +165581,29 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "符炫",
-        "steam": "76561199757657404",
-        "event": "death"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.40000027,
+        "t": "00:48.83",
+        "secs": 48.83333678,
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "00:49.80"
       },
       {
-        "t": "00:00.00",
-        "secs": -3.66666685,
+        "t": "00:50.57",
+        "secs": 50.5666702,
         "player": "No_Name_NoNa",
         "steam": "76561198411370935",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "00:55.27"
       }
     ],
     "damage": {
-      "76561198411370935": 60,
-      "76561199757657404": 249
+      "76561198411370935": 40
     },
     "revives": []
   },
@@ -165935,51 +165830,28 @@ const DEMOS = [
         "tank": 1,
         "total": 62
       }
-    },
-    {
-      "name": "Jade",
-      "steam": "76561198617985078",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "01:26.50",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.0,
-      "mid": "1:16.50"
     }
   ],
   "stats": {
     "si": [
-      100,
-      0
+      100
     ],
     "ci": [
-      100,
-      0
+      100
     ],
     "tank": [
-      100,
-      0
+      100
     ],
     "acc": [
-      51.15,
-      0
+      51.15
     ],
     "hs": [
-      4.61,
-      0
+      4.61
     ],
     "ffGiven": [
-      0,
       0
     ],
     "ffTaken": [
-      0,
       0
     ],
     "med": [
@@ -165989,21 +165861,9 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
       }
     ],
     "throwables": [
-      {
-        "m": 0,
-        "p": 0,
-        "b": 0
-      },
       {
         "m": 0,
         "p": 0,
@@ -166057,7 +165917,7 @@ const DEMOS = [
       {
         "t": "01:16.53",
         "secs": 76.53,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "charSwitch",
         "from": "1",
@@ -166084,12 +165944,20 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199502452029": 236
+      "76561199502452029": 98
     },
     "revives": []
   },
   "recorded": "2026-12-17 15:17:36",
-  "id": 519
+  "id": 519,
+  "spectators": [
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -166416,58 +166284,35 @@ const DEMOS = [
         "tank": 3,
         "total": 177
       }
-    },
-    {
-      "name": "符炫",
-      "steam": "76561199757657404",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "06:54.23",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.0,
-      "mid": "4:59.90"
     }
   ],
   "stats": {
     "si": [
       38,
-      62,
-      0
+      62
     ],
     "ci": [
       61,
-      39,
-      0
+      39
     ],
     "tank": [
       68,
-      32,
-      0
+      32
     ],
     "acc": [
       41.78,
-      39.11,
-      0
+      39.11
     ],
     "hs": [
       5.69,
-      3.74,
-      0
+      3.74
     ],
     "ffGiven": [
       0,
-      1,
-      0
+      1
     ],
     "ffTaken": [
       1,
-      0,
       0
     ],
     "med": [
@@ -166484,21 +166329,9 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
       }
     ],
     "throwables": [
-      {
-        "m": 0,
-        "p": 0,
-        "b": 0
-      },
       {
         "m": 0,
         "p": 0,
@@ -166669,14 +166502,22 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199502452029": 384,
-      "76561198617985078": 246,
+      "76561199502452029": 194,
+      "76561198617985078": 98,
       "76561198411370935": 1
     },
     "revives": []
   },
   "recorded": "2026-12-17 15:32:14",
-  "id": 521
+  "id": 521,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "4:59.90",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -169754,35 +169595,27 @@ const DEMOS = [
     "items": [],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -0.53,
+        "t": "02:25.93",
+        "secs": 145.93,
         "player": "Luna",
         "steam": "76561198708233956",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Luna",
-        "steam": "76561198708233956",
-        "event": "revive"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.33333365,
+        "t": "02:20.13",
+        "secs": 140.1334064,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "charger",
-        "end": "00:01.03",
-        "rescuer": "76561198708233956"
+        "end": "02:27.50"
       }
     ],
     "damage": {
-      "76561198708233956": 291
+      "76561198708233956": 91
     },
     "revives": []
   },
@@ -169899,16 +169732,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.600000329999999,
+        "t": "00:15.97",
+        "secs": 15.966771719999919,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "00:23.60"
       }
     ],
     "damage": {
-      "76561198708233956": 30
+      "76561198708233956": 20
     },
     "revives": []
   },
@@ -169957,50 +169790,28 @@ const DEMOS = [
         "tank": 0,
         "total": 34
       }
-    },
-    {
-      "name": "Alcatraz",
-      "steam": "76561198173490197",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "01:58.93",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.0
     }
   ],
   "stats": {
     "si": [
-      100,
-      0
+      100
     ],
     "ci": [
-      100,
-      0
+      100
     ],
     "tank": [
-      100,
-      0
+      100
     ],
     "acc": [
-      43.21,
-      0
+      43.21
     ],
     "hs": [
-      4.94,
-      0
+      4.94
     ],
     "ffGiven": [
-      0,
       0
     ],
     "ffTaken": [
-      0,
       0
     ],
     "med": [
@@ -170010,21 +169821,9 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
       }
     ],
     "throwables": [
-      {
-        "m": 0,
-        "p": 0,
-        "b": 0
-      },
       {
         "m": 0,
         "p": 0,
@@ -170062,7 +169861,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "1:12.20",
           "steam": "U:1:213224469",
           "name": "Alcatraz",
           "action": "join",
@@ -170070,7 +169869,7 @@ const DEMOS = [
           "oldteam": 0
         },
         {
-          "time": "0:00.00",
+          "time": "1:12.20",
           "steam": "U:1:213224469",
           "name": "Alcatraz",
           "action": "switch",
@@ -170087,12 +169886,12 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -22.900001144999997,
+        "t": "01:37.03",
+        "secs": 97.03334890499994,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "02:00.97"
       }
     ],
     "damage": {
@@ -170101,7 +169900,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-17 18:11:20",
-  "id": 529
+  "id": 529,
+  "spectators": [
+    {
+      "name": "Alcatraz",
+      "steam": "76561198173490197",
+      "join": "1:12.20",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -170913,50 +170720,50 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -288.8,
+        "t": "01:12.63",
+        "secs": 72.63,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -238.8,
+        "t": "02:02.63",
+        "secs": 122.63,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -232.47,
+        "t": "02:08.97",
+        "secs": 128.97,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -152.43,
+        "t": "03:29.00",
+        "secs": 209.0,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -133.7,
+        "t": "03:47.73",
+        "secs": 227.73,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -116.27,
+        "t": "04:05.17",
+        "secs": 245.17,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -74.13,
+        "t": "04:47.30",
+        "secs": 287.3,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
@@ -170964,34 +170771,27 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -3.17,
+        "t": "05:58.27",
+        "secs": 358.27,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "revive"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -13.200000659999999,
+        "t": "05:48.23",
+        "secs": 348.23336613000004,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "jockey",
-        "end": "00:00.00"
+        "end": "05:58.27"
       }
     ],
     "damage": {
-      "76561198369320985": 299
+      "76561198369320985": 99
     },
     "revives": []
   },
@@ -173566,61 +173366,31 @@ const DEMOS = [
         "tank": 0,
         "total": 56
       }
-    },
-    {
-      "name": "符炫",
-      "steam": "76561199757657404",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0.0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "02:25.36",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.41,
-      "mid": "1:47.87"
     }
   ],
   "stats": {
     "si": [
-      100,
-      0
+      100
     ],
     "ci": [
-      100,
-      0
+      100
     ],
     "tank": [
-      100,
-      0
+      100
     ],
     "acc": [
-      53.95,
-      0.0
+      53.95
     ],
     "hs": [
-      9.21,
-      0
+      9.21
     ],
     "ffGiven": [
-      0,
       0
     ],
     "ffTaken": [
-      0,
       0
     ],
     "med": [
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
-      },
       {
         "kits": 0,
         "pills": 0,
@@ -173632,11 +173402,6 @@ const DEMOS = [
     "throwables": [
       {
         "m": 1,
-        "p": 0,
-        "b": 0
-      },
-      {
-        "m": 0,
         "p": 0,
         "b": 0
       }
@@ -173763,13 +173528,33 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199213385289": 210,
+      "76561199213385289": 90,
       "76561199757657404": 1
     },
     "revives": []
   },
   "recorded": "2026-12-17 18:31:25",
-  "id": 546
+  "id": 546,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "1:47.87",
+      "leave": null
+    },
+    {
+      "name": "No_Name...",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m1_alleys",
@@ -182844,24 +182629,25 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -140.63334036499998,
+        "t": "01:23.57",
+        "secs": 83.56669968499997,
         "player": "Konjic",
         "steam": "76561199213664919",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "01:23.63",
+        "rescuer": "76561199213664919"
       },
       {
-        "t": "00:00.00",
-        "secs": -6.33333365,
+        "t": "03:37.87",
+        "secs": 217.86670639999997,
         "player": "Konjic",
         "steam": "76561199213664919",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "03:45.23"
       }
     ],
     "damage": {
-      "76561199213664919": 59
+      "76561199213664919": 46
     },
     "revives": []
   },
@@ -183851,38 +183637,20 @@ const DEMOS = [
         "tank": 0,
         "total": 26
       }
-    },
-    {
-      "name": "OneMazlah",
-      "steam": "76561198251645570",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "00:45.53",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.0
     }
   ],
   "stats": {
     "si": [
       33,
       0,
-      67,
-      0
+      67
     ],
     "ci": [
       46,
       2,
-      52,
-      0
+      52
     ],
     "tank": [
-      0,
       0,
       0,
       0
@@ -183890,17 +183658,14 @@ const DEMOS = [
     "acc": [
       32.76,
       4.76,
-      41.51,
-      0
+      41.51
     ],
     "hs": [
       1.72,
       0.0,
-      1.89,
-      0
+      1.89
     ],
     "ffGiven": [
-      0,
       0,
       0,
       0
@@ -183908,17 +183673,9 @@ const DEMOS = [
     "ffTaken": [
       0,
       0,
-      0,
       0
     ],
     "med": [
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
-      },
       {
         "kits": 0,
         "pills": 0,
@@ -183945,11 +183702,6 @@ const DEMOS = [
       {
         "m": 0,
         "p": 1,
-        "b": 0
-      },
-      {
-        "m": 0,
-        "p": 0,
         "b": 0
       },
       {
@@ -183994,7 +183746,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "0:20.40",
           "steam": "U:1:291379842",
           "name": "OneMazlah",
           "action": "join",
@@ -184002,7 +183754,7 @@ const DEMOS = [
           "oldteam": 0
         },
         {
-          "time": "0:00.00",
+          "time": "0:20.40",
           "steam": "U:1:291379842",
           "name": "OneMazlah",
           "action": "switch",
@@ -184015,18 +183767,11 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -2.23,
+        "t": "00:44.30",
+        "secs": 44.3,
         "user": "LazyHotDog",
         "userSteam": "76561198604488613",
         "item": "pipebomb"
-      },
-      {
-        "t": "00:00.50",
-        "secs": 0.5,
-        "user": "LazyHotDog",
-        "userSteam": "76561198604488613",
-        "item": "molotov"
       }
     ],
     "states": [],
@@ -184034,12 +183779,13 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -7.300000365,
+        "t": "00:39.23",
+        "secs": 39.233324684999985,
         "player": "Konjic",
         "steam": "76561199213664919",
         "kind": "hunter",
-        "end": "00:00.00"
+        "end": "00:39.90",
+        "rescuer": "76561198604488613"
       }
     ],
     "damage": {
@@ -184048,7 +183794,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-18 01:26:38",
-  "id": 559
+  "id": 559,
+  "spectators": [
+    {
+      "name": "OneMazlah",
+      "steam": "76561198251645570",
+      "join": "0:20.40",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -187095,15 +186849,15 @@ const DEMOS = [
     "items": [],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -13.5,
+        "t": "00:53.67",
+        "secs": 53.67,
         "player": "OneMazlah",
         "steam": "76561198251645570",
         "event": "incap"
       },
       {
-        "t": "00:00.00",
-        "secs": -2.47,
+        "t": "01:04.70",
+        "secs": 64.7,
         "player": "OneMazlah",
         "steam": "76561198251645570",
         "event": "revive"
@@ -187117,13 +186871,13 @@ const DEMOS = [
     },
     "revives": [
       {
-        "t": "00:00.00",
-        "secs": -7.500000375,
+        "t": "00:59.67",
+        "secs": 59.66666967500001,
         "rescuer": "cacahuate",
         "rescuerSteam": "76561198067478543",
         "target": "OneMazlah",
         "targetSteam": "76561198251645570",
-        "end": "00:00.00",
+        "end": "01:04.70",
         "success": true
       }
     ]
@@ -189866,32 +189620,34 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -274.566680395,
+        "t": "04:30.80",
+        "secs": 270.8005196550005,
         "player": "NRyu",
         "steam": "76561198800695889",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "04:31.50",
+        "rescuer": "76561198800695889"
       },
       {
-        "t": "00:00.00",
-        "secs": -101.900005095,
+        "t": "07:23.47",
+        "secs": 443.46719495500054,
         "player": "NRyu",
         "steam": "76561198800695889",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "07:23.70",
+        "rescuer": "76561198800695889"
       },
       {
-        "t": "00:00.00",
-        "secs": -6.93333368,
+        "t": "08:58.43",
+        "secs": 538.4338663700005,
         "player": "NRyu",
         "steam": "76561198800695889",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "09:06.40"
       }
     ],
     "damage": {
-      "76561198800695889": 71
+      "76561198800695889": 67
     },
     "revives": []
   },
@@ -190162,36 +189918,21 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:00.00",
-        "secs": -0.3,
-        "player": "Xexon",
-        "steam": "76561199502452029",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Xexon",
-        "steam": "76561199502452029",
-        "event": "revive"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -4.166666875,
+        "t": "02:58.97",
+        "secs": 178.9661431750014,
         "player": "Xexon",
         "steam": "76561199502452029",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "03:04.17"
       }
     ],
     "damage": {
-      "76561199502452029": 299
+      "76561199502452029": 99
     },
     "revives": []
   },
@@ -190241,7 +189982,7 @@ const DEMOS = [
         "tank": 0,
         "total": 136
       },
-      "left": "0:03.33"
+      "left": "6:30.23"
     }
   ],
   "stats": {
@@ -190313,7 +190054,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:03.33",
+          "time": "6:30.23",
           "steam": "U:1:1542186301",
           "name": "Xexon",
           "action": "leave",
@@ -190325,36 +190066,21 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:00.00",
-        "secs": -0.43,
-        "player": "Xexon",
-        "steam": "76561199502452029",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Xexon",
-        "steam": "76561199502452029",
-        "event": "revive"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -8.233333745,
+        "t": "06:18.67",
+        "secs": 378.66510630500073,
         "player": "Xexon",
         "steam": "76561199502452029",
         "kind": "hunter",
-        "end": "00:01.03"
+        "end": "06:27.93"
       }
     ],
     "damage": {
-      "76561199502452029": 298
+      "76561199502452029": 98
     },
     "revives": []
   },
@@ -190405,51 +190131,28 @@ const DEMOS = [
         "tank": 0,
         "total": 123
       }
-    },
-    {
-      "name": "天蛙",
-      "steam": "76561199082399836",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0.0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "06:07.50",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.16,
-      "mid": "2:07.17"
     }
   ],
   "stats": {
     "si": [
-      100,
-      0
+      100
     ],
     "ci": [
-      100,
-      0
+      100
     ],
     "tank": [
-      100,
-      0
+      100
     ],
     "acc": [
-      58.63,
-      0.0
+      58.63
     ],
     "hs": [
-      7.19,
-      0
+      7.19
     ],
     "ffGiven": [
-      0,
       0
     ],
     "ffTaken": [
-      0,
       0
     ],
     "med": [
@@ -190459,21 +190162,9 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
       }
     ],
     "throwables": [
-      {
-        "m": 0,
-        "p": 0,
-        "b": 0
-      },
       {
         "m": 0,
         "p": 0,
@@ -190554,14 +190245,22 @@ const DEMOS = [
     ],
     "damage": {
       "76561199082399836": 1,
-      "76561198411370935": 389
+      "76561198411370935": 139
     },
     "revives": []
   },
   "recorded": "2026-12-18 15:52:05",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-155205-c1m4_atrium/auto-20261218-155205-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-155205-c1m4_atrium/auto-20261218-155205-c1m4_atrium.dem",
-  "id": 572
+  "id": 572,
+  "spectators": [
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "join": "2:07.17",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -192609,50 +192308,28 @@ const DEMOS = [
         "tank": 1,
         "total": 130
       }
-    },
-    {
-      "name": "天蛙",
-      "steam": "76561199082399836",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "03:47.56",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.0
     }
   ],
   "stats": {
     "si": [
-      100,
-      0
+      100
     ],
     "ci": [
-      100,
-      0
+      100
     ],
     "tank": [
-      100,
-      0
+      100
     ],
     "acc": [
-      44.79,
-      0
+      44.79
     ],
     "hs": [
-      3.07,
-      0
+      3.07
     ],
     "ffGiven": [
-      0,
       0
     ],
     "ffTaken": [
-      0,
       0
     ],
     "med": [
@@ -192662,13 +192339,6 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 1
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
       }
     ],
     "throwables": [
@@ -192676,11 +192346,6 @@ const DEMOS = [
         "m": 2,
         "p": 1,
         "b": 1
-      },
-      {
-        "m": 0,
-        "p": 0,
-        "b": 0
       }
     ],
     "teamKills": {
@@ -192876,12 +192541,32 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198617985078": 358
+      "76561198617985078": 188
     },
     "revives": []
   },
   "recorded": "2026-12-18 17:48:28",
-  "id": 576
+  "id": 576,
+  "spectators": [
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "No_Name...",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m4_mainstreet",
@@ -193447,7 +193132,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "1:34.87",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -193455,7 +193140,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:00.00",
+          "time": "1:34.87",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -193463,7 +193148,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.03",
+          "time": "1:36.90",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -193471,7 +193156,7 @@ const DEMOS = [
           "oldteam": 3
         },
         {
-          "time": "0:01.03",
+          "time": "1:36.90",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -193483,40 +193168,25 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "death"
-      },
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "符炫",
-        "steam": "76561199757657404",
-        "event": "death"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 4,
         "owner": "",
         "ownerSteam": "",
         "takeover": false
       },
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 5,
         "owner": "",
         "ownerSteam": "",
         "takeover": false
       },
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 6,
         "owner": "",
         "ownerSteam": "",
@@ -193525,31 +193195,44 @@ const DEMOS = [
     ],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -45.86666896,
+        "t": "00:50.00",
+        "secs": 50.00000109,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "00:50.57",
+        "rescuer": "76561198708233956"
       },
       {
-        "t": "00:00.00",
-        "secs": -5.566666945,
+        "t": "01:30.30",
+        "secs": 90.300003105,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "01:36.90"
       }
     ],
     "damage": {
-      "76561198708233956": 34,
-      "76561198411370935": 249,
-      "76561199757657404": 249
+      "76561198708233956": 30
     },
     "revives": []
   },
   "recorded": "2026-12-18 18:03:45",
-  "id": 579
+  "id": 579,
+  "spectators": [
+    {
+      "name": "No_Name...",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -193665,7 +193348,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "1:47.07",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -193673,7 +193356,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:00.00",
+          "time": "1:47.07",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -193681,7 +193364,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.03",
+          "time": "1:49.10",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -193689,7 +193372,7 @@ const DEMOS = [
           "oldteam": 3
         },
         {
-          "time": "0:01.03",
+          "time": "1:49.10",
           "steam": "U:1:451105207",
           "name": "No_Name_NoNa",
           "action": "switch",
@@ -193702,47 +193385,32 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -14.6,
+        "t": "01:33.47",
+        "secs": 93.47,
         "user": "Luna",
         "userSteam": "76561198708233956",
         "item": "molotov"
       }
     ],
-    "states": [
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "No_Name_NoNa",
-        "steam": "76561198411370935",
-        "event": "death"
-      },
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "符炫",
-        "steam": "76561199757657404",
-        "event": "death"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 4,
         "owner": "",
         "ownerSteam": "",
         "takeover": false
       },
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 5,
         "owner": "",
         "ownerSteam": "",
         "takeover": false
       },
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 6,
         "owner": "",
         "ownerSteam": "",
@@ -193751,31 +193419,43 @@ const DEMOS = [
     ],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.53333361,
+        "t": "01:42.53",
+        "secs": 102.53334644000002,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "01:43.20"
       },
       {
-        "t": "00:00.00",
-        "secs": -4.100000205,
+        "t": "01:43.97",
+        "secs": 103.96667984500002,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "01:49.10"
       }
     ],
     "damage": {
-      "76561198708233956": 74,
-      "76561198411370935": 249,
-      "76561199757657404": 249
+      "76561198708233956": 57
     },
     "revives": []
   },
   "recorded": "2026-12-18 18:05:51",
-  "id": 580
+  "id": 580,
+  "spectators": [
+    {
+      "name": "No_Name...",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -193891,7 +193571,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "0:44.63",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -193899,7 +193579,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.03",
+          "time": "0:46.67",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -193911,33 +193591,25 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "符炫",
-        "steam": "76561199757657404",
-        "event": "death"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 4,
         "owner": "",
         "ownerSteam": "",
         "takeover": false
       },
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 5,
         "owner": "",
         "ownerSteam": "",
         "takeover": false
       },
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 6,
         "owner": "",
         "ownerSteam": "",
@@ -193946,22 +193618,29 @@ const DEMOS = [
     ],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -7.26666703,
+        "t": "00:38.37",
+        "secs": 38.36666302000003,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "00:46.67"
       }
     ],
     "damage": {
-      "76561198708233956": 28,
-      "76561199757657404": 249
+      "76561198708233956": 24
     },
     "revives": []
   },
   "recorded": "2026-12-18 18:08:12",
-  "id": 581
+  "id": 581,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -194077,7 +193756,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "1:01.80",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -194085,7 +193764,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.03",
+          "time": "1:03.83",
           "steam": "U:1:1797391676",
           "name": "符炫",
           "action": "switch",
@@ -194097,33 +193776,25 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "符炫",
-        "steam": "76561199757657404",
-        "event": "death"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 4,
         "owner": "",
         "ownerSteam": "",
         "takeover": false
       },
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 5,
         "owner": "",
         "ownerSteam": "",
         "takeover": false
       },
       {
-        "t": "00:00.00",
+        "t": "00:00.10",
         "ent": 6,
         "owner": "",
         "ownerSteam": "",
@@ -194132,22 +193803,29 @@ const DEMOS = [
     ],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.86666696,
+        "t": "00:56.93",
+        "secs": 56.93332109000003,
         "player": "Luna",
         "steam": "76561198708233956",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "01:03.83"
       }
     ],
     "damage": {
-      "76561198708233956": 92,
-      "76561199757657404": 249
+      "76561198708233956": 70
     },
     "revives": []
   },
   "recorded": "2026-12-18 18:09:17",
-  "id": 582
+  "id": 582,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -195071,7 +194749,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "0:48.77",
           "steam": "U:1:1060774436",
           "name": "BakaBaka",
           "action": "leave",
@@ -195084,43 +194762,43 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -156.57,
+        "t": "01:35.70",
+        "secs": 95.7,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -100.37,
+        "t": "02:31.90",
+        "secs": 151.9,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -73.6,
+        "t": "02:58.67",
+        "secs": 178.67,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -70.23,
+        "t": "03:02.03",
+        "secs": 182.03,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -29.63,
+        "t": "03:42.63",
+        "secs": 222.63,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -18.83,
+        "t": "03:53.43",
+        "secs": 233.43,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "kit",
@@ -195131,15 +194809,15 @@ const DEMOS = [
         "after": 88.0
       },
       {
-        "t": "00:00.00",
-        "secs": -16.2,
+        "t": "03:56.07",
+        "secs": 236.07,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -13.73,
+        "t": "03:58.53",
+        "secs": 238.53,
         "user": "Ada is tryin to be better",
         "userSteam": "76561198369320985",
         "item": "pipebomb"
@@ -195147,49 +194825,50 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -2.97,
+        "t": "04:09.30",
+        "secs": 249.3,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "revive"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -11.233333895,
+        "t": "04:01.03",
+        "secs": 241.03332289500005,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "04:01.17"
       },
       {
-        "t": "00:00.00",
-        "secs": -10.333333849999999,
+        "t": "04:01.93",
+        "secs": 241.93332294000007,
         "player": "Ada is tryin to be better",
         "steam": "76561198369320985",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "04:13.30"
       }
     ],
     "damage": {
-      "76561198369320985": 336
+      "76561198369320985": 136
     },
     "revives": []
   },
   "recorded": "2026-12-18 20:03:16",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-200316-c5m3_cemetery/auto-20261218-200316-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-200316-c5m3_cemetery/auto-20261218-200316-c5m3_cemetery.dem",
-  "id": 587
+  "id": 587,
+  "spectators": [
+    {
+      "name": "BakaBaka",
+      "steam": "76561199021040164",
+      "join": null,
+      "leave": "0:48.77"
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -197977,8 +197656,8 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -11.13,
+        "t": "01:22.10",
+        "secs": 82.1,
         "user": "BakaBaka",
         "userSteam": "76561199021040164",
         "item": "pipebomb"
@@ -197989,32 +197668,32 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -25.300001265,
+        "t": "01:07.93",
+        "secs": 67.933338785,
         "player": "BakaBaka",
         "steam": "76561199021040164",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "01:08.00"
       },
       {
-        "t": "00:00.00",
-        "secs": -6.7000003349999995,
+        "t": "01:26.53",
+        "secs": 86.533339715,
         "player": "BakaBaka",
         "steam": "76561199021040164",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "01:26.77"
       },
       {
-        "t": "00:00.00",
-        "secs": -5.700000285,
+        "t": "01:27.53",
+        "secs": 87.533339765,
         "player": "BakaBaka",
         "steam": "76561199021040164",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "01:34.27"
       }
     ],
     "damage": {
-      "76561199021040164": 91
+      "76561199021040164": 66
     },
     "revives": []
   },
@@ -198139,22 +197818,22 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -50.03,
+        "t": "01:13.00",
+        "secs": 73.0,
         "user": "BakaBaka",
         "userSteam": "76561199021040164",
         "item": "pipebomb"
       },
       {
-        "t": "00:00.00",
-        "secs": -39.47,
+        "t": "01:23.57",
+        "secs": 83.57,
         "user": "BakaBaka",
         "userSteam": "76561199021040164",
         "item": "pill"
       },
       {
-        "t": "00:00.00",
-        "secs": -21.47,
+        "t": "01:41.57",
+        "secs": 101.57,
         "user": "BakaBaka",
         "userSteam": "76561199021040164",
         "item": "kit",
@@ -198170,16 +197849,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -6.900000345,
+        "t": "01:56.13",
+        "secs": 116.133339705,
         "player": "BakaBaka",
         "steam": "76561199021040164",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "02:04.07"
       }
     ],
     "damage": {
-      "76561199021040164": 145
+      "76561199021040164": 140
     },
     "revives": []
   },
@@ -198438,64 +198117,42 @@ const DEMOS = [
         "tank": 2,
         "total": 93
       }
-    },
-    {
-      "name": "Jade",
-      "steam": "76561198617985078",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "04:06.86",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.0
     }
   ],
   "stats": {
     "si": [
       43,
       26,
-      30,
-      0
+      30
     ],
     "ci": [
       29,
       35,
-      37,
-      0
+      37
     ],
     "tank": [
       41,
       40,
-      19,
-      0
+      19
     ],
     "acc": [
       52.16,
       41.31,
-      47.66,
-      0
+      47.66
     ],
     "hs": [
       5.88,
       3.52,
-      3.4,
-      0
+      3.4
     ],
     "ffGiven": [
       0,
       0,
-      7,
-      0
+      7
     ],
     "ffTaken": [
       4,
       3,
-      0,
       0
     ],
     "med": [
@@ -198519,21 +198176,9 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
       }
     ],
     "throwables": [
-      {
-        "m": 0,
-        "p": 0,
-        "b": 0
-      },
       {
         "m": 0,
         "p": 0,
@@ -198581,7 +198226,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "3:33.77",
           "steam": "U:1:657719350",
           "name": "ff victim",
           "action": "join",
@@ -198589,7 +198234,7 @@ const DEMOS = [
           "oldteam": 0
         },
         {
-          "time": "0:00.00",
+          "time": "3:33.77",
           "steam": "U:1:657719350",
           "name": "ff victim",
           "action": "switch",
@@ -198602,8 +198247,8 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -20.8,
+        "t": "03:47.07",
+        "secs": 227.07,
         "user": "PIZ ≧◉◡◉≦",
         "userSteam": "76561198090965362",
         "item": "kit",
@@ -198616,65 +198261,62 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -3.07,
+        "t": "04:04.80",
+        "secs": 244.8,
         "player": "Xexon",
         "steam": "76561199502452029",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Xexon",
-        "steam": "76561199502452029",
-        "event": "revive"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Jade",
-        "steam": "76561198617985078",
-        "event": "respawn"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -173.966675365,
+        "t": "01:13.90",
+        "secs": 73.900004685,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "kind": "jockey",
-        "end": "00:00.00"
+        "end": "01:17.00",
+        "rescuer": "76561199502452029"
       },
       {
-        "t": "00:00.00",
-        "secs": -100.833338375,
+        "t": "02:27.03",
+        "secs": 147.033341675,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "kind": "hunter",
-        "end": "00:00.00"
+        "end": "02:28.50",
+        "rescuer": "76561199502452029"
       },
       {
-        "t": "00:00.00",
-        "secs": -9.66666715,
+        "t": "03:58.20",
+        "secs": 238.2000129,
         "player": "Xexon",
         "steam": "76561199502452029",
         "kind": "hunter",
-        "end": "00:00.00"
+        "end": "04:01.83",
+        "rescuer": "76561198708233956"
       }
     ],
     "damage": {
       "76561198090965362": 114,
       "76561198708233956": 66,
-      "76561199502452029": 299,
+      "76561199502452029": 155,
       "76561198617985078": 1
     },
     "revives": []
   },
   "recorded": "2026-12-18 21:32:05",
-  "id": 600
+  "id": 600,
+  "spectators": [
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "join": "3:33.77",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m2_offices",
@@ -198780,7 +198422,7 @@ const DEMOS = [
       "hs": 4.2,
       "ffGiven": 1,
       "ffTaken": 0,
-      "alive": "0:00.00",
+      "alive": "2:25.57",
       "deaths": 1,
       "tankDmg": 3137,
       "hitPerMin": 64.06,
@@ -198928,8 +198570,8 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -64.73,
+        "t": "01:27.07",
+        "secs": 87.07,
         "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pipebomb"
@@ -198937,30 +198579,23 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -6.27,
+        "t": "02:25.53",
+        "secs": 145.53,
         "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
       {
-        "t": "00:00.00",
-        "secs": -6.2,
+        "t": "02:25.60",
+        "secs": 145.6,
         "player": "Jade",
         "steam": "76561198617985078",
         "event": "death"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Jade",
-        "steam": "76561198617985078",
-        "event": "respawn"
       }
     ],
     "deaths": [
       {
-        "t": "00:00.00",
+        "t": "02:25.57",
         "player": "Jade",
         "steam": "76561198617985078",
         "weapon": "worldspawn",
@@ -198970,12 +198605,13 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -11.700000585,
+        "t": "02:20.10",
+        "secs": 140.100019465,
         "player": "Hollis",
         "steam": "76561198342333945",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "02:21.63",
+        "rescuer": "76561198090965362"
       }
     ],
     "damage": {
@@ -199066,7 +198702,7 @@ const DEMOS = [
       "hs": 1.08,
       "ffGiven": 2,
       "ffTaken": 0,
-      "alive": "0:00.00",
+      "alive": "13:39.47",
       "deaths": 1,
       "tankDmg": 10553,
       "hitPerMin": 40.62,
@@ -199093,7 +198729,7 @@ const DEMOS = [
       "hs": 2.97,
       "ffGiven": 0,
       "ffTaken": 3,
-      "alive": "0:00.00",
+      "alive": "13:54.66",
       "deaths": 1,
       "tankDmg": 20024,
       "hitPerMin": 59.66,
@@ -199237,7 +198873,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "4:27.30",
           "steam": "U:1:915114231",
           "name": "Ittōsai",
           "action": "join",
@@ -199245,7 +198881,7 @@ const DEMOS = [
           "oldteam": 0
         },
         {
-          "time": "0:00.00",
+          "time": "4:47.83",
           "steam": "U:1:915114231",
           "name": "Ittōsai",
           "action": "leave",
@@ -199258,8 +198894,8 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -767.0,
+        "t": "01:08.67",
+        "secs": 68.67,
         "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pipebomb"
@@ -199267,144 +198903,109 @@ const DEMOS = [
     ],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -609.03,
+        "t": "03:46.63",
+        "secs": 226.63,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "incap"
       },
       {
-        "t": "00:00.00",
-        "secs": -609.03,
+        "t": "03:46.63",
+        "secs": 226.63,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "hang"
       },
       {
-        "t": "00:00.00",
-        "secs": -600.0,
+        "t": "03:55.67",
+        "secs": 235.67,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "revive"
       },
       {
-        "t": "00:00.00",
-        "secs": -600.0,
+        "t": "03:55.67",
+        "secs": 235.67,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "hang_release"
       },
       {
-        "t": "00:00.00",
-        "secs": -353.43,
+        "t": "08:02.23",
+        "secs": 482.23,
         "player": "Xexon",
         "steam": "76561199502452029",
         "event": "incap"
       },
       {
-        "t": "00:00.00",
-        "secs": -353.43,
+        "t": "08:02.23",
+        "secs": 482.23,
         "player": "Xexon",
         "steam": "76561199502452029",
         "event": "hang"
       },
       {
-        "t": "00:00.00",
-        "secs": -340.47,
+        "t": "08:15.20",
+        "secs": 495.2,
         "player": "Xexon",
         "steam": "76561199502452029",
         "event": "revive"
       },
       {
-        "t": "00:00.00",
-        "secs": -340.47,
+        "t": "08:15.20",
+        "secs": 495.2,
         "player": "Xexon",
         "steam": "76561199502452029",
         "event": "hang_release"
       },
       {
-        "t": "00:00.00",
-        "secs": -44.87,
+        "t": "13:10.80",
+        "secs": 790.8,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "incap"
       },
       {
-        "t": "00:00.00",
-        "secs": -44.87,
+        "t": "13:10.80",
+        "secs": 790.8,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "hang"
       },
       {
-        "t": "00:00.00",
-        "secs": -35.57,
+        "t": "13:20.10",
+        "secs": 800.1,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "revive"
       },
       {
-        "t": "00:00.00",
-        "secs": -35.57,
+        "t": "13:20.10",
+        "secs": 800.1,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "hang_release"
       },
       {
-        "t": "00:00.00",
-        "secs": -16.33,
+        "t": "13:39.33",
+        "secs": 819.33,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "incap"
       },
       {
-        "t": "00:00.00",
-        "secs": -16.17,
+        "t": "13:39.50",
+        "secs": 819.5,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "event": "death"
-      },
-      {
-        "t": "00:00.23",
-        "secs": 0.23,
-        "player": "Jade",
-        "steam": "76561198617985078",
-        "event": "incap"
-      },
-      {
-        "t": "00:00.33",
-        "secs": 0.33,
-        "player": "Jade",
-        "steam": "76561198617985078",
-        "event": "death"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "PIZ ≧◉◡◉≦",
-        "steam": "76561198090965362",
-        "event": "respawn"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "Jade",
-        "steam": "76561198617985078",
-        "event": "respawn"
       }
     ],
     "deaths": [
       {
-        "t": "00:00.00",
+        "t": "13:39.47",
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
-        "weapon": "worldspawn",
-        "headshot": false
-      },
-      {
-        "t": "00:00.30",
-        "player": "Jade",
-        "steam": "76561198617985078",
         "weapon": "worldspawn",
         "headshot": false
       }
@@ -199412,90 +199013,96 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -609.366697135,
+        "t": "03:46.30",
+        "secs": 226.30005291500004,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "kind": "jockey",
-        "end": "00:00.00"
+        "end": "03:46.63",
+        "rescuer": "76561198617985078"
       },
       {
-        "t": "00:00.00",
-        "secs": -354.566684395,
+        "t": "08:01.10",
+        "secs": 481.10006565500004,
         "player": "Xexon",
         "steam": "76561199502452029",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "08:02.23",
+        "rescuer": "76561198090965362"
       },
       {
-        "t": "00:00.00",
-        "secs": -179.16667562499998,
+        "t": "10:56.50",
+        "secs": 656.500074425,
         "player": "Hollis",
         "steam": "76561198342333945",
         "kind": "jockey",
-        "end": "00:00.00"
+        "end": "10:58.77",
+        "rescuer": "76561198090965362"
       },
       {
-        "t": "00:00.00",
-        "secs": -158.83334127499998,
+        "t": "11:16.83",
+        "secs": 676.833408775,
         "player": "Xexon",
         "steam": "76561199502452029",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "11:17.30",
+        "rescuer": "76561199502452029"
       },
       {
-        "t": "00:00.00",
-        "secs": -46.233335645,
+        "t": "13:09.43",
+        "secs": 789.433414405,
         "player": "PIZ ≧◉◡◉≦",
         "steam": "76561198090965362",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "13:10.80",
+        "rescuer": "76561198617985078"
       },
       {
-        "t": "00:00.00",
-        "secs": -10.066667169999999,
+        "t": "13:45.60",
+        "secs": 825.60008288,
         "player": "Xexon",
         "steam": "76561199502452029",
         "kind": "jockey",
-        "end": "00:00.00"
+        "end": "13:48.13",
+        "rescuer": "76561198617985078"
       }
     ],
     "damage": {
-      "76561198617985078": 306,
+      "76561198617985078": 7,
       "76561198090965362": 822,
       "76561199502452029": 268,
-      "76561198342333945": 53,
+      "76561198342333945": 51,
       "76561198875379959": 1
     },
     "revives": [
       {
-        "t": "00:00.00",
-        "secs": -605.00003025,
+        "t": "03:50.67",
+        "secs": 230.66671980000004,
         "rescuer": "Hollis",
         "rescuerSteam": "76561198342333945",
         "target": "PIZ ≧◉◡◉≦",
         "targetSteam": "76561198090965362",
-        "end": "00:00.00",
+        "end": "03:55.67",
         "success": true
       },
       {
-        "t": "00:00.00",
-        "secs": -345.500017275,
+        "t": "08:10.17",
+        "secs": 490.166732775,
         "rescuer": "Jade",
         "rescuerSteam": "76561198617985078",
         "target": "Xexon",
         "targetSteam": "76561199502452029",
-        "end": "00:00.00",
+        "end": "08:15.20",
         "success": true
       },
       {
-        "t": "00:00.00",
-        "secs": -40.566668695,
+        "t": "13:15.10",
+        "secs": 795.100081355,
         "rescuer": "Xexon",
         "rescuerSteam": "76561199502452029",
         "target": "PIZ ≧◉◡◉≦",
         "targetSteam": "76561198090965362",
-        "end": "00:00.00",
+        "end": "13:20.10",
         "success": true
       }
     ]
@@ -202613,51 +202220,28 @@ const DEMOS = [
         "tank": 1,
         "total": 1120
       }
-    },
-    {
-      "name": "天蛙",
-      "steam": "76561199082399836",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0.0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "45:12.93",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.02,
-      "mid": "43:01.03"
     }
   ],
   "stats": {
     "si": [
-      100,
-      0
+      100
     ],
     "ci": [
-      100,
-      0
+      100
     ],
     "tank": [
-      100,
-      0
+      100
     ],
     "acc": [
-      85.49,
-      0.0
+      85.49
     ],
     "hs": [
-      11.75,
-      0
+      11.75
     ],
     "ffGiven": [
-      0,
       0
     ],
     "ffTaken": [
-      0,
       0
     ],
     "med": [
@@ -202667,23 +202251,11 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
       }
     ],
     "throwables": [
       {
         "m": 1,
-        "p": 0,
-        "b": 0
-      },
-      {
-        "m": 0,
         "p": 0,
         "b": 0
       }
@@ -202936,7 +202508,7 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199021040164": 426,
+      "76561199021040164": 268,
       "76561199757657404": 1,
       "76561198342333945": 1,
       "76561199213385289": 1,
@@ -202947,7 +202519,15 @@ const DEMOS = [
   "recorded": "2026-12-18 20:05:18",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-200518-c5m3_cemetery/auto-20261218-200518-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-200518-c5m3_cemetery/auto-20261218-200518-c5m3_cemetery.dem",
-  "id": 609
+  "id": 609,
+  "spectators": [
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "join": "43:01.03",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m4_terminal",
@@ -205753,7 +205333,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "0:13.03",
           "steam": "U:1:409055257",
           "name": "Ada is tryin to be better",
           "action": "switch",
@@ -205761,7 +205341,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:00.00",
+          "time": "0:13.03",
           "steam": "U:1:130699634",
           "name": "PIZ ≧◉◡◉≦",
           "action": "switch",
@@ -205769,7 +205349,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.03",
+          "time": "0:15.07",
           "steam": "U:1:130699634",
           "name": "PIZ ≧◉◡◉≦",
           "action": "switch",
@@ -205777,7 +205357,7 @@ const DEMOS = [
           "oldteam": 3
         },
         {
-          "time": "0:01.03",
+          "time": "0:15.07",
           "steam": "U:1:409055257",
           "name": "Ada is tryin to be better",
           "action": "switch",
@@ -205789,51 +205369,50 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "Ada is tryin to be better",
-        "steam": "76561198369320985",
-        "event": "death"
-      },
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "PIZ ≧◉◡◉≦",
-        "steam": "76561198090965362",
-        "event": "death"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -7.500000375,
+        "t": "00:06.53",
+        "secs": 6.533339675000005,
         "player": "Chiper_007",
         "steam": "76561198281830301",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "00:06.77",
+        "rescuer": "76561198113264042"
       },
       {
-        "t": "00:00.00",
-        "secs": -6.500000324999999,
+        "t": "00:07.53",
+        "secs": 7.533339725000006,
         "player": "Chiper_007",
         "steam": "76561198281830301",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "00:08.13",
+        "rescuer": "76561198113264042"
       }
     ],
     "damage": {
-      "76561198281830301": 20,
-      "76561198369320985": 249,
-      "76561198090965362": 249
+      "76561198281830301": 20
     },
     "revives": []
   },
   "recorded": "2026-12-18 23:44:09",
-  "id": 613
+  "id": 613,
+  "spectators": [
+    {
+      "name": "Ada is ...",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m4_interior",
@@ -206827,16 +206406,16 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -8.966667115,
+        "t": "01:46.03",
+        "secs": 106.03333293499996,
         "player": "BakaBaka",
         "steam": "76561199021040164",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "01:56.03"
       }
     ],
     "damage": {
-      "76561199021040164": 59
+      "76561199021040164": 52
     },
     "revives": []
   },
@@ -207156,7 +206735,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "0:19.90",
           "steam": "U:1:1842269606",
           "name": "小龙虾",
           "action": "join",
@@ -207164,7 +206743,7 @@ const DEMOS = [
           "oldteam": 0
         },
         {
-          "time": "0:00.00",
+          "time": "0:19.90",
           "steam": "U:1:1842269606",
           "name": "小龙虾",
           "action": "switch",
@@ -207172,7 +206751,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:00.00",
+          "time": "0:31.77",
           "steam": "U:1:1842269606",
           "name": "小龙虾",
           "action": "switch",
@@ -207180,7 +206759,7 @@ const DEMOS = [
           "oldteam": 2
         },
         {
-          "time": "0:00.00",
+          "time": "2:34.10",
           "steam": "U:1:1842269606",
           "name": "小龙虾",
           "action": "switch",
@@ -207188,7 +206767,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:00.00",
+          "time": "2:34.10",
           "steam": "U:1:1253119561",
           "name": "与小猫为伴",
           "action": "switch",
@@ -207196,7 +206775,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.03",
+          "time": "2:36.13",
           "steam": "U:1:1253119561",
           "name": "与小猫为伴",
           "action": "switch",
@@ -207204,7 +206783,7 @@ const DEMOS = [
           "oldteam": 3
         },
         {
-          "time": "0:01.03",
+          "time": "2:36.13",
           "steam": "U:1:1842269606",
           "name": "小龙虾",
           "action": "switch",
@@ -207216,57 +206795,34 @@ const DEMOS = [
   },
   "events": {
     "items": [],
-    "states": [
-      {
-        "t": "00:00.70",
-        "secs": 0.7,
-        "player": "BakaBaka",
-        "steam": "76561199021040164",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "BakaBaka",
-        "steam": "76561199021040164",
-        "event": "revive"
-      },
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "小龙虾",
-        "steam": "76561199802535334",
-        "event": "death"
-      },
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "与小猫为伴",
-        "steam": "76561199213385289",
-        "event": "death"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -5.2333335949999995,
+        "t": "02:29.87",
+        "secs": 149.86651645500004,
         "player": "BakaBaka",
         "steam": "76561199021040164",
         "kind": "hunter",
-        "end": "00:01.03"
+        "end": "02:36.13"
       }
     ],
     "damage": {
-      "76561199021040164": 297,
-      "76561199802535334": 249,
-      "76561199213385289": 249
+      "76561199021040164": 82
     },
     "revives": []
   },
   "recorded": "2026-12-19 00:14:48",
-  "id": 617
+  "id": 617,
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -207307,125 +206863,33 @@ const DEMOS = [
         "tank": 5,
         "total": 436
       }
-    },
-    {
-      "name": "ZeYan:D",
-      "steam": "76561199556829954",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0.0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "19:38.06",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.05,
-      "mid": "13:14.57"
-    },
-    {
-      "name": "y星程",
-      "steam": "76561199822355417",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "19:38.06",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": null,
-      "mid": "13:06.17",
-      "reconnect": "18:59.77"
-    },
-    {
-      "name": "NNTBN",
-      "steam": "76561199387600147",
-      "si": 0,
-      "ci": 0,
-      "tank": 0,
-      "acc": 0,
-      "hs": 0,
-      "ffGiven": 0,
-      "ffTaken": 0,
-      "alive": "19:38.06",
-      "deaths": 0,
-      "tankDmg": 0,
-      "hitPerMin": 0.0,
-      "mid": "13:05.60",
-      "reconnect": "15:18.33"
     }
   ],
   "stats": {
     "si": [
-      100,
-      0,
-      0,
-      0
+      100
     ],
     "ci": [
-      100,
-      0,
-      0,
-      0
+      100
     ],
     "tank": [
-      100,
-      0,
-      0,
-      0
+      100
     ],
     "acc": [
-      55.57,
-      0.0,
-      0,
-      0
+      55.57
     ],
     "hs": [
-      8.93,
-      0,
-      0,
-      0
+      8.93
     ],
     "ffGiven": [
-      0,
-      0,
-      0,
       0
     ],
     "ffTaken": [
-      0,
-      0,
-      0,
       0
     ],
     "med": [
       {
         "kits": 2,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
-      },
-      {
-        "kits": 0,
-        "pills": 0,
-        "defibs": 0,
-        "defibUsed": 0,
-        "adr": 0
-      },
-      {
-        "kits": 0,
         "pills": 0,
         "defibs": 0,
         "defibUsed": 0,
@@ -207436,21 +206900,6 @@ const DEMOS = [
       {
         "m": 0,
         "p": 2,
-        "b": 0
-      },
-      {
-        "m": 0,
-        "p": 0,
-        "b": 0
-      },
-      {
-        "m": 0,
-        "p": 0,
-        "b": 0
-      },
-      {
-        "m": 0,
-        "p": 0,
         "b": 0
       }
     ],
@@ -207712,7 +207161,7 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199021040164": 370,
+      "76561199021040164": 190,
       "76561199822355417": 3,
       "76561199387600147": 1,
       "76561199556829954": 1
@@ -207722,7 +207171,39 @@ const DEMOS = [
   "recorded": "2026-12-19 00:17:50",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-001750-c1m4_atrium/auto-20261219-001750-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-001750-c1m4_atrium/auto-20261219-001750-c1m4_atrium.dem",
-  "id": 618
+  "id": 618,
+  "spectators": [
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "join": "13:14.57",
+      "leave": null
+    },
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "join": "13:06.17",
+      "leave": null
+    },
+    {
+      "name": "NNTBN",
+      "steam": "76561199387600147",
+      "join": "13:05.60",
+      "leave": null
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": null,
+      "leave": "0:19.87"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": "0:15.73"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -211169,7 +210650,7 @@ const DEMOS = [
       "charSwitches": null,
       "timeline": [
         {
-          "time": "0:00.00",
+          "time": "3:31.40",
           "steam": "U:1:1862089689",
           "name": "y星程",
           "action": "switch",
@@ -211177,7 +210658,7 @@ const DEMOS = [
           "oldteam": 1
         },
         {
-          "time": "0:01.03",
+          "time": "3:33.43",
           "steam": "U:1:1862089689",
           "name": "y星程",
           "action": "switch",
@@ -211191,55 +210672,49 @@ const DEMOS = [
     "items": [],
     "states": [
       {
-        "t": "00:00.00",
-        "secs": -0.53,
+        "t": "03:31.87",
+        "secs": 211.87,
         "player": "BakaBaka",
         "steam": "76561199021040164",
         "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "BakaBaka",
-        "steam": "76561199021040164",
-        "event": "revive"
-      },
-      {
-        "t": "00:01.13",
-        "secs": 1.13,
-        "player": "y星程",
-        "steam": "76561199822355417",
-        "event": "death"
       }
     ],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -8.766667105,
+        "t": "03:23.63",
+        "secs": 203.63372294499968,
         "player": "BakaBaka",
         "steam": "76561199021040164",
         "kind": "charger",
-        "end": "00:00.00"
+        "end": "03:23.73",
+        "rescuer": "76561199021040164"
       },
       {
-        "t": "00:00.00",
-        "secs": -7.900000394999999,
+        "t": "03:24.50",
+        "secs": 204.50038965499968,
         "player": "BakaBaka",
         "steam": "76561199021040164",
         "kind": "charger",
-        "end": "00:01.03"
+        "end": "03:33.43"
       }
     ],
     "damage": {
-      "76561199021040164": 293,
-      "76561199822355417": 249
+      "76561199021040164": 93
     },
     "revives": []
   },
   "recorded": "2026-12-19 01:56:48",
-  "id": 625
+  "id": 625,
+  "spectators": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -211622,50 +211097,35 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -48.07,
+        "t": "01:38.20",
+        "secs": 98.2,
         "user": "与小猫为伴",
         "userSteam": "76561199213385289",
         "item": "molotov"
       },
       {
-        "t": "00:00.00",
-        "secs": -24.8,
+        "t": "02:01.47",
+        "secs": 121.47,
         "user": "与小猫为伴",
         "userSteam": "76561199213385289",
         "item": "kit"
       }
     ],
-    "states": [
-      {
-        "t": "00:00.00",
-        "secs": -0.5,
-        "player": "与小猫为伴",
-        "steam": "76561199213385289",
-        "event": "incap"
-      },
-      {
-        "t": "00:01.03",
-        "secs": 1.03,
-        "player": "与小猫为伴",
-        "steam": "76561199213385289",
-        "event": "revive"
-      }
-    ],
+    "states": [],
     "deaths": [],
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -11.46666724,
+        "t": "02:14.80",
+        "secs": 134.79999281,
         "player": "与小猫为伴",
         "steam": "76561199213385289",
         "kind": "smoker",
-        "end": "00:01.03"
+        "end": "02:27.30"
       }
     ],
     "damage": {
-      "76561199213385289": 317
+      "76561199213385289": 117
     },
     "revives": []
   },
@@ -211790,8 +211250,8 @@ const DEMOS = [
   "events": {
     "items": [
       {
-        "t": "00:00.00",
-        "secs": -40.97,
+        "t": "00:26.67",
+        "secs": 26.67,
         "user": "与小猫为伴",
         "userSteam": "76561199213385289",
         "item": "molotov"
@@ -211802,24 +211262,25 @@ const DEMOS = [
     "bots": [],
     "control": [
       {
-        "t": "00:00.00",
-        "secs": -46.033335635,
+        "t": "00:21.60",
+        "secs": 21.60001441499998,
         "player": "与小猫为伴",
         "steam": "76561199213385289",
         "kind": "smoker",
-        "end": "00:00.00"
+        "end": "00:22.43",
+        "rescuer": "76561199213385289"
       },
       {
-        "t": "00:00.00",
-        "secs": -7.26666703,
+        "t": "01:00.37",
+        "secs": 60.366683019999975,
         "player": "与小猫为伴",
         "steam": "76561199213385289",
         "kind": "jockey",
-        "end": "00:01.03"
+        "end": "01:08.67"
       }
     ],
     "damage": {
-      "76561199213385289": 60
+      "76561199213385289": 51
     },
     "revives": []
   },

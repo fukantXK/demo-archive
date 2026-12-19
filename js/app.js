@@ -461,6 +461,7 @@ async function openDetail(id) {
         d.events = det.events || null;
         d.stats = d.stats || {};
         d.stats.connections = det.connections || {};
+        d.spectators = det.spectators || [];
       }
     } catch (e) { /* 失败时事件时间线与连接摘要为空 */ }
     d._detailLoaded = true;
@@ -521,6 +522,19 @@ async function openDetail(id) {
     html += `<tr class="row-dim"><td>${L("未统计（报告外）", "Unaccounted (outside report)")}</td><td class="num">${restCell(siRest)}</td><td class="num">${restCell(ciRest)}</td><td class="num">${restCell(tankRest)}</td></tr>`;
   }
   html += "</tbody></table></div></div>";
+
+  // 旁观者（不计入玩家统计）：不在开局 Survivor(s) 名单、统计报告全 0 的真人
+  const specs = d.spectators || [];
+  if (specs.length) {
+    html += `<div class="panel"><h3>${L("旁观者（不计入统计）", "Spectators (not counted)")}</h3><div class="table-wrap"><table><thead><tr><th>${L("玩家", "Player")}</th><th class="num">${L("加入", "Joined")}</th><th class="num">${L("离开", "Left")}</th></tr></thead><tbody>`;
+    for (const sp of specs) {
+      const joinText = sp.join || L("开局在场", "Present at start");
+      const roundEnd = d.time || "-";
+      const leaveText = sp.leave || L(`回合结束（${roundEnd}）`, `Round end (${roundEnd})`);
+      html += `<tr><td>${esc(sp.name || "-")}</td><td class="num">${esc(joinText)}</td><td class="num">${esc(leaveText)}</td></tr>`;
+    }
+    html += "</tbody></table></div></div>";
+  }
 
   // 敌怪击杀（特感细分 + 普通感染者 + 坦克）
   if (d.players.some((p) => p.kills && p.kills.total)) {
