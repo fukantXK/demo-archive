@@ -304,7 +304,15 @@ const DEMOS = [
     }
   },
   "id": 1,
-  "botsAlive": []
+  "botsAlive": [],
+  "spectators": [
+    {
+      "name": "rd",
+      "steam": "76561198269436948",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -721,7 +729,15 @@ const DEMOS = [
       "76561199076925118": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": "1:20.63",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -990,7 +1006,15 @@ const DEMOS = [
       "76561199213385289": 453
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "0:33.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -1906,7 +1930,45 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "2:53.67",
+      "leave": "24:48.77"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "9:37.80",
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "19:19.50",
+      "leave": null
+    },
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": "23:42.70",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "29:05.30",
+      "leave": null
+    },
+    {
+      "name": "moY",
+      "steam": "76561199375227391",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -3758,7 +3820,15 @@ const DEMOS = [
       "76561199757657404": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "4:34.57",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -3874,7 +3944,15 @@ const DEMOS = [
   },
   "id": 20,
   "botsAlive": [],
-  "recorded": "2026-12-05 12:08:43"
+  "recorded": "2026-12-05 12:08:43",
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -3990,7 +4068,15 @@ const DEMOS = [
   },
   "id": 21,
   "botsAlive": [],
-  "recorded": "2026-12-05 12:11:51"
+  "recorded": "2026-12-05 12:11:51",
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -4106,7 +4192,15 @@ const DEMOS = [
   },
   "id": 22,
   "botsAlive": [],
-  "recorded": "2026-12-05 12:06:18"
+  "recorded": "2026-12-05 12:06:18",
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -4340,7 +4434,15 @@ const DEMOS = [
       "76561198369320985": 170
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -5237,7 +5339,21 @@ const DEMOS = [
       "76561198369320985": 237
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m3_port",
@@ -5413,7 +5529,15 @@ const DEMOS = [
   },
   "id": 29,
   "botsAlive": [],
-  "recorded": "2026-12-05 14:00:48"
+  "recorded": "2026-12-05 14:00:48",
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "0:00.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -5651,7 +5775,15 @@ const DEMOS = [
       "76561198411370935": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "5:10.87",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -5797,7 +5929,21 @@ const DEMOS = [
   },
   "id": 31,
   "botsAlive": [],
-  "recorded": "2026-12-05 13:43:06"
+  "recorded": "2026-12-05 13:43:06",
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "0:00.00",
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -6896,7 +7042,21 @@ const DEMOS = [
       "76561199005109295": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "仙人",
+      "steam": "76561198812422646",
+      "join": "6:06.03",
+      "leave": null
+    },
+    {
+      "name": "Sugar Maple",
+      "steam": "76561199005109295",
+      "join": "40:34.87",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m3_port",
@@ -7938,7 +8098,33 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "仙人",
+      "steam": "76561198812422646",
+      "join": null,
+      "leave": "14:42.63"
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "16:33.50",
+      "leave": "16:45.13"
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": "33:40.60",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "34:16.50",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -9272,7 +9458,15 @@ const DEMOS = [
   },
   "id": 46,
   "botsAlive": [],
-  "recorded": "2026-12-05 11:43:59"
+  "recorded": "2026-12-05 11:43:59",
+  "spectators": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "2:27.63",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -9484,7 +9678,15 @@ const DEMOS = [
       "76561198369320985": 258
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": "0:47.53"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -9652,7 +9854,15 @@ const DEMOS = [
     "Coach",
     "Rochelle"
   ],
-  "recorded": "2026-12-05 19:23:21"
+  "recorded": "2026-12-05 19:23:21",
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "3:57.20",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -9806,7 +10016,21 @@ const DEMOS = [
   "botsAlive": [
     "Rochelle"
   ],
-  "recorded": "2026-12-05 19:35:51"
+  "recorded": "2026-12-05 19:35:51",
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": "4:01.73"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "5:28.70",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m4_interior",
@@ -11220,7 +11444,15 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "ccccc",
+      "steam": "76561199021183806",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m4_interior",
@@ -12925,7 +13157,33 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "0:36.10",
+      "leave": null
+    },
+    {
+      "name": "ccccc",
+      "steam": "76561199021183806",
+      "join": null,
+      "leave": "18:33.70"
+    },
+    {
+      "name": "cholula",
+      "steam": "76561198067478543",
+      "join": "24:38.73",
+      "leave": "25:58.90"
+    },
+    {
+      "name": "猪猪猫",
+      "steam": "76561199763376476",
+      "join": "28:00.27",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m1_waterfront",
@@ -13628,7 +13886,15 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "罗斯福10",
+      "steam": "76561198072390256",
+      "join": "15:25.60",
+      "leave": "16:33.37"
+    }
+  ]
 },
 {
   "map": "c12m2_traintunnel",
@@ -14565,7 +14831,21 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "8:08.60",
+      "leave": "20:44.33"
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "32:58.03",
+      "leave": "34:22.50"
+    }
+  ]
 },
 {
   "map": "c4m3_sugarmill_b",
@@ -17725,7 +18005,57 @@ const DEMOS = [
       }
     ]
   },
-  "botsAlive": []
+  "botsAlive": [],
+  "spectators": [
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": "32:12.03",
+      "leave": "116:39.27"
+    },
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": "37:31.20",
+      "leave": "72:28.40"
+    },
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": "43:08.03",
+      "leave": null
+    },
+    {
+      "name": "Sugar Maple",
+      "steam": "76561199005109295",
+      "join": "50:50.80",
+      "leave": "51:23.50"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "110:45.77",
+      "leave": null
+    },
+    {
+      "name": "3cwater",
+      "steam": "76561199222295098",
+      "join": "128:07.20",
+      "leave": "201:22.57"
+    },
+    {
+      "name": "RAY",
+      "steam": "76561199489185788",
+      "join": "141:33.70",
+      "leave": "143:12.60"
+    },
+    {
+      "name": "✧MazaT✧",
+      "steam": "76561199372537653",
+      "join": "205:31.93",
+      "leave": "205:37.20"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -18047,7 +18377,15 @@ const DEMOS = [
   },
   "id": 58,
   "botsAlive": [],
-  "recorded": "2026-12-06 15:32:51"
+  "recorded": "2026-12-06 15:32:51",
+  "spectators": [
+    {
+      "name": "ccccc",
+      "steam": "76561199021183806",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -18255,7 +18593,15 @@ const DEMOS = [
       "76561198369320985": 331
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "ccccc",
+      "steam": "76561199021183806",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -18577,7 +18923,15 @@ const DEMOS = [
   },
   "id": 62,
   "botsAlive": [],
-  "recorded": "2026-12-06 16:45:18"
+  "recorded": "2026-12-06 16:45:18",
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -18792,7 +19146,15 @@ const DEMOS = [
       "76561198369320985": 304
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -18908,7 +19270,15 @@ const DEMOS = [
   },
   "id": 64,
   "botsAlive": [],
-  "recorded": "2026-12-06 16:55:15"
+  "recorded": "2026-12-06 16:55:15",
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -19205,7 +19575,15 @@ const DEMOS = [
   },
   "id": 66,
   "botsAlive": [],
-  "recorded": "2026-12-06 16:39:52"
+  "recorded": "2026-12-06 16:39:52",
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -19321,7 +19699,15 @@ const DEMOS = [
   },
   "id": 67,
   "botsAlive": [],
-  "recorded": "2026-12-06 16:42:27"
+  "recorded": "2026-12-06 16:42:27",
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -19866,7 +20252,15 @@ const DEMOS = [
       "76561198369320985": 181
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": "2:16.77",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -20611,7 +21005,15 @@ const DEMOS = [
     }
   },
   "id": 74,
-  "recorded": "2026-12-06 20:04:06"
+  "recorded": "2026-12-06 20:04:06",
+  "spectators": [
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": null,
+      "leave": "0:00.00"
+    }
+  ]
 },
 {
   "map": "c10m3_ranchhouse",
@@ -21407,7 +21809,21 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "19:43.60",
+      "leave": "20:03.90"
+    },
+    {
+      "name": "ccccc",
+      "steam": "76561199021183806",
+      "join": "36:54.83",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -21695,7 +22111,15 @@ const DEMOS = [
       "76561198369320985": 447
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": "5:07.07",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -21948,7 +22372,15 @@ const DEMOS = [
       "76561198369320985": 315
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -22230,7 +22662,15 @@ const DEMOS = [
       "76561199124185453": 153
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "0:42.07",
+      "leave": "1:59.70"
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -22496,7 +22936,15 @@ const DEMOS = [
       "76561198687599580": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "肆贰捌",
+      "steam": "76561198687599580",
+      "join": "3:31.47",
+      "leave": "3:38.43"
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -22704,7 +23152,15 @@ const DEMOS = [
     }
   },
   "id": 81,
-  "recorded": "2026-12-06 19:42:43"
+  "recorded": "2026-12-06 19:42:43",
+  "spectators": [
+    {
+      "name": "Daisy",
+      "steam": "76561199140646422",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c12m3_bridge",
@@ -23860,7 +24316,39 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "墨魉",
+      "steam": "76561198343425687",
+      "join": "2:13.70",
+      "leave": "3:24.27"
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "6:52.13",
+      "leave": "49:22.67"
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "16:57.83",
+      "leave": "22:48.13"
+    },
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": "19:03.83",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "54:21.40",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m2_subway",
@@ -25289,7 +25777,57 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": "1:31.30"
+    },
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "join": null,
+      "leave": "6:16.23"
+    },
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": "15:55.23",
+      "leave": "16:35.80"
+    },
+    {
+      "name": "Myr",
+      "steam": "76561198263670122",
+      "join": "26:33.80",
+      "leave": "27:45.37"
+    },
+    {
+      "name": "幸福人生",
+      "steam": "76561198770309237",
+      "join": "27:46.17",
+      "leave": "32:56.03"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "37:51.13",
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -25598,7 +26136,15 @@ const DEMOS = [
       "76561198687599580": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "肆贰捌",
+      "steam": "76561198687599580",
+      "join": "3:57.17",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -26086,7 +26632,15 @@ const DEMOS = [
       "76561198369320985": 302
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": null,
+      "leave": "4:46.87"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -27237,7 +27791,21 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "圆蛤镇突击手皮特",
+      "steam": "76561199007992814",
+      "join": "15:55.40",
+      "leave": null
+    },
+    {
+      "name": "Daisy",
+      "steam": "76561199140646422",
+      "join": "25:32.27",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -27494,7 +28062,15 @@ const DEMOS = [
       "76561198369320985": 344
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": "1:58.57",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -27610,7 +28186,15 @@ const DEMOS = [
     }
   },
   "id": 91,
-  "recorded": "2026-12-06 18:54:06"
+  "recorded": "2026-12-06 18:54:06",
+  "spectators": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -27744,7 +28328,15 @@ const DEMOS = [
     }
   },
   "id": 92,
-  "recorded": "2026-12-06 18:42:07"
+  "recorded": "2026-12-06 18:42:07",
+  "spectators": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": "2:07.30",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -27860,7 +28452,15 @@ const DEMOS = [
     }
   },
   "id": 93,
-  "recorded": "2026-12-06 18:45:36"
+  "recorded": "2026-12-06 18:45:36",
+  "spectators": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -29062,7 +29662,15 @@ const DEMOS = [
       "76561198369320985": 299
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "ccccc",
+      "steam": "76561199021183806",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -29526,7 +30134,15 @@ const DEMOS = [
       "76561199021183806": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "ccccc",
+      "steam": "76561199021183806",
+      "join": "2:14.30",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -30062,7 +30678,21 @@ const DEMOS = [
     }
   },
   "id": 146,
-  "recorded": "2026-12-06 14:58:53"
+  "recorded": "2026-12-06 14:58:53",
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": "0:43.60"
+    },
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -30291,7 +30921,15 @@ const DEMOS = [
       "76561198369320985": 272
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "join": null,
+      "leave": "0:08.50"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -32402,7 +33040,21 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "7:00.00",
+      "leave": null
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -32846,7 +33498,21 @@ const DEMOS = [
       "76561199822355417": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "10:25.30",
+      "leave": null
+    },
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "join": "10:52.60",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -33048,7 +33714,15 @@ const DEMOS = [
     }
   },
   "id": 109,
-  "recorded": "2026-12-07 14:38:09"
+  "recorded": "2026-12-07 14:38:09",
+  "spectators": [
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": null,
+      "leave": "11:04.20"
+    }
+  ]
 },
 {
   "map": "c4m3_sugarmill_b",
@@ -33263,7 +33937,15 @@ const DEMOS = [
     }
   },
   "id": 110,
-  "recorded": "2026-12-07 15:00:50"
+  "recorded": "2026-12-07 15:00:50",
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "17:12.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -33483,7 +34165,21 @@ const DEMOS = [
     }
   },
   "id": 111,
-  "recorded": "2026-12-07 15:21:20"
+  "recorded": "2026-12-07 15:21:20",
+  "spectators": [
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m5_rooftop",
@@ -33703,7 +34399,21 @@ const DEMOS = [
     }
   },
   "id": 112,
-  "recorded": "2026-12-07 15:40:53"
+  "recorded": "2026-12-07 15:40:53",
+  "spectators": [
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m2_barge",
@@ -34840,7 +35550,21 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": "2:14.23"
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -39008,7 +39732,27 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "16:04.93",
+      "leave": "42:13.47"
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": "22:39.67"
+    },
+    {
+      "name": "Myr",
+      "steam": "76561198263670122",
+      "join": "83:54.93",
+      "leave": "86:23.57"
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -40826,7 +41570,15 @@ const DEMOS = [
     }
   },
   "id": 159,
-  "recorded": "2026-12-08 15:04:55"
+  "recorded": "2026-12-08 15:04:55",
+  "spectators": [
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "0:00.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -41594,7 +42346,21 @@ const DEMOS = [
     }
   },
   "id": 166,
-  "recorded": "2026-12-08 19:14:22"
+  "recorded": "2026-12-08 19:14:22",
+  "spectators": [
+    {
+      "name": "长跑跑不动",
+      "steam": "76561199478074927",
+      "join": "1:49.90",
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -41877,7 +42643,15 @@ const DEMOS = [
       "76561198369320985": 281
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c14m1_junkyard",
@@ -42140,7 +42914,21 @@ const DEMOS = [
       "76561198369320985": 345
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c14m1_junkyard",
@@ -42268,7 +43056,21 @@ const DEMOS = [
     }
   },
   "id": 169,
-  "recorded": "2026-12-08 19:59:32"
+  "recorded": "2026-12-08 19:59:32",
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c14m1_junkyard",
@@ -42552,7 +43354,27 @@ const DEMOS = [
       "76561199805488324": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "3:42.13",
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c14m1_junkyard",
@@ -42934,7 +43756,27 @@ const DEMOS = [
       "76561198369320985": 458
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m4_interior",
@@ -44018,7 +44860,27 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": "18:16.47",
+      "leave": null
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "22:17.80",
+      "leave": "23:45.10"
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "28:04.37",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c12m3_bridge",
@@ -44268,7 +45130,33 @@ const DEMOS = [
     }
   },
   "id": 173,
-  "recorded": "2026-12-08 20:48:47"
+  "recorded": "2026-12-08 20:48:47",
+  "spectators": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "1:45.37",
+      "leave": "3:38.20"
+    },
+    {
+      "name": "Help! Smoker got me!",
+      "steam": "76561198450246615",
+      "join": "4:05.57",
+      "leave": "4:24.00"
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "11:27.30",
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c14m1_junkyard",
@@ -44495,7 +45383,15 @@ const DEMOS = [
     }
   },
   "id": 174,
-  "recorded": "2026-12-08 21:08:50"
+  "recorded": "2026-12-08 21:08:50",
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m1_alleys",
@@ -44775,7 +45671,51 @@ const DEMOS = [
     }
   },
   "id": 175,
-  "recorded": "2026-12-08 21:30:23"
+  "recorded": "2026-12-08 21:30:23",
+  "spectators": [
+    {
+      "name": "Myr",
+      "steam": "76561198263670122",
+      "join": "1:07.13",
+      "leave": "2:22.77"
+    },
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "join": null,
+      "leave": "1:51.00"
+    },
+    {
+      "name": "Ittōsai",
+      "steam": "76561198875379959",
+      "join": "2:12.47",
+      "leave": "2:25.40"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "4:17.27",
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": "16:41.93"
+    },
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "join": "17:03.13",
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m3_port",
@@ -44983,7 +45923,15 @@ const DEMOS = [
     }
   },
   "id": 176,
-  "recorded": "2026-12-08 21:07:21"
+  "recorded": "2026-12-08 21:07:21",
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m1_alleys",
@@ -45637,7 +46585,39 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "1:38.27",
+      "leave": "10:28.70"
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "7:01.67",
+      "leave": "16:59.40"
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": "10:11.83"
+    },
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "join": null,
+      "leave": "22:22.00"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c12m3_bridge",
@@ -46373,7 +47353,33 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "0:48.70",
+      "leave": "26:06.77"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "1:40.67",
+      "leave": null
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "25:43.47",
+      "leave": "26:31.60"
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m1_alleys",
@@ -47444,7 +48450,15 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -47572,7 +48586,21 @@ const DEMOS = [
     }
   },
   "id": 180,
-  "recorded": "2026-12-08 19:49:07"
+  "recorded": "2026-12-08 19:49:07",
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -47748,7 +48776,15 @@ const DEMOS = [
     }
   },
   "id": 181,
-  "recorded": "2026-12-08 19:55:29"
+  "recorded": "2026-12-08 19:55:29",
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "3:29.10",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -48007,7 +49043,21 @@ const DEMOS = [
       "76561199472908675": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "3:17.97",
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -48251,7 +49301,21 @@ const DEMOS = [
       "76561198369320985": 325
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -48367,7 +49431,15 @@ const DEMOS = [
     }
   },
   "id": 184,
-  "recorded": "2026-12-08 19:30:25"
+  "recorded": "2026-12-08 19:30:25",
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -48483,7 +49555,15 @@ const DEMOS = [
     }
   },
   "id": 185,
-  "recorded": "2026-12-08 19:31:46"
+  "recorded": "2026-12-08 19:31:46",
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -49714,7 +50794,15 @@ const DEMOS = [
     "joined": [
       "Cxzstar"
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "SHOOTER",
+      "steam": "76561199388080214",
+      "join": "12:17.40",
+      "leave": "13:31.63"
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -49830,7 +50918,15 @@ const DEMOS = [
     }
   },
   "id": 187,
-  "recorded": "2026-12-08 19:27:11"
+  "recorded": "2026-12-08 19:27:11",
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -49976,7 +51072,21 @@ const DEMOS = [
     }
   },
   "id": 188,
-  "recorded": "2026-12-08 19:08:33"
+  "recorded": "2026-12-08 19:08:33",
+  "spectators": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": "1:19.30",
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -50104,7 +51214,21 @@ const DEMOS = [
     }
   },
   "id": 189,
-  "recorded": "2026-12-08 19:11:49"
+  "recorded": "2026-12-08 19:11:49",
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -50448,7 +51572,15 @@ const DEMOS = [
       "76561198411370935": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "5:31.33",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -50679,7 +51811,15 @@ const DEMOS = [
     }
   },
   "id": 193,
-  "recorded": "2026-12-08 18:55:54"
+  "recorded": "2026-12-08 18:55:54",
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "0:00.00",
+      "leave": "0:00.00"
+    }
+  ]
 },
 {
   "map": "c5m4_quarter",
@@ -52555,7 +53695,21 @@ const DEMOS = [
     }
   },
   "id": 209,
-  "recorded": "2026-12-09 17:05:39"
+  "recorded": "2026-12-09 17:05:39",
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "3:37.70",
+      "leave": null
+    },
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": "8:12.10",
+      "leave": "8:26.10"
+    }
+  ]
 },
 {
   "map": "c6m1_riverbank",
@@ -52731,7 +53885,15 @@ const DEMOS = [
     }
   },
   "id": 210,
-  "recorded": "2026-12-09 17:21:10"
+  "recorded": "2026-12-09 17:21:10",
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": "1:48.87",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m2_bedlam",
@@ -53617,7 +54779,33 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "4:46.73",
+      "leave": "8:52.23"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "15:03.30",
+      "leave": null
+    },
+    {
+      "name": "wen125",
+      "steam": "76561198345088577",
+      "join": "18:49.07",
+      "leave": "28:15.87"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "19:39.27",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m1_alleys",
@@ -54118,7 +55306,33 @@ const DEMOS = [
       "76561198708233956": 378
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": "1:29.20"
+    },
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": "5:18.60",
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "6:46.80",
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -54295,7 +55509,15 @@ const DEMOS = [
     }
   },
   "id": 213,
-  "recorded": "2026-12-09 19:27:27"
+  "recorded": "2026-12-09 19:27:27",
+  "spectators": [
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": "3:33.63",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c13m4_cutthroatcreek",
@@ -55395,7 +56617,39 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "13:01.63",
+      "leave": "38:38.27"
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "21:49.57",
+      "leave": "40:47.77"
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "21:57.37",
+      "leave": "28:20.40"
+    },
+    {
+      "name": "Overlord_Error",
+      "steam": "76561198807710901",
+      "join": null,
+      "leave": "24:59.83"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "46:18.63",
+      "leave": "60:14.73"
+    }
+  ]
 },
 {
   "map": "c2m4_barns",
@@ -56082,7 +57336,21 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "8:13.97",
+      "leave": null
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "9:09.23",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m5_houseboat",
@@ -56697,7 +57965,39 @@ const DEMOS = [
       "76561199802535334": 309
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "0:12.77",
+      "leave": "1:29.93"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "9:48.13",
+      "leave": null
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": null,
+      "leave": "13:24.20"
+    },
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": "16:14.27",
+      "leave": "22:46.90"
+    },
+    {
+      "name": "圆蛤镇突击手皮特",
+      "steam": "76561199007992814",
+      "join": "17:01.27",
+      "leave": "17:50.67"
+    }
+  ]
 },
 {
   "map": "c10m5_houseboat",
@@ -57558,7 +58858,45 @@ const DEMOS = [
     "joined": [
       "Celester"
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "32:47.13",
+      "leave": null
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "3:53.23",
+      "leave": "4:03.27"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "15:55.17",
+      "leave": "16:52.20"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": "37:11.37",
+      "leave": null
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "44:22.57",
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "51:37.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -58188,7 +59526,21 @@ const DEMOS = [
       "76561199082399836": 398
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": "3:18.37"
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m2_offices",
@@ -59926,7 +61278,51 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "18:14.37",
+      "leave": "61:05.60"
+    },
+    {
+      "name": "Rosexi",
+      "steam": "76561199795201945",
+      "join": "21:41.30",
+      "leave": "52:38.63"
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "34:07.33",
+      "leave": "36:15.53"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "37:08.33",
+      "leave": "53:08.80"
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": "40:20.20",
+      "leave": "44:58.63"
+    },
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": null,
+      "leave": "75:18.33"
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": "88:12.77",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -60637,7 +62033,15 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "12:33.77",
+      "leave": "16:46.10"
+    }
+  ]
 },
 {
   "map": "c11m2_offices",
@@ -60817,7 +62221,27 @@ const DEMOS = [
     }
   },
   "id": 220,
-  "recorded": "2026-12-10 00:18:52"
+  "recorded": "2026-12-10 00:18:52",
+  "spectators": [
+    {
+      "name": "鲨鱼搅拌机",
+      "steam": "76561199442123532",
+      "join": null,
+      "leave": "0:09.43"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": null,
+      "leave": "0:18.40"
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m5_bridge",
@@ -61410,7 +62834,21 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "19:46.10",
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m3_shantytown",
@@ -61673,7 +63111,27 @@ const DEMOS = [
     }
   },
   "id": 223,
-  "recorded": "2026-12-10 20:35:33"
+  "recorded": "2026-12-10 20:35:33",
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "1:23.00",
+      "leave": null
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": null,
+      "leave": "13:54.10"
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": "14:16.43",
+      "leave": "15:25.47"
+    }
+  ]
 },
 {
   "map": "c2m1_highway",
@@ -61882,7 +63340,27 @@ const DEMOS = [
     }
   },
   "id": 224,
-  "recorded": "2026-12-10 21:03:28"
+  "recorded": "2026-12-10 21:03:28",
+  "spectators": [
+    {
+      "name": "Ittōsai",
+      "steam": "76561198875379959",
+      "join": "6:04.77",
+      "leave": "6:17.80"
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m1_highway",
@@ -62121,7 +63599,39 @@ const DEMOS = [
     }
   },
   "id": 225,
-  "recorded": "2026-12-10 21:19:18"
+  "recorded": "2026-12-10 21:19:18",
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": "0:26.60"
+    },
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": "9:07.73",
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m3_ranchhouse",
@@ -62932,7 +64442,21 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "6:55.37",
+      "leave": null
+    },
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -63667,7 +65191,15 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "16:55.33",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m2_offices",
@@ -64833,7 +66365,33 @@ const DEMOS = [
         "success": true
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "9:59.67",
+      "leave": null
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "11:27.67",
+      "leave": null
+    },
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": "21:50.17",
+      "leave": null
+    },
+    {
+      "name": "RAY",
+      "steam": "76561199489185788",
+      "join": "22:32.90",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m5_houseboat",
@@ -65229,7 +66787,15 @@ const DEMOS = [
     }
   },
   "id": 230,
-  "recorded": "2026-12-11 20:51:22"
+  "recorded": "2026-12-11 20:51:22",
+  "spectators": [
+    {
+      "name": "Rosexi",
+      "steam": "76561199795201945",
+      "join": null,
+      "leave": "5:38.00"
+    }
+  ]
 },
 {
   "map": "c5m1_waterfront",
@@ -65410,7 +66976,15 @@ const DEMOS = [
     }
   },
   "id": 231,
-  "recorded": "2026-12-11 20:42:08"
+  "recorded": "2026-12-11 20:42:08",
+  "spectators": [
+    {
+      "name": "Rosexi",
+      "steam": "76561199795201945",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m5_houseboat",
@@ -66536,7 +68110,33 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "圆蛤镇突击手皮特",
+      "steam": "76561199007992814",
+      "join": "21:20.87",
+      "leave": "22:03.33"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "22:25.10",
+      "leave": "26:58.93"
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "32:10.03",
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "32:16.53",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -67644,7 +69244,27 @@ const DEMOS = [
     }
   },
   "id": 234,
-  "recorded": "2026-12-11 22:32:20"
+  "recorded": "2026-12-11 22:32:20",
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -68707,7 +70327,27 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "1:17.30",
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "5:05.57",
+      "leave": null
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "6:29.20",
+      "leave": "7:49.00"
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -68922,7 +70562,21 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-11 21:59:20",
-  "id": 247
+  "id": 247,
+  "spectators": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": null,
+      "leave": "0:34.27"
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "3:44.33",
+      "leave": "5:07.57"
+    }
+  ]
 },
 {
   "map": "c11m2_offices",
@@ -69137,7 +70791,21 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-11 20:01:22",
-  "id": 249
+  "id": 249,
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": null,
+      "leave": "0:00.00"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -70273,7 +71941,51 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "2:36.20",
+      "leave": "28:48.40"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "9:58.67",
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "11:21.80",
+      "leave": null
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "15:40.27",
+      "leave": "31:11.23"
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "16:54.63",
+      "leave": "39:04.97"
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "26:37.10",
+      "leave": "28:53.93"
+    },
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": "38:40.80",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -70626,7 +72338,15 @@ const DEMOS = [
     }
   },
   "id": 238,
-  "recorded": "2026-12-12 01:24:08"
+  "recorded": "2026-12-12 01:24:08",
+  "spectators": [
+    {
+      "name": "宝哥1980",
+      "steam": "76561198822630140",
+      "join": "1:25.80",
+      "leave": "3:34.30"
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -71020,7 +72740,15 @@ const DEMOS = [
     }
   },
   "id": 240,
-  "recorded": "2026-12-12 01:07:32"
+  "recorded": "2026-12-12 01:07:32",
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "1:27.43",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -72388,7 +74116,15 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 00:22:10",
-  "id": 248
+  "id": 248,
+  "spectators": [
+    {
+      "name": "宝哥1980",
+      "steam": "76561198822630140",
+      "join": "2:07.03",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -72529,7 +74265,21 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 12:40:43",
-  "id": 251
+  "id": 251,
+  "spectators": [
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "join": "1:13.77",
+      "leave": null
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m1_plankcountry",
@@ -73423,7 +75173,15 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 13:47:49",
-  "id": 255
+  "id": 255,
+  "spectators": [
+    {
+      "name": "ele walker",
+      "steam": "76561199884815913",
+      "join": "0:00.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m3_shantytown",
@@ -73684,7 +75442,15 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 13:51:58",
-  "id": 256
+  "id": 256,
+  "spectators": [
+    {
+      "name": "ele walker",
+      "steam": "76561199884815913",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m3_shantytown",
@@ -74279,7 +76045,21 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 14:49:29",
-  "id": 259
+  "id": 259,
+  "spectators": [
+    {
+      "name": "ZeYan:D",
+      "steam": "76561199556829954",
+      "join": "2:07.97",
+      "leave": null
+    },
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "join": "2:25.70",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m4_plantation",
@@ -75106,7 +76886,27 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 15:37:47",
-  "id": 262
+  "id": 262,
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "1:11.73",
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "1:26.53",
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c4m3_sugarmill_b",
@@ -75394,7 +77194,27 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 15:43:09",
-  "id": 263
+  "id": 263,
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m1_waterfront",
@@ -75694,7 +77514,33 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 15:56:22",
-  "id": 264
+  "id": 264,
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "0:02.67",
+      "leave": "1:03.67"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m2_park",
@@ -75982,7 +77828,27 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 16:15:26",
-  "id": 265
+  "id": 265,
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -76270,7 +78136,27 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 16:27:03",
-  "id": 266
+  "id": 266,
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m5_bridge",
@@ -76600,7 +78486,45 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 17:01:31",
-  "id": 267
+  "id": 267,
+  "spectators": [
+    {
+      "name": "逆行",
+      "steam": "76561198969989937",
+      "join": "3:28.47",
+      "leave": "5:24.70"
+    },
+    {
+      "name": "ele walker",
+      "steam": "76561199884815913",
+      "join": "8:03.20",
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m3_port",
@@ -76918,7 +78842,45 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 17:16:59",
-  "id": 268
+  "id": 268,
+  "spectators": [
+    {
+      "name": "ele walker",
+      "steam": "76561199884815913",
+      "join": null,
+      "leave": "2:24.20"
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "3:26.90",
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": "4:03.63"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -77106,7 +79068,21 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 17:54:32",
-  "id": 269
+  "id": 269,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -77293,7 +79269,21 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 18:03:41",
-  "id": 270
+  "id": 270,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -77480,7 +79470,21 @@ const DEMOS = [
     }
   },
   "recorded": "2026-12-12 18:16:14",
-  "id": 271
+  "id": 271,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -77669,7 +79673,15 @@ const DEMOS = [
       "76561199884815913": 1
     },
     "revives": []
-  }
+  },
+  "spectators": [
+    {
+      "name": "ele walker",
+      "steam": "76561199884815913",
+      "join": "4:35.80",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -78589,7 +80601,15 @@ const DEMOS = [
         "success": false
       }
     ]
-  }
+  },
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "13:32.67",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -79202,7 +81222,15 @@ const DEMOS = [
   "recorded": "2026-12-12 21:36:52",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-213652-c6m3_port/auto-20261212-213652-c6m3_port.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-213652-c6m3_port/auto-20261212-213652-c6m3_port.dem",
-  "id": 275
+  "id": 275,
+  "spectators": [
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "join": "5:07.33",
+      "leave": "6:22.33"
+    }
+  ]
 },
 {
   "map": "c11m2_offices",
@@ -80880,7 +82908,63 @@ const DEMOS = [
   "recorded": "2026-12-12 21:40:47",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-214047-c11m2_offices/auto-20261212-214047-c11m2_offices.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-214047-c11m2_offices/auto-20261212-214047-c11m2_offices.dem",
-  "id": 276
+  "id": 276,
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "31:11.60",
+      "leave": "156:40.33"
+    },
+    {
+      "name": "BANAN IS A GAY",
+      "steam": "76561198151367846",
+      "join": "69:56.17",
+      "leave": "70:57.60"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "100:44.70",
+      "leave": "174:50.03"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "126:33.77",
+      "leave": "132:55.70"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "135:13.60",
+      "leave": null
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "141:52.10",
+      "leave": "143:02.63"
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "155:52.03",
+      "leave": "164:52.57"
+    },
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": "164:06.47",
+      "leave": null
+    },
+    {
+      "name": "rd",
+      "steam": "76561198269436948",
+      "join": "191:08.30",
+      "leave": "193:48.60"
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -81467,7 +83551,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-12 21:30:40",
-  "id": 313
+  "id": 313,
+  "spectators": [
+    {
+      "name": "RAY",
+      "steam": "76561199489185788",
+      "join": null,
+      "leave": "0:11.63"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -81812,7 +83910,33 @@ const DEMOS = [
   "recorded": "2026-12-12 21:21:11",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-212111-c11m3_garage/auto-20261212-212111-c11m3_garage.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-212111-c11m3_garage/auto-20261212-212111-c11m3_garage.dem",
-  "id": 315
+  "id": 315,
+  "spectators": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "5:38.70",
+      "leave": null
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -82342,7 +84466,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-12 21:22:35",
-  "id": 316
+  "id": 316,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "8:01.77",
+      "leave": "9:07.73"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "8:44.27",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -82607,7 +84745,33 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-12 21:19:27",
-  "id": 317
+  "id": 317,
+  "spectators": [
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "join": null,
+      "leave": "0:16.27"
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": "0:36.33",
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -83008,7 +85172,33 @@ const DEMOS = [
   "recorded": "2026-12-12 21:07:07",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-210707-c11m3_garage/auto-20261212-210707-c11m3_garage.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-210707-c11m3_garage/auto-20261212-210707-c11m3_garage.dem",
-  "id": 319
+  "id": 319,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "0:00.00",
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -83325,7 +85515,33 @@ const DEMOS = [
   "recorded": "2026-12-12 21:12:15",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-211215-c11m3_garage/auto-20261212-211215-c11m3_garage.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-211215-c11m3_garage/auto-20261212-211215-c11m3_garage.dem",
-  "id": 320
+  "id": 320,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": null,
+      "leave": "2:06.00"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -83583,7 +85799,27 @@ const DEMOS = [
   "recorded": "2026-12-12 20:59:00",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-205900-c11m3_garage/auto-20261212-205900-c11m3_garage.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-205900-c11m3_garage/auto-20261212-205900-c11m3_garage.dem",
-  "id": 321
+  "id": 321,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -83847,7 +86083,27 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-12 21:03:37",
-  "id": 322
+  "id": 322,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c12m3_bridge",
@@ -84634,7 +86890,45 @@ const DEMOS = [
   "recorded": "2026-12-12 20:30:41",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-203041-c12m3_bridge/auto-20261212-203041-c12m3_bridge.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-203041-c12m3_bridge/auto-20261212-203041-c12m3_bridge.dem",
-  "id": 323
+  "id": 323,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "12:14.77",
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "13:51.53",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "19:57.50",
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Hamutaro",
+      "steam": "76561198817703612",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c12m5_cornfield",
@@ -85593,7 +87887,21 @@ const DEMOS = [
   "recorded": "2026-12-12 20:45:43",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-204543-c12m5_cornfield/auto-20261212-204543-c12m5_cornfield.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-204543-c12m5_cornfield/auto-20261212-204543-c12m5_cornfield.dem",
-  "id": 324
+  "id": 324,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "9:57.53",
+      "leave": null
+    },
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": "12:49.53",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m5_runway",
@@ -86558,7 +88866,21 @@ const DEMOS = [
   "recorded": "2026-12-12 19:41:03",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-194103-c11m5_runway/auto-20261212-194103-c11m5_runway.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-194103-c11m5_runway/auto-20261212-194103-c11m5_runway.dem",
-  "id": 385
+  "id": 385,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "4:06.00",
+      "leave": "5:20.30"
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "4:18.73",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m4_plantation",
@@ -87370,7 +89692,21 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-12 20:24:24",
-  "id": 386
+  "id": 386,
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "3:34.63",
+      "leave": null
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "11:54.23",
+      "leave": "12:59.73"
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -87698,7 +90034,21 @@ const DEMOS = [
   "recorded": "2026-12-12 19:07:21",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-190721-c5m3_cemetery/auto-20261212-190721-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-190721-c5m3_cemetery/auto-20261212-190721-c5m3_cemetery.dem",
-  "id": 387
+  "id": 387,
+  "spectators": [
+    {
+      "name": "OneMazlah",
+      "steam": "76561198251645570",
+      "join": "11:04.90",
+      "leave": "20:03.93"
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m2_park",
@@ -88801,7 +91151,39 @@ const DEMOS = [
   "recorded": "2026-12-12 19:22:17",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-192217-c5m2_park/auto-20261212-192217-c5m2_park.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-192217-c5m2_park/auto-20261212-192217-c5m2_park.dem",
-  "id": 388
+  "id": 388,
+  "spectators": [
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "10:10.20",
+      "leave": "19:29.47"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "20:31.83",
+      "leave": "41:55.53"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "62:47.30",
+      "leave": "63:12.13"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -89082,7 +91464,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-12 17:45:22",
-  "id": 392
+  "id": 392,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -89401,7 +91797,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-12 18:12:51",
-  "id": 393
+  "id": 393,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -91518,7 +93928,33 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-12 16:41:54",
-  "id": 398
+  "id": 398,
+  "spectators": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "6:01.67",
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -91867,7 +94303,27 @@ const DEMOS = [
   "recorded": "2026-12-12 17:37:02",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-173702-c1m4_atrium/auto-20261212-173702-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-173702-c1m4_atrium/auto-20261212-173702-c1m4_atrium.dem",
-  "id": 399
+  "id": 399,
+  "spectators": [
+    {
+      "name": "Rosexi",
+      "steam": "76561199795201945",
+      "join": "4:21.47",
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -92892,7 +95348,15 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-12 15:07:43",
-  "id": 403
+  "id": 403,
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "3:43.60",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -96404,7 +98868,15 @@ const DEMOS = [
   "recorded": "2026-12-13 14:13:50",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-141350-c1m4_atrium/auto-20261213-141350-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-141350-c1m4_atrium/auto-20261213-141350-c1m4_atrium.dem",
-  "id": 277
+  "id": 277,
+  "spectators": [
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "11:27.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -97063,7 +99535,15 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-13 14:36:59",
-  "id": 278
+  "id": 278,
+  "spectators": [
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": "5:24.63",
+      "leave": "8:02.37"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -98079,7 +100559,15 @@ const DEMOS = [
   "recorded": "2026-12-13 13:59:28",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-135928-c1m4_atrium/auto-20261213-135928-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-135928-c1m4_atrium/auto-20261213-135928-c1m4_atrium.dem",
-  "id": 280
+  "id": 280,
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "6:51.07",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -100801,7 +103289,15 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-13 18:00:00",
-  "id": 288
+  "id": 288,
+  "spectators": [
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "5:21.03",
+      "leave": "6:55.87"
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -101751,7 +104247,39 @@ const DEMOS = [
   "recorded": "2026-12-13 18:17:54",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-181754-c11m3_garage/auto-20261213-181754-c11m3_garage.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-181754-c11m3_garage/auto-20261213-181754-c11m3_garage.dem",
-  "id": 289
+  "id": 289,
+  "spectators": [
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": "3:08.83",
+      "leave": "10:30.30"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": "13:52.67"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "21:12.47",
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "22:20.00",
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c13m4_cutthroatcreek",
@@ -102374,7 +104902,21 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-13 18:22:53",
-  "id": 290
+  "id": 290,
+  "spectators": [
+    {
+      "name": "Ittōsai",
+      "steam": "76561198875379959",
+      "join": "1:11.17",
+      "leave": "1:19.40"
+    },
+    {
+      "name": "离坚白",
+      "steam": "76561199202486717",
+      "join": "9:32.97",
+      "leave": "11:04.53"
+    }
+  ]
 },
 {
   "map": "c14m1_junkyard",
@@ -103433,7 +105975,15 @@ const DEMOS = [
   "recorded": "2026-12-13 19:03:59",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-190359-c14m1_junkyard/auto-20261213-190359-c14m1_junkyard.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-190359-c14m1_junkyard/auto-20261213-190359-c14m1_junkyard.dem",
-  "id": 291
+  "id": 291,
+  "spectators": [
+    {
+      "name": "无",
+      "steam": "76561199813025556",
+      "join": "19:09.13",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m1_alleys",
@@ -104591,7 +107141,33 @@ const DEMOS = [
   "recorded": "2026-12-13 18:48:44",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-184844-c9m1_alleys/auto-20261213-184844-c9m1_alleys.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-184844-c9m1_alleys/auto-20261213-184844-c9m1_alleys.dem",
-  "id": 292
+  "id": 292,
+  "spectators": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": "4:22.00",
+      "leave": "7:27.33"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "18:41.87",
+      "leave": "61:34.00"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c14m1_junkyard",
@@ -105883,7 +108459,33 @@ const DEMOS = [
   "recorded": "2026-12-13 19:35:24",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-193524-c14m1_junkyard/auto-20261213-193524-c14m1_junkyard.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-193524-c14m1_junkyard/auto-20261213-193524-c14m1_junkyard.dem",
-  "id": 293
+  "id": 293,
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "14:57.63",
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "17:56.20",
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "28:21.40",
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "31:12.97",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m3_sewers",
@@ -106484,7 +109086,15 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-13 20:53:59",
-  "id": 294
+  "id": 294,
+  "spectators": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "join": "10:23.70",
+      "leave": "13:01.33"
+    }
+  ]
 },
 {
   "map": "c8m3_sewers",
@@ -109685,7 +112295,15 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-13 22:32:18",
-  "id": 299
+  "id": 299,
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "5:32.53",
+      "leave": "5:40.23"
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -110038,7 +112656,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-13 20:46:14",
-  "id": 300
+  "id": 300,
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "0:08.23",
+      "leave": null
+    },
+    {
+      "name": "BANAN IS A GAY",
+      "steam": "76561198151367846",
+      "join": "3:06.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c12m3_bridge",
@@ -110963,7 +113595,15 @@ const DEMOS = [
   "recorded": "2026-12-13 21:18:30",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-211830-c12m3_bridge/auto-20261213-211830-c12m3_bridge.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-211830-c12m3_bridge/auto-20261213-211830-c12m3_bridge.dem",
-  "id": 301
+  "id": 301,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": "1:29.33"
+    }
+  ]
 },
 {
   "map": "c2m1_highway",
@@ -114189,7 +116829,69 @@ const DEMOS = [
   "recorded": "2026-12-13 20:17:07",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-201707-c10m5_houseboat/auto-20261213-201707-c10m5_houseboat.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-201707-c10m5_houseboat/auto-20261213-201707-c10m5_houseboat.dem",
-  "id": 307
+  "id": 307,
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": "0:32.97"
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": "6:11.53"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "16:55.90",
+      "leave": null
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": "20:39.13",
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": "24:16.67"
+    },
+    {
+      "name": "BANAN IS A GAY",
+      "steam": "76561198151367846",
+      "join": "25:22.40",
+      "leave": "25:29.73"
+    },
+    {
+      "name": "后现代进步主义_2.0",
+      "steam": "76561198840704749",
+      "join": "28:38.07",
+      "leave": null
+    },
+    {
+      "name": "QP_KillzHC_",
+      "steam": "76561198588651504",
+      "join": "36:37.00",
+      "leave": "37:32.60"
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -115405,7 +118107,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-13 17:42:16",
-  "id": 310
+  "id": 310,
+  "spectators": [
+    {
+      "name": "派大吐沫星子",
+      "steam": "76561199336181598",
+      "join": "4:13.43",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m2_barge",
@@ -116260,7 +118970,21 @@ const DEMOS = [
   "recorded": "2026-12-13 16:46:17",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-164617-c7m2_barge/auto-20261213-164617-c7m2_barge.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-164617-c7m2_barge/auto-20261213-164617-c7m2_barge.dem",
-  "id": 311
+  "id": 311,
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "23:33.93",
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "24:23.03",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m1_waterfront",
@@ -117105,7 +119829,39 @@ const DEMOS = [
   "recorded": "2026-12-13 17:28:25",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-172825-c5m1_waterfront/auto-20261213-172825-c5m1_waterfront.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-172825-c5m1_waterfront/auto-20261213-172825-c5m1_waterfront.dem",
-  "id": 312
+  "id": 312,
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "10:51.37",
+      "leave": "16:55.10"
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "26:19.37",
+      "leave": null
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "31:46.10",
+      "leave": "36:48.73"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -117981,7 +120737,15 @@ const DEMOS = [
   "recorded": "2026-12-13 22:31:11",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-223111-c11m3_garage/auto-20261213-223111-c11m3_garage.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261213-223111-c11m3_garage/auto-20261213-223111-c11m3_garage.dem",
-  "id": 440
+  "id": 440,
+  "spectators": [
+    {
+      "name": "unlocksth",
+      "steam": "76561198218186077",
+      "join": null,
+      "leave": "2:00.47"
+    }
+  ]
 },
 {
   "map": "c7m1_docks",
@@ -118625,7 +121389,27 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-13 21:50:34",
-  "id": 448
+  "id": 448,
+  "spectators": [
+    {
+      "name": "Ittōsai",
+      "steam": "76561198875379959",
+      "join": "0:54.57",
+      "leave": null
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "3:08.67",
+      "leave": "3:19.90"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m1_waterfront",
@@ -119261,7 +122045,33 @@ const DEMOS = [
   "recorded": "2026-12-14 00:06:16",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-000616-c5m1_waterfront/auto-20261214-000616-c5m1_waterfront.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-000616-c5m1_waterfront/auto-20261214-000616-c5m1_waterfront.dem",
-  "id": 306
+  "id": 306,
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": "0:03.47"
+    },
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": null,
+      "leave": "18:42.57"
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": null,
+      "leave": "18:58.67"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": "18:58.67"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -119840,7 +122650,27 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 14:28:36",
-  "id": 325
+  "id": 325,
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -120026,7 +122856,27 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 14:32:24",
-  "id": 326
+  "id": 326,
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -120187,7 +123037,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 14:18:45",
-  "id": 327
+  "id": 327,
+  "spectators": [
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -120442,7 +123300,27 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 14:21:26",
-  "id": 328
+  "id": 328,
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "2:48.47",
+      "leave": null
+    },
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -120644,7 +123522,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 14:15:26",
-  "id": 329
+  "id": 329,
+  "spectators": [
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "join": "0:16.17",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c12m3_bridge",
@@ -121981,7 +124867,33 @@ const DEMOS = [
   "recorded": "2026-12-14 14:42:53",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-144253-c12m3_bridge/auto-20261214-144253-c12m3_bridge.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-144253-c12m3_bridge/auto-20261214-144253-c12m3_bridge.dem",
-  "id": 330
+  "id": 330,
+  "spectators": [
+    {
+      "name": "ele walker",
+      "steam": "76561199884815913",
+      "join": "1:22.20",
+      "leave": "44:44.80"
+    },
+    {
+      "name": "闪光橘子皮",
+      "steam": "76561199241176826",
+      "join": null,
+      "leave": "1:52.20"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "10:22.40",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": "19:01.73"
+    }
+  ]
 },
 {
   "map": "c5m2_park",
@@ -122499,7 +125411,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 16:31:54",
-  "id": 332
+  "id": 332,
+  "spectators": [
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m3_port",
@@ -123017,7 +125937,27 @@ const DEMOS = [
   "recorded": "2026-12-14 16:50:09",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-165009-c7m3_port/auto-20261214-165009-c7m3_port.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-165009-c7m3_port/auto-20261214-165009-c7m3_port.dem",
-  "id": 333
+  "id": 333,
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "10:00.07",
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "12:36.40",
+      "leave": null
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m2_park",
@@ -123949,7 +126889,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 16:42:03",
-  "id": 338
+  "id": 338,
+  "spectators": [
+    {
+      "name": "Wing.",
+      "steam": "76561198065688292",
+      "join": "0:20.47",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m2_park",
@@ -124698,7 +127646,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 16:35:01",
-  "id": 340
+  "id": 340,
+  "spectators": [
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "join": "3:05.37",
+      "leave": "5:13.83"
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m3_port",
@@ -125259,7 +128221,21 @@ const DEMOS = [
   "recorded": "2026-12-14 16:15:56",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-161556-c7m3_port/auto-20261214-161556-c7m3_port.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-161556-c7m3_port/auto-20261214-161556-c7m3_port.dem",
-  "id": 341
+  "id": 341,
+  "spectators": [
+    {
+      "name": "ele walker",
+      "steam": "76561199884815913",
+      "join": "0:16.13",
+      "leave": null
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m2_park",
@@ -125972,7 +128948,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 21:12:32",
-  "id": 346
+  "id": 346,
+  "spectators": [
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -126234,7 +129218,21 @@ const DEMOS = [
   "recorded": "2026-12-14 21:14:17",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-211417-c1m2_streets/auto-20261214-211417-c1m2_streets.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-211417-c1m2_streets/auto-20261214-211417-c1m2_streets.dem",
-  "id": 347
+  "id": 347,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "1:39.67",
+      "leave": null
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -126869,7 +129867,57 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-14 21:22:47",
-  "id": 348
+  "id": 348,
+  "spectators": [
+    {
+      "name": "夜晚的星空",
+      "steam": "76561198735231780",
+      "join": null,
+      "leave": "0:46.10"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "0:51.57",
+      "leave": "7:48.43"
+    },
+    {
+      "name": "后现代进步主义_2.0",
+      "steam": "76561198840704749",
+      "join": "5:04.27",
+      "leave": "6:22.83"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "5:34.03",
+      "leave": "13:19.97"
+    },
+    {
+      "name": "派大吐沫星子",
+      "steam": "76561199336181598",
+      "join": "10:02.00",
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "11:15.47",
+      "leave": null
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": "11:52.20",
+      "leave": null
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "12:36.30",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -127094,7 +130142,21 @@ const DEMOS = [
   "recorded": "2026-12-14 21:26:43",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-212643-c1m2_streets/auto-20261214-212643-c1m2_streets.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-212643-c1m2_streets/auto-20261214-212643-c1m2_streets.dem",
-  "id": 349
+  "id": 349,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": "1:18.77"
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": "1:38.20"
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -127831,7 +130893,39 @@ const DEMOS = [
   "recorded": "2026-12-14 21:42:47",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-214247-c6m3_port/auto-20261214-214247-c6m3_port.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-214247-c6m3_port/auto-20261214-214247-c6m3_port.dem",
-  "id": 350
+  "id": 350,
+  "spectators": [
+    {
+      "name": "派大吐沫星子",
+      "steam": "76561199336181598",
+      "join": "8:34.30",
+      "leave": null
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": "5:29.50",
+      "leave": "7:41.87"
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": null,
+      "leave": "6:53.83"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": null,
+      "leave": "7:31.10"
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -128457,7 +131551,21 @@ const DEMOS = [
   "recorded": "2026-12-14 22:05:39",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-220539-c6m3_port/auto-20261214-220539-c6m3_port.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-220539-c6m3_port/auto-20261214-220539-c6m3_port.dem",
-  "id": 351
+  "id": 351,
+  "spectators": [
+    {
+      "name": "派大吐沫星子",
+      "steam": "76561199336181598",
+      "join": null,
+      "leave": "1:35.50"
+    },
+    {
+      "name": "圆蛤镇突击手皮特",
+      "steam": "76561199007992814",
+      "join": "16:54.83",
+      "leave": "17:29.67"
+    }
+  ]
 },
 {
   "map": "c12m3_bridge",
@@ -129784,7 +132892,45 @@ const DEMOS = [
   "recorded": "2026-12-14 21:56:11",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-215611-c12m3_bridge/auto-20261214-215611-c12m3_bridge.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-215611-c12m3_bridge/auto-20261214-215611-c12m3_bridge.dem",
-  "id": 352
+  "id": 352,
+  "spectators": [
+    {
+      "name": "后现代进步主义_2.0",
+      "steam": "76561198840704749",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "45",
+      "steam": "76561198860346023",
+      "join": "11:53.63",
+      "leave": null
+    },
+    {
+      "name": "圆蛤镇突击手皮特",
+      "steam": "76561199007992814",
+      "join": "22:56.00",
+      "leave": "39:46.27"
+    },
+    {
+      "name": "adfsfe",
+      "steam": "76561198121355101",
+      "join": "26:52.53",
+      "leave": "27:04.73"
+    },
+    {
+      "name": "nubie gip",
+      "steam": "76561199033960717",
+      "join": "39:49.53",
+      "leave": "42:43.60"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "53:47.23",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -131948,7 +135094,57 @@ const DEMOS = [
   "recorded": "2026-12-14 23:01:22",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-230122-c12m3_bridge/auto-20261214-230122-c12m3_bridge.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-230122-c12m3_bridge/auto-20261214-230122-c12m3_bridge.dem",
-  "id": 354
+  "id": 354,
+  "spectators": [
+    {
+      "name": "后现代进步主义_2.0",
+      "steam": "76561198840704749",
+      "join": "48:00.00",
+      "leave": "56:15.10"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": "4:09.33"
+    },
+    {
+      "name": "45",
+      "steam": "76561198860346023",
+      "join": null,
+      "leave": "6:45.83"
+    },
+    {
+      "name": "\\ N.Y.S.S.A. \\",
+      "steam": "76561198053255092",
+      "join": "33:23.63",
+      "leave": "54:22.77"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "37:33.57",
+      "leave": null
+    },
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": "42:40.07",
+      "leave": "52:06.97"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "44:40.97",
+      "leave": "52:58.67"
+    },
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": "94:00.53",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -132224,7 +135420,27 @@ const DEMOS = [
   "recorded": "2026-12-14 21:05:38",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-210538-c1m2_streets/auto-20261214-210538-c1m2_streets.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-210538-c1m2_streets/auto-20261214-210538-c1m2_streets.dem",
-  "id": 356
+  "id": 356,
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": "3:20.83"
+    },
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": "3:47.07",
+      "leave": "5:11.40"
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -132465,7 +135681,21 @@ const DEMOS = [
   "recorded": "2026-12-14 21:20:41",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-212041-c1m2_streets/auto-20261214-212041-c1m2_streets.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-212041-c1m2_streets/auto-20261214-212041-c1m2_streets.dem",
-  "id": 357
+  "id": 357,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -132749,7 +135979,27 @@ const DEMOS = [
   "recorded": "2026-12-14 20:59:15",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205915-c1m2_streets/auto-20261214-205915-c1m2_streets.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205915-c1m2_streets/auto-20261214-205915-c1m2_streets.dem",
-  "id": 358
+  "id": 358,
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "1:44.13",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": "2:39.47"
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -132919,7 +136169,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 21:04:23",
-  "id": 359
+  "id": 359,
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -133130,7 +136394,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 20:53:16",
-  "id": 360
+  "id": 360,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "0:00.83",
+      "leave": null
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -133365,7 +136643,21 @@ const DEMOS = [
   "recorded": "2026-12-14 20:54:47",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205447-c1m2_streets/auto-20261214-205447-c1m2_streets.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205447-c1m2_streets/auto-20261214-205447-c1m2_streets.dem",
-  "id": 361
+  "id": 361,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -133529,7 +136821,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 20:48:17",
-  "id": 362
+  "id": 362,
+  "spectators": [
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": null,
+      "leave": "2:30.23"
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -133701,7 +137001,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 20:51:50",
-  "id": 363
+  "id": 363,
+  "spectators": [
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": "0:00.87",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -136328,7 +139636,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 16:03:15",
-  "id": 377
+  "id": 377,
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m5_concert",
@@ -136999,7 +140315,21 @@ const DEMOS = [
   "recorded": "2026-12-14 15:48:23",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-154823-c1m4_atrium/auto-20261214-154823-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-154823-c1m4_atrium/auto-20261214-154823-c1m4_atrium.dem",
-  "id": 381
+  "id": 381,
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": "0:44.50"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -137573,7 +140903,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 15:47:12",
-  "id": 384
+  "id": 384,
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -138251,7 +141589,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 21:35:55",
-  "id": 450
+  "id": 450,
+  "spectators": [
+    {
+      "name": "圆蛤镇突击手皮特",
+      "steam": "76561199007992814",
+      "join": "6:43.07",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -138743,7 +142089,15 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-14 22:00:16",
-  "id": 451
+  "id": 451,
+  "spectators": [
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": "6:24.80",
+      "leave": "8:54.57"
+    }
+  ]
 },
 {
   "map": "c4m3_sugarmill_b",
@@ -139489,7 +142843,15 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-14 22:23:15",
-  "id": 452
+  "id": 452,
+  "spectators": [
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "join": "18:11.93",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m2_barge",
@@ -142075,7 +145437,15 @@ const DEMOS = [
   "recorded": "2026-12-15 20:54:56",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-205456-c5m3_cemetery/auto-20261215-205456-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-205456-c5m3_cemetery/auto-20261215-205456-c5m3_cemetery.dem",
-  "id": 418
+  "id": 418,
+  "spectators": [
+    {
+      "name": "Will L",
+      "steam": "76561198799508885",
+      "join": "3:33.40",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m2_bedlam",
@@ -142802,7 +146172,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-15 21:55:18",
-  "id": 422
+  "id": 422,
+  "spectators": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "0:26.20",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -143664,7 +147042,21 @@ const DEMOS = [
   "recorded": "2026-12-15 21:39:07",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-213907-c6m3_port/auto-20261215-213907-c6m3_port.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-213907-c6m3_port/auto-20261215-213907-c6m3_port.dem",
-  "id": 423
+  "id": 423,
+  "spectators": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "14:02.40",
+      "leave": "16:36.70"
+    },
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": "18:14.33",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m5_rooftop",
@@ -144606,7 +147998,15 @@ const DEMOS = [
   "recorded": "2026-12-15 22:15:28",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-221528-c8m5_rooftop/auto-20261215-221528-c8m5_rooftop.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-221528-c8m5_rooftop/auto-20261215-221528-c8m5_rooftop.dem",
-  "id": 424
+  "id": 424,
+  "spectators": [
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": null,
+      "leave": "24:54.80"
+    }
+  ]
 },
 {
   "map": "c10m2_drainage",
@@ -145532,7 +148932,33 @@ const DEMOS = [
   "recorded": "2026-12-15 22:40:40",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-224040-c10m2_drainage/auto-20261215-224040-c10m2_drainage.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-224040-c10m2_drainage/auto-20261215-224040-c10m2_drainage.dem",
-  "id": 425
+  "id": 425,
+  "spectators": [
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "join": "0:26.07",
+      "leave": "3:15.10"
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "22:21.07",
+      "leave": "31:56.37"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "22:39.63",
+      "leave": "40:04.83"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": "54:48.33"
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -146248,7 +149674,15 @@ const DEMOS = [
   "recorded": "2026-12-15 23:32:43",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-233243-c3m4_plantation/auto-20261215-233243-c3m4_plantation.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-233243-c3m4_plantation/auto-20261215-233243-c3m4_plantation.dem",
-  "id": 444
+  "id": 444,
+  "spectators": [
+    {
+      "name": "\\ N.Y.S.S.A. \\",
+      "steam": "76561198053255092",
+      "join": "6:16.93",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m4_plantation",
@@ -146778,7 +150212,21 @@ const DEMOS = [
   "recorded": "2026-12-15 23:51:12",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-235112-c3m4_plantation/auto-20261215-235112-c3m4_plantation.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-235112-c3m4_plantation/auto-20261215-235112-c3m4_plantation.dem",
-  "id": 445
+  "id": 445,
+  "spectators": [
+    {
+      "name": "unlocksth",
+      "steam": "76561198218186077",
+      "join": "8:27.90",
+      "leave": null
+    },
+    {
+      "name": "\\ N.Y.S.S.A. \\",
+      "steam": "76561198053255092",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -147079,7 +150527,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-15 20:56:47",
-  "id": 455
+  "id": 455,
+  "spectators": [
+    {
+      "name": "Will L",
+      "steam": "76561198799508885",
+      "join": null,
+      "leave": "0:00.00"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -148610,7 +152066,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-15 21:23:01",
-  "id": 475
+  "id": 475,
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "0:00.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -148784,7 +152248,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-15 21:25:12",
-  "id": 476
+  "id": 476,
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": "0:00.00"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -148966,7 +152438,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-15 21:29:52",
-  "id": 477
+  "id": 477,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "3:08.20",
+      "leave": "3:11.93"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -151415,7 +154895,21 @@ const DEMOS = [
   "recorded": "2026-12-16 18:16:52",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-181652-c5m3_cemetery/auto-20261216-181652-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-181652-c5m3_cemetery/auto-20261216-181652-c5m3_cemetery.dem",
-  "id": 428
+  "id": 428,
+  "spectators": [
+    {
+      "name": "投胎转世做ada的脚垫",
+      "steam": "76561198996940409",
+      "join": "4:27.37",
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "23:56.80",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -151617,7 +155111,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-16 18:50:48",
-  "id": 429
+  "id": 429,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -152044,7 +155552,27 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-16 18:55:38",
-  "id": 431
+  "id": 431,
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": "0:33.73",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -152275,7 +155803,27 @@ const DEMOS = [
   "recorded": "2026-12-16 18:58:56",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-185856-c1m2_streets/auto-20261216-185856-c1m2_streets.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-185856-c1m2_streets/auto-20261216-185856-c1m2_streets.dem",
-  "id": 432
+  "id": 432,
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -152546,7 +156094,21 @@ const DEMOS = [
   "recorded": "2026-12-16 18:45:27",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-184527-c1m2_streets/auto-20261216-184527-c1m2_streets.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-184527-c1m2_streets/auto-20261216-184527-c1m2_streets.dem",
-  "id": 433
+  "id": 433,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "1:14.10",
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -152812,7 +156374,27 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-16 19:03:46",
-  "id": 434
+  "id": 434,
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -153155,7 +156737,45 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-16 19:07:41",
-  "id": 435
+  "id": 435,
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": "0:03.33"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": "2:05.30",
+      "leave": null
+    },
+    {
+      "name": "无人查收",
+      "steam": "76561198964434033",
+      "join": "2:36.97",
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "3:31.73",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -153480,7 +157100,39 @@ const DEMOS = [
   "recorded": "2026-12-16 19:11:49",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-191149-c1m2_streets/auto-20261216-191149-c1m2_streets.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-191149-c1m2_streets/auto-20261216-191149-c1m2_streets.dem",
-  "id": 436
+  "id": 436,
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": "1:58.13"
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": "2:33.43"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -153735,7 +157387,33 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-16 19:19:45",
-  "id": 437
+  "id": 437,
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": "1:39.03",
+      "leave": null
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "id": 438,
@@ -153945,7 +157623,27 @@ const DEMOS = [
   },
   "recorded": "2026-12-16 19:25:28",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem"
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-192528-c11m3_garage/auto-20261216-192528-c11m3_garage.dem",
+  "spectators": [
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "join": null,
+      "leave": "0:05.20"
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": "1:29.73"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "id": 439,
@@ -154444,7 +158142,15 @@ const DEMOS = [
   "recorded": "2026-12-16 21:38:38",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-213838-c1m4_atrium/auto-20261216-213838-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-213838-c1m4_atrium/auto-20261216-213838-c1m4_atrium.dem",
-  "id": 441
+  "id": 441,
+  "spectators": [
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -155998,7 +159704,15 @@ const DEMOS = [
   "recorded": "2026-12-16 22:18:21",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-221821-c5m3_cemetery/auto-20261216-221821-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-221821-c5m3_cemetery/auto-20261216-221821-c5m3_cemetery.dem",
-  "id": 468
+  "id": 468,
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "0:57.17",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -156615,7 +160329,15 @@ const DEMOS = [
   "recorded": "2026-12-16 22:24:39",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-222439-c5m3_cemetery/auto-20261216-222439-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-222439-c5m3_cemetery/auto-20261216-222439-c5m3_cemetery.dem",
-  "id": 470
+  "id": 470,
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -157242,7 +160964,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-16 22:43:37",
-  "id": 473
+  "id": 473,
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "0:22.97",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m4_quarter",
@@ -157473,7 +161203,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-16 22:46:08",
-  "id": 474
+  "id": 474,
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -158603,7 +162341,15 @@ const DEMOS = [
   "recorded": "2026-12-16 22:50:20",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-225020-c6m3_port/auto-20261216-225020-c6m3_port.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-225020-c6m3_port/auto-20261216-225020-c6m3_port.dem",
-  "id": 492
+  "id": 492,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "5:52.17",
+      "leave": "7:55.07"
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -160118,7 +163864,21 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-16 20:04:23",
-  "id": 494
+  "id": 494,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "3:53.13",
+      "leave": "4:49.00"
+    },
+    {
+      "name": "gg",
+      "steam": "76561198920509757",
+      "join": "5:54.70",
+      "leave": "5:58.23"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -160456,7 +164216,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-16 20:43:28",
-  "id": 496
+  "id": 496,
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "2:44.47",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -162518,7 +166286,21 @@ const DEMOS = [
   "recorded": "2026-12-16 22:12:19",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-221219-c8m4_interior/auto-20261216-221219-c8m4_interior.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261216-221219-c8m4_interior/auto-20261216-221219-c8m4_interior.dem",
-  "id": 500
+  "id": 500,
+  "spectators": [
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": "2:48.07",
+      "leave": "23:07.03"
+    },
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": "79:40.47",
+      "leave": "81:13.13"
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -165608,7 +169390,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-17 15:14:19",
-  "id": 517
+  "id": 517,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -165786,7 +169576,15 @@ const DEMOS = [
   "recorded": "2026-12-17 15:15:30",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-151530-c1m4_atrium/auto-20261217-151530-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-151530-c1m4_atrium/auto-20261217-151530-c1m4_atrium.dem",
-  "id": 518
+  "id": 518,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c11m3_garage",
@@ -166515,6 +170313,12 @@ const DEMOS = [
       "name": "符炫",
       "steam": "76561199757657404",
       "join": "4:59.90",
+      "leave": null
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": "6:05.70",
       "leave": null
     }
   ]
@@ -167619,7 +171423,15 @@ const DEMOS = [
   "recorded": "2026-12-17 15:43:53",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-154353-c11m3_garage/auto-20261217-154353-c11m3_garage.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-154353-c11m3_garage/auto-20261217-154353-c11m3_garage.dem",
-  "id": 522
+  "id": 522,
+  "spectators": [
+    {
+      "name": "Exemi",
+      "steam": "76561198064250076",
+      "join": "20:42.70",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m3_port",
@@ -173143,7 +176955,15 @@ const DEMOS = [
   "recorded": "2026-12-17 18:19:26",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-181926-c12m5_cornfield/auto-20261217-181926-c12m5_cornfield.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-181926-c12m5_cornfield/auto-20261217-181926-c12m5_cornfield.dem",
-  "id": 544
+  "id": 544,
+  "spectators": [
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "join": "4:23.33",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m2_bedlam",
@@ -173322,7 +177142,21 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-17 18:27:52",
-  "id": 545
+  "id": 545,
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m2_bedlam",
@@ -174321,7 +178155,15 @@ const DEMOS = [
   "recorded": "2026-12-17 18:43:35",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-184335-c9m1_alleys/auto-20261217-184335-c9m1_alleys.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-184335-c9m1_alleys/auto-20261217-184335-c9m1_alleys.dem",
-  "id": 547
+  "id": 547,
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "29:14.00",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m1_plankcountry",
@@ -175771,7 +179613,57 @@ const DEMOS = [
   "recorded": "2026-12-17 19:52:24",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-195224-c10m3_ranchhouse/auto-20261217-195224-c10m3_ranchhouse.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-195224-c10m3_ranchhouse/auto-20261217-195224-c10m3_ranchhouse.dem",
-  "id": 549
+  "id": 549,
+  "spectators": [
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "105:11.43",
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "5:21.77",
+      "leave": "52:39.43"
+    },
+    {
+      "name": "Solar",
+      "steam": "76561199756791842",
+      "join": "28:35.20",
+      "leave": "29:24.90"
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "44:58.70",
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "85:18.23",
+      "leave": "104:16.87"
+    },
+    {
+      "name": "幸福人生",
+      "steam": "76561198770309237",
+      "join": "85:45.80",
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "86:58.80",
+      "leave": "88:07.90"
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "104:56.27",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m4_plantation",
@@ -177056,7 +180948,33 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-17 22:05:00",
-  "id": 551
+  "id": 551,
+  "spectators": [
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": "0:16.03",
+      "leave": null
+    },
+    {
+      "name": "i来来来哦shadow",
+      "steam": "76561198982126794",
+      "join": "6:30.33",
+      "leave": null
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "6:58.47",
+      "leave": "17:27.20"
+    },
+    {
+      "name": "幸福人生",
+      "steam": "76561198770309237",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m4_interior",
@@ -180742,7 +184660,69 @@ const DEMOS = [
   "recorded": "2026-12-17 22:28:03",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-222803-c7m1_docks/auto-20261217-222803-c7m1_docks.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-222803-c7m1_docks/auto-20261217-222803-c7m1_docks.dem",
-  "id": 553
+  "id": 553,
+  "spectators": [
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": null,
+      "leave": "1:51.93"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "6:30.70",
+      "leave": null
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "7:20.77",
+      "leave": "7:46.67"
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "9:47.23",
+      "leave": "27:42.60"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "18:44.83",
+      "leave": "38:37.13"
+    },
+    {
+      "name": "圆蛤镇突击手皮特",
+      "steam": "76561199007992814",
+      "join": "33:38.20",
+      "leave": null
+    },
+    {
+      "name": "后现代进步主义_2.0",
+      "steam": "76561198840704749",
+      "join": "38:21.50",
+      "leave": "42:21.50"
+    },
+    {
+      "name": "i来来来哦shadow",
+      "steam": "76561198982126794",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "幸福人生",
+      "steam": "76561198770309237",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m4_interior",
@@ -181966,7 +185946,69 @@ const DEMOS = [
   "recorded": "2026-12-17 23:21:06",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-232106-c8m4_interior/auto-20261217-232106-c8m4_interior.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-232106-c8m4_interior/auto-20261217-232106-c8m4_interior.dem",
-  "id": 554
+  "id": 554,
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": "2:06.50"
+    },
+    {
+      "name": "圆蛤镇突击手皮特",
+      "steam": "76561199007992814",
+      "join": "8:24.83",
+      "leave": "9:06.17"
+    },
+    {
+      "name": "特朗普的避孕套",
+      "steam": "76561199284158924",
+      "join": "4:39.53",
+      "leave": "7:13.63"
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "7:45.43",
+      "leave": null
+    },
+    {
+      "name": "鲨鱼搅拌机",
+      "steam": "76561199442123532",
+      "join": "8:14.70",
+      "leave": null
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": null,
+      "leave": "16:55.13"
+    },
+    {
+      "name": "i来来来哦shadow",
+      "steam": "76561198982126794",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "幸福人生",
+      "steam": "76561198770309237",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c12m5_cornfield",
@@ -190666,7 +194708,15 @@ const DEMOS = [
   "recorded": "2026-12-18 16:00:06",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-160006-c1m4_atrium/auto-20261218-160006-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-160006-c1m4_atrium/auto-20261218-160006-c1m4_atrium.dem",
-  "id": 573
+  "id": 573,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "14:12.07",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -191172,7 +195222,21 @@ const DEMOS = [
   "recorded": "2026-12-18 16:16:38",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-161638-c1m4_atrium/auto-20261218-161638-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-161638-c1m4_atrium/auto-20261218-161638-c1m4_atrium.dem",
-  "id": 574
+  "id": 574,
+  "spectators": [
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "28:12.33",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c3m3_shantytown",
@@ -192813,7 +196877,27 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-18 17:52:57",
-  "id": 577
+  "id": 577,
+  "spectators": [
+    {
+      "name": "天蛙",
+      "steam": "76561199082399836",
+      "join": null,
+      "leave": "0:51.60"
+    },
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m4_mainstreet",
@@ -193038,7 +197122,27 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-18 17:55:41",
-  "id": 578
+  "id": 578,
+  "spectators": [
+    {
+      "name": "No_Name_NoNa",
+      "steam": "76561198411370935",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -194033,7 +198137,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-18 18:10:40",
-  "id": 583
+  "id": 583,
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -194655,7 +198767,15 @@ const DEMOS = [
   "recorded": "2026-12-18 19:56:52",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-195652-c5m3_cemetery/auto-20261218-195652-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-195652-c5m3_cemetery/auto-20261218-195652-c5m3_cemetery.dem",
-  "id": 586
+  "id": 586,
+  "spectators": [
+    {
+      "name": "BakaBaka",
+      "steam": "76561199021040164",
+      "join": "0:24.63",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -195388,7 +199508,15 @@ const DEMOS = [
   "recorded": "2026-12-18 20:17:20",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-201720-c5m3_cemetery/auto-20261218-201720-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-201720-c5m3_cemetery/auto-20261218-201720-c5m3_cemetery.dem",
-  "id": 589
+  "id": 589,
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "0:01.20",
+      "leave": "1:34.67"
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -195678,7 +199806,15 @@ const DEMOS = [
   "recorded": "2026-12-18 20:24:14",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-202414-c5m3_cemetery/auto-20261218-202414-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-202414-c5m3_cemetery/auto-20261218-202414-c5m3_cemetery.dem",
-  "id": 590
+  "id": 590,
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "12:07.27",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -195896,7 +200032,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-18 20:40:44",
-  "id": 591
+  "id": 591,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "1:45.90",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -196106,7 +200250,15 @@ const DEMOS = [
   "recorded": "2026-12-18 20:45:10",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-204510-c5m3_cemetery/auto-20261218-204510-c5m3_cemetery.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-204510-c5m3_cemetery/auto-20261218-204510-c5m3_cemetery.dem",
-  "id": 592
+  "id": 592,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -196269,7 +200421,15 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-18 20:49:54",
-  "id": 593
+  "id": 593,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": null,
+      "leave": "1:38.63"
+    }
+  ]
 },
 {
   "map": "c5m3_cemetery",
@@ -197038,7 +201198,21 @@ const DEMOS = [
   "recorded": "2026-12-18 21:13:09",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-211309-c10m3_ranchhouse/auto-20261218-211309-c10m3_ranchhouse.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-211309-c10m3_ranchhouse/auto-20261218-211309-c10m3_ranchhouse.dem",
-  "id": 595
+  "id": 595,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "0:09.07",
+      "leave": null
+    },
+    {
+      "name": "nubie gip",
+      "steam": "76561199033960717",
+      "join": "11:01.07",
+      "leave": "11:22.23"
+    }
+  ]
 },
 {
   "map": "c10m3_ranchhouse",
@@ -197558,7 +201732,21 @@ const DEMOS = [
   "recorded": "2026-12-18 21:27:28",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-212728-c10m3_ranchhouse/auto-20261218-212728-c10m3_ranchhouse.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-212728-c10m3_ranchhouse/auto-20261218-212728-c10m3_ranchhouse.dem",
-  "id": 596
+  "id": 596,
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "0:12.97",
+      "leave": "3:40.40"
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m2_streets",
@@ -199130,7 +203318,15 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-18 21:52:54",
-  "id": 602
+  "id": 602,
+  "spectators": [
+    {
+      "name": "Ittōsai",
+      "steam": "76561198875379959",
+      "join": "4:27.30",
+      "leave": "4:47.83"
+    }
+  ]
 },
 {
   "map": "c9m2_lots",
@@ -199739,7 +203935,21 @@ const DEMOS = [
   "recorded": "2026-12-18 22:02:08",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-220208-c9m2_lots/auto-20261218-220208-c9m2_lots.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-220208-c9m2_lots/auto-20261218-220208-c9m2_lots.dem",
-  "id": 603
+  "id": 603,
+  "spectators": [
+    {
+      "name": "unlocksth",
+      "steam": "76561198218186077",
+      "join": "6:57.33",
+      "leave": "7:07.13"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c10m3_ranchhouse",
@@ -200933,7 +205143,21 @@ const DEMOS = [
   "recorded": "2026-12-18 22:12:55",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-221255-c10m3_ranchhouse/auto-20261218-221255-c10m3_ranchhouse.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-221255-c10m3_ranchhouse/auto-20261218-221255-c10m3_ranchhouse.dem",
-  "id": 604
+  "id": 604,
+  "spectators": [
+    {
+      "name": "Ittōsai",
+      "steam": "76561198875379959",
+      "join": "9:35.13",
+      "leave": "10:34.30"
+    },
+    {
+      "name": "yUn1queee",
+      "steam": "76561198965536507",
+      "join": "30:03.43",
+      "leave": "30:20.43"
+    }
+  ]
 },
 {
   "map": "c5m4_quarter",
@@ -202548,6 +206772,24 @@ const DEMOS = [
       "steam": "76561199082399836",
       "join": "43:01.03",
       "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "12:42.07",
+      "leave": null
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "16:46.30",
+      "leave": "17:54.37"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "41:59.80",
+      "leave": null
     }
   ]
 },
@@ -203575,7 +207817,57 @@ const DEMOS = [
   "recorded": "2026-12-18 21:09:14",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-210914-c11m4_terminal/auto-20261218-210914-c11m4_terminal.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-210914-c11m4_terminal/auto-20261218-210914-c11m4_terminal.dem",
-  "id": 610
+  "id": 610,
+  "spectators": [
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "0:16.17",
+      "leave": null
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "1:11.67",
+      "leave": "25:51.57"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "10:08.23",
+      "leave": null
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "32:54.30",
+      "leave": "35:55.17"
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "37:19.73",
+      "leave": "52:52.03"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": "39:53.90",
+      "leave": "40:32.17"
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "51:03.50",
+      "leave": "52:21.70"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c6m3_port",
@@ -204228,7 +208520,27 @@ const DEMOS = [
   "recorded": "2026-12-18 22:49:10",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-224910-c6m3_port/auto-20261218-224910-c6m3_port.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-224910-c6m3_port/auto-20261218-224910-c6m3_port.dem",
-  "id": 611
+  "id": 611,
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": "0:37.47"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": "7:31.47"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c2m1_highway",
@@ -205117,7 +209429,27 @@ const DEMOS = [
   "recorded": "2026-12-18 23:09:31",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-230931-c2m1_highway/auto-20261218-230931-c2m1_highway.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-230931-c2m1_highway/auto-20261218-230931-c2m1_highway.dem",
-  "id": 612
+  "id": 612,
+  "spectators": [
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "join": "6:58.87",
+      "leave": null
+    },
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "7:21.17",
+      "leave": "8:36.20"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c8m4_interior",
@@ -206304,7 +210636,27 @@ const DEMOS = [
   "recorded": "2026-12-18 23:47:29",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-234729-c8m4_interior/auto-20261218-234729-c8m4_interior.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261218-234729-c8m4_interior/auto-20261218-234729-c8m4_interior.dem",
-  "id": 614
+  "id": 614,
+  "spectators": [
+    {
+      "name": "Hollis",
+      "steam": "76561198342333945",
+      "join": "1:53.57",
+      "leave": "2:47.73"
+    },
+    {
+      "name": "Augustgrad",
+      "steam": "76561199158723141",
+      "join": "26:18.80",
+      "leave": "28:34.97"
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -206641,7 +210993,15 @@ const DEMOS = [
   "recorded": "2026-12-19 00:05:50",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-000550-c1m4_atrium/auto-20261219-000550-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-000550-c1m4_atrium/auto-20261219-000550-c1m4_atrium.dem",
-  "id": 616
+  "id": 616,
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "3:22.57",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -206842,6 +211202,12 @@ const DEMOS = [
       "name": "与小猫为伴",
       "steam": "76561199213385289",
       "join": null,
+      "leave": null
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "0:19.90",
       "leave": null
     }
   ]
@@ -210556,7 +214922,15 @@ const DEMOS = [
   "recorded": "2026-12-19 01:50:02",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-015002-c1m4_atrium/auto-20261219-015002-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-015002-c1m4_atrium/auto-20261219-015002-c1m4_atrium.dem",
-  "id": 624
+  "id": 624,
+  "spectators": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -210999,7 +215373,15 @@ const DEMOS = [
   "recorded": "2026-12-19 02:00:58",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-020058-c1m4_atrium/auto-20261219-020058-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261219-020058-c1m4_atrium/auto-20261219-020058-c1m4_atrium.dem",
-  "id": 626
+  "id": 626,
+  "spectators": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "join": null,
+      "leave": "0:50.47"
+    }
+  ]
 },
 {
   "map": "c6m2_bedlam",

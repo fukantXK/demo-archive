@@ -80,6 +80,17 @@ function esc(s) {
     .replace(/"/g, "&quot;");
 }
 
+// U:1:xxx -> SteamID64；连接摘要 timeline 用 U:1，旁观者 steam 用 64 位
+function u1ToSteam64(steam) {
+  const m = /^U:1:(\d+)$/.exec(String(steam || ""));
+  if (!m) return "";
+  try {
+    return (BigInt("76561197960265728") + BigInt(m[1])).toString();
+  } catch (e) {
+    return "";
+  }
+}
+
 // 数字显示：整数显示整数（避免 100.0000），小数保留 4 位
 function fmtNum(v) {
   if (typeof v !== "number" || !isFinite(v)) return "-";
@@ -663,6 +674,7 @@ async function openDetail(id) {
 
   // 连接摘要
   const cn = s.connections || {};
+  const specSteams = new Set((d.spectators || []).map((sp) => String(sp.steam || "")));
   html += `<div class="panel"><h3>${L("连接摘要", "Connection summary")}</h3><div class="kv">`;
   for (const [k, zh, en] of [["joins", "加入", "Joins"], ["disconnects", "断线", "Disconnects"], ["reconnects", "重连", "Reconnects"], ["subs", "替补", "Subs"], ["charSwitches", "换角色", "Character switches"], ["teamSwitches", "换队", "Team switches"]]) {
     html += `<div class="item">${L(zh, en)}: <b>${cn[k] !== undefined && cn[k] !== null ? cn[k] : "-"}</b></div>`;
@@ -673,7 +685,9 @@ async function openDetail(id) {
     html += `<div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>${L("时间", "Time")}</th><th>${L("玩家", "Player")}</th><th>${L("事件", "Event")}</th></tr></thead><tbody>`;
     for (const ev of timeline) {
       const act = ev.action === "leave" ? L("离开", "Left") : ev.action === "switch" ? L("换队", "Switched team") : L("加入", "Joined");
-      html += `<tr><td class="num">${esc(ev.time || "-")}</td><td>${esc(ev.name || "-")}</td><td>${act}</td></tr>`;
+      const isSpec = specSteams.has(u1ToSteam64(ev.steam));
+      const who = esc(ev.name || "-") + (isSpec ? ` <span class="ptag ptag-spec" title="${esc(L("旁观者（不计入玩家统计）", "Spectator (not counted)"))}">${L("旁观者", "Spectator")}</span>` : "");
+      html += `<tr><td class="num">${esc(ev.time || "-")}</td><td>${who}</td><td>${act}</td></tr>`;
     }
     html += `</tbody></table></div>`;
   }
