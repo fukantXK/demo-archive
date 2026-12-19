@@ -176261,8 +176261,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199124185453": 462,
-      "76561198298190742": 371,
+      "76561199124185453": 396,
+      "76561198298190742": 195,
       "76561199472908675": 459,
       "76561198304848542": 389
     },
@@ -178997,7 +178997,7 @@ const DEMOS = [
     ],
     "damage": {
       "76561198298190742": 1076,
-      "76561198304848542": 940,
+      "76561198304848542": 850,
       "76561199472908675": 1063,
       "76561199124185453": 1384,
       "76561198804785099": 1,
@@ -179119,7 +179119,21 @@ const DEMOS = [
   "recorded": "2026-12-17 22:15:25",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-221525-c8m4_interior/auto-20261217-221525-c8m4_interior.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-221525-c8m4_interior/auto-20261217-221525-c8m4_interior.dem",
-  "id": 552
+  "id": 552,
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "51:30.90",
+      "leave": "53:35.47"
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": "61:14.93",
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c7m1_docks",
@@ -182474,8 +182488,8 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561198298190742": 388,
-      "76561198304848542": 244,
+      "76561198298190742": 220,
+      "76561198304848542": 99,
       "76561199076925118": 398,
       "76561199472908675": 398
     },
@@ -182505,7 +182519,15 @@ const DEMOS = [
   "recorded": "2026-12-17 23:47:44",
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-234744-c12m5_cornfield/auto-20261217-234744-c12m5_cornfield.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261217-234744-c12m5_cornfield/auto-20261217-234744-c12m5_cornfield.dem",
-  "id": 555
+  "id": 555,
+  "spectators": [
+    {
+      "name": "金毛",
+      "steam": "76561199124185453",
+      "join": null,
+      "leave": null
+    }
+  ]
 },
 {
   "map": "c1m4_atrium",
@@ -201865,7 +201887,7 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199471080415": 306
+      "76561199471080415": 101
     },
     "revives": []
   },
@@ -202002,7 +202024,7 @@ const DEMOS = [
     "bots": [],
     "control": [],
     "damage": {
-      "76561199471080415": 312
+      "76561199471080415": 144
     },
     "revives": []
   },
@@ -202169,7 +202191,7 @@ const DEMOS = [
       }
     ],
     "damage": {
-      "76561199471080415": 215
+      "76561199471080415": 115
     },
     "revives": []
   },
