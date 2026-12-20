@@ -249124,6 +249124,34 @@ const DEMOS = [
       }
     },
     {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "si": 50,
+      "ci": 24,
+      "tank": 20,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 73640,
+      "hitPerMin": null,
+      "kills": {
+        "hunter": 61,
+        "smoker": 71,
+        "boomer": 38,
+        "charger": 42,
+        "jockey": 67,
+        "spitter": 44,
+        "si": 323,
+        "common": 853,
+        "tank": 13,
+        "total": 1189
+      },
+      "left": "40:24.03"
+    },
+    {
       "name": "Ellis",
       "steam": "",
       "si": 0,
@@ -249157,42 +249185,49 @@ const DEMOS = [
       24,
       11,
       14,
+      50,
       0
     ],
     "ci": [
       29,
       27,
       20,
+      24,
       0
     ],
     "tank": [
       20,
       32,
       28,
+      20,
       0
     ],
     "acc": [
       64.44,
       53.88,
       52.29,
+      0,
       88.24
     ],
     "hs": [
       7.09,
       8.06,
       5.05,
+      0,
       11.76
     ],
     "ffGiven": [
       0,
       4,
       19,
+      0,
       0
     ],
     "ffTaken": [
       6,
       13,
       3,
+      0,
       1
     ],
     "med": [
@@ -249223,6 +249258,13 @@ const DEMOS = [
         "defibs": 0,
         "defibUsed": 0,
         "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
       }
     ],
     "throwables": [
@@ -249239,6 +249281,11 @@ const DEMOS = [
       {
         "m": 3,
         "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
         "b": 0
       },
       {
