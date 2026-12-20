@@ -264937,6 +264937,1415 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-201423-c8m4_interior/auto-20261220-201423-c8m4_interior.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-201423-c8m4_interior/auto-20261220-201423-c8m4_interior.dem",
   "id": 749
+},
+{
+  "map": "c1m4_atrium",
+  "category": "full-team",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "06:34.60",
+  "siMin": 6.994422,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 74,
+      "ci": 17,
+      "tank": 27,
+      "acc": 46.73,
+      "hs": 8.72,
+      "ffGiven": 69,
+      "ffTaken": 0,
+      "alive": "06:34.60",
+      "deaths": 0,
+      "tankDmg": 3623,
+      "hitPerMin": 22.81,
+      "kills": {
+        "hunter": 6,
+        "smoker": 8,
+        "boomer": 4,
+        "charger": 7,
+        "jockey": 6,
+        "spitter": 3,
+        "si": 34,
+        "common": 41,
+        "tank": 2,
+        "total": 77
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 15,
+      "ci": 27,
+      "tank": 30,
+      "acc": 38.64,
+      "hs": 3.16,
+      "ffGiven": 0,
+      "ffTaken": 29,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 4060,
+      "hitPerMin": 46.53,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 7,
+        "common": 66,
+        "tank": 0,
+        "total": 73
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 4,
+      "ci": 22,
+      "tank": 25,
+      "acc": 70.16,
+      "hs": 12.04,
+      "ffGiven": 0,
+      "ffTaken": 25,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 3312,
+      "hitPerMin": 20.38,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 2,
+        "common": 55,
+        "tank": 0,
+        "total": 57
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 7,
+      "ci": 34,
+      "tank": 18,
+      "acc": 72.14,
+      "hs": 18.91,
+      "ffGiven": 0,
+      "ffTaken": 15,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2454,
+      "hitPerMin": 22.05,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 3,
+        "common": 84,
+        "tank": 0,
+        "total": 87
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      74,
+      15,
+      4,
+      7
+    ],
+    "ci": [
+      17,
+      27,
+      22,
+      34
+    ],
+    "tank": [
+      27,
+      30,
+      25,
+      18
+    ],
+    "acc": [
+      46.73,
+      38.64,
+      70.16,
+      72.14
+    ],
+    "hs": [
+      8.72,
+      3.16,
+      12.04,
+      18.91
+    ],
+    "ffGiven": [
+      69,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      29,
+      25,
+      15
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 9,
+      "hunters": 7,
+      "jockeys": 8,
+      "chargers": 10,
+      "spitters": 7,
+      "totalSI": 46,
+      "siMin": 6.994422,
+      "tanks": 3,
+      "tankMin": 0.456158,
+      "commons": 246,
+      "ciMin": 37.404956
+    },
+    "timeAlive": {
+      "full": "06:34.60",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "04:19.20",
+        "secs": 259.2,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      },
+      {
+        "t": "04:19.20",
+        "secs": 259.2,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "hang"
+      },
+      {
+        "t": "04:24.40",
+        "secs": 264.4,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "revive"
+      },
+      {
+        "t": "04:24.40",
+        "secs": 264.4,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "hang_release"
+      },
+      {
+        "t": "04:33.73",
+        "secs": 273.73,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      },
+      {
+        "t": "04:33.73",
+        "secs": 273.73,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "hang"
+      },
+      {
+        "t": "04:35.87",
+        "secs": 275.87,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "revive"
+      },
+      {
+        "t": "04:35.87",
+        "secs": 275.87,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "hang_release"
+      },
+      {
+        "t": "06:34.47",
+        "secs": 394.47,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:50.27",
+        "secs": 170.26675545000015,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "02:50.40",
+        "rescuer": "76561198293307156"
+      },
+      {
+        "t": "04:18.20",
+        "secs": 258.2000931800002,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "04:19.20"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 619
+    },
+    "revives": [
+      {
+        "t": "04:19.43",
+        "secs": 259.43342657500017,
+        "rescuer": "Rochelle",
+        "rescuerSteam": "",
+        "target": "調理農務系很有趣",
+        "targetSteam": "76561198293307156",
+        "end": "04:24.40",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-20 21:52:59",
+  "id": 750
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Nick",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:31.63",
+  "siMin": 4.819657,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 35,
+      "ci": 52,
+      "tank": 74,
+      "acc": 45.83,
+      "hs": 2.08,
+      "ffGiven": 0,
+      "ffTaken": 2,
+      "alive": "3:13.47",
+      "deaths": 1,
+      "tankDmg": 580,
+      "hitPerMin": 18.71,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 6,
+        "common": 46,
+        "tank": 0,
+        "total": 52
+      }
+    },
+    {
+      "name": "Will L",
+      "steam": "76561198799508885",
+      "si": 65,
+      "ci": 48,
+      "tank": 26,
+      "acc": 50.0,
+      "hs": 5.08,
+      "ffGiven": 2,
+      "ffTaken": 0,
+      "alive": "03:31.63",
+      "deaths": 0,
+      "tankDmg": 200,
+      "hitPerMin": 16.73,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 3,
+        "spitter": 1,
+        "si": 11,
+        "common": 42,
+        "tank": 0,
+        "total": 53
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      35,
+      65
+    ],
+    "ci": [
+      52,
+      48
+    ],
+    "tank": [
+      74,
+      26
+    ],
+    "acc": [
+      45.83,
+      50.0
+    ],
+    "hs": [
+      2.08,
+      5.08
+    ],
+    "ffGiven": [
+      0,
+      2
+    ],
+    "ffTaken": [
+      2,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 2,
+      "hunters": 3,
+      "jockeys": 4,
+      "chargers": 3,
+      "spitters": 2,
+      "totalSI": 17,
+      "siMin": 4.819657,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 88,
+      "ciMin": 24.948814
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "03:31.63",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "03:26.40",
+        "secs": 206.4,
+        "user": "Will L",
+        "userSteam": "76561198799508885",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "02:54.17",
+        "secs": 174.17,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      },
+      {
+        "t": "03:13.50",
+        "secs": 193.5,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "death"
+      },
+      {
+        "t": "03:31.20",
+        "secs": 211.2,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "03:13.47",
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:46.80",
+        "secs": 106.79996142500005,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "smoker",
+        "end": "01:51.90",
+        "rescuer": "76561198799508885"
+      },
+      {
+        "t": "02:43.97",
+        "secs": 163.96663095000005,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "kind": "jockey",
+        "end": "02:44.03",
+        "rescuer": "76561198799508885"
+      }
+    ],
+    "damage": {
+      "76561198799508885": 99,
+      "76561199822355417": 387
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-20 21:58:44",
+  "id": 751
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Nick",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "04:31.66",
+  "siMin": 2.20859,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 70,
+      "ci": 59,
+      "tank": 100,
+      "acc": 38.65,
+      "hs": 3.07,
+      "ffGiven": 9,
+      "ffTaken": 0,
+      "alive": "04:31.66",
+      "deaths": 1,
+      "tankDmg": 2450,
+      "hitPerMin": 13.91,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 7,
+        "common": 63,
+        "tank": 0,
+        "total": 70
+      }
+    },
+    {
+      "name": "Will L",
+      "steam": "76561198799508885",
+      "si": 30,
+      "ci": 41,
+      "tank": 0,
+      "acc": 46.39,
+      "hs": 3.09,
+      "ffGiven": 0,
+      "ffTaken": 9,
+      "alive": "04:31.66",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 9.94,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 3,
+        "common": 43,
+        "tank": 0,
+        "total": 46
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      70,
+      30
+    ],
+    "ci": [
+      59,
+      41
+    ],
+    "tank": [
+      100,
+      0
+    ],
+    "acc": [
+      38.65,
+      46.39
+    ],
+    "hs": [
+      3.07,
+      3.09
+    ],
+    "ffGiven": [
+      9,
+      0
+    ],
+    "ffTaken": [
+      0,
+      9
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 2,
+      "hunters": 1,
+      "jockeys": 3,
+      "chargers": 1,
+      "spitters": 2,
+      "totalSI": 10,
+      "siMin": 2.20859,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 106,
+      "ciMin": 23.411056
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "04:31.66",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "03:47.23",
+        "secs": 227.23,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "molotov"
+      },
+      {
+        "t": "04:11.97",
+        "secs": 251.97,
+        "user": "Will L",
+        "userSteam": "76561198799508885",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "03:49.33",
+        "secs": 229.33,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      },
+      {
+        "t": "04:31.40",
+        "secs": 271.4,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:37.77",
+        "secs": 97.76649130499993,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "smoker",
+        "end": "01:37.83",
+        "rescuer": "76561199822355417"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 326,
+      "76561198799508885": 98
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-20 22:02:55",
+  "id": 752
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Nick",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "05:49.26",
+  "siMin": 4.466495,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 62,
+      "ci": 56,
+      "tank": 91,
+      "acc": 27.63,
+      "hs": 2.72,
+      "ffGiven": 40,
+      "ffTaken": 0,
+      "alive": "05:49.26",
+      "deaths": 0,
+      "tankDmg": 10351,
+      "hitPerMin": 12.2,
+      "kills": {
+        "hunter": 4,
+        "smoker": 2,
+        "boomer": 1,
+        "charger": 3,
+        "jockey": 4,
+        "spitter": 2,
+        "si": 16,
+        "common": 71,
+        "tank": 2,
+        "total": 89
+      }
+    },
+    {
+      "name": "Will L",
+      "steam": "76561198799508885",
+      "si": 38,
+      "ci": 44,
+      "tank": 9,
+      "acc": 50.64,
+      "hs": 5.13,
+      "ffGiven": 0,
+      "ffTaken": 40,
+      "alive": "4:52.70",
+      "deaths": 1,
+      "tankDmg": 990,
+      "hitPerMin": 13.57,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 10,
+        "common": 56,
+        "tank": 0,
+        "total": 66
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      62,
+      38
+    ],
+    "ci": [
+      56,
+      44
+    ],
+    "tank": [
+      91,
+      9
+    ],
+    "acc": [
+      27.63,
+      50.64
+    ],
+    "hs": [
+      2.72,
+      5.13
+    ],
+    "ffGiven": [
+      40,
+      0
+    ],
+    "ffTaken": [
+      0,
+      40
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 4,
+      "hunters": 6,
+      "jockeys": 5,
+      "chargers": 4,
+      "spitters": 4,
+      "totalSI": 26,
+      "siMin": 4.466495,
+      "tanks": 1,
+      "tankMin": 0.171788,
+      "commons": 127,
+      "ciMin": 21.817113
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "05:49.26",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "03:19.67",
+        "secs": 199.67,
+        "user": "Will L",
+        "userSteam": "76561198799508885",
+        "item": "pill"
+      },
+      {
+        "t": "04:11.47",
+        "secs": 251.47,
+        "user": "Will L",
+        "userSteam": "76561198799508885",
+        "item": "pill",
+        "target": "Will L",
+        "targetSteam": "76561198799508885",
+        "prop": "m_healthBuffer",
+        "before": 50.048874,
+        "after": 83.08895
+      },
+      {
+        "t": "04:37.93",
+        "secs": 277.93,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "molotov"
+      },
+      {
+        "t": "05:31.90",
+        "secs": 331.9,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "adrenaline",
+        "target": "y星程",
+        "targetSteam": "76561199822355417",
+        "prop": "m_healthBuffer",
+        "before": 25.024437,
+        "after": 73.70479
+      },
+      {
+        "t": "05:36.67",
+        "secs": 336.67,
+        "user": "y星程",
+        "userSteam": "76561199822355417",
+        "item": "pill",
+        "target": "y星程",
+        "targetSteam": "76561199822355417",
+        "prop": "m_healthBuffer",
+        "before": 25.024437,
+        "after": 73.70479
+      }
+    ],
+    "states": [
+      {
+        "t": "04:31.17",
+        "secs": 271.17,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "event": "incap"
+      },
+      {
+        "t": "04:52.73",
+        "secs": 292.73,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "event": "death"
+      },
+      {
+        "t": "05:48.77",
+        "secs": 348.77,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "04:52.70",
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:54.20",
+        "secs": 174.20042457999958,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "hunter",
+        "end": "02:55.60",
+        "rescuer": "76561198799508885"
+      },
+      {
+        "t": "02:59.73",
+        "secs": 179.73375818999958,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "kind": "jockey",
+        "end": "03:07.07",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "03:19.87",
+        "secs": 199.86709252999958,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "kind": "smoker",
+        "end": "03:21.83",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "04:15.47",
+        "secs": 255.4670953099996,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "kind": "hunter",
+        "end": "04:17.30",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "04:20.23",
+        "secs": 260.23376221499956,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "kind": "hunter",
+        "end": "04:26.50",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "04:31.93",
+        "secs": 271.93376279999956,
+        "player": "Will L",
+        "steam": "76561198799508885",
+        "kind": "charger",
+        "end": "04:47.17",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "04:55.37",
+        "secs": 295.36709730499956,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "jockey",
+        "end": "04:59.73",
+        "rescuer": "76561199822355417"
+      }
+    ],
+    "damage": {
+      "76561198799508885": 398,
+      "76561199822355417": 124
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-20 22:08:17",
+  "id": 753
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "01:50.33",
+  "siMin": 1.631419,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 30.4,
+      "hs": 0.88,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:50.33",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 37.52,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 3,
+        "common": 31,
+        "tank": 0,
+        "total": 34
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      30.4
+    ],
+    "hs": [
+      0.88
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 3,
+      "siMin": 1.631419,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 31,
+      "ciMin": 16.858005
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:50.33"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:50.27",
+        "secs": 110.27,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561199822355417": 117
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-20 22:18:08",
+  "id": 754
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "01:12.96",
+  "siMin": 3.289172,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 35.23,
+      "hs": 2.59,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:12.96",
+      "deaths": 0,
+      "tankDmg": 540,
+      "hitPerMin": 55.92,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 4,
+        "common": 36,
+        "tank": 0,
+        "total": 40
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      35.23
+    ],
+    "hs": [
+      2.59
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 4,
+      "siMin": 3.289172,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 36,
+      "ciMin": 29.602554
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:12.96"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:08.60",
+        "secs": 68.60000811500001,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "jockey",
+        "end": "01:15.00"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 38
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-20 22:22:00",
+  "id": 755
 }
 ];
 
