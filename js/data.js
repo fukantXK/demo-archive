@@ -257982,6 +257982,3286 @@ const DEMOS = [
   },
   "recorded": "2026-12-20 00:23:54",
   "id": 741
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "01:03.00",
+  "siMin": 1.904762,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 48.08,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:03.00",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 23.81,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 2,
+        "common": 17,
+        "tank": 0,
+        "total": 19
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      48.08
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 2,
+      "siMin": 1.904762,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 17,
+      "ciMin": 16.190477
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:03.00"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:12.00",
+          "steam": "U:1:191102118",
+          "name": "BANAN IS A GAY",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "0:12.00",
+          "steam": "U:1:191102118",
+          "name": "BANAN IS A GAY",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "join": "0:12.00",
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:03.00",
+        "secs": 63.0,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198090965362": 105
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-20 12:04:03",
+  "id": 742
+},
+{
+  "map": "c9m2_lots",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "01:26.33",
+  "siMin": 4.864865,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 14,
+      "ci": 33,
+      "tank": 36,
+      "acc": 30.63,
+      "hs": 2.25,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:26.33",
+      "deaths": 0,
+      "tankDmg": 1442,
+      "hitPerMin": 47.26,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 33,
+        "tank": 1,
+        "total": 35
+      }
+    },
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 29,
+      "ci": 18,
+      "tank": 30,
+      "acc": 22.58,
+      "hs": 0.0,
+      "ffGiven": 16,
+      "ffTaken": 0,
+      "alive": "01:26.33",
+      "deaths": 0,
+      "tankDmg": 1209,
+      "hitPerMin": 34.05,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 2,
+        "si": 2,
+        "common": 18,
+        "tank": 0,
+        "total": 20
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 43,
+      "ci": 30,
+      "tank": 3,
+      "acc": 20.32,
+      "hs": 0.53,
+      "ffGiven": 8,
+      "ffTaken": 16,
+      "alive": "01:26.33",
+      "deaths": 0,
+      "tankDmg": 108,
+      "hitPerMin": 26.41,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 2,
+        "spitter": 0,
+        "si": 3,
+        "common": 30,
+        "tank": 0,
+        "total": 33
+      }
+    },
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "si": 14,
+      "ci": 19,
+      "tank": 31,
+      "acc": 31.93,
+      "hs": 0.84,
+      "ffGiven": 0,
+      "ffTaken": 8,
+      "alive": "01:26.33",
+      "deaths": 0,
+      "tankDmg": 1241,
+      "hitPerMin": 26.41,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 19,
+        "tank": 0,
+        "total": 20
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      14,
+      29,
+      43,
+      14
+    ],
+    "ci": [
+      33,
+      18,
+      30,
+      19
+    ],
+    "tank": [
+      36,
+      30,
+      3,
+      31
+    ],
+    "acc": [
+      30.63,
+      22.58,
+      20.32,
+      31.93
+    ],
+    "hs": [
+      2.25,
+      0.0,
+      0.53,
+      0.84
+    ],
+    "ffGiven": [
+      0,
+      16,
+      8,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      16,
+      8
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 2,
+      "chargers": 0,
+      "spitters": 2,
+      "totalSI": 7,
+      "siMin": 4.864865,
+      "tanks": 1,
+      "tankMin": 0.69498,
+      "commons": 100,
+      "ciMin": 69.498077
+    },
+    "timeAlive": {
+      "full": "01:26.33",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198369320985": 16,
+      "76561198151367846": 8
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-20 12:08:44",
+  "id": 743
+},
+{
+  "map": "c9m2_lots",
+  "category": "full-team",
+  "bots": [
+    "Francis",
+    "Louis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "21:11.56",
+  "siMin": 14.721995,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 20,
+      "ci": 16,
+      "tank": 28,
+      "acc": 32.35,
+      "hs": 1.91,
+      "ffGiven": 4,
+      "ffTaken": 27,
+      "alive": "20:25.47",
+      "deaths": 1,
+      "tankDmg": 40364,
+      "hitPerMin": 60.73,
+      "kills": {
+        "hunter": 13,
+        "smoker": 17,
+        "boomer": 6,
+        "charger": 10,
+        "jockey": 13,
+        "spitter": 4,
+        "si": 63,
+        "common": 238,
+        "tank": 9,
+        "total": 310
+      }
+    },
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 17,
+      "ci": 33,
+      "tank": 27,
+      "acc": 35.06,
+      "hs": 2.45,
+      "ffGiven": 4,
+      "ffTaken": 19,
+      "alive": "21:11.56",
+      "deaths": 0,
+      "tankDmg": 38953,
+      "hitPerMin": 68.75,
+      "kills": {
+        "hunter": 16,
+        "smoker": 9,
+        "boomer": 4,
+        "charger": 6,
+        "jockey": 7,
+        "spitter": 10,
+        "si": 52,
+        "common": 512,
+        "tank": 7,
+        "total": 571
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 36,
+      "ci": 37,
+      "tank": 28,
+      "acc": 36.5,
+      "hs": 3.34,
+      "ffGiven": 46,
+      "ffTaken": 4,
+      "alive": "21:11.56",
+      "deaths": 0,
+      "tankDmg": 41468,
+      "hitPerMin": 67.62,
+      "kills": {
+        "hunter": 24,
+        "smoker": 24,
+        "boomer": 14,
+        "charger": 20,
+        "jockey": 21,
+        "spitter": 10,
+        "si": 113,
+        "common": 573,
+        "tank": 12,
+        "total": 698
+      },
+      "reconnect": "8:57.83"
+    },
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "si": 26,
+      "ci": 13,
+      "tank": 16,
+      "acc": 28.66,
+      "hs": 1.36,
+      "ffGiven": 7,
+      "ffTaken": 11,
+      "alive": "20:35.53",
+      "deaths": 1,
+      "tankDmg": 24117,
+      "hitPerMin": 47.61,
+      "kills": {
+        "hunter": 11,
+        "smoker": 6,
+        "boomer": 15,
+        "charger": 22,
+        "jockey": 13,
+        "spitter": 14,
+        "si": 81,
+        "common": 203,
+        "tank": 6,
+        "total": 290
+      },
+      "reconnect": "7:49.00"
+    },
+    {
+      "name": "Francis",
+      "steam": "",
+      "si": 1,
+      "ci": 1,
+      "tank": 1,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1333,
+      "hitPerMin": null,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 2,
+        "common": 9,
+        "tank": 1,
+        "total": 12
+      }
+    },
+    {
+      "name": "Louis",
+      "steam": "",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": null,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 0,
+        "tank": 0,
+        "total": 1
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      20,
+      17,
+      36,
+      26,
+      1,
+      0
+    ],
+    "ci": [
+      16,
+      33,
+      37,
+      13,
+      1,
+      0
+    ],
+    "tank": [
+      28,
+      27,
+      28,
+      16,
+      1,
+      0
+    ],
+    "acc": [
+      32.35,
+      35.06,
+      36.5,
+      28.66,
+      0,
+      0
+    ],
+    "hs": [
+      1.91,
+      2.45,
+      3.34,
+      1.36,
+      0,
+      0
+    ],
+    "ffGiven": [
+      4,
+      4,
+      46,
+      7,
+      0,
+      0
+    ],
+    "ffTaken": [
+      27,
+      19,
+      4,
+      11,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 2,
+        "b": 2
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 40,
+      "smokers": 57,
+      "hunters": 64,
+      "jockeys": 54,
+      "chargers": 58,
+      "spitters": 39,
+      "totalSI": 312,
+      "siMin": 14.721995,
+      "tanks": 35,
+      "tankMin": 1.651505,
+      "commons": 1535,
+      "ciMin": 72.430328
+    },
+    "timeAlive": {
+      "full": "21:11.56",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 3,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "6:50.17",
+          "steam": "U:1:191102118",
+          "name": "BANAN IS A GAY",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "7:49.00",
+          "steam": "U:1:191102118",
+          "name": "BANAN IS A GAY",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "8:40.80",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "8:57.07",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "8:57.83",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "13:56.27",
+        "secs": 836.27,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "14:43.20",
+        "secs": 883.2,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 8.0,
+        "after": 81.0
+      },
+      {
+        "t": "14:45.93",
+        "secs": 885.93,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "kit",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_iHealth",
+        "before": 37.0,
+        "after": 87.0
+      },
+      {
+        "t": "14:53.77",
+        "secs": 893.77,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "17:46.20",
+        "secs": 1066.2,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill"
+      },
+      {
+        "t": "18:12.90",
+        "secs": 1092.9,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "bile"
+      },
+      {
+        "t": "18:19.00",
+        "secs": 1099.0,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "18:20.20",
+        "secs": 1100.2,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill"
+      },
+      {
+        "t": "18:49.57",
+        "secs": 1129.57,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 2.0,
+        "after": 80.0
+      },
+      {
+        "t": "19:53.70",
+        "secs": 1193.7,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "20:02.47",
+        "secs": 1202.47,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "20:11.20",
+        "secs": 1211.2,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 21.11437,
+        "after": 44.770283
+      },
+      {
+        "t": "20:11.57",
+        "secs": 1211.57,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 21.11437,
+        "after": 44.770283
+      },
+      {
+        "t": "20:20.50",
+        "secs": 1220.5,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "bile"
+      },
+      {
+        "t": "20:27.17",
+        "secs": 1227.17,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "20:34.87",
+        "secs": 1234.87,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "adrenaline",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "20:40.53",
+        "secs": 1240.53,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "kit",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "20:46.23",
+        "secs": 1246.23,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "06:50.20",
+        "secs": 410.2,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "death"
+      },
+      {
+        "t": "07:49.03",
+        "secs": 469.03,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "respawn"
+      },
+      {
+        "t": "08:57.87",
+        "secs": 537.87,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "respawn"
+      },
+      {
+        "t": "19:47.43",
+        "secs": 1187.43,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "20:14.77",
+        "secs": 1214.77,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "20:16.87",
+        "secs": 1216.87,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "20:25.50",
+        "secs": 1225.5,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "death"
+      },
+      {
+        "t": "20:25.53",
+        "secs": 1225.53,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "20:35.57",
+        "secs": 1235.57,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "death"
+      },
+      {
+        "t": "21:09.63",
+        "secs": 1269.63,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "21:11.33",
+        "secs": 1271.33,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "20:25.47",
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "weapon": "tank_claw",
+        "headshot": false
+      },
+      {
+        "t": "20:35.53",
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "weapon": "tank_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [
+      {
+        "t": "06:50.20",
+        "ent": 8,
+        "owner": "ADA IS MY DADDY",
+        "ownerSteam": "76561198151367846",
+        "takeover": true
+      },
+      {
+        "t": "07:49.03",
+        "ent": 8,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "08:40.83",
+        "ent": 15,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "08:57.10",
+        "ent": 15,
+        "owner": "Ada is tryin to be better",
+        "ownerSteam": "76561198369320985",
+        "takeover": true
+      },
+      {
+        "t": "08:57.87",
+        "ent": 15,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "01:36.70",
+        "secs": 96.7000745900001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "01:36.93",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "02:40.43",
+        "secs": 160.4334111100001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "02:41.10",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "04:46.57",
+        "secs": 286.5667507500001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "04:47.30",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "04:48.07",
+        "secs": 288.0667508250001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "04:49.73",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "07:20.60",
+        "secs": 440.6000917850001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "07:21.57",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "09:30.13",
+        "secs": 570.133431595,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "09:31.27",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "10:13.17",
+        "secs": 613.1667670800001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "10:14.10",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "11:39.43",
+        "secs": 699.4334380600001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "11:40.57",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "11:47.53",
+        "secs": 707.533438465,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "11:48.40",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "11:52.33",
+        "secs": 712.333438705,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "11:53.17",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "13:09.67",
+        "secs": 789.666775905,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "13:12.63",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "13:23.33",
+        "secs": 803.333443255,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "13:24.60",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "13:45.03",
+        "secs": 825.0334443400001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "13:46.13",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "14:32.43",
+        "secs": 872.4334467100001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "14:35.07",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "14:33.67",
+        "secs": 873.666780105,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "14:36.97",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "14:52.17",
+        "secs": 892.16678103,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "14:53.40",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "14:55.67",
+        "secs": 895.666781205,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "14:56.20",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "15:00.97",
+        "secs": 900.9667814700001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "charger",
+        "end": "15:01.70",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "15:02.47",
+        "secs": 902.466781545,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "charger",
+        "end": "15:05.23",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "15:29.50",
+        "secs": 929.50011623,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "15:30.67",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "15:33.70",
+        "secs": 933.7001164400001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "15:35.87",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "16:45.17",
+        "secs": 1005.1667866800001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "16:46.30",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "17:33.20",
+        "secs": 1053.2001224150001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "17:34.67",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "17:36.50",
+        "secs": 1056.5001225800002,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "charger",
+        "end": "17:36.87",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "17:37.63",
+        "secs": 1057.63345597,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "charger",
+        "end": "17:41.03",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "17:43.13",
+        "secs": 1063.1334562450002,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "17:46.17",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "17:47.13",
+        "secs": 1067.133456445,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "17:47.73",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "18:15.53",
+        "secs": 1095.533457865,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "18:17.70",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "19:25.70",
+        "secs": 1165.70012804,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "19:27.70",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "19:42.17",
+        "secs": 1182.16679553,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "19:43.30",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "20:02.57",
+        "secs": 1202.56679655,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "20:04.13",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "20:04.57",
+        "secs": 1204.56679665,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "20:06.33",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "21:02.13",
+        "secs": 1262.133466195,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "21:10.13"
+      },
+      {
+        "t": "21:02.17",
+        "secs": 1262.16679953,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "21:11.53"
+      }
+    ],
+    "damage": {
+      "76561198090965362": 537,
+      "76561198151367846": 527,
+      "76561198996940409": 481,
+      "76561198369320985": 204
+    },
+    "revives": [
+      {
+        "t": "19:52.03",
+        "secs": 1192.03346269,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "19:52.27",
+        "success": false
+      },
+      {
+        "t": "19:53.53",
+        "secs": 1193.533462765,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "19:55.10",
+        "success": false
+      },
+      {
+        "t": "20:14.33",
+        "secs": 1214.333463805,
+        "rescuer": "Ada is tryin to be better",
+        "rescuerSteam": "76561198369320985",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "20:16.87",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-20 12:10:56",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-121056-c9m2_lots/auto-20261220-121056-c9m2_lots.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-121056-c9m2_lots/auto-20261220-121056-c9m2_lots.dem",
+  "id": 744
+},
+{
+  "map": "c9m2_lots",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "23:28.80",
+  "siMin": 14.99148,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 32,
+      "ci": 19,
+      "tank": 21,
+      "acc": 29.43,
+      "hs": 2.07,
+      "ffGiven": 43,
+      "ffTaken": 0,
+      "alive": "23:04.80",
+      "deaths": 1,
+      "tankDmg": 37732,
+      "hitPerMin": 57.54,
+      "kills": {
+        "hunter": 14,
+        "smoker": 14,
+        "boomer": 26,
+        "charger": 22,
+        "jockey": 27,
+        "spitter": 11,
+        "si": 114,
+        "common": 343,
+        "tank": 5,
+        "total": 462
+      }
+    },
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 17,
+      "ci": 39,
+      "tank": 23,
+      "acc": 36.29,
+      "hs": 2.96,
+      "ffGiven": 3,
+      "ffTaken": 78,
+      "alive": "23:28.80",
+      "deaths": 0,
+      "tankDmg": 41801,
+      "hitPerMin": 70.49,
+      "kills": {
+        "hunter": 10,
+        "smoker": 11,
+        "boomer": 7,
+        "charger": 11,
+        "jockey": 6,
+        "spitter": 16,
+        "si": 61,
+        "common": 719,
+        "tank": 7,
+        "total": 787
+      }
+    },
+    {
+      "name": "A beautiful day starts with ran",
+      "steam": "76561198151367846",
+      "si": 16,
+      "ci": 12,
+      "tank": 24,
+      "acc": 29.44,
+      "hs": 1.83,
+      "ffGiven": 12,
+      "ffTaken": 51,
+      "alive": "23:09.53",
+      "deaths": 1,
+      "tankDmg": 43650,
+      "hitPerMin": 62.9,
+      "kills": {
+        "hunter": 9,
+        "smoker": 9,
+        "boomer": 4,
+        "charger": 16,
+        "jockey": 13,
+        "spitter": 6,
+        "si": 57,
+        "common": 231,
+        "tank": 17,
+        "total": 305
+      }
+    },
+    {
+      "name": "bananasparkle",
+      "steam": "76561198369320985",
+      "si": 34,
+      "ci": 30,
+      "tank": 31,
+      "acc": 45.67,
+      "hs": 3.86,
+      "ffGiven": 95,
+      "ffTaken": 24,
+      "alive": "23:28.80",
+      "deaths": 0,
+      "tankDmg": 55271,
+      "hitPerMin": 76.62,
+      "kills": {
+        "hunter": 31,
+        "smoker": 26,
+        "boomer": 10,
+        "charger": 24,
+        "jockey": 17,
+        "spitter": 12,
+        "si": 120,
+        "common": 555,
+        "tank": 15,
+        "total": 690
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      32,
+      17,
+      16,
+      34
+    ],
+    "ci": [
+      19,
+      39,
+      12,
+      30
+    ],
+    "tank": [
+      21,
+      23,
+      24,
+      31
+    ],
+    "acc": [
+      29.43,
+      36.29,
+      29.44,
+      45.67
+    ],
+    "hs": [
+      2.07,
+      2.96,
+      1.83,
+      3.86
+    ],
+    "ffGiven": [
+      43,
+      3,
+      12,
+      95
+    ],
+    "ffTaken": [
+      0,
+      78,
+      51,
+      24
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 2
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 2
+      }
+    ],
+    "teamKills": {
+      "boomers": 47,
+      "smokers": 60,
+      "hunters": 64,
+      "jockeys": 63,
+      "chargers": 73,
+      "spitters": 45,
+      "totalSI": 352,
+      "siMin": 14.99148,
+      "tanks": 44,
+      "tankMin": 1.873935,
+      "commons": 1848,
+      "ciMin": 78.705276
+    },
+    "timeAlive": {
+      "full": "23:28.80",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 1,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:43.40",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "8:60.00",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "9:22.17",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "23:28.80",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "23:30.87",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "8:43.40",
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "19:58.20",
+        "secs": 1198.2,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "19:58.23",
+        "secs": 1198.23,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pipebomb"
+      },
+      {
+        "t": "20:07.23",
+        "secs": 1207.23,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 79.37439
+      },
+      {
+        "t": "20:10.63",
+        "secs": 1210.63,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "molotov"
+      },
+      {
+        "t": "21:15.87",
+        "secs": 1275.87,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "kit",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_iHealth",
+        "before": 24.0,
+        "after": 84.0
+      },
+      {
+        "t": "21:50.30",
+        "secs": 1310.3,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "21:52.03",
+        "secs": 1312.03,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill"
+      },
+      {
+        "t": "22:09.07",
+        "secs": 1329.07,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "bile"
+      },
+      {
+        "t": "22:13.13",
+        "secs": 1333.13,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "22:21.30",
+        "secs": 1341.3,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_healthBuffer",
+        "before": 19.159334,
+        "after": 29.912025
+      },
+      {
+        "t": "22:24.07",
+        "secs": 1344.07,
+        "user": "A beautiful day starts with ran",
+        "userSteam": "76561198151367846",
+        "item": "pill",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 1.9550343,
+        "after": 29.912025
+      },
+      {
+        "t": "22:31.80",
+        "secs": 1351.8,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 1.9550343,
+        "after": 29.912025
+      },
+      {
+        "t": "22:34.33",
+        "secs": 1354.33,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "bile"
+      },
+      {
+        "t": "22:47.77",
+        "secs": 1367.77,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "22:48.60",
+        "secs": 1368.6,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "23:02.83",
+        "secs": 1382.83,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "23:12.47",
+        "secs": 1392.47,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "23:20.83",
+        "secs": 1400.83,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 25.024437
+      }
+    ],
+    "states": [
+      {
+        "t": "19:41.97",
+        "secs": 1181.97,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "20:05.07",
+        "secs": 1205.07,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "revive"
+      },
+      {
+        "t": "21:55.40",
+        "secs": 1315.4,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "22:18.47",
+        "secs": 1338.47,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "22:26.80",
+        "secs": 1346.8,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "22:29.30",
+        "secs": 1349.3,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "revive"
+      },
+      {
+        "t": "22:29.30",
+        "secs": 1349.3,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "22:39.27",
+        "secs": 1359.27,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "22:48.60",
+        "secs": 1368.6,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "thirdstrike_clear"
+      },
+      {
+        "t": "22:53.97",
+        "secs": 1373.97,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "23:01.83",
+        "secs": 1381.83,
+        "player": "A beautiful day starts with ran",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "23:04.83",
+        "secs": 1384.83,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "death"
+      },
+      {
+        "t": "23:09.57",
+        "secs": 1389.57,
+        "player": "A beautiful day starts with ran",
+        "steam": "76561198151367846",
+        "event": "death"
+      },
+      {
+        "t": "23:28.20",
+        "secs": 1408.2,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "23:04.80",
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "23:09.53",
+        "player": "A beautiful day starts with ran",
+        "steam": "76561198151367846",
+        "weapon": "hunter_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:17.00",
+        "secs": 136.99993640999998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "02:17.80",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "03:47.87",
+        "secs": 227.86660761999997,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "03:47.97",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "04:39.33",
+        "secs": 279.33327685999996,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "04:40.40",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "05:18.30",
+        "secs": 318.29994547499996,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "05:18.50",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "05:44.40",
+        "secs": 344.39994678,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "05:44.50",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "07:08.67",
+        "secs": 428.66661766,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "07:09.23",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "16:39.73",
+        "secs": 999.73331288,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "16:40.90",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "17:32.17",
+        "secs": 1052.166648835,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "17:33.73",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "17:52.27",
+        "secs": 1072.26664984,
+        "player": "A beautiful day starts with ran",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "17:52.40",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "18:18.10",
+        "secs": 1098.099984465,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "18:18.90",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "18:31.37",
+        "secs": 1111.366651795,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "18:31.63",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "19:34.37",
+        "secs": 1174.366654945,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "19:35.17"
+      },
+      {
+        "t": "19:37.80",
+        "secs": 1177.79998845,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "19:38.27",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "19:44.23",
+        "secs": 1184.2333221049998,
+        "player": "A beautiful day starts with ran",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "19:47.10",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "20:27.20",
+        "secs": 1227.19999092,
+        "player": "A beautiful day starts with ran",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "20:28.07",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "21:16.67",
+        "secs": 1276.66666006,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "21:17.37",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "21:46.60",
+        "secs": 1306.5999948899998,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "21:47.63",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "22:08.50",
+        "secs": 1328.499995985,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "22:10.77",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "22:12.30",
+        "secs": 1332.299996175,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "22:12.83",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "22:13.60",
+        "secs": 1333.5999962399999,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "22:15.93",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "22:35.63",
+        "secs": 1355.633330675,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "22:37.37",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "22:37.10",
+        "secs": 1357.099997415,
+        "player": "A beautiful day starts with ran",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "22:40.80",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "22:42.43",
+        "secs": 1362.433331015,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "22:42.57",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "22:46.07",
+        "secs": 1366.06666453,
+        "player": "A beautiful day starts with ran",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "22:55.93",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "22:59.87",
+        "secs": 1379.86666522,
+        "player": "A beautiful day starts with ran",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "23:09.57"
+      }
+    ],
+    "damage": {
+      "76561198996940409": 651,
+      "76561198151367846": 398,
+      "76561198369320985": 816,
+      "76561199757657404": 2,
+      "76561198090965362": 398
+    },
+    "revives": [
+      {
+        "t": "19:57.87",
+        "secs": 1197.86665612,
+        "rescuer": "A beautiful day starts with ran",
+        "rescuerSteam": "76561198151367846",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "end": "19:58.43",
+        "success": true
+      },
+      {
+        "t": "19:58.47",
+        "secs": 1198.4666561499998,
+        "rescuer": "A beautiful day starts with ran",
+        "rescuerSteam": "76561198151367846",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "end": "19:59.43",
+        "success": true
+      },
+      {
+        "t": "19:59.47",
+        "secs": 1199.4666562,
+        "rescuer": "A beautiful day starts with ran",
+        "rescuerSteam": "76561198151367846",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "end": "19:60.00",
+        "success": true
+      },
+      {
+        "t": "20:00.03",
+        "secs": 1200.0333228949999,
+        "rescuer": "Couchpotato533",
+        "rescuerSteam": "76561198996940409",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "end": "20:05.07",
+        "success": true
+      },
+      {
+        "t": "22:21.80",
+        "secs": 1341.79999665,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "22:26.80",
+        "success": true
+      },
+      {
+        "t": "22:24.23",
+        "secs": 1344.2333301049998,
+        "rescuer": "A beautiful day starts with ran",
+        "rescuerSteam": "76561198151367846",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "end": "22:29.30",
+        "success": true
+      },
+      {
+        "t": "23:06.10",
+        "secs": 1386.0999988649999,
+        "rescuer": "bananasparkle",
+        "rescuerSteam": "76561198369320985",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "23:06.20",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-20 12:33:30",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-123330-c9m2_lots/auto-20261220-123330-c9m2_lots.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-123330-c9m2_lots/auto-20261220-123330-c9m2_lots.dem",
+  "id": 745
+},
+{
+  "map": "c10m3_ranchhouse",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "34:45.53",
+  "siMin": 13.061406,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 18,
+      "ci": 31,
+      "tank": 27,
+      "acc": 34.83,
+      "hs": 1.42,
+      "ffGiven": 14,
+      "ffTaken": 24,
+      "alive": "34:45.53",
+      "deaths": 0,
+      "tankDmg": 81120,
+      "hitPerMin": 78.08,
+      "kills": {
+        "hunter": 15,
+        "smoker": 11,
+        "boomer": 13,
+        "charger": 9,
+        "jockey": 16,
+        "spitter": 17,
+        "si": 81,
+        "common": 773,
+        "tank": 28,
+        "total": 882
+      }
+    },
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 28,
+      "ci": 14,
+      "tank": 23,
+      "acc": 44.49,
+      "hs": 3.04,
+      "ffGiven": 24,
+      "ffTaken": 24,
+      "alive": "34:02.93",
+      "deaths": 1,
+      "tankDmg": 70392,
+      "hitPerMin": 41.66,
+      "kills": {
+        "hunter": 18,
+        "smoker": 21,
+        "boomer": 21,
+        "charger": 22,
+        "jockey": 21,
+        "spitter": 25,
+        "si": 128,
+        "common": 363,
+        "tank": 8,
+        "total": 499
+      }
+    },
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "si": 10,
+      "ci": 14,
+      "tank": 19,
+      "acc": 33.38,
+      "hs": 1.71,
+      "ffGiven": 6,
+      "ffTaken": 11,
+      "alive": "34:06.30",
+      "deaths": 1,
+      "tankDmg": 58125,
+      "hitPerMin": 38.67,
+      "kills": {
+        "hunter": 9,
+        "smoker": 9,
+        "boomer": 6,
+        "charger": 6,
+        "jockey": 9,
+        "spitter": 5,
+        "si": 44,
+        "common": 363,
+        "tank": 18,
+        "total": 425
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 44,
+      "ci": 41,
+      "tank": 31,
+      "acc": 57.64,
+      "hs": 5.6,
+      "ffGiven": 42,
+      "ffTaken": 27,
+      "alive": "34:45.53",
+      "deaths": 0,
+      "tankDmg": 93128,
+      "hitPerMin": 63.06,
+      "kills": {
+        "hunter": 49,
+        "smoker": 47,
+        "boomer": 20,
+        "charger": 26,
+        "jockey": 41,
+        "spitter": 18,
+        "si": 201,
+        "common": 1032,
+        "tank": 21,
+        "total": 1254
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      18,
+      28,
+      10,
+      44
+    ],
+    "ci": [
+      31,
+      14,
+      14,
+      41
+    ],
+    "tank": [
+      27,
+      23,
+      19,
+      31
+    ],
+    "acc": [
+      34.83,
+      44.49,
+      33.38,
+      57.64
+    ],
+    "hs": [
+      1.42,
+      3.04,
+      1.71,
+      5.6
+    ],
+    "ffGiven": [
+      14,
+      24,
+      6,
+      42
+    ],
+    "ffTaken": [
+      24,
+      24,
+      11,
+      27
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 3,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 4,
+        "p": 0,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 60,
+      "smokers": 88,
+      "hunters": 91,
+      "jockeys": 87,
+      "chargers": 63,
+      "spitters": 65,
+      "totalSI": 454,
+      "siMin": 13.061406,
+      "tanks": 75,
+      "tankMin": 2.157721,
+      "commons": 2531,
+      "ciMin": 72.815902
+    },
+    "timeAlive": {
+      "full": "34:45.53",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:36.40",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": "2:36.40"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "14:22.03",
+        "secs": 862.03,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "15:04.07",
+        "secs": 904.07,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "kit",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "22:33.37",
+        "secs": 1353.37,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 15.0,
+        "after": 83.0
+      },
+      {
+        "t": "22:57.60",
+        "secs": 1377.6,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "23:21.00",
+        "secs": 1401.0,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 8.0,
+        "after": 81.0
+      },
+      {
+        "t": "23:24.20",
+        "secs": 1404.2,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "kit",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_iHealth",
+        "before": 5.0,
+        "after": 81.0
+      },
+      {
+        "t": "27:09.37",
+        "secs": 1629.37,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "kit",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_iHealth",
+        "before": 9.0,
+        "after": 81.0
+      },
+      {
+        "t": "28:05.20",
+        "secs": 1685.2,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill"
+      },
+      {
+        "t": "28:13.20",
+        "secs": 1693.2,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "28:18.67",
+        "secs": 1698.67,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "molotov"
+      },
+      {
+        "t": "28:28.87",
+        "secs": 1708.87,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill"
+      },
+      {
+        "t": "29:15.03",
+        "secs": 1755.03,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_healthBuffer",
+        "before": 50.048874,
+        "after": 87.58553
+      },
+      {
+        "t": "29:43.10",
+        "secs": 1783.1,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_healthBuffer",
+        "before": 8.993157,
+        "after": 58.651024
+      },
+      {
+        "t": "31:47.90",
+        "secs": 1907.9,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_healthBuffer",
+        "before": 17.595308,
+        "after": 60.215057
+      },
+      {
+        "t": "32:05.57",
+        "secs": 1925.57,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "molotov"
+      },
+      {
+        "t": "32:25.80",
+        "secs": 1945.8,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "pill",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_healthBuffer",
+        "before": 2.5415444,
+        "after": 50.635384
+      },
+      {
+        "t": "33:03.43",
+        "secs": 1983.43,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "bile"
+      },
+      {
+        "t": "33:10.97",
+        "secs": 1990.97,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "bile"
+      },
+      {
+        "t": "33:31.97",
+        "secs": 2011.97,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pipebomb"
+      },
+      {
+        "t": "33:38.73",
+        "secs": 2018.73,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "33:48.53",
+        "secs": 2028.53,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 2.0,
+        "after": 80.0
+      },
+      {
+        "t": "33:50.37",
+        "secs": 2030.37,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      }
+    ],
+    "states": [
+      {
+        "t": "14:00.33",
+        "secs": 840.33,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "14:36.93",
+        "secs": 876.93,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "30:50.97",
+        "secs": 1850.97,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "30:59.27",
+        "secs": 1859.27,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "31:57.13",
+        "secs": 1917.13,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "32:14.43",
+        "secs": 1934.43,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "32:55.47",
+        "secs": 1975.47,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "33:01.70",
+        "secs": 1981.7,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "33:01.70",
+        "secs": 1981.7,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "33:23.20",
+        "secs": 2003.2,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "33:33.73",
+        "secs": 2013.73,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "33:33.73",
+        "secs": 2013.73,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "34:02.97",
+        "secs": 2042.97,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "death"
+      },
+      {
+        "t": "34:06.33",
+        "secs": 2046.33,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "death"
+      },
+      {
+        "t": "34:43.70",
+        "secs": 2083.7,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "34:45.23",
+        "secs": 2085.23,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "34:02.93",
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "weapon": "jockey_claw",
+        "headshot": false
+      },
+      {
+        "t": "34:06.30",
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "weapon": "jockey_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:48.97",
+        "secs": 228.96664050499984,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "03:49.47",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "05:36.67",
+        "secs": 336.66664588999987,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "05:37.67",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "09:01.97",
+        "secs": 541.9666561549999,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "09:04.57",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "11:54.20",
+        "secs": 714.1999980999998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "11:54.50",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "14:28.47",
+        "secs": 868.4666724799998,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "14:29.23",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "19:20.83",
+        "secs": 1160.8333537649999,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "19:22.57",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "19:23.43",
+        "secs": 1163.4333538949998,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "19:24.20",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "19:25.27",
+        "secs": 1165.2666873199998,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "19:25.57",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "19:28.97",
+        "secs": 1168.9666875049998,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "19:30.20",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "25:51.00",
+        "secs": 1551.0000399399999,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "25:53.83",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "26:55.87",
+        "secs": 1615.8667098499998,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "26:56.03",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "28:09.07",
+        "secs": 1689.0667135099998,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "jockey",
+        "end": "28:11.33",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "28:25.47",
+        "secs": 1705.4667143299998,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "jockey",
+        "end": "28:26.97",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "29:41.83",
+        "secs": 1781.8333848149998,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "29:46.43",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "30:02.67",
+        "secs": 1802.6667191899999,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "30:03.20",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "30:09.47",
+        "secs": 1809.4667195299999,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "30:11.17"
+      },
+      {
+        "t": "30:19.93",
+        "secs": 1819.9333867199998,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "30:20.40"
+      },
+      {
+        "t": "30:37.37",
+        "secs": 1837.3667209249998,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "30:39.23"
+      },
+      {
+        "t": "30:57.23",
+        "secs": 1857.2333885849998,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "jockey",
+        "end": "30:59.50",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "32:06.03",
+        "secs": 1926.0333920249998,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "32:06.40",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "32:23.63",
+        "secs": 1943.6333929049997,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "32:25.53",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "32:45.87",
+        "secs": 1965.8667273499998,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "32:46.60",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "33:03.93",
+        "secs": 1983.9333949199997,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "33:04.40",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "33:24.27",
+        "secs": 2004.2667292699998,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "33:25.50",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "33:59.57",
+        "secs": 2039.5667310349997,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "34:01.83",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "34:05.33",
+        "secs": 2045.3333979899999,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "34:06.33",
+        "rescuer": "76561198090965362"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 247,
+      "76561198996940409": 700,
+      "76561198151367846": 1159,
+      "76561198090965362": 263
+    },
+    "revives": [
+      {
+        "t": "14:22.03",
+        "secs": 862.0333388249999,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "14:25.37",
+        "success": false
+      },
+      {
+        "t": "14:27.73",
+        "secs": 867.7333391099999,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "14:27.97",
+        "success": true
+      },
+      {
+        "t": "14:31.83",
+        "secs": 871.8333393149999,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "14:36.93",
+        "success": true
+      },
+      {
+        "t": "30:54.27",
+        "secs": 1854.2667217699998,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "30:59.27",
+        "success": true
+      },
+      {
+        "t": "32:09.43",
+        "secs": 1929.433392195,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "32:14.43",
+        "success": true
+      },
+      {
+        "t": "32:56.63",
+        "secs": 1976.6333945549998,
+        "rescuer": "Ada is tryin to be better",
+        "rescuerSteam": "76561198369320985",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "33:01.70",
+        "success": true
+      },
+      {
+        "t": "33:28.73",
+        "secs": 2008.7333961599998,
+        "rescuer": "Couchpotato533",
+        "rescuerSteam": "76561198996940409",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "33:33.73",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-20 13:04:16",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-130416-c10m3_ranchhouse/auto-20261220-130416-c10m3_ranchhouse.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-130416-c10m3_ranchhouse/auto-20261220-130416-c10m3_ranchhouse.dem",
+  "id": 746
 }
 ];
 
