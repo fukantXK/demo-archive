@@ -261262,6 +261262,930 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-130416-c10m3_ranchhouse/auto-20261220-130416-c10m3_ranchhouse.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-130416-c10m3_ranchhouse/auto-20261220-130416-c10m3_ranchhouse.dem",
   "id": 746
+},
+{
+  "map": "c11m4_terminal",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "92:25.86",
+  "siMin": 16.390583,
+  "date": "2026-12-20",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "idk",
+      "steam": "76561199757657404",
+      "si": 19,
+      "ci": 26,
+      "tank": 29,
+      "acc": 55.43,
+      "hs": 5.47,
+      "ffGiven": 34,
+      "ffTaken": 34,
+      "alive": "92:15.47",
+      "deaths": 1,
+      "tankDmg": 311641,
+      "hitPerMin": 123.89,
+      "kills": {
+        "hunter": 37,
+        "smoker": 27,
+        "boomer": 19,
+        "charger": 77,
+        "jockey": 89,
+        "spitter": 35,
+        "si": 284,
+        "common": 2800,
+        "tank": 117,
+        "total": 3201
+      }
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 34,
+      "ci": 31,
+      "tank": 16,
+      "acc": 46.21,
+      "hs": 3.97,
+      "ffGiven": 25,
+      "ffTaken": 9,
+      "alive": "92:25.86",
+      "deaths": 1,
+      "tankDmg": 176608,
+      "hitPerMin": 134.55,
+      "kills": {
+        "hunter": 127,
+        "smoker": 74,
+        "boomer": 53,
+        "charger": 95,
+        "jockey": 97,
+        "spitter": 64,
+        "si": 510,
+        "common": 3309,
+        "tank": 14,
+        "total": 3833
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 13,
+      "ci": 17,
+      "tank": 33,
+      "acc": 81.07,
+      "hs": 20.23,
+      "ffGiven": 25,
+      "ffTaken": 40,
+      "alive": "92:25.86",
+      "deaths": 0,
+      "tankDmg": 359454,
+      "hitPerMin": 56.07,
+      "kills": {
+        "hunter": 22,
+        "smoker": 20,
+        "boomer": 15,
+        "charger": 59,
+        "jockey": 55,
+        "spitter": 25,
+        "si": 196,
+        "common": 1864,
+        "tank": 126,
+        "total": 2186
+      }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 35,
+      "ci": 27,
+      "tank": 22,
+      "acc": 52.53,
+      "hs": 4.35,
+      "ffGiven": 3,
+      "ffTaken": 4,
+      "alive": "92:25.86",
+      "deaths": 1,
+      "tankDmg": 243969,
+      "hitPerMin": 144.55,
+      "kills": {
+        "hunter": 76,
+        "smoker": 65,
+        "boomer": 65,
+        "charger": 68,
+        "jockey": 148,
+        "spitter": 103,
+        "si": 525,
+        "common": 2876,
+        "tank": 15,
+        "total": 3416
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      19,
+      34,
+      13,
+      35
+    ],
+    "ci": [
+      26,
+      31,
+      17,
+      27
+    ],
+    "tank": [
+      29,
+      16,
+      33,
+      22
+    ],
+    "acc": [
+      55.43,
+      46.21,
+      81.07,
+      52.53
+    ],
+    "hs": [
+      5.47,
+      3.97,
+      20.23,
+      4.35
+    ],
+    "ffGiven": [
+      34,
+      25,
+      25,
+      3
+    ],
+    "ffTaken": [
+      34,
+      9,
+      40,
+      4
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 152,
+      "smokers": 186,
+      "hunters": 262,
+      "jockeys": 389,
+      "chargers": 299,
+      "spitters": 227,
+      "totalSI": 1515,
+      "siMin": 16.390583,
+      "tanks": 272,
+      "tankMin": 2.942731,
+      "commons": 10849,
+      "ciMin": 117.373886
+    },
+    "timeAlive": {
+      "full": "92:25.86",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 4,
+      "reconnects": 1,
+      "joins": 5,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:28.40",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "9:28.07",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "21:26.00",
+          "steam": "U:1:60213360",
+          "name": "Space",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "31:44.20",
+          "steam": "U:1:60213360",
+          "name": "Space",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "35:49.53",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "49:32.00",
+          "steam": "U:1:333041428",
+          "name": "調理農務系很有趣",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "53:42.57",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "82:05.47",
+          "steam": "U:1:60213360",
+          "name": "Space",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "86:10.80",
+          "steam": "U:1:60213360",
+          "name": "Space",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "92:25.87",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "92:25.87",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "92:27.93",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "92:27.93",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "8:28.40",
+      "leave": "53:42.57"
+    },
+    {
+      "name": "調理農務系很有趣",
+      "steam": "76561198293307156",
+      "join": "9:28.07",
+      "leave": "49:32.00"
+    },
+    {
+      "name": "Space",
+      "steam": "76561198020479088",
+      "join": "21:26.00",
+      "leave": "86:10.80"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "35:49.53",
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "00:01.00",
+        "secs": 1.0,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "39:48.90",
+        "secs": 2388.9,
+        "user": "J",
+        "userSteam": "76561198617985078",
+        "item": "kit",
+        "target": "J",
+        "targetSteam": "76561198617985078",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "51:55.20",
+        "secs": 3115.2,
+        "user": "J",
+        "userSteam": "76561198617985078",
+        "item": "pipebomb"
+      },
+      {
+        "t": "57:24.93",
+        "secs": 3444.93,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "kit",
+        "target": "J",
+        "targetSteam": "76561198617985078",
+        "prop": "m_iHealth",
+        "before": 24.0,
+        "after": 84.0
+      },
+      {
+        "t": "68:21.17",
+        "secs": 4101.17,
+        "user": "idk",
+        "userSteam": "76561199757657404",
+        "item": "kit",
+        "target": "idk",
+        "targetSteam": "76561199757657404",
+        "prop": "m_iHealth",
+        "before": 4.0,
+        "after": 80.0
+      },
+      {
+        "t": "88:13.23",
+        "secs": 5293.23,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      },
+      {
+        "t": "89:16.93",
+        "secs": 5356.93,
+        "user": "idk",
+        "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "89:35.07",
+        "secs": 5375.07,
+        "user": "J",
+        "userSteam": "76561198617985078",
+        "item": "molotov"
+      },
+      {
+        "t": "89:49.93",
+        "secs": 5389.93,
+        "user": "J",
+        "userSteam": "76561198617985078",
+        "item": "pill",
+        "target": "J",
+        "targetSteam": "76561198617985078",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "91:00.33",
+        "secs": 5460.33,
+        "user": "爆刘继芬",
+        "userSteam": "76561199805488324",
+        "item": "molotov"
+      },
+      {
+        "t": "91:15.57",
+        "secs": 5475.57,
+        "user": "爆刘继芬",
+        "userSteam": "76561199805488324",
+        "item": "pill",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 79.37439
+      },
+      {
+        "t": "91:32.60",
+        "secs": 5492.6,
+        "user": "idk",
+        "userSteam": "76561199757657404",
+        "item": "pill",
+        "target": "idk",
+        "targetSteam": "76561199757657404",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 77.41935
+      }
+    ],
+    "states": [
+      {
+        "t": "39:30.47",
+        "secs": 2370.47,
+        "player": "J",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "39:42.17",
+        "secs": 2382.17,
+        "player": "J",
+        "steam": "76561198617985078",
+        "event": "revive"
+      },
+      {
+        "t": "89:19.03",
+        "secs": 5359.03,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "incap"
+      },
+      {
+        "t": "89:20.00",
+        "secs": 5360.0,
+        "player": "idk",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "89:30.70",
+        "secs": 5370.7,
+        "player": "idk",
+        "steam": "76561199757657404",
+        "event": "revive"
+      },
+      {
+        "t": "89:43.53",
+        "secs": 5383.53,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "revive"
+      },
+      {
+        "t": "91:01.70",
+        "secs": 5461.7,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "incap"
+      },
+      {
+        "t": "91:12.97",
+        "secs": 5472.97,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "revive"
+      },
+      {
+        "t": "91:12.97",
+        "secs": 5472.97,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "91:14.93",
+        "secs": 5474.93,
+        "player": "idk",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "91:23.23",
+        "secs": 5483.23,
+        "player": "idk",
+        "steam": "76561199757657404",
+        "event": "revive"
+      },
+      {
+        "t": "91:23.23",
+        "secs": 5483.23,
+        "player": "idk",
+        "steam": "76561199757657404",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "91:34.07",
+        "secs": 5494.07,
+        "player": "J",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "91:56.93",
+        "secs": 5516.93,
+        "player": "J",
+        "steam": "76561198617985078",
+        "event": "revive"
+      },
+      {
+        "t": "92:07.80",
+        "secs": 5527.8,
+        "player": "J",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "92:15.50",
+        "secs": 5535.5,
+        "player": "idk",
+        "steam": "76561199757657404",
+        "event": "death"
+      },
+      {
+        "t": "92:20.13",
+        "secs": 5540.13,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "92:25.43",
+        "secs": 5545.43,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "92:15.47",
+        "player": "idk",
+        "steam": "76561199757657404",
+        "weapon": "tank_claw",
+        "headshot": false
+      },
+      {
+        "t": "92:25.40",
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "weapon": "smoker_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "12:08.87",
+        "secs": 728.8667591500007,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "hunter",
+        "end": "12:12.27",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "27:54.97",
+        "secs": 1674.9668064550006,
+        "player": "idk",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "27:55.13",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "35:09.60",
+        "secs": 2109.6001615200007,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "35:10.60",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "35:11.37",
+        "secs": 2111.3668282750004,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "35:11.70",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "35:53.73",
+        "secs": 2153.7334970600004,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "35:54.90",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "40:22.37",
+        "secs": 2422.3668438250006,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "40:23.17",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "51:19.77",
+        "secs": 3079.7668766950005,
+        "player": "idk",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "51:20.07",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "56:23.37",
+        "secs": 3383.3668918750004,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "56:24.10",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "56:25.10",
+        "secs": 3385.1002252950007,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "56:25.60",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "59:57.47",
+        "secs": 3597.4669025800004,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "59:59.77",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "74:53.03",
+        "secs": 4493.033614025,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "74:53.90",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "74:54.90",
+        "secs": 4494.900280785,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "74:55.23",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "89:12.10",
+        "secs": 5352.100323645001,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "jockey",
+        "end": "89:18.30",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "89:13.60",
+        "secs": 5353.60032372,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "jockey",
+        "end": "89:14.00",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "89:36.87",
+        "secs": 5376.86699155,
+        "player": "idk",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "89:37.07"
+      },
+      {
+        "t": "89:43.10",
+        "secs": 5383.100325195001,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "89:44.30",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "89:45.30",
+        "secs": 5385.300325305,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "89:45.40",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "90:50.07",
+        "secs": 5450.066995210001,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "90:50.87",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "91:13.23",
+        "secs": 5473.233663035,
+        "player": "J",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "91:13.73",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "92:17.77",
+        "secs": 5537.766999595001,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "92:29.10"
+      },
+      {
+        "t": "92:20.27",
+        "secs": 5540.26699972,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "smoker",
+        "end": "92:25.43"
+      }
+    ],
+    "damage": {
+      "76561199805488324": 696,
+      "76561198617985078": 982,
+      "76561198804785099": 1,
+      "76561198999242989": 301,
+      "76561198293307156": 1,
+      "76561199757657404": 772,
+      "76561198020479088": 2,
+      "76561199472908675": 1
+    },
+    "revives": [
+      {
+        "t": "39:37.17",
+        "secs": 2377.1668415650006,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "J",
+        "targetSteam": "76561198617985078",
+        "end": "39:42.17",
+        "success": true
+      },
+      {
+        "t": "89:25.73",
+        "secs": 5365.73365766,
+        "rescuer": "J",
+        "rescuerSteam": "76561198617985078",
+        "target": "idk",
+        "targetSteam": "76561199757657404",
+        "end": "89:30.70",
+        "success": true
+      },
+      {
+        "t": "89:28.13",
+        "secs": 5368.13365778,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "end": "89:29.73",
+        "success": false
+      },
+      {
+        "t": "89:38.53",
+        "secs": 5378.533658300001,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "end": "89:43.53",
+        "success": true
+      },
+      {
+        "t": "91:07.97",
+        "secs": 5467.966996105,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "end": "91:12.97",
+        "success": true
+      },
+      {
+        "t": "91:18.17",
+        "secs": 5478.166996615,
+        "rescuer": "J",
+        "rescuerSteam": "76561198617985078",
+        "target": "idk",
+        "targetSteam": "76561199757657404",
+        "end": "91:23.23",
+        "success": true
+      },
+      {
+        "t": "91:51.90",
+        "secs": 5511.900331635001,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "J",
+        "targetSteam": "76561198617985078",
+        "end": "91:56.93",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-20 16:19:46",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-161946-c11m4_terminal/auto-20261220-161946-c11m4_terminal.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261220-161946-c11m4_terminal/auto-20261220-161946-c11m4_terminal.dem",
+  "id": 747
 }
 ];
 
