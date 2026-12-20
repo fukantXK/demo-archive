@@ -109150,8 +109150,8 @@ const DEMOS = [
   ],
   "substitution": {
     "left": [
-      "Ada is ...",
-      "BANAN I..."
+      "Ada is tryin to be better",
+      "BANAN IS A GAY"
     ],
     "joined": [
       "符炫"
@@ -109192,7 +109192,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "Ada is ...",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 0,
       "ci": 0,
@@ -109235,7 +109235,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "BANAN I...",
+      "name": "BANAN IS A GAY",
       "steam": "76561198151367846",
       "si": 0,
       "ci": 0,
@@ -147109,7 +147109,7 @@ const DEMOS = [
   "botsAlive": [],
   "substitution": {
     "left": [
-      "Ada is ..."
+      "Ada is tryin to be better"
     ],
     "joined": []
   },
@@ -147202,7 +147202,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "Ada is ...",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 26,
       "ci": 23,
@@ -155346,7 +155346,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "No_Name...",
+      "name": "No_Name_NoNa",
       "steam": "76561198411370935",
       "join": null,
       "leave": null
@@ -177417,7 +177417,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "No_Name...",
+      "name": "No_Name_NoNa",
       "steam": "76561198411370935",
       "join": null,
       "leave": null
@@ -196680,7 +196680,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "No_Name...",
+      "name": "No_Name_NoNa",
       "steam": "76561198411370935",
       "join": null,
       "leave": null
@@ -197386,7 +197386,7 @@ const DEMOS = [
   "id": 579,
   "spectators": [
     {
-      "name": "No_Name...",
+      "name": "No_Name_NoNa",
       "steam": "76561198411370935",
       "join": null,
       "leave": null
@@ -197609,7 +197609,7 @@ const DEMOS = [
   "id": 580,
   "spectators": [
     {
-      "name": "No_Name...",
+      "name": "No_Name_NoNa",
       "steam": "76561198411370935",
       "join": null,
       "leave": null
@@ -208676,7 +208676,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "(3)Ada ...",
+      "name": "(3)Ada is tryin to be better",
       "steam": "76561198281830301",
       "si": 20,
       "ci": 34,
@@ -209794,7 +209794,7 @@ const DEMOS = [
   "id": 613,
   "spectators": [
     {
-      "name": "Ada is ...",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "join": null,
       "leave": null
@@ -251090,7 +251090,7 @@ const DEMOS = [
   "substitution": {
     "left": [
       "投胎转世做ada的脚垫",
-      "Ada is ..."
+      "Ada is tryin to be better"
     ],
     "joined": []
   },
@@ -251157,7 +251157,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "Ada is ...",
+      "name": "Ada is tryin to be better",
       "steam": "76561198369320985",
       "si": 29,
       "ci": 23,
@@ -262255,7 +262255,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "远洋 ...",
+      "name": "远洋 钻石湾",
       "steam": "76561198873643294",
       "si": 13,
       "ci": 16,
@@ -263486,7 +263486,7 @@ const DEMOS = [
       "aliveFinal": "31:19.67"
     },
     {
-      "name": "远洋 ...",
+      "name": "远洋 钻石湾",
       "steam": "76561198873643294",
       "si": 19,
       "ci": 23,
