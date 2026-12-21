@@ -237,7 +237,7 @@ function showView(name, keepNav = false) {
 }
 
 /* ===================== Archive ===================== */
-const archiveState = { map: "", category: "", min: "", max: "", sort: "newest", player: "", view: "grouped", hasDownload: false };
+const archiveState = { server: "", map: "", category: "", min: "", max: "", sort: "newest", player: "", view: "grouped", hasDownload: false };
 
 function fillMapSelect() {
   for (const sel of [$("#filterMap"), $("#historyMap")]) {
@@ -260,8 +260,24 @@ function fillMapSelect() {
   }
 }
 
+function fillServerSelect() {
+  const sel = $("#filterServer");
+  if (!sel) return;
+  const prev = sel.value;
+  // 保留第一个「全部服务器」选项；服务器列表与服务器榜同一口径和顺序
+  while (sel.children.length > 1) sel.removeChild(sel.children[1]);
+  for (const s of leaderboardServers()) {
+    const o = document.createElement("option");
+    o.value = s;
+    o.textContent = s;
+    sel.appendChild(o);
+  }
+  if (prev && Array.from(sel.options).some((o) => o.value === prev)) sel.value = prev;
+}
+
 function filteredDemos() {
   let list = DEMOS.slice();
+  if (archiveState.server) list = list.filter((d) => d.server === archiveState.server);
   if (archiveState.map) list = list.filter((d) => d.map === archiveState.map);
   if (archiveState.category) list = list.filter((d) => d.category === archiveState.category);
   if (archiveState.hasDownload) list = list.filter((d) => !!d.demoUrl);
@@ -409,6 +425,10 @@ function formatDate(iso) {
 }
 
 function bindFilters() {
+  const filterServer = $("#filterServer");
+  if (filterServer) {
+    filterServer.addEventListener("change", (e) => { archiveState.server = e.target.value; renderArchive(); });
+  }
   $("#filterMap").addEventListener("change", (e) => { archiveState.map = e.target.value; renderArchive(); });
   $("#filterCategory").addEventListener("change", (e) => { archiveState.category = e.target.value; renderArchive(); });
   $("#filterHasDownload").addEventListener("change", (e) => { archiveState.hasDownload = e.target.checked; renderArchive(); });
@@ -418,6 +438,7 @@ function bindFilters() {
   $("#filterPlayer").addEventListener("input", (e) => { archiveState.player = e.target.value; renderArchive(); });
   $("#filterView").addEventListener("change", (e) => { archiveState.view = e.target.value; renderArchive(); });
   $("#filterReset").addEventListener("click", () => {
+    archiveState.server = "";
     archiveState.map = "";
     archiveState.category = "";
     archiveState.min = "";
@@ -425,6 +446,7 @@ function bindFilters() {
     archiveState.sort = "newest";
     archiveState.player = "";
     archiveState.hasDownload = false;
+    if ($("#filterServer")) $("#filterServer").value = "";
     $("#filterMap").value = "";
     $("#filterCategory").value = "";
     $("#filterMin").value = "";
@@ -1919,6 +1941,7 @@ document.addEventListener("DOMContentLoaded", () => {
   safe(initTheme, "initTheme");
   safe(initLang, "initLang");
   safe(fillMapSelect, "fillMapSelect");
+  safe(fillServerSelect, "fillServerSelect");
   safe(bindFilters, "bindFilters");
   safe(bindNav, "bindNav");
   safe(bindLeaderboardTabs, "bindLeaderboardTabs");
