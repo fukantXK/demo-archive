@@ -280677,6 +280677,734 @@ const DEMOS = [
   },
   "recorded": "2026-12-21 17:58:06",
   "id": 779
+},
+{
+  "map": "c2m1_highway",
+  "category": "full-team",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "07:22.33",
+  "siMin": 6.103993,
+  "date": "2026-12-21",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 64,
+      "ci": 30,
+      "tank": 11,
+      "acc": 50.76,
+      "hs": 5.14,
+      "ffGiven": 100,
+      "ffTaken": 0,
+      "alive": "07:22.33",
+      "deaths": 1,
+      "tankDmg": 1350,
+      "hitPerMin": 22.79,
+      "kills": {
+        "hunter": 6,
+        "smoker": 5,
+        "boomer": 5,
+        "charger": 4,
+        "jockey": 5,
+        "spitter": 4,
+        "si": 29,
+        "common": 115,
+        "tank": 0,
+        "total": 144
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 9,
+      "ci": 26,
+      "tank": 31,
+      "acc": 65.71,
+      "hs": 13.88,
+      "ffGiven": 0,
+      "ffTaken": 13,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 3623,
+      "hitPerMin": 21.84,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 4,
+        "common": 98,
+        "tank": 0,
+        "total": 102
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 16,
+      "ci": 21,
+      "tank": 35,
+      "acc": 39.22,
+      "hs": 5.67,
+      "ffGiven": 0,
+      "ffTaken": 67,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 4162,
+      "hitPerMin": 42.19,
+      "bot": true,
+      "kills": {
+        "hunter": 2,
+        "smoker": 1,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 7,
+        "common": 80,
+        "tank": 0,
+        "total": 87
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 11,
+      "ci": 23,
+      "tank": 23,
+      "acc": 63.18,
+      "hs": 12.79,
+      "ffGiven": 0,
+      "ffTaken": 20,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2663,
+      "hitPerMin": 22.11,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 5,
+        "common": 86,
+        "tank": 0,
+        "total": 91
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      64,
+      9,
+      16,
+      11
+    ],
+    "ci": [
+      30,
+      26,
+      21,
+      23
+    ],
+    "tank": [
+      11,
+      31,
+      35,
+      23
+    ],
+    "acc": [
+      50.76,
+      65.71,
+      39.22,
+      63.18
+    ],
+    "hs": [
+      5.14,
+      13.88,
+      5.67,
+      12.79
+    ],
+    "ffGiven": [
+      100,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      13,
+      67,
+      20
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 7,
+      "smokers": 6,
+      "hunters": 10,
+      "jockeys": 8,
+      "chargers": 6,
+      "spitters": 8,
+      "totalSI": 45,
+      "siMin": 6.103993,
+      "tanks": 2,
+      "tankMin": 0.271288,
+      "commons": 379,
+      "ciMin": 51.409191
+    },
+    "timeAlive": {
+      "full": "07:22.33",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "04:45.63",
+        "secs": 285.63,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      },
+      {
+        "t": "05:03.33",
+        "secs": 303.33,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "revive"
+      },
+      {
+        "t": "07:22.20",
+        "secs": 442.2,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "07:22.17",
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "weapon": "world",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:11.17",
+        "secs": 131.16665777500006,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "hunter",
+        "end": "02:16.30"
+      },
+      {
+        "t": "03:11.03",
+        "secs": 191.03332743500005,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "03:18.80"
+      },
+      {
+        "t": "03:57.87",
+        "secs": 237.86666311000005,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "04:05.50"
+      },
+      {
+        "t": "06:26.00",
+        "secs": 386.00000385000004,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "06:32.13"
+      },
+      {
+        "t": "07:04.30",
+        "secs": 424.30000576500004,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "07:10.07"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 786
+    },
+    "revives": [
+      {
+        "t": "04:48.17",
+        "secs": 288.16666562500006,
+        "rescuer": "Ellis",
+        "rescuerSteam": "",
+        "target": "調理農務系很有趣",
+        "targetSteam": "76561198293307156",
+        "end": "04:49.63",
+        "success": false
+      },
+      {
+        "t": "05:00.47",
+        "secs": 300.46666624000005,
+        "rescuer": "Coach",
+        "rescuerSteam": "",
+        "target": "調理農務系很有趣",
+        "targetSteam": "76561198293307156",
+        "end": "05:03.33",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-21 18:09:32",
+  "id": 780
+},
+{
+  "map": "c2m1_highway",
+  "category": "full-team",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "08:23.93",
+  "siMin": 4.64347,
+  "date": "2026-12-21",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 67,
+      "ci": 48,
+      "tank": 17,
+      "acc": 51.63,
+      "hs": 3.69,
+      "ffGiven": 3,
+      "ffTaken": 0,
+      "alive": "08:23.93",
+      "deaths": 1,
+      "tankDmg": 1890,
+      "hitPerMin": 28.34,
+      "kills": {
+        "hunter": 3,
+        "smoker": 4,
+        "boomer": 4,
+        "charger": 6,
+        "jockey": 5,
+        "spitter": 4,
+        "si": 26,
+        "common": 171,
+        "tank": 0,
+        "total": 197
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 18,
+      "ci": 16,
+      "tank": 28,
+      "acc": 54.07,
+      "hs": 9.77,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 3112,
+      "hitPerMin": 19.76,
+      "bot": true,
+      "kills": {
+        "hunter": 3,
+        "smoker": 2,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 7,
+        "common": 57,
+        "tank": 0,
+        "total": 64
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 10,
+      "ci": 12,
+      "tank": 37,
+      "acc": 41.13,
+      "hs": 4.44,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 4116,
+      "hitPerMin": 24.29,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 4,
+        "common": 43,
+        "tank": 0,
+        "total": 47
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 5,
+      "ci": 24,
+      "tank": 17,
+      "acc": 66.42,
+      "hs": 12.31,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1904,
+      "hitPerMin": 21.19,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 2,
+        "common": 84,
+        "tank": 0,
+        "total": 86
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      67,
+      18,
+      10,
+      5
+    ],
+    "ci": [
+      48,
+      16,
+      12,
+      24
+    ],
+    "tank": [
+      17,
+      28,
+      37,
+      17
+    ],
+    "acc": [
+      51.63,
+      54.07,
+      41.13,
+      66.42
+    ],
+    "hs": [
+      3.69,
+      9.77,
+      4.44,
+      12.31
+    ],
+    "ffGiven": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 4,
+      "smokers": 7,
+      "hunters": 7,
+      "jockeys": 8,
+      "chargers": 9,
+      "spitters": 4,
+      "totalSI": 39,
+      "siMin": 4.64347,
+      "tanks": 2,
+      "tankMin": 0.238126,
+      "commons": 355,
+      "ciMin": 42.267494
+    },
+    "timeAlive": {
+      "full": "08:23.93",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "03:45.43",
+        "secs": 225.43,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      },
+      {
+        "t": "03:52.13",
+        "secs": 232.13,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "revive"
+      },
+      {
+        "t": "08:23.40",
+        "secs": 503.4,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:42.30",
+        "secs": 222.30000258500004,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "hunter",
+        "end": "03:50.83"
+      },
+      {
+        "t": "04:18.63",
+        "secs": 258.63333773500005,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "04:22.63"
+      },
+      {
+        "t": "04:24.50",
+        "secs": 264.50000469500003,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "04:28.73"
+      },
+      {
+        "t": "04:56.57",
+        "secs": 296.566672965,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "05:13.47"
+      },
+      {
+        "t": "06:58.97",
+        "secs": 418.966679085,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "06:59.57",
+        "rescuer": "76561198293307156"
+      },
+      {
+        "t": "07:05.80",
+        "secs": 425.80001276,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "07:10.30"
+      },
+      {
+        "t": "07:37.13",
+        "secs": 457.13334766,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "hunter",
+        "end": "07:40.40"
+      },
+      {
+        "t": "08:17.20",
+        "secs": 497.20001633000004,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "hunter",
+        "end": "08:28.93"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 793
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-21 18:17:29",
+  "id": 781
 }
 ];
 
