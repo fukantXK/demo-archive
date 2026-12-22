@@ -296594,6 +296594,176 @@ const DEMOS = [
   },
   "recorded": "2026-12-22 01:06:32",
   "id": 803
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Rochelle",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:14.39",
+  "siMin": 4.012377,
+  "date": "2026-12-22",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "折柳",
+      "steam": "76561198845185867",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 56.41,
+      "hs": 8.55,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:14.39",
+      "deaths": 0,
+      "tankDmg": 382,
+      "hitPerMin": 20.37,
+      "kills": {
+        "hunter": 3,
+        "smoker": 1,
+        "boomer": 3,
+        "charger": 1,
+        "jockey": 3,
+        "spitter": 2,
+        "si": 13,
+        "common": 66,
+        "tank": 0,
+        "total": 79
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      56.41
+    ],
+    "hs": [
+      8.55
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 1,
+      "hunters": 3,
+      "jockeys": 3,
+      "chargers": 1,
+      "spitters": 2,
+      "totalSI": 13,
+      "siMin": 4.012377,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 66,
+      "ciMin": 20.370532
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:14.39"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:51.17",
+        "secs": 171.17,
+        "user": "折柳",
+        "userSteam": "76561198845185867",
+        "item": "molotov"
+      },
+      {
+        "t": "03:00.47",
+        "secs": 180.47,
+        "user": "折柳",
+        "userSteam": "76561198845185867",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "03:14.10",
+        "secs": 194.1,
+        "player": "折柳",
+        "steam": "76561198845185867",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:52.50",
+        "secs": 172.49843890499847,
+        "player": "折柳",
+        "steam": "76561198845185867",
+        "kind": "hunter",
+        "end": "02:56.90",
+        "rescuer": "76561198845185867"
+      },
+      {
+        "t": "03:00.87",
+        "secs": 180.86510598999845,
+        "player": "折柳",
+        "steam": "76561198845185867",
+        "kind": "hunter",
+        "end": "03:04.80"
+      }
+    ],
+    "damage": {
+      "76561198845185867": 114
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-22 13:25:26",
+  "id": 804
 }
 ];
 
