@@ -311437,6 +311437,290 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261223-151423-c12m5_cornfield/auto-20261223-151423-c12m5_cornfield.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261223-151423-c12m5_cornfield/auto-20261223-151423-c12m5_cornfield.dem",
   "id": 824
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "01:21.76",
+  "siMin": 2.201384,
+  "date": "2026-12-23",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Luna",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 41.67,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:21.76",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 14.68,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 3,
+        "common": 16,
+        "tank": 0,
+        "total": 19
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      41.67
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 3,
+      "siMin": 2.201384,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 16,
+      "ciMin": 11.740716
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:21.76"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:21.67",
+        "secs": 81.67,
+        "player": "Luna",
+        "steam": "76561198708233956",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:18.20",
+        "secs": 78.20005315500005,
+        "player": "Luna",
+        "steam": "76561198708233956",
+        "kind": "smoker",
+        "end": "01:25.80"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 91
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-23 16:33:35",
+  "id": 825
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "00:47.59",
+  "siMin": 1.260504,
+  "date": "2026-12-23",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Luna",
+      "steam": "76561198708233956",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 35.9,
+      "hs": 5.13,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:47.59",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 17.65,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 1,
+        "common": 11,
+        "tank": 0,
+        "total": 12
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      35.9
+    ],
+    "hs": [
+      5.13
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 1,
+      "siMin": 1.260504,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 11,
+      "ciMin": 13.865552
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:47.59"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:43.47",
+        "secs": 43.46664246000008,
+        "player": "Luna",
+        "steam": "76561198708233956",
+        "kind": "hunter",
+        "end": "00:49.63"
+      }
+    ],
+    "damage": {
+      "76561198708233956": 47
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-23 16:35:28",
+  "id": 826
 }
 ];
 
