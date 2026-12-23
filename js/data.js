@@ -309757,6 +309757,312 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261222-235054-c12m5_cornfield/auto-20261222-235054-c12m5_cornfield.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261222-235054-c12m5_cornfield/auto-20261222-235054-c12m5_cornfield.dem",
   "id": 821
+},
+{
+  "map": "c1m4_atrium",
+  "category": "full-team",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "02:46.13",
+  "siMin": 3.972725,
+  "date": "2026-12-23",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "OneMazlah",
+      "steam": "76561198251645570",
+      "si": 64,
+      "ci": 27,
+      "tank": 15,
+      "acc": 39.2,
+      "hs": 0.8,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:46.13",
+      "deaths": 1,
+      "tankDmg": 748,
+      "hitPerMin": 17.7,
+      "kills": {
+        "hunter": 1,
+        "smoker": 3,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 7,
+        "common": 20,
+        "tank": 1,
+        "total": 28
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 9,
+      "ci": 29,
+      "tank": 43,
+      "acc": 64.86,
+      "hs": 13.51,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2102,
+      "hitPerMin": 26.0,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 1,
+        "common": 22,
+        "tank": 0,
+        "total": 23
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 27,
+      "ci": 31,
+      "tank": 34,
+      "acc": 70.83,
+      "hs": 16.67,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1661,
+      "hitPerMin": 18.42,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 3,
+        "common": 23,
+        "tank": 0,
+        "total": 26
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 0,
+      "ci": 13,
+      "tank": 8,
+      "acc": 18.09,
+      "hs": 3.19,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 415,
+      "hitPerMin": 12.28,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 10,
+        "tank": 0,
+        "total": 10
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      64,
+      9,
+      27,
+      0
+    ],
+    "ci": [
+      27,
+      29,
+      31,
+      13
+    ],
+    "tank": [
+      15,
+      43,
+      34,
+      8
+    ],
+    "acc": [
+      39.2,
+      64.86,
+      70.83,
+      18.09
+    ],
+    "hs": [
+      0.8,
+      13.51,
+      16.67,
+      3.19
+    ],
+    "ffGiven": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 3,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 11,
+      "siMin": 3.972725,
+      "tanks": 1,
+      "tankMin": 0.361156,
+      "commons": 75,
+      "ciMin": 27.086763
+    },
+    "timeAlive": {
+      "full": "02:46.13",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "02:38.73",
+        "secs": 158.73,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "incap"
+      },
+      {
+        "t": "02:45.73",
+        "secs": 165.73,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "02:45.70",
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "weapon": "hunter_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:28.00",
+        "secs": 147.99947575999977,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "hunter",
+        "end": "02:45.73"
+      }
+    ],
+    "damage": {
+      "76561198251645570": 394
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-23 09:53:42",
+  "id": 822
 }
 ];
 
