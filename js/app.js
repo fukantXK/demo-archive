@@ -1156,12 +1156,24 @@ const ABILITY_META = [
   ["steady", "稳健", "平均每分钟掉血量（越少越好）", "Steady", "Average damage taken per minute (lower is better)"],
 ];
 
+// 能力基准/归一化样本：与该阵容排行榜同门槛（时长已在构建时过滤，这里再过滤场数）
+const _abilityEligibleRowsCache = new Map();
+function abilityEligibleRows(cat) {
+  const ck = cat || "all";
+  if (_abilityEligibleRowsCache.has(ck)) return _abilityEligibleRowsCache.get(ck);
+  const rows = playerIndex()
+    .map((p) => playerAbilityRaw(p.steam, cat))
+    .filter((r) => r && (r.n || 0) >= ABILITY_MIN_GAMES);
+  _abilityEligibleRowsCache.set(ck, rows);
+  return rows;
+}
+
 // 能力条实际值格式化 + 全站最大/最小值（条宽与评分用；按阵容类别分别统计）
 const _abilityMaxCache = new Map();
 function abilityMax(cat) {
   const ck = cat || "all";
   if (_abilityMaxCache.has(ck)) return _abilityMaxCache.get(ck);
-  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam, cat)).filter(Boolean);
+  const rows = abilityEligibleRows(cat);
   const max = {};
   for (const [key] of ABILITY_META) {
     const vals = rows.map((r) => r[key]).filter((v) => v != null);
@@ -1174,7 +1186,7 @@ const _abilityMinCache = new Map();
 function abilityMin(cat) {
   const ck = cat || "all";
   if (_abilityMinCache.has(ck)) return _abilityMinCache.get(ck);
-  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam, cat)).filter(Boolean);
+  const rows = abilityEligibleRows(cat);
   const min = {};
   for (const [key] of ABILITY_META) {
     const vals = rows.map((r) => r[key]).filter((v) => v != null);
@@ -1203,12 +1215,12 @@ const _abilityAvgCache = new Map();
 function abilityAvg(cat) {
   const ck = cat || "all";
   if (_abilityAvgCache.has(ck)) return _abilityAvgCache.get(ck);
-  const rows = playerIndex().map((p) => playerAbilityRaw(p.steam, cat)).filter(Boolean);
+  const rows = abilityEligibleRows(cat);
   const avg = {};
   for (const [key] of ABILITY_META) {
     // 无该能力数据的玩家（如稳健无伤血数据 → null）不参与平均，避免占位值污染
     const vals = rows.map((r) => r[key]).filter((v) => v != null);
-    avg[key] = vals.length ? vals.reduce((s, v) => s + v, 0) / vals.length : 0;
+    avg[key] = vals.length ? vals.reduce((s, v) => s + v, 0) / vals.length : null;
   }
   _abilityAvgCache.set(ck, avg);
   return avg;
@@ -1348,7 +1360,7 @@ function renderAbilityDetail(key) {
 
   let html = `<h1 class="page-title">${esc(label)} ${L("排行榜", "Ranking")} · ${esc(catLabel(cat))}</h1>`;
   html += `<div class="lb-tabs" id="abilityDetailTabs">${abilityCatTabsHtml()}</div>`;
-  html += `<p class="page-desc">${esc(desc)}　${esc(L(`${catLabel(cat)}类别共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据；按该类别生涯平均，${reverse ? "越低越好" : "越高越好"}）。全站平均：`, `${valid.length} ranked players in ${catLabel(cat)} (${ABILITY_MIN_GAMES}+ games with data; category average, ${reverse ? "lower is better" : "higher is better"}). Site average: `))}<b>${esc(fmtAbility(key, avgVal))}</b></p>`;
+  html += `<p class="page-desc">${esc(desc)}　${esc(L(`${catLabel(cat)}类别共 ${valid.length} 位玩家上榜（≥${ABILITY_MIN_GAMES} 场有数据；按该类别生涯平均，${reverse ? "越低越好" : "越高越好"}）。达标玩家平均：`, `${valid.length} ranked players in ${catLabel(cat)} (${ABILITY_MIN_GAMES}+ games with data; category average, ${reverse ? "lower is better" : "higher is better"}). Qualified average: `))}<b>${esc(fmtAbility(key, avgVal))}</b></p>`;
   if (!valid.length) {
     html += `<div class="panel empty-state">${L(`该类别暂无至少 ${ABILITY_MIN_GAMES} 场达标记录的玩家`, `No players with at least ${ABILITY_MIN_GAMES} qualified games in this category`)}</div>`;
     box.innerHTML = html;
@@ -1537,13 +1549,14 @@ function playerStatsHtml(steam64, recs, cat) {
   const abCount = ab ? (ab.n || 0) : 0;
   const thresholdText = releaseThresholdSummary();
   const qualifyNote = L(
-    `能力数据仅统计达到发布时长门槛的场次${thresholdText ? `（${thresholdText}）` : ""}；下方详细数据 / 事件统计仍统计全部场次。当前阵容：达标 ${abCount} 场 / 全部 ${use.length} 场。`,
-    `Ability data counts only rounds above the release duration threshold${thresholdText ? ` (${thresholdText})` : ""}; detailed stats / events below still cover all rounds. This category: ${abCount} qualified / ${use.length} total.`
+    `能力数据仅统计达到发布时长门槛的场次${thresholdText ? `（${thresholdText}）` : ""}；全站平均与 0-100 归一化只使用该阵容 ≥${ABILITY_MIN_GAMES} 场达标玩家${abCount < ABILITY_MIN_GAMES ? `（你当前达标 ${abCount} 场，未达上榜门槛，能力分供参考）` : ""}；下方详细数据 / 事件统计仍统计全部场次。当前阵容：达标 ${abCount} 场 / 全部 ${use.length} 场。`,
+    `Ability data counts only rounds above the release duration threshold${thresholdText ? ` (${thresholdText})` : ""}; site averages and 0-100 normalization only use players with at least ${ABILITY_MIN_GAMES} qualified games in this category${abCount < ABILITY_MIN_GAMES ? ` (you have ${abCount}, below the ranking threshold; scores are for reference only)` : ""}; detailed stats / events below still cover all rounds. This category: ${abCount} qualified / ${use.length} total.`
   );
   html += `<p class="muted" style="margin:8px 0 12px">${esc(qualifyNote)}</p>`;
   const max = abilityMax(cat);
   const min = abilityMin(cat);
   const avgs = abilityAvg(cat);
+  const eligibleCount = abilityEligibleRows(cat).length;
   // 以全站最好玩家为基准的 min-max 映射（稳健反向）
   const toRatio = (key, v) => {
     if (v == null) return 0;
@@ -1553,6 +1566,7 @@ function playerStatsHtml(steam64, recs, cat) {
     return Math.max(0, Math.min(100, r));
   };
   if (abCount > 0) {
+  if (eligibleCount >= 2) {
   html += `<div class="panel"><h3>${L("能力（实际数据，仅达标场次）", "Abilities (raw values, qualified rounds only)")}</h3><div class="ability-list">`;
   for (const [key, zhLabel, zhDesc, enLabel, enDesc] of ABILITY_META) {
     const label = L(zhLabel, enLabel), desc = L(zhDesc, enDesc);
@@ -1560,14 +1574,27 @@ function playerStatsHtml(steam64, recs, cat) {
     const ratio = toRatio(key, v);
     const avg = avgs[key] || 0;
     const avgRatio = toRatio(key, avg);
-    html += `<div class="ability-row" title="${esc(desc)} ${L("全站平均", "Site average")}：${esc(fmtAbility(key, avg))}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${ratio}%"></div><i class="ability-avg" style="left:${avgRatio}%"></i></div><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
+    html += `<div class="ability-row" title="${esc(desc)} ${L("达标玩家平均", "Qualified-player average")}：${esc(fmtAbility(key, avg))}"><span class="a-label">${esc(label)}</span><div class="ability-bar"><div style="width:${ratio}%"></div><i class="ability-avg" style="left:${avgRatio}%"></i></div><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
   }
-  html += `</div><div class="ability-legend">${L("竖线 = 全站玩家平均值（对照标准）", "White line = site average (reference)")}</div></div>`;
+  html += `</div><div class="ability-legend">${L(`竖线 = 该阵容 ≥${ABILITY_MIN_GAMES} 场达标玩家的平均值（对照标准）`, `White line = average of players with ${ABILITY_MIN_GAMES}+ qualified games in this category (reference)`)}</div></div>`;
 
   // 能力雷达图（参考对战资料五边形/多边形）
-  html += `<div class="panel"><h3>${L("能力雷达图", "Ability radar")}</h3><div class="radar-wrap">${abilityRadarSvg(steam64, cat)}</div><div class="ability-legend">${L("各轴 0-100 分（以全站最好玩家为基准）", "Each axis 0–100 (best player on this site = 100)")}</div></div>`;
+  html += `<div class="panel"><h3>${L("能力雷达图", "Ability radar")}</h3><div class="radar-wrap">${abilityRadarSvg(steam64, cat)}</div><div class="ability-legend">${L(`各轴 0-100 分（该阵容 ≥${ABILITY_MIN_GAMES} 场达标玩家中最好 = 100）`, `Each axis 0–100 (best player with ${ABILITY_MIN_GAMES}+ qualified games in this category = 100)`)}</div></div>`;
   // 能力卡片（参考统计卡：图标 + 名称 + 分数/100）
   html += `<div class="panel"><h3>${L("能力卡片（0-100 分）", "Ability cards (0–100)")}</h3>${abilityCardsHtml(steam64, cat)}</div>`;
+  } else {
+    html += `<div class="panel"><h3>${L("能力（原始数据，仅达标场次）", "Abilities (raw values, qualified rounds only)")}</h3><div class="ability-list">`;
+    for (const [key, zhLabel, zhDesc, enLabel, enDesc] of ABILITY_META) {
+      const label = L(zhLabel, enLabel), desc = L(zhDesc, enDesc);
+      const v = ab ? ab[key] : null;
+      html += `<div class="ability-row" style="justify-content:space-between" title="${esc(desc)}"><span class="a-label" style="width:auto">${esc(label)}</span><span class="a-val">${esc(fmtAbility(key, v))}</span></div>`;
+    }
+    const notEnough = L(
+      `该阵容达到 ≥${ABILITY_MIN_GAMES} 场门槛的玩家只有 ${eligibleCount} 位，不足以生成有意义的 0-100 归一化基准（至少需要 2 位），因此暂不显示能力分和雷达图；上方为原始能力值。`,
+      `Only ${eligibleCount} player(s) in this category meet the ${ABILITY_MIN_GAMES}+ qualified-games threshold, not enough for a meaningful 0-100 normalization baseline (at least 2 are needed), so ability scores and the radar are hidden; raw values are shown above.`
+    );
+    html += `</div><p class="muted" style="margin-top:10px">${esc(notEnough)}</p></div>`;
+  }
   } else {
     html += `<div class="panel empty-state">${L("该阵容暂无达到时长门槛的场次，能力数据不统计；下方详细数据仍按全部场次统计。", "No qualified rounds in this category — ability data is not counted. Detailed stats below still cover all rounds.")}</div>`;
   }
