@@ -336692,6 +336692,4379 @@ const DEMOS = [
   },
   "recorded": "2026-12-24 22:50:55",
   "id": 871
+},
+{
+  "map": "c8m4_interior",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "Friendship Club",
+  "time": "01:00.43",
+  "siMin": 5.956976,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "si": 0,
+      "ci": 28,
+      "tank": 35,
+      "acc": 58.43,
+      "hs": 5.62,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:00.43",
+      "deaths": 0,
+      "tankDmg": 1417,
+      "hitPerMin": 51.63,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 21,
+        "tank": 0,
+        "total": 21
+      }
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 0,
+      "ci": 32,
+      "tank": 35,
+      "acc": 55.1,
+      "hs": 1.02,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:00.43",
+      "deaths": 0,
+      "tankDmg": 1394,
+      "hitPerMin": 53.61,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 24,
+        "tank": 1,
+        "total": 25
+      }
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "si": 17,
+      "ci": 21,
+      "tank": 30,
+      "acc": 54.29,
+      "hs": 5.71,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:00.43",
+      "deaths": 0,
+      "tankDmg": 1189,
+      "hitPerMin": 37.73,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 1,
+        "common": 16,
+        "tank": 0,
+        "total": 17
+      }
+    },
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "si": 83,
+      "ci": 19,
+      "tank": 0,
+      "acc": 54.55,
+      "hs": 6.82,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:00.43",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 23.83,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 5,
+        "common": 14,
+        "tank": 0,
+        "total": 19
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      0,
+      0,
+      17,
+      83
+    ],
+    "ci": [
+      28,
+      32,
+      21,
+      19
+    ],
+    "tank": [
+      35,
+      35,
+      30,
+      0
+    ],
+    "acc": [
+      58.43,
+      55.1,
+      54.29,
+      54.55
+    ],
+    "hs": [
+      5.62,
+      1.02,
+      5.71,
+      6.82
+    ],
+    "ffGiven": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 2,
+      "totalSI": 6,
+      "siMin": 5.956976,
+      "tanks": 1,
+      "tankMin": 0.992829,
+      "commons": 75,
+      "ciMin": 74.462211
+    },
+    "timeAlive": {
+      "full": "01:00.43",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:57.20",
+        "secs": 57.200000505,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "jockey",
+        "end": "01:02.47"
+      }
+    ],
+    "damage": {
+      "76561198298190742": 81
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 22:39:47",
+  "id": 872
+},
+{
+  "map": "c8m4_interior",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "Friendship Club",
+  "time": "92:52.96",
+  "siMin": 20.014472,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "海源Ockun",
+      "steam": "76561198304848542",
+      "si": 34,
+      "ci": 26,
+      "tank": 26,
+      "acc": 53.02,
+      "hs": 6.96,
+      "ffGiven": 92,
+      "ffTaken": 20,
+      "alive": "92:06.40",
+      "deaths": 1,
+      "tankDmg": 295480,
+      "hitPerMin": 118.56,
+      "kills": {
+        "hunter": 80,
+        "smoker": 170,
+        "boomer": 57,
+        "charger": 144,
+        "jockey": 109,
+        "spitter": 68,
+        "si": 628,
+        "common": 3665,
+        "tank": 90,
+        "total": 4383
+      }
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 24,
+      "ci": 24,
+      "tank": 25,
+      "acc": 48.3,
+      "hs": 3.89,
+      "ffGiven": 38,
+      "ffTaken": 25,
+      "alive": "92:52.96",
+      "deaths": 0,
+      "tankDmg": 278896,
+      "hitPerMin": 111.8,
+      "kills": {
+        "hunter": 105,
+        "smoker": 49,
+        "boomer": 55,
+        "charger": 81,
+        "jockey": 108,
+        "spitter": 44,
+        "si": 442,
+        "common": 3372,
+        "tank": 64,
+        "total": 3878
+      },
+      "reconnect": "43:49.77"
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "si": 24,
+      "ci": 26,
+      "tank": 26,
+      "acc": 47.98,
+      "hs": 5.09,
+      "ffGiven": 45,
+      "ffTaken": 50,
+      "alive": "92:52.96",
+      "deaths": 1,
+      "tankDmg": 294548,
+      "hitPerMin": 113.15,
+      "kills": {
+        "hunter": 83,
+        "smoker": 100,
+        "boomer": 55,
+        "charger": 81,
+        "jockey": 86,
+        "spitter": 47,
+        "si": 452,
+        "common": 3615,
+        "tank": 47,
+        "total": 4114
+      }
+    },
+    {
+      "name": "Phoenix",
+      "steam": "76561198298190742",
+      "si": 18,
+      "ci": 24,
+      "tank": 23,
+      "acc": 67.81,
+      "hs": 16.38,
+      "ffGiven": 19,
+      "ffTaken": 99,
+      "alive": "26:36.10",
+      "deaths": 2,
+      "tankDmg": 265105,
+      "hitPerMin": 74.92,
+      "kills": {
+        "hunter": 68,
+        "smoker": 55,
+        "boomer": 51,
+        "charger": 57,
+        "jockey": 45,
+        "spitter": 61,
+        "si": 337,
+        "common": 3354,
+        "tank": 82,
+        "total": 3773
+      },
+      "aliveFinal": "92:48.27"
+    }
+  ],
+  "stats": {
+    "si": [
+      34,
+      24,
+      24,
+      18
+    ],
+    "ci": [
+      26,
+      24,
+      26,
+      24
+    ],
+    "tank": [
+      26,
+      25,
+      26,
+      23
+    ],
+    "acc": [
+      53.02,
+      48.3,
+      47.98,
+      67.81
+    ],
+    "hs": [
+      6.96,
+      3.89,
+      5.09,
+      16.38
+    ],
+    "ffGiven": [
+      92,
+      38,
+      45,
+      19
+    ],
+    "ffTaken": [
+      20,
+      25,
+      50,
+      99
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 2
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 4,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 3,
+        "pills": 16,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 2
+      }
+    ],
+    "throwables": [
+      {
+        "m": 4,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 7
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 7
+      },
+      {
+        "m": 5,
+        "p": 0,
+        "b": 72
+      }
+    ],
+    "teamKills": {
+      "boomers": 218,
+      "smokers": 374,
+      "hunters": 336,
+      "jockeys": 348,
+      "chargers": 363,
+      "spitters": 220,
+      "totalSI": 1859,
+      "siMin": 20.014472,
+      "tanks": 283,
+      "tankMin": 3.04685,
+      "commons": 14006,
+      "ciMin": 150.792205
+    },
+    "timeAlive": {
+      "full": "92:52.96",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 3,
+      "reconnects": 0,
+      "joins": 3,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "10:10.40",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "26:19.37",
+          "steam": "U:1:774966052",
+          "name": "夜晚的星空",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "30:02.20",
+          "steam": "U:1:774966052",
+          "name": "夜晚的星空",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "43:47.23",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "43:48.97",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "43:49.77",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "47:08.73",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "10:10.40",
+      "leave": "47:08.73"
+    },
+    {
+      "name": "夜晚的星空",
+      "steam": "76561198735231780",
+      "join": "26:19.37",
+      "leave": "30:02.20"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "13:02.70",
+        "secs": 782.7,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "molotov"
+      },
+      {
+        "t": "13:31.77",
+        "secs": 811.77,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "15:45.37",
+        "secs": 945.37,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "17:14.87",
+        "secs": 1034.87,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "18:59.23",
+        "secs": 1139.23,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "19:14.93",
+        "secs": 1154.93,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "molotov"
+      },
+      {
+        "t": "19:34.73",
+        "secs": 1174.73,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 76.44183
+      },
+      {
+        "t": "20:05.77",
+        "secs": 1205.77,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "20:36.67",
+        "secs": 1236.67,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "kit",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "prop": "m_iHealth",
+        "before": 4.0,
+        "after": 80.0
+      },
+      {
+        "t": "20:45.23",
+        "secs": 1245.23,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "20:53.43",
+        "secs": 1253.43,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 45.5523,
+        "after": 86.21701
+      },
+      {
+        "t": "21:34.70",
+        "secs": 1294.7,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "22:09.93",
+        "secs": 1329.93,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "23:01.97",
+        "secs": 1381.97,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "23:42.80",
+        "secs": 1422.8,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "adrenaline"
+      },
+      {
+        "t": "23:44.20",
+        "secs": 1424.2,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "24:05.67",
+        "secs": 1445.67,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "24:36.20",
+        "secs": 1476.2,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 41.25122,
+        "after": 84.06647
+      },
+      {
+        "t": "25:18.83",
+        "secs": 1518.83,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "26:07.33",
+        "secs": 1567.33,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "26:27.57",
+        "secs": 1587.57,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "molotov"
+      },
+      {
+        "t": "26:30.30",
+        "secs": 1590.3,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "adrenaline"
+      },
+      {
+        "t": "26:51.53",
+        "secs": 1611.53,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "bile"
+      },
+      {
+        "t": "26:53.90",
+        "secs": 1613.9,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "adrenaline"
+      },
+      {
+        "t": "27:13.60",
+        "secs": 1633.6,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "bile"
+      },
+      {
+        "t": "27:32.33",
+        "secs": 1652.33,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "bile"
+      },
+      {
+        "t": "27:39.90",
+        "secs": 1659.9,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "molotov"
+      },
+      {
+        "t": "27:42.17",
+        "secs": 1662.17,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "bile"
+      },
+      {
+        "t": "27:48.97",
+        "secs": 1668.97,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "pill"
+      },
+      {
+        "t": "28:07.40",
+        "secs": 1687.4,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "molotov"
+      },
+      {
+        "t": "28:09.70",
+        "secs": 1689.7,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "pipebomb"
+      },
+      {
+        "t": "28:16.30",
+        "secs": 1696.3,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "bile"
+      },
+      {
+        "t": "28:39.07",
+        "secs": 1719.07,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "bile"
+      },
+      {
+        "t": "28:53.50",
+        "secs": 1733.5,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 4.8875856,
+        "after": 53.372437
+      },
+      {
+        "t": "29:21.90",
+        "secs": 1761.9,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 44.965786,
+        "after": 93.64614
+      },
+      {
+        "t": "29:34.17",
+        "secs": 1774.17,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "29:50.47",
+        "secs": 1790.47,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "kit",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "30:38.30",
+        "secs": 1838.3,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "32:44.80",
+        "secs": 1964.8,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "kit",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "33:56.13",
+        "secs": 2036.13,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "35:15.90",
+        "secs": 2115.9,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "35:48.27",
+        "secs": 2148.27,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "37:17.10",
+        "secs": 2237.1,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "38:18.13",
+        "secs": 2298.13,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "molotov"
+      },
+      {
+        "t": "38:20.57",
+        "secs": 2300.57,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "molotov"
+      },
+      {
+        "t": "41:07.37",
+        "secs": 2467.37,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "42:29.97",
+        "secs": 2549.97,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "42:59.20",
+        "secs": 2579.2,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "43:41.37",
+        "secs": 2621.37,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "46:35.87",
+        "secs": 2795.87,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "kit",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_iHealth",
+        "before": 12.0,
+        "after": 82.0
+      },
+      {
+        "t": "46:47.23",
+        "secs": 2807.23,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "48:44.60",
+        "secs": 2924.6,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "49:16.83",
+        "secs": 2956.83,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "molotov"
+      },
+      {
+        "t": "49:43.93",
+        "secs": 2983.93,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "49:48.37",
+        "secs": 2988.37,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "molotov"
+      },
+      {
+        "t": "49:51.90",
+        "secs": 2991.9,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "pill",
+        "target": "海源Ockun",
+        "targetSteam": "76561198304848542",
+        "prop": "m_healthBuffer",
+        "before": 14.076246,
+        "after": 50.048874
+      },
+      {
+        "t": "50:12.77",
+        "secs": 3012.77,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "kit",
+        "target": "无云",
+        "targetSteam": "76561199472908675",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "50:17.80",
+        "secs": 3017.8,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "kit",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "51:00.30",
+        "secs": 3060.3,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "51:51.63",
+        "secs": 3111.63,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "52:48.47",
+        "secs": 3168.47,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "52:57.87",
+        "secs": 3177.87,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "bile"
+      },
+      {
+        "t": "54:02.43",
+        "secs": 3242.43,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "kit",
+        "target": "海源Ockun",
+        "targetSteam": "76561198304848542",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "54:29.20",
+        "secs": 3269.2,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "57:59.13",
+        "secs": 3479.13,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "59:27.27",
+        "secs": 3567.27,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "59:54.33",
+        "secs": 3594.33,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "60:19.97",
+        "secs": 3619.97,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "60:36.00",
+        "secs": 3636.0,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "60:54.57",
+        "secs": 3654.57,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 28.934505,
+        "after": 77.810356
+      },
+      {
+        "t": "61:34.70",
+        "secs": 3694.7,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "62:11.07",
+        "secs": 3731.07,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "62:25.17",
+        "secs": 3745.17,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "62:32.07",
+        "secs": 3752.07,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 18.96383,
+        "after": 64.320625
+      },
+      {
+        "t": "63:17.80",
+        "secs": 3797.8,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "molotov"
+      },
+      {
+        "t": "63:32.77",
+        "secs": 3812.77,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "kit",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "prop": "m_iHealth",
+        "before": 3.0,
+        "after": 80.0
+      },
+      {
+        "t": "63:48.93",
+        "secs": 3828.93,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 43.010754,
+        "after": 89.73607
+      },
+      {
+        "t": "63:58.30",
+        "secs": 3838.3,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "64:50.03",
+        "secs": 3890.03,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "65:44.73",
+        "secs": 3944.73,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "65:47.43",
+        "secs": 3947.43,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "adrenaline"
+      },
+      {
+        "t": "66:29.03",
+        "secs": 3989.03,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "66:59.70",
+        "secs": 4019.7,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "67:52.63",
+        "secs": 4072.63,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 38.51417,
+        "after": 83.870964
+      },
+      {
+        "t": "68:33.83",
+        "secs": 4113.83,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "69:19.73",
+        "secs": 4159.73,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "69:40.43",
+        "secs": 4180.43,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "molotov"
+      },
+      {
+        "t": "69:43.80",
+        "secs": 4183.8,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "70:20.40",
+        "secs": 4220.4,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "70:35.93",
+        "secs": 4235.93,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 23.655914,
+        "after": 64.71163
+      },
+      {
+        "t": "72:05.43",
+        "secs": 4325.43,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "72:14.53",
+        "secs": 4334.53,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 28.347996,
+        "after": 76.05083
+      },
+      {
+        "t": "72:39.17",
+        "secs": 4359.17,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "73:26.33",
+        "secs": 4406.33,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "73:52.40",
+        "secs": 4432.4,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 44.379276,
+        "after": 89.73607
+      },
+      {
+        "t": "74:23.37",
+        "secs": 4463.37,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "75:09.43",
+        "secs": 4509.43,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "75:28.73",
+        "secs": 4528.73,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "bile"
+      },
+      {
+        "t": "75:44.30",
+        "secs": 4544.3,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "bile"
+      },
+      {
+        "t": "75:54.83",
+        "secs": 4554.83,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "76:07.23",
+        "secs": 4567.23,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "kit",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "78:00.27",
+        "secs": 4680.27,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "78:49.63",
+        "secs": 4729.63,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "79:43.30",
+        "secs": 4783.3,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "80:47.27",
+        "secs": 4847.27,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "82:16.33",
+        "secs": 4936.33,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "83:01.97",
+        "secs": 4981.97,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "83:22.53",
+        "secs": 5002.53,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "83:22.87",
+        "secs": 5002.87,
+        "user": "海源Ockun",
+        "userSteam": "76561198304848542",
+        "item": "pill",
+        "target": "海源Ockun",
+        "targetSteam": "76561198304848542",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "84:04.87",
+        "secs": 5044.87,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "84:45.67",
+        "secs": 5085.67,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "85:47.83",
+        "secs": 5147.83,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "86:10.63",
+        "secs": 5170.63,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "86:55.13",
+        "secs": 5215.13,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "87:22.67",
+        "secs": 5242.67,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "88:01.87",
+        "secs": 5281.87,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "88:27.27",
+        "secs": 5307.27,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "88:34.83",
+        "secs": 5314.83,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "bile"
+      },
+      {
+        "t": "88:39.43",
+        "secs": 5319.43,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "89:07.43",
+        "secs": 5347.43,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "89:57.33",
+        "secs": 5397.33,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 28.934505,
+        "after": 69.01271
+      },
+      {
+        "t": "90:12.37",
+        "secs": 5412.37,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "90:37.43",
+        "secs": 5437.43,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "90:54.47",
+        "secs": 5454.47,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "91:12.83",
+        "secs": 5472.83,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "bile"
+      },
+      {
+        "t": "91:30.23",
+        "secs": 5490.23,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "bile"
+      },
+      {
+        "t": "92:22.63",
+        "secs": 5542.63,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "bile"
+      },
+      {
+        "t": "92:24.77",
+        "secs": 5544.77,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "bile"
+      },
+      {
+        "t": "92:28.40",
+        "secs": 5548.4,
+        "user": "Phoenix",
+        "userSteam": "76561198298190742",
+        "item": "pill",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "prop": "m_healthBuffer",
+        "before": 17.986315,
+        "after": 63.92962
+      }
+    ],
+    "states": [
+      {
+        "t": "19:09.07",
+        "secs": 1149.07,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "incap"
+      },
+      {
+        "t": "19:21.83",
+        "secs": 1161.83,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "revive"
+      },
+      {
+        "t": "26:22.80",
+        "secs": 1582.8,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "incap"
+      },
+      {
+        "t": "26:36.13",
+        "secs": 1596.13,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "death"
+      },
+      {
+        "t": "28:17.00",
+        "secs": 1697.0,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "respawn"
+      },
+      {
+        "t": "28:35.57",
+        "secs": 1715.57,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "incap"
+      },
+      {
+        "t": "28:43.63",
+        "secs": 1723.63,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "revive"
+      },
+      {
+        "t": "48:57.97",
+        "secs": 2937.97,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "incap"
+      },
+      {
+        "t": "49:17.17",
+        "secs": 2957.17,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "revive"
+      },
+      {
+        "t": "49:33.13",
+        "secs": 2973.13,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "incap"
+      },
+      {
+        "t": "50:07.40",
+        "secs": 3007.4,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "revive"
+      },
+      {
+        "t": "52:47.63",
+        "secs": 3167.63,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "event": "incap"
+      },
+      {
+        "t": "53:00.90",
+        "secs": 3180.9,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "event": "revive"
+      },
+      {
+        "t": "75:32.73",
+        "secs": 4532.73,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "incap"
+      },
+      {
+        "t": "75:41.57",
+        "secs": 4541.57,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "revive"
+      },
+      {
+        "t": "88:27.30",
+        "secs": 5307.3,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "event": "incap"
+      },
+      {
+        "t": "89:13.57",
+        "secs": 5353.57,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "event": "revive"
+      },
+      {
+        "t": "90:53.00",
+        "secs": 5453.0,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "event": "incap"
+      },
+      {
+        "t": "91:17.57",
+        "secs": 5477.57,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "event": "revive"
+      },
+      {
+        "t": "91:17.57",
+        "secs": 5477.57,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "91:28.23",
+        "secs": 5488.23,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "incap"
+      },
+      {
+        "t": "91:43.90",
+        "secs": 5503.9,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "revive"
+      },
+      {
+        "t": "91:57.63",
+        "secs": 5517.63,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "incap"
+      },
+      {
+        "t": "92:05.23",
+        "secs": 5525.23,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "revive"
+      },
+      {
+        "t": "92:06.43",
+        "secs": 5526.43,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "event": "death"
+      },
+      {
+        "t": "92:25.03",
+        "secs": 5545.03,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "incap"
+      },
+      {
+        "t": "92:32.83",
+        "secs": 5552.83,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "revive"
+      },
+      {
+        "t": "92:39.43",
+        "secs": 5559.43,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "incap"
+      },
+      {
+        "t": "92:46.43",
+        "secs": 5566.43,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "incap"
+      },
+      {
+        "t": "92:48.30",
+        "secs": 5568.3,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "event": "death"
+      },
+      {
+        "t": "92:52.30",
+        "secs": 5572.3,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "26:36.10",
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "92:06.40",
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "weapon": "insect_swarm",
+        "headshot": false
+      },
+      {
+        "t": "92:48.27",
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [
+      {
+        "t": "43:49.00",
+        "ent": 6,
+        "owner": "无云",
+        "ownerSteam": "76561199472908675",
+        "takeover": true
+      },
+      {
+        "t": "43:49.80",
+        "ent": 6,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "13:28.67",
+        "secs": 808.666761785,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "13:33.73",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "13:34.50",
+        "secs": 814.50009541,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "jockey",
+        "end": "13:35.90",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "16:01.93",
+        "secs": 961.933436115,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "charger",
+        "end": "16:02.13",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "19:03.60",
+        "secs": 1143.600111865,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "charger",
+        "end": "19:03.80",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "20:15.37",
+        "secs": 1215.36678212,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "20:16.27",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "20:18.07",
+        "secs": 1218.066782255,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "jockey",
+        "end": "20:19.40",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "21:55.97",
+        "secs": 1315.96678715,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "21:56.80",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "22:39.93",
+        "secs": 1359.933456015,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "jockey",
+        "end": "22:41.43",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "22:46.77",
+        "secs": 1366.76678969,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "22:47.37",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "24:43.53",
+        "secs": 1483.533462195,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "24:43.73",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "24:54.60",
+        "secs": 1494.600129415,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "24:55.90",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "25:53.13",
+        "secs": 1553.133465675,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "charger",
+        "end": "25:53.80",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "26:18.57",
+        "secs": 1578.56680028,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "26:19.40",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "26:22.17",
+        "secs": 1582.1668004599999,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "jockey",
+        "end": "26:22.80",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "26:30.23",
+        "secs": 1590.2334675299999,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "smoker",
+        "end": "26:31.30",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "27:04.87",
+        "secs": 1624.866802595,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "jockey",
+        "end": "27:06.10",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "27:44.60",
+        "secs": 1664.600137915,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "jockey",
+        "end": "27:45.57",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "27:49.73",
+        "secs": 1669.733471505,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "jockey",
+        "end": "27:50.57",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "28:10.63",
+        "secs": 1690.63347255,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "smoker",
+        "end": "28:12.03",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "29:25.33",
+        "secs": 1765.333476285,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "smoker",
+        "end": "29:25.83",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "36:12.90",
+        "secs": 2172.90016333,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "36:13.27",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "38:54.73",
+        "secs": 2334.733504755,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "jockey",
+        "end": "38:56.00",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "38:58.80",
+        "secs": 2338.800171625,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "jockey",
+        "end": "38:59.53",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "45:58.33",
+        "secs": 2758.333525935,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "smoker",
+        "end": "45:58.63",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "46:14.63",
+        "secs": 2774.63352675,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "46:15.47",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "46:15.67",
+        "secs": 2775.6668601349998,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "charger",
+        "end": "46:16.10",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "50:02.10",
+        "secs": 3002.10020479,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "50:02.43",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "50:51.20",
+        "secs": 3051.200207245,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "50:51.40",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "52:55.33",
+        "secs": 3175.3335467849997,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "52:55.50",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "52:58.43",
+        "secs": 3178.43354694,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "jockey",
+        "end": "52:59.13",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "55:23.07",
+        "secs": 3323.066887505,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "55:23.60",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "56:19.17",
+        "secs": 3379.16689031,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "smoker",
+        "end": "56:19.47",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "60:41.07",
+        "secs": 3641.0669034049997,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "charger",
+        "end": "60:41.30",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "61:12.00",
+        "secs": 3672.000238285,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "61:12.27",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "63:25.93",
+        "secs": 3805.933578315,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "63:26.03",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "64:36.43",
+        "secs": 3876.43358184,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "smoker",
+        "end": "64:36.80",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "69:27.53",
+        "secs": 4167.533596395,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "jockey",
+        "end": "69:28.23",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "69:33.73",
+        "secs": 4173.733596705,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "69:34.47",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "69:37.03",
+        "secs": 4177.03359687,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "69:38.00",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "69:57.00",
+        "secs": 4197.000264535,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "69:58.73",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "75:29.67",
+        "secs": 4529.6669478349995,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "75:31.73",
+        "rescuer": "76561198298190742"
+      },
+      {
+        "t": "75:49.23",
+        "secs": 4549.23361548,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "charger",
+        "end": "75:49.50",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "78:58.30",
+        "secs": 4738.3002916,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "79:00.70"
+      },
+      {
+        "t": "81:33.97",
+        "secs": 4893.966966049999,
+        "player": "海源Ockun",
+        "steam": "76561198304848542",
+        "kind": "smoker",
+        "end": "81:35.83",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "82:27.80",
+        "secs": 4947.800302075,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "hunter",
+        "end": "82:28.43",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "88:33.37",
+        "secs": 5313.36698702,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "smoker",
+        "end": "88:34.97",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "88:42.37",
+        "secs": 5322.36698747,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "jockey",
+        "end": "88:43.60",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "88:50.17",
+        "secs": 5330.16698786,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "88:52.40",
+        "rescuer": "76561198304848542"
+      },
+      {
+        "t": "92:07.73",
+        "secs": 5527.733664405,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "jockey",
+        "end": "92:09.60",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "92:35.27",
+        "secs": 5555.266999115,
+        "player": "Phoenix",
+        "steam": "76561198298190742",
+        "kind": "charger",
+        "end": "92:48.30"
+      },
+      {
+        "t": "92:48.30",
+        "secs": 5568.3003331,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "jockey",
+        "end": "92:52.30"
+      }
+    ],
+    "damage": {
+      "76561198298190742": 2152,
+      "76561199757657404": 1,
+      "76561198804785099": 1234,
+      "76561198304848542": 1074,
+      "76561199472908675": 807,
+      "76561198735231780": 1
+    },
+    "revives": [
+      {
+        "t": "19:16.80",
+        "secs": 1156.800112525,
+        "rescuer": "海源Ockun",
+        "rescuerSteam": "76561198304848542",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "end": "19:21.83",
+        "success": true
+      },
+      {
+        "t": "28:38.60",
+        "secs": 1718.6001406149999,
+        "rescuer": "海源Ockun",
+        "rescuerSteam": "76561198304848542",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "end": "28:43.63",
+        "success": true
+      },
+      {
+        "t": "49:12.17",
+        "secs": 2952.16686896,
+        "rescuer": "Eternity",
+        "rescuerSteam": "76561198804785099",
+        "target": "无云",
+        "targetSteam": "76561199472908675",
+        "end": "49:17.17",
+        "success": true
+      },
+      {
+        "t": "50:02.40",
+        "secs": 3002.4002048049997,
+        "rescuer": "海源Ockun",
+        "rescuerSteam": "76561198304848542",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "end": "50:07.40",
+        "success": true
+      },
+      {
+        "t": "52:55.80",
+        "secs": 3175.800213475,
+        "rescuer": "Eternity",
+        "rescuerSteam": "76561198804785099",
+        "target": "海源Ockun",
+        "targetSteam": "76561198304848542",
+        "end": "53:00.90",
+        "success": true
+      },
+      {
+        "t": "75:36.57",
+        "secs": 4536.56694818,
+        "rescuer": "Eternity",
+        "rescuerSteam": "76561198804785099",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "end": "75:41.57",
+        "success": true
+      },
+      {
+        "t": "88:48.23",
+        "secs": 5328.23365443,
+        "rescuer": "Eternity",
+        "rescuerSteam": "76561198804785099",
+        "target": "海源Ockun",
+        "targetSteam": "76561198304848542",
+        "end": "88:50.17",
+        "success": false
+      },
+      {
+        "t": "88:53.43",
+        "secs": 5333.4336546899995,
+        "rescuer": "Phoenix",
+        "rescuerSteam": "76561198298190742",
+        "target": "海源Ockun",
+        "targetSteam": "76561198304848542",
+        "end": "88:57.53",
+        "success": false
+      },
+      {
+        "t": "89:08.53",
+        "secs": 5348.533655445,
+        "rescuer": "Eternity",
+        "rescuerSteam": "76561198804785099",
+        "target": "海源Ockun",
+        "targetSteam": "76561198304848542",
+        "end": "89:13.57",
+        "success": true
+      },
+      {
+        "t": "91:12.53",
+        "secs": 5472.5336616449995,
+        "rescuer": "Eternity",
+        "rescuerSteam": "76561198804785099",
+        "target": "海源Ockun",
+        "targetSteam": "76561198304848542",
+        "end": "91:17.57",
+        "success": true
+      },
+      {
+        "t": "91:38.87",
+        "secs": 5498.866996295,
+        "rescuer": "海源Ockun",
+        "rescuerSteam": "76561198304848542",
+        "target": "Phoenix",
+        "targetSteam": "76561198298190742",
+        "end": "91:43.90",
+        "success": true
+      },
+      {
+        "t": "92:00.23",
+        "secs": 5520.23366403,
+        "rescuer": "海源Ockun",
+        "rescuerSteam": "76561198304848542",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "end": "92:05.23",
+        "success": true
+      },
+      {
+        "t": "92:27.77",
+        "secs": 5547.7669987399995,
+        "rescuer": "Eternity",
+        "rescuerSteam": "76561198804785099",
+        "target": "无云",
+        "targetSteam": "76561199472908675",
+        "end": "92:32.83",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-24 22:41:27",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-224127-c8m4_interior/auto-20261224-224127-c8m4_interior.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-224127-c8m4_interior/auto-20261224-224127-c8m4_interior.dem",
+  "id": 873
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "05:05.29",
+  "siMin": 5.109731,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "si": 42,
+      "ci": 54,
+      "tank": 100,
+      "acc": 34.22,
+      "hs": 1.78,
+      "ffGiven": 1,
+      "ffTaken": 3,
+      "alive": "05:05.29",
+      "deaths": 0,
+      "tankDmg": 287,
+      "hitPerMin": 15.13,
+      "kills": {
+        "hunter": 0,
+        "smoker": 4,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 3,
+        "si": 11,
+        "common": 59,
+        "tank": 0,
+        "total": 70
+      }
+    },
+    {
+      "name": "OneMazlah",
+      "steam": "76561198251645570",
+      "si": 58,
+      "ci": 46,
+      "tank": 0,
+      "acc": 40.79,
+      "hs": 3.51,
+      "ffGiven": 3,
+      "ffTaken": 1,
+      "alive": "05:05.29",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 18.28,
+      "kills": {
+        "hunter": 2,
+        "smoker": 1,
+        "boomer": 3,
+        "charger": 3,
+        "jockey": 4,
+        "spitter": 2,
+        "si": 15,
+        "common": 51,
+        "tank": 0,
+        "total": 66
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      42,
+      58
+    ],
+    "ci": [
+      54,
+      46
+    ],
+    "tank": [
+      100,
+      0
+    ],
+    "acc": [
+      34.22,
+      40.79
+    ],
+    "hs": [
+      1.78,
+      3.51
+    ],
+    "ffGiven": [
+      1,
+      3
+    ],
+    "ffTaken": [
+      3,
+      1
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 5,
+      "hunters": 2,
+      "jockeys": 5,
+      "chargers": 4,
+      "spitters": 5,
+      "totalSI": 26,
+      "siMin": 5.109731,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 110,
+      "ciMin": 21.618093
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "05:05.29",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "04:59.83",
+        "secs": 299.83,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "incap"
+      },
+      {
+        "t": "05:04.80",
+        "secs": 304.8,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:08.87",
+        "secs": 188.8664608449998,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "smoker",
+        "end": "03:16.93"
+      },
+      {
+        "t": "04:55.40",
+        "secs": 295.3997995049998,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "jockey",
+        "end": "05:04.80"
+      }
+    ],
+    "damage": {
+      "76561198251645570": 143,
+      "76561198147098790": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 22:58:20",
+  "id": 874
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Nick",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "14:25.83",
+  "siMin": 6.513956,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "si": 62,
+      "ci": 70,
+      "tank": 79,
+      "acc": 41.84,
+      "hs": 4.05,
+      "ffGiven": 10,
+      "ffTaken": 11,
+      "alive": "14:25.83",
+      "deaths": 0,
+      "tankDmg": 14793,
+      "hitPerMin": 21.48,
+      "kills": {
+        "hunter": 11,
+        "smoker": 12,
+        "boomer": 4,
+        "charger": 13,
+        "jockey": 12,
+        "spitter": 6,
+        "si": 58,
+        "common": 209,
+        "tank": 3,
+        "total": 270
+      }
+    },
+    {
+      "name": "OneMazlah",
+      "steam": "76561198251645570",
+      "si": 38,
+      "ci": 30,
+      "tank": 21,
+      "acc": 41.48,
+      "hs": 4.2,
+      "ffGiven": 11,
+      "ffTaken": 10,
+      "alive": "10:13.37",
+      "deaths": 2,
+      "tankDmg": 3922,
+      "hitPerMin": 11.64,
+      "kills": {
+        "hunter": 9,
+        "smoker": 8,
+        "boomer": 7,
+        "charger": 4,
+        "jockey": 5,
+        "spitter": 3,
+        "si": 36,
+        "common": 91,
+        "tank": 1,
+        "total": 128
+      },
+      "aliveFinal": "14:09.07"
+    }
+  ],
+  "stats": {
+    "si": [
+      62,
+      38
+    ],
+    "ci": [
+      70,
+      30
+    ],
+    "tank": [
+      79,
+      21
+    ],
+    "acc": [
+      41.84,
+      41.48
+    ],
+    "hs": [
+      4.05,
+      4.2
+    ],
+    "ffGiven": [
+      10,
+      11
+    ],
+    "ffTaken": [
+      11,
+      10
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 11,
+      "smokers": 20,
+      "hunters": 20,
+      "jockeys": 17,
+      "chargers": 17,
+      "spitters": 9,
+      "totalSI": 94,
+      "siMin": 6.513956,
+      "tanks": 3,
+      "tankMin": 0.207892,
+      "commons": 300,
+      "ciMin": 20.789222
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "14:25.83",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "10:02.07",
+        "secs": 602.07,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "10:03.67",
+        "secs": 603.67,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill"
+      },
+      {
+        "t": "10:24.13",
+        "secs": 624.13,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "kit",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_iHealth",
+        "before": 19.0,
+        "after": 83.0
+      },
+      {
+        "t": "11:40.33",
+        "secs": 700.33,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "adrenaline",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 19.941349
+      },
+      {
+        "t": "11:41.80",
+        "secs": 701.8,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pipebomb"
+      },
+      {
+        "t": "11:57.57",
+        "secs": 717.57,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "13:30.30",
+        "secs": 810.3,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_healthBuffer",
+        "before": 19.941349,
+        "after": 50.048874
+      },
+      {
+        "t": "13:42.37",
+        "secs": 822.37,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "kit",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_iHealth",
+        "before": 3.0,
+        "after": 80.0
+      },
+      {
+        "t": "14:18.03",
+        "secs": 858.03,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "10:03.13",
+        "secs": 603.13,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "incap"
+      },
+      {
+        "t": "10:13.40",
+        "secs": 613.4,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "death"
+      },
+      {
+        "t": "11:50.47",
+        "secs": 710.47,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "respawn"
+      },
+      {
+        "t": "13:12.70",
+        "secs": 792.7,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "incap"
+      },
+      {
+        "t": "14:09.10",
+        "secs": 849.1,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "death"
+      },
+      {
+        "t": "14:25.63",
+        "secs": 865.63,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "10:13.37",
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "14:09.07",
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "04:53.27",
+        "secs": 293.2665547050001,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "smoker",
+        "end": "04:53.90",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "05:57.87",
+        "secs": 357.86655793500006,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "jockey",
+        "end": "05:59.17",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "09:56.47",
+        "secs": 596.4665698650001,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "smoker",
+        "end": "10:13.40",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "11:50.77",
+        "secs": 710.7665755800001,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "hunter",
+        "end": "11:53.30",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "13:04.23",
+        "secs": 784.2332459200001,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "jockey",
+        "end": "13:12.70",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "13:07.03",
+        "secs": 787.03324606,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "jockey",
+        "end": "13:11.07",
+        "rescuer": "76561198251645570"
+      }
+    ],
+    "damage": {
+      "76561198251645570": 742,
+      "76561198147098790": 234
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 23:04:19",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-230419-c1m4_atrium/auto-20261224-230419-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-230419-c1m4_atrium/auto-20261224-230419-c1m4_atrium.dem",
+  "id": 875
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Nick",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "23:46.53",
+  "siMin": 7.192261,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "si": 48,
+      "ci": 43,
+      "tank": 34,
+      "acc": 40.26,
+      "hs": 5.17,
+      "ffGiven": 3,
+      "ffTaken": 12,
+      "alive": "23:46.53",
+      "deaths": 0,
+      "tankDmg": 5764,
+      "hitPerMin": 16.7,
+      "kills": {
+        "hunter": 17,
+        "smoker": 17,
+        "boomer": 10,
+        "charger": 13,
+        "jockey": 13,
+        "spitter": 12,
+        "si": 82,
+        "common": 169,
+        "tank": 1,
+        "total": 252
+      }
+    },
+    {
+      "name": "OneMazlah",
+      "steam": "76561198251645570",
+      "si": 52,
+      "ci": 57,
+      "tank": 66,
+      "acc": 51.16,
+      "hs": 4.63,
+      "ffGiven": 12,
+      "ffTaken": 3,
+      "alive": "23:46.53",
+      "deaths": 1,
+      "tankDmg": 11328,
+      "hitPerMin": 17.67,
+      "kills": {
+        "hunter": 21,
+        "smoker": 13,
+        "boomer": 14,
+        "charger": 16,
+        "jockey": 14,
+        "spitter": 11,
+        "si": 89,
+        "common": 221,
+        "tank": 3,
+        "total": 313
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      48,
+      52
+    ],
+    "ci": [
+      43,
+      57
+    ],
+    "tank": [
+      34,
+      66
+    ],
+    "acc": [
+      40.26,
+      51.16
+    ],
+    "hs": [
+      5.17,
+      4.63
+    ],
+    "ffGiven": [
+      3,
+      12
+    ],
+    "ffTaken": [
+      12,
+      3
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 24,
+      "smokers": 30,
+      "hunters": 38,
+      "jockeys": 27,
+      "chargers": 29,
+      "spitters": 23,
+      "totalSI": 171,
+      "siMin": 7.192261,
+      "tanks": 4,
+      "tankMin": 0.16824,
+      "commons": 390,
+      "ciMin": 16.403404
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "23:46.53",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:18.03",
+          "steam": "U:1:1449694150",
+          "name": "Envandorious",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "0:18.03",
+          "steam": "U:1:1449694150",
+          "name": "Envandorious",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "2:17.43",
+          "steam": "U:1:1449694150",
+          "name": "Envandorious",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "15:01.10",
+          "steam": "U:1:60213360",
+          "name": "Space",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "15:01.10",
+          "steam": "U:1:60213360",
+          "name": "Space",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "19:08.83",
+          "steam": "U:1:60213360",
+          "name": "Space",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "Envandorious",
+      "steam": "76561199409959878",
+      "join": "0:18.03",
+      "leave": "2:17.43"
+    },
+    {
+      "name": "Space",
+      "steam": "76561198020479088",
+      "join": "15:01.10",
+      "leave": "19:08.83"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "10:20.63",
+        "secs": 620.63,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill"
+      },
+      {
+        "t": "11:22.53",
+        "secs": 682.53,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "kit",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "15:07.03",
+        "secs": 907.03,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "molotov"
+      },
+      {
+        "t": "15:08.07",
+        "secs": 908.07,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "15:11.07",
+        "secs": 911.07,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "adrenaline",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 25.024437
+      },
+      {
+        "t": "16:07.70",
+        "secs": 967.7,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_healthBuffer",
+        "before": 3.7145653,
+        "after": 52.590416
+      },
+      {
+        "t": "17:11.40",
+        "secs": 1031.4,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "kit",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "17:34.27",
+        "secs": 1054.27,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "pipebomb"
+      },
+      {
+        "t": "18:31.70",
+        "secs": 1111.7,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "pipebomb"
+      },
+      {
+        "t": "18:34.13",
+        "secs": 1114.13,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "pill"
+      },
+      {
+        "t": "19:09.57",
+        "secs": 1149.57,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "kit",
+        "target": "OneMazlah",
+        "targetSteam": "76561198251645570",
+        "prop": "m_iHealth",
+        "before": 12.0,
+        "after": 82.0
+      },
+      {
+        "t": "22:19.87",
+        "secs": 1339.87,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "bile"
+      },
+      {
+        "t": "23:40.87",
+        "secs": 1420.87,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      }
+    ],
+    "states": [
+      {
+        "t": "15:45.60",
+        "secs": 945.6,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      },
+      {
+        "t": "15:55.23",
+        "secs": 955.23,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "revive"
+      },
+      {
+        "t": "23:33.13",
+        "secs": 1413.13,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "incap"
+      },
+      {
+        "t": "23:45.67",
+        "secs": 1425.67,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      },
+      {
+        "t": "23:45.67",
+        "secs": 1425.67,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "23:45.63",
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "weapon": "tank_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "06:31.87",
+        "secs": 391.86648160000004,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "06:31.97",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "07:28.33",
+        "secs": 448.33315109000006,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "jockey",
+        "end": "07:30.77",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "09:57.27",
+        "secs": 597.2664918700001,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "09:57.30",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "12:33.80",
+        "secs": 753.7998330300001,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "hunter",
+        "end": "12:35.93",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "13:38.17",
+        "secs": 818.166502915,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "hunter",
+        "end": "13:39.03",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "15:11.37",
+        "secs": 911.366507575,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "hunter",
+        "end": "15:13.43",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "15:15.63",
+        "secs": 915.633174455,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "15:19.03",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "15:40.70",
+        "secs": 940.699842375,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "smoker",
+        "end": "15:40.80"
+      },
+      {
+        "t": "15:41.57",
+        "secs": 941.566509085,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "hunter",
+        "end": "15:48.67",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "17:02.10",
+        "secs": 1022.099846445,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "17:02.20",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "17:34.83",
+        "secs": 1054.8331814150001,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "jockey",
+        "end": "17:36.57",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "18:19.73",
+        "secs": 1099.7331836600001,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "jockey",
+        "end": "18:22.93",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "18:22.97",
+        "secs": 1102.966517155,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "charger",
+        "end": "18:24.03",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "18:24.80",
+        "secs": 1104.79985058,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "charger",
+        "end": "18:27.37",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "19:20.80",
+        "secs": 1160.79985338,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "smoker",
+        "end": "19:22.97"
+      },
+      {
+        "t": "22:28.63",
+        "secs": 1348.633196105,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "22:31.60",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "23:26.43",
+        "secs": 1406.433198995,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "charger",
+        "end": "23:27.97",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "23:28.97",
+        "secs": 1408.966532455,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "charger",
+        "end": "23:38.97",
+        "rescuer": "76561198147098790"
+      }
+    ],
+    "damage": {
+      "76561198251645570": 454,
+      "76561198147098790": 574,
+      "76561198020479088": 1
+    },
+    "revives": [
+      {
+        "t": "15:50.17",
+        "secs": 950.166509515,
+        "rescuer": "OneMazlah",
+        "rescuerSteam": "76561198251645570",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "end": "15:55.23",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-24 23:19:50",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-231950-c1m4_atrium/auto-20261224-231950-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-231950-c1m4_atrium/auto-20261224-231950-c1m4_atrium.dem",
+  "id": 876
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Nick",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "13:46.70",
+  "siMin": 6.894881,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "si": 64,
+      "ci": 55,
+      "tank": 31,
+      "acc": 43.29,
+      "hs": 5.14,
+      "ffGiven": 3,
+      "ffTaken": 0,
+      "alive": "13:46.70",
+      "deaths": 0,
+      "tankDmg": 5037,
+      "hitPerMin": 21.99,
+      "kills": {
+        "hunter": 11,
+        "smoker": 11,
+        "boomer": 7,
+        "charger": 10,
+        "jockey": 11,
+        "spitter": 11,
+        "si": 61,
+        "common": 157,
+        "tank": 0,
+        "total": 218
+      }
+    },
+    {
+      "name": "OneMazlah",
+      "steam": "76561198251645570",
+      "si": 36,
+      "ci": 45,
+      "tank": 69,
+      "acc": 40.09,
+      "hs": 3.77,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "13:46.70",
+      "deaths": 0,
+      "tankDmg": 11201,
+      "hitPerMin": 12.34,
+      "kills": {
+        "hunter": 7,
+        "smoker": 6,
+        "boomer": 5,
+        "charger": 6,
+        "jockey": 6,
+        "spitter": 4,
+        "si": 34,
+        "common": 126,
+        "tank": 3,
+        "total": 163
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      64,
+      36
+    ],
+    "ci": [
+      55,
+      45
+    ],
+    "tank": [
+      31,
+      69
+    ],
+    "acc": [
+      43.29,
+      40.09
+    ],
+    "hs": [
+      5.14,
+      3.77
+    ],
+    "ffGiven": [
+      3,
+      0
+    ],
+    "ffTaken": [
+      0,
+      3
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 12,
+      "smokers": 17,
+      "hunters": 18,
+      "jockeys": 17,
+      "chargers": 16,
+      "spitters": 15,
+      "totalSI": 95,
+      "siMin": 6.894881,
+      "tanks": 3,
+      "tankMin": 0.217733,
+      "commons": 283,
+      "ciMin": 20.539489
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "13:46.70",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "05:24.80",
+        "secs": 324.8,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "molotov"
+      },
+      {
+        "t": "05:24.97",
+        "secs": 324.97,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "05:27.13",
+        "secs": 327.13,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "pill"
+      },
+      {
+        "t": "08:53.13",
+        "secs": 533.13,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pipebomb"
+      },
+      {
+        "t": "08:54.57",
+        "secs": 534.57,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "pill"
+      },
+      {
+        "t": "10:08.10",
+        "secs": 608.1,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "kit",
+        "target": "OneMazlah",
+        "targetSteam": "76561198251645570",
+        "prop": "m_iHealth",
+        "before": 12.0,
+        "after": 82.0
+      },
+      {
+        "t": "10:55.87",
+        "secs": 655.87,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "molotov"
+      },
+      {
+        "t": "10:57.03",
+        "secs": 657.03,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pipebomb"
+      },
+      {
+        "t": "10:59.53",
+        "secs": 659.53,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill"
+      },
+      {
+        "t": "12:21.17",
+        "secs": 741.17,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "adrenaline",
+        "target": "OneMazlah",
+        "targetSteam": "76561198251645570",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 25.024437
+      },
+      {
+        "t": "12:29.43",
+        "secs": 749.43,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "kit",
+        "target": "OneMazlah",
+        "targetSteam": "76561198251645570",
+        "prop": "m_iHealth",
+        "before": 32.0,
+        "after": 86.0
+      },
+      {
+        "t": "13:02.30",
+        "secs": 782.3,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "pill",
+        "target": "OneMazlah",
+        "targetSteam": "76561198251645570",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "13:25.00",
+        "secs": 805.0,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "13:21.47",
+        "secs": 801.47,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      },
+      {
+        "t": "13:46.23",
+        "secs": 826.23,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "05:16.03",
+        "secs": 316.03350779999954,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "smoker",
+        "end": "05:22.40",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "08:36.27",
+        "secs": 516.2668511449996,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "smoker",
+        "end": "08:38.43",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "09:15.37",
+        "secs": 555.3668530999995,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "jockey",
+        "end": "09:16.17",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "10:43.10",
+        "secs": 643.1001908199995,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "hunter",
+        "end": "10:45.13",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "12:12.23",
+        "secs": 732.2335286099996,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "jockey",
+        "end": "12:14.87",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "12:48.30",
+        "secs": 768.3001970799995,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "hunter",
+        "end": "12:55.80",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "12:50.50",
+        "secs": 770.5001971899995,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "jockey",
+        "end": "12:51.03",
+        "rescuer": "76561198147098790"
+      }
+    ],
+    "damage": {
+      "76561198147098790": 284,
+      "76561198251645570": 238
+    },
+    "revives": [
+      {
+        "t": "13:29.20",
+        "secs": 809.2001991249995,
+        "rescuer": "OneMazlah",
+        "rescuerSteam": "76561198251645570",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "end": "13:32.17",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-24 23:44:38",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-234438-c1m4_atrium/auto-20261224-234438-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-234438-c1m4_atrium/auto-20261224-234438-c1m4_atrium.dem",
+  "id": 877
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Nick",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "07:03.50",
+  "siMin": 5.24203,
+  "date": "2026-12-25",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "si": 54,
+      "ci": 63,
+      "tank": 31,
+      "acc": 37.66,
+      "hs": 3.16,
+      "ffGiven": 3,
+      "ffTaken": 0,
+      "alive": "07:03.50",
+      "deaths": 0,
+      "tankDmg": 90,
+      "hitPerMin": 16.86,
+      "kills": {
+        "hunter": 5,
+        "smoker": 3,
+        "boomer": 2,
+        "charger": 5,
+        "jockey": 4,
+        "spitter": 1,
+        "si": 20,
+        "common": 84,
+        "tank": 0,
+        "total": 104
+      }
+    },
+    {
+      "name": "OneMazlah",
+      "steam": "76561198251645570",
+      "si": 46,
+      "ci": 37,
+      "tank": 69,
+      "acc": 38.76,
+      "hs": 4.31,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "5:37.50",
+      "deaths": 2,
+      "tankDmg": 200,
+      "hitPerMin": 11.48,
+      "kills": {
+        "hunter": 3,
+        "smoker": 5,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 4,
+        "si": 17,
+        "common": 49,
+        "tank": 0,
+        "total": 66
+      },
+      "aliveFinal": "07:03.50"
+    }
+  ],
+  "stats": {
+    "si": [
+      54,
+      46
+    ],
+    "ci": [
+      63,
+      37
+    ],
+    "tank": [
+      31,
+      69
+    ],
+    "acc": [
+      37.66,
+      38.76
+    ],
+    "hs": [
+      3.16,
+      4.31
+    ],
+    "ffGiven": [
+      3,
+      0
+    ],
+    "ffTaken": [
+      0,
+      3
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 8,
+      "hunters": 8,
+      "jockeys": 6,
+      "chargers": 7,
+      "spitters": 5,
+      "totalSI": 37,
+      "siMin": 5.24203,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 133,
+      "ciMin": 18.842975
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "07:03.50",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:20.53",
+          "steam": "U:1:246626100",
+          "name": "ZHFLDKS",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "0:20.53",
+          "steam": "U:1:246626100",
+          "name": "ZHFLDKS",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "0:51.00",
+          "steam": "U:1:246626100",
+          "name": "ZHFLDKS",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "ZHFLDKS",
+      "steam": "76561198206891828",
+      "join": "0:20.53",
+      "leave": "0:51.00"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "04:36.83",
+        "secs": 276.83,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "molotov"
+      },
+      {
+        "t": "04:55.97",
+        "secs": 295.97,
+        "user": "OneMazlah",
+        "userSteam": "76561198251645570",
+        "item": "pill"
+      },
+      {
+        "t": "05:43.83",
+        "secs": 343.83,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "05:47.50",
+        "secs": 347.5,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill"
+      },
+      {
+        "t": "06:41.40",
+        "secs": 401.4,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "adrenaline",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_healthBuffer",
+        "before": 38.51417,
+        "after": 60.41056
+      }
+    ],
+    "states": [
+      {
+        "t": "05:31.77",
+        "secs": 331.77,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "incap"
+      },
+      {
+        "t": "05:37.53",
+        "secs": 337.53,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "death"
+      },
+      {
+        "t": "06:02.57",
+        "secs": 362.57,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "respawn"
+      },
+      {
+        "t": "06:58.73",
+        "secs": 418.73,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "event": "incap"
+      },
+      {
+        "t": "07:02.93",
+        "secs": 422.93,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "05:37.50",
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "04:19.80",
+        "secs": 259.7999918149997,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "charger",
+        "end": "04:20.07"
+      },
+      {
+        "t": "04:20.83",
+        "secs": 260.8333251999997,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "charger",
+        "end": "04:24.90",
+        "rescuer": "76561198251645570"
+      },
+      {
+        "t": "04:30.77",
+        "secs": 270.7666590299997,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "smoker",
+        "end": "04:33.33"
+      },
+      {
+        "t": "05:23.23",
+        "secs": 323.2333283199997,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "jockey",
+        "end": "05:25.77"
+      },
+      {
+        "t": "06:53.70",
+        "secs": 413.6999995099997,
+        "player": "OneMazlah",
+        "steam": "76561198251645570",
+        "kind": "hunter",
+        "end": "07:05.70"
+      }
+    ],
+    "damage": {
+      "76561198251645570": 666,
+      "76561198147098790": 121
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-25 00:00:02",
+  "id": 878
 }
 ];
 
