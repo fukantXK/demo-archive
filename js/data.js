@@ -327555,6 +327555,510 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-152231-c6m2_bedlam/auto-20261224-152231-c6m2_bedlam.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-152231-c6m2_bedlam/auto-20261224-152231-c6m2_bedlam.dem",
   "id": 849
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "00:23.39",
+  "siMin": 0.0,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:23.39",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 0.0
+    }
+  ],
+  "stats": {
+    "si": [
+      0
+    ],
+    "ci": [
+      0
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      0
+    ],
+    "hs": [
+      0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 0,
+      "siMin": 0.0,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 0,
+      "ciMin": 0.0
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:23.39"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:23.40",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "0:25.47",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "00:11.43",
+        "secs": 11.43,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "00:00.13",
+        "secs": 0.13,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "00:23.33",
+        "secs": 23.33,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:22.33",
+        "secs": 22.33177127999823,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "jockey",
+        "end": "00:23.33"
+      }
+    ],
+    "damage": {
+      "76561199502452029": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 15:39:09",
+  "id": 850
+},
+{
+  "map": "c13m4_cutthroatcreek",
+  "category": "duo",
+  "bots": [
+    "Rochelle",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "07:22.13",
+  "siMin": 9.227985,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 44,
+      "ci": 90,
+      "tank": 45,
+      "acc": 80.04,
+      "hs": 21.37,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "07:22.13",
+      "deaths": 1,
+      "tankDmg": 10888,
+      "hitPerMin": 62.02,
+      "kills": {
+        "hunter": 3,
+        "smoker": 7,
+        "boomer": 3,
+        "charger": 5,
+        "jockey": 7,
+        "spitter": 5,
+        "si": 30,
+        "common": 360,
+        "tank": 3,
+        "total": 393
+      }
+    },
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 56,
+      "ci": 10,
+      "tank": 55,
+      "acc": 55.13,
+      "hs": 5.22,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "7:06.77",
+      "deaths": 1,
+      "tankDmg": 13382,
+      "hitPerMin": 38.68,
+      "kills": {
+        "hunter": 6,
+        "smoker": 7,
+        "boomer": 6,
+        "charger": 7,
+        "jockey": 6,
+        "spitter": 6,
+        "si": 38,
+        "common": 42,
+        "tank": 3,
+        "total": 83
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      44,
+      56
+    ],
+    "ci": [
+      90,
+      10
+    ],
+    "tank": [
+      45,
+      55
+    ],
+    "acc": [
+      80.04,
+      55.13
+    ],
+    "hs": [
+      21.37,
+      5.22
+    ],
+    "ffGiven": [
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 9,
+      "smokers": 14,
+      "hunters": 9,
+      "jockeys": 13,
+      "chargers": 12,
+      "spitters": 11,
+      "totalSI": 68,
+      "siMin": 9.227985,
+      "tanks": 6,
+      "tankMin": 0.814233,
+      "commons": 402,
+      "ciMin": 54.553676
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "07:22.13",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "7:22.13",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "7:24.17",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "00:13.80",
+        "secs": 13.8,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pipebomb"
+      },
+      {
+        "t": "05:11.97",
+        "secs": 311.97,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "kit",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_iHealth",
+        "before": 11.0,
+        "after": 82.0
+      }
+    ],
+    "states": [
+      {
+        "t": "03:57.87",
+        "secs": 237.87,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "03:57.87",
+        "secs": 237.87,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "hang"
+      },
+      {
+        "t": "04:06.23",
+        "secs": 246.23,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "revive"
+      },
+      {
+        "t": "04:06.23",
+        "secs": 246.23,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "hang_release"
+      },
+      {
+        "t": "07:06.80",
+        "secs": 426.8,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "death"
+      },
+      {
+        "t": "07:21.93",
+        "secs": 441.93,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "07:06.77",
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "07:21.90",
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:18.13",
+        "secs": 138.13334480000003,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "02:19.03",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "03:56.30",
+        "secs": 236.300016375,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "03:57.87",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "07:00.27",
+        "secs": 420.26669224,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "07:01.53",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "07:04.73",
+        "secs": 424.73335913,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "07:06.80"
+      }
+    ],
+    "damage": {
+      "76561198617985078": 170,
+      "76561199502452029": 299
+    },
+    "revives": [
+      {
+        "t": "04:01.17",
+        "secs": 241.166683285,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "end": "04:06.23",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-24 15:42:35",
+  "id": 851
 }
 ];
 
