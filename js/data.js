@@ -328447,6 +328447,2704 @@ const DEMOS = [
   },
   "recorded": "2026-12-24 19:04:30",
   "id": 852
+},
+{
+  "map": "c1m4_atrium",
+  "category": "trio",
+  "bots": [
+    "Rochelle",
+    "Nick"
+  ],
+  "botsAlive": [
+    "Nick"
+  ],
+  "substitution": {
+    "left": [
+      "Rab"
+    ],
+    "joined": []
+  },
+  "server": "[CSS] Singapore 2",
+  "time": "24:26.86",
+  "siMin": 8.507927,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "si": 29,
+      "ci": 30,
+      "tank": 23,
+      "acc": 44.69,
+      "hs": 4.59,
+      "ffGiven": 9,
+      "ffTaken": 3,
+      "alive": "11:49.97",
+      "deaths": 1,
+      "tankDmg": 5764,
+      "hitPerMin": 19.1,
+      "kills": {
+        "hunter": 5,
+        "smoker": 23,
+        "boomer": 11,
+        "charger": 10,
+        "jockey": 5,
+        "spitter": 7,
+        "si": 61,
+        "common": 231,
+        "tank": 1,
+        "total": 293
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 33,
+      "ci": 34,
+      "tank": 59,
+      "acc": 53.47,
+      "hs": 5.05,
+      "ffGiven": 3,
+      "ffTaken": 9,
+      "alive": "24:05.47",
+      "deaths": 1,
+      "tankDmg": 14972,
+      "hitPerMin": 18.61,
+      "kills": {
+        "hunter": 13,
+        "smoker": 16,
+        "boomer": 4,
+        "charger": 9,
+        "jockey": 14,
+        "spitter": 12,
+        "si": 68,
+        "common": 257,
+        "tank": 3,
+        "total": 328
+      }
+    },
+    {
+      "name": "Rab",
+      "steam": "76561199577104182",
+      "si": 37,
+      "ci": 34,
+      "tank": 17,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "24:26.86",
+      "deaths": 0,
+      "tankDmg": 4509,
+      "hitPerMin": null,
+      "kills": {
+        "hunter": 15,
+        "smoker": 14,
+        "boomer": 8,
+        "charger": 16,
+        "jockey": 9,
+        "spitter": 15,
+        "si": 77,
+        "common": 259,
+        "tank": 2,
+        "total": 338
+      },
+      "left": "19:58.30"
+    },
+    {
+      "name": "Nick",
+      "steam": "",
+      "si": 1,
+      "ci": 2,
+      "tank": 1,
+      "acc": 50.0,
+      "hs": 4.17,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 180,
+      "hitPerMin": 1.47,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 2,
+        "common": 18,
+        "tank": 0,
+        "total": 20
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      29,
+      33,
+      37,
+      1
+    ],
+    "ci": [
+      30,
+      34,
+      34,
+      2
+    ],
+    "tank": [
+      23,
+      59,
+      17,
+      1
+    ],
+    "acc": [
+      44.69,
+      53.47,
+      0,
+      50.0
+    ],
+    "hs": [
+      4.59,
+      5.05,
+      0,
+      4.17
+    ],
+    "ffGiven": [
+      9,
+      3,
+      0,
+      0
+    ],
+    "ffTaken": [
+      3,
+      9,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 0,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 3,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 2
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 2,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 24,
+      "smokers": 53,
+      "hunters": 33,
+      "jockeys": 28,
+      "chargers": 36,
+      "spitters": 34,
+      "totalSI": 208,
+      "siMin": 8.507927,
+      "tanks": 6,
+      "tankMin": 0.24542,
+      "commons": 765,
+      "ciMin": 31.291175
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "24:26.86",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "19:58.30",
+          "steam": "U:1:1616838454",
+          "name": "Rab",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "05:10.53",
+        "secs": 310.53,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "kit",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_iHealth",
+        "before": 19.0,
+        "after": 83.0
+      },
+      {
+        "t": "13:07.13",
+        "secs": 787.13,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "adrenaline"
+      },
+      {
+        "t": "13:16.93",
+        "secs": 796.93,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "kit",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "13:54.50",
+        "secs": 834.5,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "bile"
+      },
+      {
+        "t": "14:22.33",
+        "secs": 862.33,
+        "user": "Rab",
+        "userSteam": "76561199577104182",
+        "item": "pill",
+        "target": "Rab",
+        "targetSteam": "76561199577104182",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 78.39687
+      },
+      {
+        "t": "14:23.90",
+        "secs": 863.9,
+        "user": "Rab",
+        "userSteam": "76561199577104182",
+        "item": "pipebomb"
+      },
+      {
+        "t": "15:31.50",
+        "secs": 931.5,
+        "user": "Rab",
+        "userSteam": "76561199577104182",
+        "item": "pipebomb"
+      },
+      {
+        "t": "17:08.67",
+        "secs": 1028.67,
+        "user": "Rab",
+        "userSteam": "76561199577104182",
+        "item": "kit",
+        "target": "Rab",
+        "targetSteam": "76561199577104182",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "17:29.27",
+        "secs": 1049.27,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pipebomb"
+      },
+      {
+        "t": "17:34.27",
+        "secs": 1054.27,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "adrenaline",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 25.024437
+      },
+      {
+        "t": "17:48.63",
+        "secs": 1068.63,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "17:54.27",
+        "secs": 1074.27,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pill",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_healthBuffer",
+        "before": 25.024437,
+        "after": 69.59922
+      },
+      {
+        "t": "17:54.50",
+        "secs": 1074.5,
+        "user": "Rab",
+        "userSteam": "76561199577104182",
+        "item": "adrenaline",
+        "target": "Rab",
+        "targetSteam": "76561199577104182",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 25.024437
+      },
+      {
+        "t": "17:58.83",
+        "secs": 1078.83,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pipebomb"
+      },
+      {
+        "t": "18:42.90",
+        "secs": 1122.9,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "kit",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_iHealth",
+        "before": 27.0,
+        "after": 85.0
+      },
+      {
+        "t": "18:52.00",
+        "secs": 1132.0,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "adrenaline"
+      },
+      {
+        "t": "19:15.20",
+        "secs": 1155.2,
+        "user": "Rab",
+        "userSteam": "76561199577104182",
+        "item": "pill",
+        "target": "Rab",
+        "targetSteam": "76561199577104182",
+        "prop": "m_healthBuffer",
+        "before": 6.4516125,
+        "after": 53.176933
+      },
+      {
+        "t": "19:41.13",
+        "secs": 1181.13,
+        "user": "Rab",
+        "userSteam": "76561199577104182",
+        "item": "pill",
+        "target": "Rab",
+        "targetSteam": "76561199577104182",
+        "prop": "m_healthBuffer",
+        "before": 41.25122,
+        "after": 86.21701
+      },
+      {
+        "t": "20:09.37",
+        "secs": 1209.37,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "kit",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "20:35.73",
+        "secs": 1235.73,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "kit",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_iHealth",
+        "before": 36.0,
+        "after": 87.0
+      },
+      {
+        "t": "21:55.40",
+        "secs": 1315.4,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pill",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "21:57.37",
+        "secs": 1317.37,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "11:33.13",
+        "secs": 693.13,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      },
+      {
+        "t": "11:50.00",
+        "secs": 710.0,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "death"
+      },
+      {
+        "t": "13:00.80",
+        "secs": 780.8,
+        "player": "Rab",
+        "steam": "76561199577104182",
+        "event": "incap"
+      },
+      {
+        "t": "14:16.37",
+        "secs": 856.37,
+        "player": "Rab",
+        "steam": "76561199577104182",
+        "event": "revive"
+      },
+      {
+        "t": "17:39.17",
+        "secs": 1059.17,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "respawn"
+      },
+      {
+        "t": "23:56.77",
+        "secs": 1436.77,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "24:05.50",
+        "secs": 1445.5,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "death"
+      },
+      {
+        "t": "24:25.97",
+        "secs": 1465.97,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "11:49.97",
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "24:05.47",
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "weapon": "tank_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "04:53.90",
+        "secs": 293.9004746849982,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "04:59.37",
+        "rescuer": "76561199577104182"
+      },
+      {
+        "t": "05:46.87",
+        "secs": 346.8671439999982,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "05:47.70",
+        "rescuer": "76561199577104182"
+      },
+      {
+        "t": "06:34.53",
+        "secs": 394.5338130499982,
+        "player": "Rab",
+        "steam": "76561199577104182",
+        "kind": "smoker",
+        "end": "06:34.57",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "10:24.90",
+        "secs": 624.9004912349982,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "10:25.03",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "11:39.50",
+        "secs": 699.5004949649982,
+        "player": "Rab",
+        "steam": "76561199577104182",
+        "kind": "hunter",
+        "end": "11:40.73",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "12:39.90",
+        "secs": 759.9004979849982,
+        "player": "Rab",
+        "steam": "76561199577104182",
+        "kind": "hunter",
+        "end": "12:41.20",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "14:56.60",
+        "secs": 896.6005048199982,
+        "player": "Rab",
+        "steam": "76561199577104182",
+        "kind": "smoker",
+        "end": "14:56.73",
+        "rescuer": "76561199577104182"
+      },
+      {
+        "t": "17:40.40",
+        "secs": 1060.4005130099981,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "hunter",
+        "end": "17:41.87",
+        "rescuer": "76561199577104182"
+      },
+      {
+        "t": "17:46.00",
+        "secs": 1066.0005132899983,
+        "player": "Rab",
+        "steam": "76561199577104182",
+        "kind": "smoker",
+        "end": "17:49.13"
+      },
+      {
+        "t": "18:43.17",
+        "secs": 1123.1671828149981,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "charger",
+        "end": "18:43.60",
+        "rescuer": "76561199577104182"
+      },
+      {
+        "t": "18:44.37",
+        "secs": 1124.3671828749982,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "charger",
+        "end": "18:45.50",
+        "rescuer": "76561199577104182"
+      },
+      {
+        "t": "19:12.23",
+        "secs": 1152.2338509349981,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "19:14.73",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "20:49.10",
+        "secs": 1249.1005224449982,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "20:51.03",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "20:52.47",
+        "secs": 1252.4671892799981,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "20:52.60",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "21:07.50",
+        "secs": 1267.5005233649981,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "jockey",
+        "end": "21:11.17",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "21:44.10",
+        "secs": 1304.1005251949982,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "jockey",
+        "end": "21:45.97",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "21:49.07",
+        "secs": 1309.0671921099981,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "21:53.00",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "22:11.17",
+        "secs": 1331.1671932149982,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "22:11.30"
+      },
+      {
+        "t": "23:55.83",
+        "secs": 1435.8338651149982,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "23:56.77",
+        "rescuer": "76561198147098790"
+      }
+    ],
+    "damage": {
+      "76561198147098790": 556,
+      "76561199577104182": 455,
+      "76561198617985078": 589
+    },
+    "revives": [
+      {
+        "t": "14:11.30",
+        "secs": 851.3005025549982,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "Rab",
+        "targetSteam": "76561199577104182",
+        "end": "14:16.37",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-24 19:15:16",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-191516-c1m4_atrium/auto-20261224-191516-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261224-191516-c1m4_atrium/auto-20261224-191516-c1m4_atrium.dem",
+  "id": 853
+},
+{
+  "map": "c1m4_atrium",
+  "category": "duo",
+  "bots": [
+    "Nick"
+  ],
+  "botsAlive": [
+    "Nick"
+  ],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "02:34.66",
+  "siMin": 3.491437,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 56,
+      "ci": 62,
+      "tank": 31,
+      "acc": 29.83,
+      "hs": 1.93,
+      "ffGiven": 4,
+      "ffTaken": 0,
+      "alive": "02:34.66",
+      "deaths": 0,
+      "tankDmg": 836,
+      "hitPerMin": 41.9,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 5,
+        "common": 40,
+        "tank": 0,
+        "total": 45
+      }
+    },
+    {
+      "name": "Nick",
+      "steam": "",
+      "si": 44,
+      "ci": 38,
+      "tank": 69,
+      "acc": 43.44,
+      "hs": 3.69,
+      "ffGiven": 0,
+      "ffTaken": 4,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1858,
+      "hitPerMin": 41.12,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 4,
+        "common": 25,
+        "tank": 0,
+        "total": 29
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      56,
+      44
+    ],
+    "ci": [
+      62,
+      38
+    ],
+    "tank": [
+      31,
+      69
+    ],
+    "acc": [
+      29.83,
+      43.44
+    ],
+    "hs": [
+      1.93,
+      3.69
+    ],
+    "ffGiven": [
+      4,
+      0
+    ],
+    "ffTaken": [
+      0,
+      4
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 2,
+      "chargers": 2,
+      "spitters": 1,
+      "totalSI": 9,
+      "siMin": 3.491437,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 65,
+      "ciMin": 25.21594
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "02:34.66",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "spectators": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "02:34.06",
+        "secs": 154.06,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198090965362": 135
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 19:42:23",
+  "id": 854
+},
+{
+  "map": "c1m4_atrium",
+  "category": "trio",
+  "bots": [
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "07:06.89",
+  "siMin": 4.075911,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "si": 28,
+      "ci": 22,
+      "tank": 1,
+      "acc": 44.78,
+      "hs": 2.99,
+      "ffGiven": 0,
+      "ffTaken": 13,
+      "alive": "0:40.87",
+      "deaths": 2,
+      "tankDmg": 90,
+      "hitPerMin": 8.43,
+      "kills": {
+        "hunter": 1,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 8,
+        "common": 32,
+        "tank": 0,
+        "total": 40
+      },
+      "aliveFinal": "7:01.80"
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 52,
+      "ci": 52,
+      "tank": 56,
+      "acc": 61.11,
+      "hs": 5.56,
+      "ffGiven": 10,
+      "ffTaken": 2,
+      "alive": "6:23.03",
+      "deaths": 1,
+      "tankDmg": 4629,
+      "hitPerMin": 12.37,
+      "kills": {
+        "hunter": 2,
+        "smoker": 4,
+        "boomer": 2,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 3,
+        "si": 15,
+        "common": 76,
+        "tank": 1,
+        "total": 92
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 21,
+      "ci": 26,
+      "tank": 43,
+      "acc": 28.6,
+      "hs": 2.54,
+      "ffGiven": 5,
+      "ffTaken": 0,
+      "alive": "2:14.90",
+      "deaths": 1,
+      "tankDmg": 3518,
+      "hitPerMin": 18.97,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 6,
+        "common": 37,
+        "tank": 1,
+        "total": 44
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      28,
+      52,
+      21
+    ],
+    "ci": [
+      22,
+      52,
+      26
+    ],
+    "tank": [
+      1,
+      56,
+      43
+    ],
+    "acc": [
+      44.78,
+      61.11,
+      28.6
+    ],
+    "hs": [
+      2.99,
+      5.56,
+      2.54
+    ],
+    "ffGiven": [
+      0,
+      10,
+      5
+    ],
+    "ffTaken": [
+      13,
+      2,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 1,
+        "defibUsed": 1,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 6,
+      "smokers": 6,
+      "hunters": 3,
+      "jockeys": 4,
+      "chargers": 5,
+      "spitters": 5,
+      "totalSI": 29,
+      "siMin": 4.075911,
+      "tanks": 2,
+      "tankMin": 0.281097,
+      "commons": 145,
+      "ciMin": 20.379554
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "07:06.89",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:00.10",
+        "secs": 0.1,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "04:14.13",
+        "secs": 254.13,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "adrenaline",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 50.0
+      },
+      {
+        "t": "05:41.90",
+        "secs": 341.9,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pill",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_healthBuffer",
+        "before": 25.024437,
+        "after": 51.221893
+      },
+      {
+        "t": "05:57.10",
+        "secs": 357.1,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pipebomb"
+      },
+      {
+        "t": "06:18.50",
+        "secs": 378.5,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "00:40.90",
+        "secs": 40.9,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "death"
+      },
+      {
+        "t": "01:54.40",
+        "secs": 114.4,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "02:14.93",
+        "secs": 134.93,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "death"
+      },
+      {
+        "t": "04:21.17",
+        "secs": 261.17,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "respawn"
+      },
+      {
+        "t": "06:09.80",
+        "secs": 369.8,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "respawn"
+      },
+      {
+        "t": "06:11.33",
+        "secs": 371.33,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "06:23.07",
+        "secs": 383.07,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "death"
+      },
+      {
+        "t": "06:54.67",
+        "secs": 414.67,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      },
+      {
+        "t": "07:01.83",
+        "secs": 421.83,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "death"
+      },
+      {
+        "t": "07:05.93",
+        "secs": 425.93,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "00:40.87",
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "02:14.90",
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "06:23.03",
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "weapon": "tank_claw",
+        "headshot": false
+      },
+      {
+        "t": "07:01.80",
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:14.20",
+        "secs": 74.19842236499669,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "01:14.70",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "01:15.47",
+        "secs": 75.46508909499669,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "01:17.37",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "01:46.93",
+        "secs": 106.93175733499669,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "01:54.40"
+      },
+      {
+        "t": "04:31.83",
+        "secs": 271.83176557999667,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "04:32.67",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "05:17.07",
+        "secs": 317.0651011749967,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "05:18.57",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "05:22.13",
+        "secs": 322.1317680949967,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "05:22.37"
+      },
+      {
+        "t": "05:23.13",
+        "secs": 323.13176814499667,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "05:26.07",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "06:07.33",
+        "secs": 367.33177035499665,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "06:11.33"
+      },
+      {
+        "t": "06:48.27",
+        "secs": 408.26510573499667,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "charger",
+        "end": "06:48.53"
+      },
+      {
+        "t": "06:49.30",
+        "secs": 409.29843911999666,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "charger",
+        "end": "06:52.53"
+      },
+      {
+        "t": "06:59.00",
+        "secs": 418.9984396049967,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "hunter",
+        "end": "06:59.67"
+      },
+      {
+        "t": "07:01.73",
+        "secs": 421.7317730749967,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "07:05.93"
+      }
+    ],
+    "damage": {
+      "76561198617985078": 398,
+      "76561198147098790": 447,
+      "76561198090965362": 446
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 19:46:25",
+  "id": 855
+},
+{
+  "map": "c1m4_atrium",
+  "category": "trio",
+  "bots": [
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "05:28.23",
+  "siMin": 5.118293,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "si": 29,
+      "ci": 41,
+      "tank": 0,
+      "acc": 47.57,
+      "hs": 3.88,
+      "ffGiven": 9,
+      "ffTaken": 3,
+      "alive": "05:28.23",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 8.96,
+      "kills": {
+        "hunter": 2,
+        "smoker": 3,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 8,
+        "common": 47,
+        "tank": 0,
+        "total": 55
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 11,
+      "ci": 5,
+      "tank": 74,
+      "acc": 35.21,
+      "hs": 1.41,
+      "ffGiven": 0,
+      "ffTaken": 7,
+      "alive": "0:37.47",
+      "deaths": 2,
+      "tankDmg": 755,
+      "hitPerMin": 4.57,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 3,
+        "common": 6,
+        "tank": 0,
+        "total": 9
+      },
+      "aliveFinal": "3:49.77"
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 61,
+      "ci": 54,
+      "tank": 26,
+      "acc": 33.71,
+      "hs": 2.25,
+      "ffGiven": 3,
+      "ffTaken": 2,
+      "alive": "05:28.23",
+      "deaths": 0,
+      "tankDmg": 270,
+      "hitPerMin": 16.45,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 3,
+        "charger": 4,
+        "jockey": 4,
+        "spitter": 2,
+        "si": 17,
+        "common": 62,
+        "tank": 0,
+        "total": 79
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      29,
+      11,
+      61
+    ],
+    "ci": [
+      41,
+      5,
+      54
+    ],
+    "tank": [
+      0,
+      74,
+      26
+    ],
+    "acc": [
+      47.57,
+      35.21,
+      33.71
+    ],
+    "hs": [
+      3.88,
+      1.41,
+      2.25
+    ],
+    "ffGiven": [
+      9,
+      0,
+      3
+    ],
+    "ffTaken": [
+      3,
+      7,
+      2
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 2,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 2,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 6,
+      "hunters": 4,
+      "jockeys": 6,
+      "chargers": 5,
+      "spitters": 4,
+      "totalSI": 28,
+      "siMin": 5.118293,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 115,
+      "ciMin": 21.021564
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "05:28.23",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:36.50",
+        "secs": 96.5,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "02:38.43",
+        "secs": 158.43,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pipebomb"
+      },
+      {
+        "t": "02:56.33",
+        "secs": 176.33,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 50.0
+      },
+      {
+        "t": "03:08.73",
+        "secs": 188.73,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pipebomb"
+      },
+      {
+        "t": "03:28.43",
+        "secs": 208.43,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 8.0,
+        "after": 81.0
+      },
+      {
+        "t": "04:06.73",
+        "secs": 246.73,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill"
+      },
+      {
+        "t": "05:02.50",
+        "secs": 302.5,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "00:37.50",
+        "secs": 37.5,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "death"
+      },
+      {
+        "t": "02:50.03",
+        "secs": 170.03,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "respawn"
+      },
+      {
+        "t": "03:40.33",
+        "secs": 220.33,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "03:49.80",
+        "secs": 229.8,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "death"
+      },
+      {
+        "t": "04:33.70",
+        "secs": 273.7,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "respawn"
+      },
+      {
+        "t": "04:40.60",
+        "secs": 280.6,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "05:25.80",
+        "secs": 325.8,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      },
+      {
+        "t": "05:27.70",
+        "secs": 327.7,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "00:37.47",
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "03:49.77",
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "weapon": "hunter_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:44.77",
+        "secs": 104.76770216000536,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "01:47.33",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "02:24.50",
+        "secs": 144.50103748000535,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "charger",
+        "end": "02:25.50",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "03:02.37",
+        "secs": 182.36770604000534,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "hunter",
+        "end": "03:03.57",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "03:27.60",
+        "secs": 207.60104063500535,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "03:30.50",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "03:43.73",
+        "secs": 223.73437477500536,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "hunter",
+        "end": "03:49.80"
+      },
+      {
+        "t": "04:43.77",
+        "secs": 283.76771111000534,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "04:44.43",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "05:18.80",
+        "secs": 318.80104619500537,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "jockey",
+        "end": "05:25.80"
+      }
+    ],
+    "damage": {
+      "76561198147098790": 111,
+      "76561198617985078": 666,
+      "76561198090965362": 212
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 19:55:09",
+  "id": 856
+},
+{
+  "map": "c1m4_atrium",
+  "category": "trio",
+  "bots": [
+    "Ellis",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": {
+    "left": [
+      "Jade"
+    ],
+    "joined": []
+  },
+  "server": "[CSS] Singapore 2",
+  "time": "07:39.07",
+  "siMin": 4.966559,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Apple 1/4",
+      "steam": "76561198147098790",
+      "si": 63,
+      "ci": 62,
+      "tank": 83,
+      "acc": 48.79,
+      "hs": 8.87,
+      "ffGiven": 59,
+      "ffTaken": 9,
+      "alive": "1:50.20",
+      "deaths": 2,
+      "tankDmg": 11830,
+      "hitPerMin": 15.81,
+      "kills": {
+        "hunter": 8,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 3,
+        "jockey": 8,
+        "spitter": 1,
+        "si": 24,
+        "common": 122,
+        "tank": 3,
+        "total": 149
+      },
+      "aliveFinal": "07:39.07"
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 26,
+      "ci": 19,
+      "tank": 10,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "07:39.07",
+      "deaths": 0,
+      "tankDmg": 1528,
+      "hitPerMin": null,
+      "left": "6:02.47",
+      "kills": {
+        "hunter": 1,
+        "smoker": 3,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 10,
+        "common": 37,
+        "tank": 0,
+        "total": 47
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 11,
+      "ci": 20,
+      "tank": 7,
+      "acc": 24.65,
+      "hs": 0.47,
+      "ffGiven": 0,
+      "ffTaken": 58,
+      "alive": "3:42.70",
+      "deaths": 1,
+      "tankDmg": 932,
+      "hitPerMin": 6.93,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 4,
+        "common": 39,
+        "tank": 0,
+        "total": 43
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      63,
+      26,
+      11
+    ],
+    "ci": [
+      62,
+      19,
+      20
+    ],
+    "tank": [
+      83,
+      10,
+      7
+    ],
+    "acc": [
+      48.79,
+      0,
+      24.65
+    ],
+    "hs": [
+      8.87,
+      0,
+      0.47
+    ],
+    "ffGiven": [
+      59,
+      0,
+      0
+    ],
+    "ffTaken": [
+      9,
+      0,
+      58
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 1,
+        "defibUsed": 1,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 6,
+      "hunters": 10,
+      "jockeys": 10,
+      "chargers": 5,
+      "spitters": 4,
+      "totalSI": 38,
+      "siMin": 4.966559,
+      "tanks": 3,
+      "tankMin": 0.392096,
+      "commons": 198,
+      "ciMin": 25.878389
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "07:39.07",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "6:02.47",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "7:39.07",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "7:41.10",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "7:41.94",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "7:41.94",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "02:20.04",
+        "secs": 140.04,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill"
+      },
+      {
+        "t": "02:24.04",
+        "secs": 144.04,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pipebomb"
+      },
+      {
+        "t": "02:56.84",
+        "secs": 176.84,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "03:36.14",
+        "secs": 216.14,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pill"
+      },
+      {
+        "t": "03:52.54",
+        "secs": 232.54,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "04:03.70",
+        "secs": 243.7,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pill",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "prop": "m_healthBuffer",
+        "before": 39.29619,
+        "after": 86.60802
+      },
+      {
+        "t": "04:47.50",
+        "secs": 287.5,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "adrenaline",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 50.0
+      },
+      {
+        "t": "05:57.80",
+        "secs": 357.8,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "pill",
+        "target": "Apple 1/4",
+        "targetSteam": "76561198147098790",
+        "prop": "m_healthBuffer",
+        "before": 25.024437,
+        "after": 56.10948
+      },
+      {
+        "t": "06:11.40",
+        "secs": 371.4,
+        "user": "Apple 1/4",
+        "userSteam": "76561198147098790",
+        "item": "molotov"
+      },
+      {
+        "t": "07:04.47",
+        "secs": 424.47,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "07:35.90",
+        "secs": 455.9,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "01:50.24",
+        "secs": 110.24,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "death"
+      },
+      {
+        "t": "02:50.64",
+        "secs": 170.64,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "respawn"
+      },
+      {
+        "t": "03:01.04",
+        "secs": 181.04,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "03:42.74",
+        "secs": 222.74,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "death"
+      },
+      {
+        "t": "04:54.54",
+        "secs": 294.54,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "respawn"
+      },
+      {
+        "t": "06:00.84",
+        "secs": 360.84,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "06:02.50",
+        "secs": 362.5,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "death"
+      },
+      {
+        "t": "07:28.40",
+        "secs": 448.4,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "event": "incap"
+      },
+      {
+        "t": "07:38.74",
+        "secs": 458.74,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "01:50.20",
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "03:42.70",
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:08.47",
+        "secs": 128.4702834700037,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "02:09.27"
+      },
+      {
+        "t": "02:10.04",
+        "secs": 130.03695021500369,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "02:12.37",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "02:14.50",
+        "secs": 134.50361710500368,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "02:17.87",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "03:24.14",
+        "secs": 204.1369539200037,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "03:27.20"
+      },
+      {
+        "t": "05:58.44",
+        "secs": 358.4369616350037,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "05:59.10"
+      },
+      {
+        "t": "05:59.87",
+        "secs": 359.87029504000367,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "06:02.50",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "07:11.24",
+        "secs": 431.2369652750037,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "07:12.67",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "07:16.90",
+        "secs": 436.90363222500366,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "07:18.64",
+        "rescuer": "76561198147098790"
+      },
+      {
+        "t": "07:22.70",
+        "secs": 442.7036325150037,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "07:22.97"
+      },
+      {
+        "t": "07:26.30",
+        "secs": 446.30363269500367,
+        "player": "Apple 1/4",
+        "steam": "76561198147098790",
+        "kind": "smoker",
+        "end": "07:39.67"
+      }
+    ],
+    "damage": {
+      "76561198147098790": 447,
+      "76561198617985078": 398,
+      "76561198090965362": 447,
+      "76561199757657404": 1
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 20:02:12",
+  "id": 857
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:09.53",
+  "siMin": 4.168815,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 36.67,
+      "hs": 3.33,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:09.53",
+      "deaths": 0,
+      "tankDmg": 4000,
+      "hitPerMin": 35.67,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 3,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 9,
+        "common": 41,
+        "tank": 1,
+        "total": 51
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      36.67
+    ],
+    "hs": [
+      3.33
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 0,
+      "chargers": 3,
+      "spitters": 0,
+      "totalSI": 9,
+      "siMin": 4.168815,
+      "tanks": 1,
+      "tankMin": 0.463201,
+      "commons": 41,
+      "ciMin": 18.99127
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:09.53"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:00.60",
+        "secs": 120.59986621999992,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "jockey",
+        "end": "02:11.57"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 60
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 20:02:51",
+  "id": 858
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:45.93",
+  "siMin": 3.254318,
+  "date": "2026-12-24",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 28.84,
+      "hs": 2.19,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:45.93",
+      "deaths": 0,
+      "tankDmg": 4986,
+      "hitPerMin": 33.27,
+      "kills": {
+        "hunter": 2,
+        "smoker": 0,
+        "boomer": 2,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 9,
+        "common": 52,
+        "tank": 0,
+        "total": 61
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      28.84
+    ],
+    "hs": [
+      2.19
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 0,
+      "hunters": 2,
+      "jockeys": 2,
+      "chargers": 2,
+      "spitters": 1,
+      "totalSI": 9,
+      "siMin": 3.254318,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 52,
+      "ciMin": 18.80273
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:45.93"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "02:45.63",
+        "secs": 165.63,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:05.63",
+        "secs": 125.63334798500011,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "charger",
+        "end": "02:06.37",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "02:08.80",
+        "secs": 128.8000148100001,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "smoker",
+        "end": "02:08.93",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "02:08.93",
+        "secs": 128.9333481500001,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "hunter",
+        "end": "02:09.37",
+        "rescuer": "76561199822355417"
+      },
+      {
+        "t": "02:38.23",
+        "secs": 158.23334961500012,
+        "player": "y星程",
+        "steam": "76561199822355417",
+        "kind": "jockey",
+        "end": "02:45.63"
+      }
+    ],
+    "damage": {
+      "76561199822355417": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-24 20:05:25",
+  "id": 859
 }
 ];
 
