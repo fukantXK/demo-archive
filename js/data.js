@@ -364235,6 +364235,1051 @@ const DEMOS = [
   },
   "recorded": "2026-12-26 19:32:24",
   "id": 925
+},
+{
+  "map": "c8m2_subway",
+  "category": "full-team",
+  "bots": [
+    "Bill",
+    "Louis",
+    "Francis"
+  ],
+  "botsAlive": [
+    "Bill",
+    "Louis"
+  ],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "05:53.00",
+  "siMin": 8.498582,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "\\ N.Y.S.S.A. \\",
+      "steam": "76561198053255092",
+      "si": 56,
+      "ci": 34,
+      "tank": 38,
+      "acc": 27.82,
+      "hs": 2.26,
+      "ffGiven": 3,
+      "ffTaken": 0,
+      "alive": "05:53.00",
+      "deaths": 0,
+      "tankDmg": 6748,
+      "hitPerMin": 52.35,
+      "kills": {
+        "hunter": 8,
+        "smoker": 7,
+        "boomer": 4,
+        "charger": 1,
+        "jockey": 6,
+        "spitter": 2,
+        "si": 28,
+        "common": 111,
+        "tank": 0,
+        "total": 139
+      }
+    },
+    {
+      "name": "Holl",
+      "steam": "76561198342333945",
+      "si": 30,
+      "ci": 21,
+      "tank": 34,
+      "acc": 65.38,
+      "hs": 15.38,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 5940,
+      "hitPerMin": 23.12,
+      "kills": {
+        "hunter": 2,
+        "smoker": 1,
+        "boomer": 3,
+        "charger": 6,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 15,
+        "common": 70,
+        "tank": 2,
+        "total": 87
+      },
+      "mid": "1:31.90"
+    },
+    {
+      "name": "Bill",
+      "steam": "",
+      "si": 12,
+      "ci": 34,
+      "tank": 19,
+      "acc": 45.82,
+      "hs": 7.28,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 3366,
+      "hitPerMin": 36.37,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 6,
+        "common": 111,
+        "tank": 0,
+        "total": 117
+      }
+    },
+    {
+      "name": "Louis",
+      "steam": "",
+      "si": 0,
+      "ci": 2,
+      "tank": 0,
+      "acc": 30.3,
+      "hs": 3.03,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 1.7,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 8,
+        "tank": 0,
+        "total": 8
+      }
+    },
+    {
+      "name": "Francis",
+      "steam": "",
+      "si": 2,
+      "ci": 4,
+      "tank": 8,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1532,
+      "hitPerMin": null,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 1,
+        "common": 12,
+        "tank": 0,
+        "total": 13
+      }
+    },
+    {
+      "name": "JAM fan",
+      "steam": "76561199233005538",
+      "si": 0,
+      "ci": 5,
+      "tank": 1,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 110,
+      "hitPerMin": null,
+      "mid": "0:30.60",
+      "left": "3:14.97",
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 15,
+        "tank": 0,
+        "total": 15
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      56,
+      30,
+      12,
+      0,
+      2,
+      0
+    ],
+    "ci": [
+      34,
+      21,
+      34,
+      2,
+      4,
+      5
+    ],
+    "tank": [
+      38,
+      34,
+      19,
+      0,
+      8,
+      1
+    ],
+    "acc": [
+      27.82,
+      65.38,
+      45.82,
+      30.3,
+      0,
+      0
+    ],
+    "hs": [
+      2.26,
+      15.38,
+      7.28,
+      3.03,
+      0,
+      0
+    ],
+    "ffGiven": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 7,
+      "smokers": 8,
+      "hunters": 10,
+      "jockeys": 9,
+      "chargers": 9,
+      "spitters": 7,
+      "totalSI": 50,
+      "siMin": 8.498582,
+      "tanks": 4,
+      "tankMin": 0.679886,
+      "commons": 327,
+      "ciMin": 55.580734
+    },
+    "timeAlive": {
+      "full": "05:53.00",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:29.60",
+          "steam": "U:1:1272739810",
+          "name": "JAM fan",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "0:30.60",
+          "steam": "U:1:1272739810",
+          "name": "JAM fan",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "1:27.00",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "1:31.90",
+          "steam": "U:1:382068217",
+          "name": "Hollis",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "3:14.97",
+          "steam": "U:1:1272739810",
+          "name": "JAM fan",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "spectators": [],
+  "events": {
+    "items": [
+      {
+        "t": "02:57.13",
+        "secs": 177.13,
+        "user": "Holl",
+        "userSteam": "76561198342333945",
+        "item": "pill",
+        "target": "Holl",
+        "targetSteam": "76561198342333945",
+        "prop": "m_healthBuffer",
+        "before": 14.2717495,
+        "after": 59.82405
+      },
+      {
+        "t": "03:46.73",
+        "secs": 226.73,
+        "user": "Holl",
+        "userSteam": "76561198342333945",
+        "item": "pill",
+        "target": "Holl",
+        "targetSteam": "76561198342333945",
+        "prop": "m_healthBuffer",
+        "before": 3.3235583,
+        "after": 50.43988
+      },
+      {
+        "t": "04:28.03",
+        "secs": 268.03,
+        "user": "Holl",
+        "userSteam": "76561198342333945",
+        "item": "molotov"
+      },
+      {
+        "t": "04:48.60",
+        "secs": 288.6,
+        "user": "Holl",
+        "userSteam": "76561198342333945",
+        "item": "pill",
+        "target": "Holl",
+        "targetSteam": "76561198342333945",
+        "prop": "m_healthBuffer",
+        "before": 24.242424,
+        "after": 67.83969
+      }
+    ],
+    "states": [
+      {
+        "t": "01:54.47",
+        "secs": 114.47,
+        "player": "JAM fan",
+        "steam": "76561199233005538",
+        "event": "incap"
+      },
+      {
+        "t": "02:32.27",
+        "secs": 152.27,
+        "player": "JAM fan",
+        "steam": "76561199233005538",
+        "event": "death"
+      },
+      {
+        "t": "05:49.60",
+        "secs": 349.6,
+        "player": "Holl",
+        "steam": "76561198342333945",
+        "event": "incap"
+      },
+      {
+        "t": "05:52.80",
+        "secs": 352.8,
+        "player": "\\ N.Y.S.S.A. \\",
+        "steam": "76561198053255092",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "02:32.23",
+        "player": "JAM fan",
+        "steam": "76561199233005538",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [
+      {
+        "t": "00:29.63",
+        "ent": 5,
+        "owner": "JAM fan",
+        "ownerSteam": "76561199233005538",
+        "takeover": true
+      },
+      {
+        "t": "00:30.63",
+        "ent": 5,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "01:27.03",
+        "ent": 3,
+        "owner": "Holl",
+        "ownerSteam": "76561198342333945",
+        "takeover": true
+      },
+      {
+        "t": "01:31.93",
+        "ent": 3,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "02:34.23",
+        "secs": 154.233353395,
+        "player": "Holl",
+        "steam": "76561198342333945",
+        "kind": "jockey",
+        "end": "02:41.40"
+      },
+      {
+        "t": "03:19.10",
+        "secs": 199.100022305,
+        "player": "\\ N.Y.S.S.A. \\",
+        "steam": "76561198053255092",
+        "kind": "charger",
+        "end": "03:19.50"
+      },
+      {
+        "t": "03:20.27",
+        "secs": 200.26668903,
+        "player": "\\ N.Y.S.S.A. \\",
+        "steam": "76561198053255092",
+        "kind": "charger",
+        "end": "03:23.37",
+        "rescuer": "76561198342333945"
+      },
+      {
+        "t": "04:39.07",
+        "secs": 279.06669297,
+        "player": "\\ N.Y.S.S.A. \\",
+        "steam": "76561198053255092",
+        "kind": "smoker",
+        "end": "04:39.40",
+        "rescuer": "76561198053255092"
+      },
+      {
+        "t": "04:53.77",
+        "secs": 293.766693705,
+        "player": "Holl",
+        "steam": "76561198342333945",
+        "kind": "smoker",
+        "end": "04:54.67",
+        "rescuer": "76561198342333945"
+      },
+      {
+        "t": "05:34.57",
+        "secs": 334.566695745,
+        "player": "\\ N.Y.S.S.A. \\",
+        "steam": "76561198053255092",
+        "kind": "hunter",
+        "end": "05:35.57",
+        "rescuer": "76561198342333945"
+      },
+      {
+        "t": "05:37.80",
+        "secs": 337.80002924,
+        "player": "Holl",
+        "steam": "76561198342333945",
+        "kind": "smoker",
+        "end": "05:40.50",
+        "rescuer": "76561198053255092"
+      },
+      {
+        "t": "05:43.07",
+        "secs": 343.06669617,
+        "player": "Holl",
+        "steam": "76561198342333945",
+        "kind": "smoker",
+        "end": "05:43.27",
+        "rescuer": "76561198053255092"
+      },
+      {
+        "t": "05:43.27",
+        "secs": 343.26669618,
+        "player": "\\ N.Y.S.S.A. \\",
+        "steam": "76561198053255092",
+        "kind": "jockey",
+        "end": "05:52.80"
+      },
+      {
+        "t": "05:48.03",
+        "secs": 348.033363085,
+        "player": "Holl",
+        "steam": "76561198342333945",
+        "kind": "hunter",
+        "end": "05:55.63"
+      }
+    ],
+    "damage": {
+      "76561199233005538": 327,
+      "76561198342333945": 225,
+      "76561198053255092": 95
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 21:53:58",
+  "id": 926
+},
+{
+  "map": "c8m2_subway",
+  "category": "full-team",
+  "bots": [
+    "Francis",
+    "Bill",
+    "Zoey"
+  ],
+  "botsAlive": [
+    "Francis",
+    "Bill",
+    "Zoey"
+  ],
+  "substitution": {
+    "left": [
+      "\\ N.Y.S.S.A. \\",
+      "єℓ вℓσσ∂у"
+    ],
+    "joined": []
+  },
+  "server": "[CSS] Singapore 2",
+  "time": "01:34.26",
+  "siMin": 6.364922,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "\\ N.Y.S.S.A. \\",
+      "steam": "76561198053255092",
+      "si": 50,
+      "ci": 25,
+      "tank": 7,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:34.26",
+      "deaths": 0,
+      "tankDmg": 270,
+      "hitPerMin": null,
+      "left": "1:02.90",
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 5,
+        "common": 28,
+        "tank": 0,
+        "total": 33
+      }
+    },
+    {
+      "name": "SAKURA",
+      "steam": "76561198734715219",
+      "si": 10,
+      "ci": 29,
+      "tank": 8,
+      "acc": 24.62,
+      "hs": 0.77,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:34.26",
+      "deaths": 1,
+      "tankDmg": 315,
+      "hitPerMin": 20.37,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 1,
+        "common": 32,
+        "tank": 0,
+        "total": 33
+      }
+    },
+    {
+      "name": "єℓ вℓσσ∂у",
+      "steam": "76561199390373982",
+      "si": 0,
+      "ci": 5,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:34.26",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": null,
+      "left": "0:27.63",
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 5,
+        "tank": 0,
+        "total": 5
+      }
+    },
+    {
+      "name": "Francis",
+      "steam": "",
+      "si": 30,
+      "ci": 23,
+      "tank": 39,
+      "acc": 79.49,
+      "hs": 14.1,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1565,
+      "hitPerMin": 39.46,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 3,
+        "common": 26,
+        "tank": 0,
+        "total": 29
+      }
+    },
+    {
+      "name": "Bill",
+      "steam": "",
+      "si": 10,
+      "ci": 11,
+      "tank": 24,
+      "acc": 48.0,
+      "hs": 2.67,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 963,
+      "hitPerMin": 22.91,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 12,
+        "tank": 0,
+        "total": 13
+      }
+    },
+    {
+      "name": "Zoey",
+      "steam": "",
+      "si": 0,
+      "ci": 7,
+      "tank": 22,
+      "acc": 55.1,
+      "hs": 4.08,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 877,
+      "hitPerMin": 17.19,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 8,
+        "tank": 0,
+        "total": 8
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      50,
+      10,
+      0,
+      30,
+      10,
+      0
+    ],
+    "ci": [
+      25,
+      29,
+      5,
+      23,
+      11,
+      7
+    ],
+    "tank": [
+      7,
+      8,
+      0,
+      39,
+      24,
+      22
+    ],
+    "acc": [
+      0,
+      24.62,
+      0,
+      79.49,
+      48.0,
+      55.1
+    ],
+    "hs": [
+      0,
+      0.77,
+      0,
+      14.1,
+      2.67,
+      4.08
+    ],
+    "ffGiven": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 3,
+      "chargers": 2,
+      "spitters": 2,
+      "totalSI": 10,
+      "siMin": 6.364922,
+      "tanks": 1,
+      "tankMin": 0.636492,
+      "commons": 111,
+      "ciMin": 70.650634
+    },
+    "timeAlive": {
+      "full": "01:34.26",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:27.63",
+          "steam": "U:1:1430108254",
+          "name": "єℓ вℓσσ∂у",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "1:02.90",
+          "steam": "U:1:92989364",
+          "name": "\\ N.Y.S.S.A. \\",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:00.07",
+        "secs": 60.07,
+        "player": "SAKURA",
+        "steam": "76561198734715219",
+        "event": "incap"
+      },
+      {
+        "t": "01:34.23",
+        "secs": 94.23,
+        "player": "SAKURA",
+        "steam": "76561198734715219",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "01:34.20",
+        "player": "SAKURA",
+        "steam": "76561198734715219",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:09.83",
+        "secs": 9.833322444999968,
+        "player": "SAKURA",
+        "steam": "76561198734715219",
+        "kind": "jockey",
+        "end": "00:10.93",
+        "rescuer": "76561198053255092"
+      }
+    ],
+    "damage": {
+      "76561199390373982": 2,
+      "76561198734715219": 377
+    },
+    "revives": [
+      {
+        "t": "01:13.60",
+        "secs": 73.59999229999997,
+        "rescuer": "Francis",
+        "rescuerSteam": "",
+        "target": "SAKURA",
+        "targetSteam": "76561198734715219",
+        "end": "01:17.70",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-26 22:05:45",
+  "id": 927
 }
 ];
 
