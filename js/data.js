@@ -365280,6 +365280,16308 @@ const DEMOS = [
   },
   "recorded": "2026-12-26 22:05:45",
   "id": 927
+},
+{
+  "map": "c1m4_atrium",
+  "category": "trio",
+  "bots": [
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": {
+    "left": [
+      "离坚白"
+    ],
+    "joined": [
+      "无云"
+    ]
+  },
+  "server": "[CSS] Nanjing 2",
+  "time": "07:24.96",
+  "siMin": 5.663368,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "离坚白",
+      "steam": "76561199202486717",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "4:35.66",
+      "deaths": 1,
+      "tankDmg": 0,
+      "hitPerMin": null,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 0,
+        "tank": 1,
+        "total": 1
+      },
+      "reconnect": "7:29.10"
+    },
+    {
+      "name": "仙人",
+      "steam": "76561198812422646",
+      "si": 40,
+      "ci": 28,
+      "tank": 5,
+      "acc": 41.22,
+      "hs": 5.71,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "07:24.96",
+      "deaths": 1,
+      "tankDmg": 720,
+      "hitPerMin": 13.62,
+      "kills": {
+        "hunter": 3,
+        "smoker": 5,
+        "boomer": 3,
+        "charger": 1,
+        "jockey": 5,
+        "spitter": 0,
+        "si": 17,
+        "common": 69,
+        "tank": 0,
+        "total": 86
+      }
+    },
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 36,
+      "ci": 46,
+      "tank": 93,
+      "acc": 65.14,
+      "hs": 11.47,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "6:58.23",
+      "deaths": 1,
+      "tankDmg": 14905,
+      "hitPerMin": 19.15,
+      "kills": {
+        "hunter": 4,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 3,
+        "jockey": 3,
+        "spitter": 3,
+        "si": 15,
+        "common": 115,
+        "tank": 2,
+        "total": 132
+      }
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 2,
+      "ci": 10,
+      "tank": 0,
+      "acc": 45.83,
+      "hs": 2.78,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 4.45,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 25,
+        "tank": 0,
+        "total": 26
+      },
+      "mid": "3:41.43"
+    }
+  ],
+  "stats": {
+    "si": [
+      0,
+      40,
+      36,
+      2
+    ],
+    "ci": [
+      0,
+      28,
+      46,
+      10
+    ],
+    "tank": [
+      0,
+      5,
+      93,
+      0
+    ],
+    "acc": [
+      0,
+      41.22,
+      65.14,
+      45.83
+    ],
+    "hs": [
+      0,
+      5.71,
+      11.47,
+      2.78
+    ],
+    "ffGiven": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 8,
+      "hunters": 7,
+      "jockeys": 10,
+      "chargers": 6,
+      "spitters": 6,
+      "totalSI": 42,
+      "siMin": 5.663368,
+      "tanks": 3,
+      "tankMin": 0.404526,
+      "commons": 250,
+      "ciMin": 33.710525
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "07:24.96",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:41.43",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "3:41.43",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "5:06.86",
+          "steam": "U:1:1242220989",
+          "name": "离坚白",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "7:29.10",
+          "steam": "U:1:1242220989",
+          "name": "离坚白",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "7:29.10",
+          "steam": "U:1:1242220989",
+          "name": "离坚白",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "05:04.16",
+        "secs": 304.16,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "pill"
+      },
+      {
+        "t": "06:01.63",
+        "secs": 361.63,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "pipebomb"
+      },
+      {
+        "t": "06:03.83",
+        "secs": 363.83,
+        "user": "仙人",
+        "userSteam": "76561198812422646",
+        "item": "pill"
+      },
+      {
+        "t": "06:59.46",
+        "secs": 419.46,
+        "user": "仙人",
+        "userSteam": "76561198812422646",
+        "item": "kit",
+        "target": "仙人",
+        "targetSteam": "76561198812422646",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      }
+    ],
+    "states": [
+      {
+        "t": "04:25.40",
+        "secs": 265.4,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "respawn"
+      },
+      {
+        "t": "04:35.70",
+        "secs": 275.7,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "death"
+      },
+      {
+        "t": "06:49.40",
+        "secs": 409.4,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "incap"
+      },
+      {
+        "t": "06:58.26",
+        "secs": 418.26,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "death"
+      },
+      {
+        "t": "07:11.73",
+        "secs": 431.73,
+        "player": "仙人",
+        "steam": "76561198812422646",
+        "event": "incap"
+      },
+      {
+        "t": "07:24.13",
+        "secs": 444.13,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "04:35.66",
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "06:58.23",
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:51.20",
+        "secs": 231.1981626449987,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "charger",
+        "end": "03:53.33",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "04:58.13",
+        "secs": 298.1314993249987,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "smoker",
+        "end": "05:01.03"
+      },
+      {
+        "t": "05:47.10",
+        "secs": 347.0981684399987,
+        "player": "仙人",
+        "steam": "76561198812422646",
+        "kind": "jockey",
+        "end": "05:59.00",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "05:48.16",
+        "secs": 348.1648351599987,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "smoker",
+        "end": "05:50.30",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "06:42.06",
+        "secs": 402.0648378549987,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "charger",
+        "end": "06:42.70"
+      },
+      {
+        "t": "06:43.46",
+        "secs": 403.4648379249987,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "charger",
+        "end": "06:58.26"
+      },
+      {
+        "t": "07:02.33",
+        "secs": 422.33150553499866,
+        "player": "仙人",
+        "steam": "76561198812422646",
+        "kind": "smoker",
+        "end": "07:16.83"
+      },
+      {
+        "t": "07:20.43",
+        "secs": 440.43150643999866,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "charger",
+        "end": "07:20.80"
+      }
+    ],
+    "damage": {
+      "76561198812422646": 424,
+      "76561198873643294": 397,
+      "76561199202486717": 99,
+      "76561199472908675": 60
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 18:55:36",
+  "id": 928
+},
+{
+  "map": "c1m4_atrium",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "25:11.19",
+  "siMin": 10.79937,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "仙人",
+      "steam": "76561198812422646",
+      "si": 32,
+      "ci": 24,
+      "tank": 21,
+      "acc": 46.83,
+      "hs": 6.08,
+      "ffGiven": 3,
+      "ffTaken": 0,
+      "alive": "23:29.20",
+      "deaths": 1,
+      "tankDmg": 10420,
+      "hitPerMin": 21.4,
+      "kills": {
+        "hunter": 14,
+        "smoker": 15,
+        "boomer": 14,
+        "charger": 14,
+        "jockey": 23,
+        "spitter": 7,
+        "si": 87,
+        "common": 211,
+        "tank": 2,
+        "total": 300
+      }
+    },
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 9,
+      "ci": 34,
+      "tank": 19,
+      "acc": 67.26,
+      "hs": 8.96,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "23:47.43",
+      "deaths": 1,
+      "tankDmg": 9796,
+      "hitPerMin": 22.35,
+      "kills": {
+        "hunter": 3,
+        "smoker": 1,
+        "boomer": 6,
+        "charger": 6,
+        "jockey": 3,
+        "spitter": 6,
+        "si": 25,
+        "common": 297,
+        "tank": 2,
+        "total": 324
+      }
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 28,
+      "ci": 30,
+      "tank": 33,
+      "acc": 69.22,
+      "hs": 8.68,
+      "ffGiven": 6,
+      "ffTaken": 3,
+      "alive": "25:11.19",
+      "deaths": 0,
+      "tankDmg": 16414,
+      "hitPerMin": 27.24,
+      "kills": {
+        "hunter": 12,
+        "smoker": 12,
+        "boomer": 9,
+        "charger": 17,
+        "jockey": 17,
+        "spitter": 9,
+        "si": 76,
+        "common": 260,
+        "tank": 4,
+        "total": 340
+      }
+    },
+    {
+      "name": "离坚白",
+      "steam": "76561199202486717",
+      "si": 31,
+      "ci": 11,
+      "tank": 27,
+      "acc": 49.12,
+      "hs": 5.49,
+      "ffGiven": 6,
+      "ffTaken": 9,
+      "alive": "18:34.87",
+      "deaths": 2,
+      "tankDmg": 13659,
+      "hitPerMin": 18.82,
+      "kills": {
+        "hunter": 15,
+        "smoker": 24,
+        "boomer": 12,
+        "charger": 9,
+        "jockey": 12,
+        "spitter": 12,
+        "si": 84,
+        "common": 99,
+        "tank": 4,
+        "total": 187
+      },
+      "aliveFinal": "25:11.19"
+    }
+  ],
+  "stats": {
+    "si": [
+      32,
+      9,
+      28,
+      31
+    ],
+    "ci": [
+      24,
+      34,
+      30,
+      11
+    ],
+    "tank": [
+      21,
+      19,
+      33,
+      27
+    ],
+    "acc": [
+      46.83,
+      67.26,
+      69.22,
+      49.12
+    ],
+    "hs": [
+      6.08,
+      8.96,
+      8.68,
+      5.49
+    ],
+    "ffGiven": [
+      3,
+      0,
+      6,
+      6
+    ],
+    "ffTaken": [
+      0,
+      3,
+      3,
+      9
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 3,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 41,
+      "smokers": 52,
+      "hunters": 44,
+      "jockeys": 55,
+      "chargers": 46,
+      "spitters": 34,
+      "totalSI": 272,
+      "siMin": 10.79937,
+      "tanks": 12,
+      "tankMin": 0.476442,
+      "commons": 867,
+      "ciMin": 34.422992
+    },
+    "timeAlive": {
+      "full": "25:11.19",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "16:53.53",
+          "steam": "U:1:1038761921",
+          "name": "mdfc",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "23:58.77",
+          "steam": "U:1:657270894",
+          "name": "KINGVON",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "24:25.10",
+          "steam": "U:1:657270894",
+          "name": "KINGVON",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "25:11.20",
+          "steam": "U:1:1038761921",
+          "name": "mdfc",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "25:13.23",
+          "steam": "U:1:1038761921",
+          "name": "mdfc",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "mdfc",
+      "steam": "76561198999027649",
+      "join": "16:53.53",
+      "leave": null
+    },
+    {
+      "name": "KINGVON",
+      "steam": "76561198617536622",
+      "join": "23:58.77",
+      "leave": "24:25.10"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "13:35.80",
+        "secs": 815.8,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "pipebomb"
+      },
+      {
+        "t": "14:06.30",
+        "secs": 846.3,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "pipebomb"
+      },
+      {
+        "t": "14:15.87",
+        "secs": 855.87,
+        "user": "离坚白",
+        "userSteam": "76561199202486717",
+        "item": "pill",
+        "target": "离坚白",
+        "targetSteam": "76561199202486717",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 79.56989
+      },
+      {
+        "t": "14:16.30",
+        "secs": 856.3,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "pipebomb"
+      },
+      {
+        "t": "15:02.53",
+        "secs": 902.53,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "pipebomb"
+      },
+      {
+        "t": "20:48.30",
+        "secs": 1248.3,
+        "user": "仙人",
+        "userSteam": "76561198812422646",
+        "item": "adrenaline",
+        "target": "离坚白",
+        "targetSteam": "76561199202486717",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 50.0
+      },
+      {
+        "t": "22:59.13",
+        "secs": 1379.13,
+        "user": "仙人",
+        "userSteam": "76561198812422646",
+        "item": "bile"
+      },
+      {
+        "t": "23:12.33",
+        "secs": 1392.33,
+        "user": "离坚白",
+        "userSteam": "76561199202486717",
+        "item": "pill",
+        "target": "离坚白",
+        "targetSteam": "76561199202486717",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 78.59238
+      },
+      {
+        "t": "23:29.70",
+        "secs": 1409.7,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "13:44.70",
+        "secs": 824.7,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "incap"
+      },
+      {
+        "t": "14:14.23",
+        "secs": 854.23,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "revive"
+      },
+      {
+        "t": "18:10.43",
+        "secs": 1090.43,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "incap"
+      },
+      {
+        "t": "18:18.40",
+        "secs": 1098.4,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "revive"
+      },
+      {
+        "t": "18:18.40",
+        "secs": 1098.4,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "18:34.90",
+        "secs": 1114.9,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "death"
+      },
+      {
+        "t": "20:54.47",
+        "secs": 1254.47,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "respawn"
+      },
+      {
+        "t": "20:54.47",
+        "secs": 1254.47,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "thirdstrike_clear"
+      },
+      {
+        "t": "22:52.43",
+        "secs": 1372.43,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "incap"
+      },
+      {
+        "t": "22:57.03",
+        "secs": 1377.03,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "incap"
+      },
+      {
+        "t": "23:06.77",
+        "secs": 1386.77,
+        "player": "仙人",
+        "steam": "76561198812422646",
+        "event": "incap"
+      },
+      {
+        "t": "23:07.00",
+        "secs": 1387.0,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "revive"
+      },
+      {
+        "t": "23:29.23",
+        "secs": 1409.23,
+        "player": "仙人",
+        "steam": "76561198812422646",
+        "event": "death"
+      },
+      {
+        "t": "23:47.47",
+        "secs": 1427.47,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "death"
+      },
+      {
+        "t": "25:02.27",
+        "secs": 1502.27,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "incap"
+      },
+      {
+        "t": "25:10.80",
+        "secs": 1510.8,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "18:34.87",
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "23:29.20",
+        "player": "仙人",
+        "steam": "76561198812422646",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "23:47.43",
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "05:38.87",
+        "secs": 338.86580805000256,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "smoker",
+        "end": "05:39.03",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "07:35.70",
+        "secs": 455.69914722500255,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "charger",
+        "end": "07:36.67",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "07:38.07",
+        "secs": 458.06581401000255,
+        "player": "仙人",
+        "steam": "76561198812422646",
+        "kind": "smoker",
+        "end": "07:39.97",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "09:10.57",
+        "secs": 550.5658186350025,
+        "player": "仙人",
+        "steam": "76561198812422646",
+        "kind": "smoker",
+        "end": "09:10.70",
+        "rescuer": "76561199202486717"
+      },
+      {
+        "t": "10:50.83",
+        "secs": 650.8324903150026,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "smoker",
+        "end": "10:54.23"
+      },
+      {
+        "t": "11:19.87",
+        "secs": 679.8658251000026,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "smoker",
+        "end": "11:19.93",
+        "rescuer": "76561199202486717"
+      },
+      {
+        "t": "13:43.70",
+        "secs": 823.6991656250025,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "jockey",
+        "end": "13:44.70"
+      },
+      {
+        "t": "14:55.63",
+        "secs": 895.6325025550025,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "hunter",
+        "end": "14:59.90",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "17:14.57",
+        "secs": 1034.5658428350025,
+        "player": "仙人",
+        "steam": "76561198812422646",
+        "kind": "jockey",
+        "end": "17:16.23",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "17:36.33",
+        "secs": 1056.3325105900026,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "smoker",
+        "end": "17:37.77"
+      },
+      {
+        "t": "19:55.50",
+        "secs": 1195.4991842150025,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "jockey",
+        "end": "19:58.40",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "21:02.03",
+        "secs": 1262.0325208750025,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "jockey",
+        "end": "21:03.37",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "21:38.03",
+        "secs": 1298.0325226750026,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "charger",
+        "end": "21:38.93",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "21:39.70",
+        "secs": 1299.6991894250025,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "charger",
+        "end": "21:39.77",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "21:46.23",
+        "secs": 1306.2325230850024,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "jockey",
+        "end": "21:48.67",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "21:49.00",
+        "secs": 1308.9991898900025,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "jockey",
+        "end": "21:51.20",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "22:45.43",
+        "secs": 1365.4325260450025,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "jockey",
+        "end": "22:52.43",
+        "rescuer": "76561198812422646"
+      },
+      {
+        "t": "23:21.13",
+        "secs": 1401.1325278300026,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "smoker",
+        "end": "23:21.20",
+        "rescuer": "76561199202486717"
+      },
+      {
+        "t": "23:45.87",
+        "secs": 1425.8658624000025,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "smoker",
+        "end": "23:45.93"
+      },
+      {
+        "t": "24:58.00",
+        "secs": 1497.9991993400024,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "charger",
+        "end": "24:58.93",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "24:59.70",
+        "secs": 1499.6991994250025,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "charger",
+        "end": "25:11.97"
+      },
+      {
+        "t": "25:07.80",
+        "secs": 1507.7991998300024,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "jockey",
+        "end": "25:10.80"
+      }
+    ],
+    "damage": {
+      "76561199202486717": 1316,
+      "76561198873643294": 395,
+      "76561198812422646": 379,
+      "76561199472908675": 98,
+      "76561198999027649": 1,
+      "76561198617536622": 1
+    },
+    "revives": [
+      {
+        "t": "14:09.20",
+        "secs": 849.1991669000025,
+        "rescuer": "无云",
+        "rescuerSteam": "76561199472908675",
+        "target": "离坚白",
+        "targetSteam": "76561199202486717",
+        "end": "14:14.23",
+        "success": true
+      },
+      {
+        "t": "18:13.20",
+        "secs": 1093.1991791000025,
+        "rescuer": "无云",
+        "rescuerSteam": "76561199472908675",
+        "target": "离坚白",
+        "targetSteam": "76561199202486717",
+        "end": "18:13.30",
+        "success": true
+      },
+      {
+        "t": "18:13.37",
+        "secs": 1093.3658457750025,
+        "rescuer": "无云",
+        "rescuerSteam": "76561199472908675",
+        "target": "离坚白",
+        "targetSteam": "76561199202486717",
+        "end": "18:18.40",
+        "success": true
+      },
+      {
+        "t": "23:01.97",
+        "secs": 1381.9658602050024,
+        "rescuer": "无云",
+        "rescuerSteam": "76561199472908675",
+        "target": "离坚白",
+        "targetSteam": "76561199202486717",
+        "end": "23:07.00",
+        "success": true
+      },
+      {
+        "t": "23:42.30",
+        "secs": 1422.2991955550026,
+        "rescuer": "无云",
+        "rescuerSteam": "76561199472908675",
+        "target": "远洋 钻石湾",
+        "targetSteam": "76561198873643294",
+        "end": "23:44.33",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-26 19:05:12",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-190512-c1m4_atrium/auto-20261226-190512-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-190512-c1m4_atrium/auto-20261226-190512-c1m4_atrium.dem",
+  "id": 929
+},
+{
+  "map": "c10m5_houseboat",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "24:06.83",
+  "siMin": 14.431515,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 11,
+      "ci": 21,
+      "tank": 29,
+      "acc": 32.64,
+      "hs": 1.62,
+      "ffGiven": 6,
+      "ffTaken": 22,
+      "alive": "23:52.73",
+      "deaths": 1,
+      "tankDmg": 52472,
+      "hitPerMin": 67.6,
+      "kills": {
+        "hunter": 6,
+        "smoker": 2,
+        "boomer": 5,
+        "charger": 5,
+        "jockey": 11,
+        "spitter": 9,
+        "si": 38,
+        "common": 375,
+        "tank": 17,
+        "total": 430
+      }
+    },
+    {
+      "name": "mdfc",
+      "steam": "76561198999027649",
+      "si": 11,
+      "ci": 37,
+      "tank": 17,
+      "acc": 22.26,
+      "hs": 1.72,
+      "ffGiven": 25,
+      "ffTaken": 2,
+      "alive": "24:06.83",
+      "deaths": 0,
+      "tankDmg": 30155,
+      "hitPerMin": 46.57,
+      "kills": {
+        "hunter": 9,
+        "smoker": 7,
+        "boomer": 3,
+        "charger": 11,
+        "jockey": 3,
+        "spitter": 7,
+        "si": 40,
+        "common": 649,
+        "tank": 6,
+        "total": 695
+      }
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 48,
+      "ci": 19,
+      "tank": 27,
+      "acc": 55.96,
+      "hs": 3.89,
+      "ffGiven": 0,
+      "ffTaken": 6,
+      "alive": "23:29.63",
+      "deaths": 1,
+      "tankDmg": 48250,
+      "hitPerMin": 76.35,
+      "kills": {
+        "hunter": 26,
+        "smoker": 47,
+        "boomer": 25,
+        "charger": 23,
+        "jockey": 27,
+        "spitter": 20,
+        "si": 168,
+        "common": 331,
+        "tank": 8,
+        "total": 507
+      }
+    },
+    {
+      "name": "离坚白",
+      "steam": "76561199202486717",
+      "si": 29,
+      "ci": 22,
+      "tank": 27,
+      "acc": 42.63,
+      "hs": 3.77,
+      "ffGiven": 8,
+      "ffTaken": 9,
+      "alive": "24:03.23",
+      "deaths": 1,
+      "tankDmg": 48905,
+      "hitPerMin": 69.01,
+      "kills": {
+        "hunter": 20,
+        "smoker": 15,
+        "boomer": 15,
+        "charger": 6,
+        "jockey": 36,
+        "spitter": 10,
+        "si": 102,
+        "common": 390,
+        "tank": 13,
+        "total": 505
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      11,
+      11,
+      48,
+      29
+    ],
+    "ci": [
+      21,
+      37,
+      19,
+      22
+    ],
+    "tank": [
+      29,
+      17,
+      27,
+      27
+    ],
+    "acc": [
+      32.64,
+      22.26,
+      55.96,
+      42.63
+    ],
+    "hs": [
+      1.62,
+      1.72,
+      3.89,
+      3.77
+    ],
+    "ffGiven": [
+      6,
+      25,
+      0,
+      8
+    ],
+    "ffTaken": [
+      22,
+      2,
+      6,
+      9
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 48,
+      "smokers": 71,
+      "hunters": 61,
+      "jockeys": 77,
+      "chargers": 45,
+      "spitters": 46,
+      "totalSI": 348,
+      "siMin": 14.431515,
+      "tanks": 44,
+      "tankMin": 1.824674,
+      "commons": 1745,
+      "ciMin": 72.364929
+    },
+    "timeAlive": {
+      "full": "24:06.83",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 3,
+      "reconnects": 1,
+      "joins": 6,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "5:29.77",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "9:17.83",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "9:51.60",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "9:53.63",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "11:45.00",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "13:52.57",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "20:32.77",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "21:51.03",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "24:06.83",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "24:06.83",
+          "steam": "U:1:852156918",
+          "name": "仙人",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "24:06.83",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "24:08.87",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "24:08.87",
+          "steam": "U:1:852156918",
+          "name": "仙人",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "24:08.87",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "24:11.23",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": "5:29.77",
+      "leave": "9:53.63"
+    },
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "join": "9:17.83",
+      "leave": null
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "11:45.00",
+      "leave": null
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "20:32.77",
+      "leave": "21:51.03"
+    },
+    {
+      "name": "仙人",
+      "steam": "76561198812422646",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "06:56.13",
+        "secs": 416.13,
+        "user": "mdfc",
+        "userSteam": "76561198999027649",
+        "item": "kit"
+      },
+      {
+        "t": "11:52.53",
+        "secs": 712.53,
+        "user": "mdfc",
+        "userSteam": "76561198999027649",
+        "item": "pipebomb"
+      },
+      {
+        "t": "16:40.83",
+        "secs": 1000.83,
+        "user": "mdfc",
+        "userSteam": "76561198999027649",
+        "item": "kit",
+        "target": "mdfc",
+        "targetSteam": "76561198999027649",
+        "prop": "m_iHealth",
+        "before": 29.0,
+        "after": 85.0
+      },
+      {
+        "t": "18:43.97",
+        "secs": 1123.97,
+        "user": "mdfc",
+        "userSteam": "76561198999027649",
+        "item": "pipebomb"
+      },
+      {
+        "t": "19:18.73",
+        "secs": 1158.73,
+        "user": "mdfc",
+        "userSteam": "76561198999027649",
+        "item": "molotov"
+      },
+      {
+        "t": "22:08.87",
+        "secs": 1328.87,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "kit",
+        "target": "远洋 钻石湾",
+        "targetSteam": "76561198873643294",
+        "prop": "m_iHealth",
+        "before": 17.0,
+        "after": 83.0
+      },
+      {
+        "t": "23:17.47",
+        "secs": 1397.47,
+        "user": "离坚白",
+        "userSteam": "76561199202486717",
+        "item": "pill"
+      },
+      {
+        "t": "23:27.83",
+        "secs": 1407.83,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "adrenaline"
+      },
+      {
+        "t": "23:35.67",
+        "secs": 1415.67,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "molotov"
+      },
+      {
+        "t": "23:44.47",
+        "secs": 1424.47,
+        "user": "mdfc",
+        "userSteam": "76561198999027649",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "23:21.17",
+        "secs": 1401.17,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "incap"
+      },
+      {
+        "t": "23:29.67",
+        "secs": 1409.67,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "death"
+      },
+      {
+        "t": "23:38.87",
+        "secs": 1418.87,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "incap"
+      },
+      {
+        "t": "23:39.83",
+        "secs": 1419.83,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "incap"
+      },
+      {
+        "t": "23:52.77",
+        "secs": 1432.77,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "death"
+      },
+      {
+        "t": "24:03.27",
+        "secs": 1443.27,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "event": "death"
+      },
+      {
+        "t": "24:06.50",
+        "secs": 1446.5,
+        "player": "mdfc",
+        "steam": "76561198999027649",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "23:29.63",
+        "player": "无云",
+        "steam": "76561199472908675",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "23:52.73",
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "weapon": "tank_claw",
+        "headshot": false
+      },
+      {
+        "t": "24:03.23",
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "05:57.83",
+        "secs": 357.83344554999996,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "smoker",
+        "end": "05:59.60"
+      },
+      {
+        "t": "08:48.77",
+        "secs": 528.7667874299999,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "smoker",
+        "end": "08:49.23",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "11:04.57",
+        "secs": 664.5667942199999,
+        "player": "mdfc",
+        "steam": "76561198999027649",
+        "kind": "jockey",
+        "end": "11:06.07",
+        "rescuer": "76561199202486717"
+      },
+      {
+        "t": "11:05.53",
+        "secs": 665.533460935,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "jockey",
+        "end": "11:06.97",
+        "rescuer": "76561199202486717"
+      },
+      {
+        "t": "13:02.23",
+        "secs": 782.23346677,
+        "player": "mdfc",
+        "steam": "76561198999027649",
+        "kind": "smoker",
+        "end": "13:02.53",
+        "rescuer": "76561199202486717"
+      },
+      {
+        "t": "13:59.87",
+        "secs": 839.8668029849999,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "smoker",
+        "end": "14:01.03",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "16:15.20",
+        "secs": 975.2001430849999,
+        "player": "mdfc",
+        "steam": "76561198999027649",
+        "kind": "smoker",
+        "end": "16:15.67",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "19:10.93",
+        "secs": 1150.933485205,
+        "player": "mdfc",
+        "steam": "76561198999027649",
+        "kind": "smoker",
+        "end": "19:11.27",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "21:30.30",
+        "secs": 1290.30015884,
+        "player": "离坚白",
+        "steam": "76561199202486717",
+        "kind": "hunter",
+        "end": "21:32.03",
+        "rescuer": "76561198999027649"
+      },
+      {
+        "t": "22:23.53",
+        "secs": 1343.5334948349998,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "smoker",
+        "end": "22:23.70",
+        "rescuer": "76561198999027649"
+      },
+      {
+        "t": "22:24.10",
+        "secs": 1344.10016153,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "jockey",
+        "end": "22:24.67",
+        "rescuer": "76561198999027649"
+      },
+      {
+        "t": "22:28.37",
+        "secs": 1348.36682841,
+        "player": "mdfc",
+        "steam": "76561198999027649",
+        "kind": "smoker",
+        "end": "22:28.57",
+        "rescuer": "76561199202486717"
+      },
+      {
+        "t": "23:12.33",
+        "secs": 1392.333497275,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "jockey",
+        "end": "23:13.13",
+        "rescuer": "76561198999027649"
+      },
+      {
+        "t": "23:15.37",
+        "secs": 1395.3668307599999,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "hunter",
+        "end": "23:26.87",
+        "rescuer": "76561198999027649"
+      },
+      {
+        "t": "23:35.87",
+        "secs": 1415.866831785,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "jockey",
+        "end": "23:38.87"
+      },
+      {
+        "t": "23:58.77",
+        "secs": 1438.76683293,
+        "player": "mdfc",
+        "steam": "76561198999027649",
+        "kind": "smoker",
+        "end": "23:59.43",
+        "rescuer": "76561198999027649"
+      }
+    ],
+    "damage": {
+      "76561199202486717": 398,
+      "76561199472908675": 396,
+      "76561199076925118": 1,
+      "76561198999027649": 174,
+      "76561198873643294": 464,
+      "76561199074117227": 2,
+      "76561199757657404": 1,
+      "76561198617985078": 1
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 19:34:50",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-193450-c10m5_houseboat/auto-20261226-193450-c10m5_houseboat.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-193450-c10m5_houseboat/auto-20261226-193450-c10m5_houseboat.dem",
+  "id": 930
+},
+{
+  "map": "c10m5_houseboat",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "31:28.06",
+  "siMin": 13.950777,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 24,
+      "ci": 10,
+      "tank": 33,
+      "acc": 55.22,
+      "hs": 4.08,
+      "ffGiven": 12,
+      "ffTaken": 4,
+      "alive": "31:28.06",
+      "deaths": 1,
+      "tankDmg": 91948,
+      "hitPerMin": 71.41,
+      "kills": {
+        "hunter": 17,
+        "smoker": 19,
+        "boomer": 13,
+        "charger": 12,
+        "jockey": 23,
+        "spitter": 22,
+        "si": 106,
+        "common": 273,
+        "tank": 15,
+        "total": 394
+      }
+    },
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 12,
+      "ci": 34,
+      "tank": 15,
+      "acc": 27.8,
+      "hs": 1.5,
+      "ffGiven": 14,
+      "ffTaken": 13,
+      "alive": "31:28.06",
+      "deaths": 0,
+      "tankDmg": 42126,
+      "hitPerMin": 61.65,
+      "kills": {
+        "hunter": 11,
+        "smoker": 5,
+        "boomer": 11,
+        "charger": 11,
+        "jockey": 7,
+        "spitter": 8,
+        "si": 53,
+        "common": 882,
+        "tank": 14,
+        "total": 949
+      }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 34,
+      "ci": 30,
+      "tank": 26,
+      "acc": 47.11,
+      "hs": 2.98,
+      "ffGiven": 0,
+      "ffTaken": 4,
+      "alive": "31:23.10",
+      "deaths": 1,
+      "tankDmg": 73495,
+      "hitPerMin": 91.01,
+      "kills": {
+        "hunter": 32,
+        "smoker": 29,
+        "boomer": 14,
+        "charger": 28,
+        "jockey": 26,
+        "spitter": 21,
+        "si": 150,
+        "common": 780,
+        "tank": 17,
+        "total": 947
+      }
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "si": 30,
+      "ci": 26,
+      "tank": 25,
+      "acc": 60.03,
+      "hs": 4.18,
+      "ffGiven": 10,
+      "ffTaken": 15,
+      "alive": "31:16.03",
+      "deaths": 1,
+      "tankDmg": 70685,
+      "hitPerMin": 80.75,
+      "kills": {
+        "hunter": 25,
+        "smoker": 26,
+        "boomer": 20,
+        "charger": 16,
+        "jockey": 26,
+        "spitter": 17,
+        "si": 130,
+        "common": 673,
+        "tank": 23,
+        "total": 826
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      24,
+      12,
+      34,
+      30
+    ],
+    "ci": [
+      10,
+      34,
+      30,
+      26
+    ],
+    "tank": [
+      33,
+      15,
+      26,
+      25
+    ],
+    "acc": [
+      55.22,
+      27.8,
+      47.11,
+      60.03
+    ],
+    "hs": [
+      4.08,
+      1.5,
+      2.98,
+      4.18
+    ],
+    "ffGiven": [
+      12,
+      14,
+      0,
+      10
+    ],
+    "ffTaken": [
+      4,
+      13,
+      4,
+      15
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 58,
+      "smokers": 79,
+      "hunters": 85,
+      "jockeys": 82,
+      "chargers": 67,
+      "spitters": 68,
+      "totalSI": 439,
+      "siMin": 13.950777,
+      "tanks": 69,
+      "tankMin": 2.192718,
+      "commons": 2608,
+      "ciMin": 82.878417
+    },
+    "timeAlive": {
+      "full": "31:28.06",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 5,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:13.20",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "10:06.00",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "11:22.67",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "14:41.97",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "14:43.57",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "15:24.07",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "29:37.47",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "31:28.07",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "31:28.07",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "31:28.07",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "31:30.07",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "31:30.07",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "31:30.07",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": "8:13.20",
+      "leave": "10:06.00"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": "11:22.67",
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": "14:41.97",
+      "leave": null
+    },
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "join": "14:43.57",
+      "leave": "15:24.07"
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": "29:37.47",
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "13:15.27",
+        "secs": 795.27,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "pipebomb"
+      },
+      {
+        "t": "29:10.80",
+        "secs": 1750.8,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "pipebomb"
+      },
+      {
+        "t": "29:11.87",
+        "secs": 1751.87,
+        "user": "ヰ世界情緒",
+        "userSteam": "76561199076925118",
+        "item": "pill"
+      },
+      {
+        "t": "29:41.97",
+        "secs": 1781.97,
+        "user": "ヰ世界情緒",
+        "userSteam": "76561199076925118",
+        "item": "pill",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 79.56989
+      },
+      {
+        "t": "29:43.20",
+        "secs": 1783.2,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "pill",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 79.56989
+      },
+      {
+        "t": "30:02.27",
+        "secs": 1802.27,
+        "user": "ヰ世界情緒",
+        "userSteam": "76561199076925118",
+        "item": "molotov"
+      },
+      {
+        "t": "30:02.83",
+        "secs": 1802.83,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "adrenaline"
+      },
+      {
+        "t": "30:19.03",
+        "secs": 1819.03,
+        "user": "ヰ世界情緒",
+        "userSteam": "76561199076925118",
+        "item": "kit",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "30:21.43",
+        "secs": 1821.43,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      },
+      {
+        "t": "30:56.10",
+        "secs": 1856.1,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "bile"
+      },
+      {
+        "t": "30:59.70",
+        "secs": 1859.7,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 77.02834
+      },
+      {
+        "t": "31:04.93",
+        "secs": 1864.93,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "kit",
+        "target": "远洋 钻石湾",
+        "targetSteam": "76561198873643294",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      }
+    ],
+    "states": [
+      {
+        "t": "29:20.37",
+        "secs": 1760.37,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "incap"
+      },
+      {
+        "t": "29:40.33",
+        "secs": 1780.33,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "revive"
+      },
+      {
+        "t": "29:56.70",
+        "secs": 1796.7,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "30:14.33",
+        "secs": 1814.33,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "revive"
+      },
+      {
+        "t": "30:18.10",
+        "secs": 1818.1,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "incap"
+      },
+      {
+        "t": "30:34.57",
+        "secs": 1834.57,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "30:35.87",
+        "secs": 1835.87,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "revive"
+      },
+      {
+        "t": "30:40.97",
+        "secs": 1840.97,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "30:48.63",
+        "secs": 1848.63,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "revive"
+      },
+      {
+        "t": "30:48.63",
+        "secs": 1848.63,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "31:05.50",
+        "secs": 1865.5,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "incap"
+      },
+      {
+        "t": "31:16.07",
+        "secs": 1876.07,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "death"
+      },
+      {
+        "t": "31:23.13",
+        "secs": 1883.13,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "death"
+      },
+      {
+        "t": "31:27.63",
+        "secs": 1887.63,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "31:16.03",
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "weapon": "hunter_claw",
+        "headshot": false
+      },
+      {
+        "t": "31:23.10",
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "16:52.20",
+        "secs": 1012.2001895400001,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "smoker",
+        "end": "16:52.77",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "17:46.60",
+        "secs": 1066.60019226,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "smoker",
+        "end": "17:46.83",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "21:16.50",
+        "secs": 1276.5002027550001,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "smoker",
+        "end": "21:17.80",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "22:11.33",
+        "secs": 1331.33353883,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "hunter",
+        "end": "22:13.00",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "24:11.93",
+        "secs": 1451.93354486,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "24:12.17",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "29:01.50",
+        "secs": 1741.500226005,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "jockey",
+        "end": "29:07.27",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "29:04.53",
+        "secs": 1744.53355949,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "jockey",
+        "end": "29:05.33",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "30:03.17",
+        "secs": 1803.166895755,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "hunter",
+        "end": "30:05.07",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "30:44.70",
+        "secs": 1844.700231165,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "jockey",
+        "end": "30:50.73",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "31:05.80",
+        "secs": 1865.80023222,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "hunter",
+        "end": "31:16.07",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "31:06.77",
+        "secs": 1866.766898935,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "hunter",
+        "end": "31:08.67",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "31:14.80",
+        "secs": 1874.80023267,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "hunter",
+        "end": "31:16.37",
+        "rescuer": "76561198999242989"
+      }
+    ],
+    "damage": {
+      "76561198873643294": 512,
+      "76561199707535542": 1,
+      "76561199472908675": 1,
+      "76561199076925118": 767,
+      "76561198804785099": 1,
+      "76561199822355417": 1,
+      "76561199757657404": 378,
+      "76561198999242989": 680,
+      "76561199213385289": 1
+    },
+    "revives": [
+      {
+        "t": "29:35.33",
+        "secs": 1775.33356103,
+        "rescuer": "远洋 钻石湾",
+        "rescuerSteam": "76561198873643294",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "end": "29:40.33",
+        "success": true
+      },
+      {
+        "t": "30:11.80",
+        "secs": 1811.8002295200001,
+        "rescuer": "符炫",
+        "rescuerSteam": "76561199757657404",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "end": "30:14.33",
+        "success": true
+      },
+      {
+        "t": "30:30.87",
+        "secs": 1830.86689714,
+        "rescuer": "ヰ世界情緒",
+        "rescuerSteam": "76561199076925118",
+        "target": "远洋 钻石湾",
+        "targetSteam": "76561198873643294",
+        "end": "30:35.87",
+        "success": true
+      },
+      {
+        "t": "30:38.63",
+        "secs": 1838.633564195,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "30:40.97",
+        "success": false
+      },
+      {
+        "t": "30:43.57",
+        "secs": 1843.5668977750001,
+        "rescuer": "远洋 钻石湾",
+        "rescuerSteam": "76561198873643294",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "end": "30:48.63",
+        "success": true
+      },
+      {
+        "t": "31:04.27",
+        "secs": 1864.26689881,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "31:06.37",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-26 20:07:22",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-200722-c10m5_houseboat/auto-20261226-200722-c10m5_houseboat.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-200722-c10m5_houseboat/auto-20261226-200722-c10m5_houseboat.dem",
+  "id": 931
+},
+{
+  "map": "c10m4_mainstreet",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "29:29.13",
+  "siMin": 11.090175,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 26,
+      "ci": 26,
+      "tank": 16,
+      "acc": 53.41,
+      "hs": 4.29,
+      "ffGiven": 0,
+      "ffTaken": 14,
+      "alive": "29:10.53",
+      "deaths": 1,
+      "tankDmg": 32527,
+      "hitPerMin": 38.46,
+      "kills": {
+        "hunter": 15,
+        "smoker": 21,
+        "boomer": 5,
+        "charger": 14,
+        "jockey": 25,
+        "spitter": 6,
+        "si": 86,
+        "common": 535,
+        "tank": 7,
+        "total": 628
+      }
+    },
+    {
+      "name": "远洋 钻石湾",
+      "steam": "76561198873643294",
+      "si": 25,
+      "ci": 17,
+      "tank": 36,
+      "acc": 51.46,
+      "hs": 4.12,
+      "ffGiven": 12,
+      "ffTaken": 9,
+      "alive": "29:29.13",
+      "deaths": 0,
+      "tankDmg": 72595,
+      "hitPerMin": 46.57,
+      "kills": {
+        "hunter": 8,
+        "smoker": 16,
+        "boomer": 15,
+        "charger": 12,
+        "jockey": 17,
+        "spitter": 15,
+        "si": 83,
+        "common": 339,
+        "tank": 19,
+        "total": 441
+      }
+    },
+    {
+      "name": "呆毛啵起Q",
+      "steam": "76561198972963482",
+      "si": 13,
+      "ci": 11,
+      "tank": 19,
+      "acc": 35.83,
+      "hs": 1.72,
+      "ffGiven": 19,
+      "ffTaken": 3,
+      "alive": "29:19.67",
+      "deaths": 1,
+      "tankDmg": 38156,
+      "hitPerMin": 29.71,
+      "kills": {
+        "hunter": 6,
+        "smoker": 8,
+        "boomer": 4,
+        "charger": 8,
+        "jockey": 6,
+        "spitter": 9,
+        "si": 41,
+        "common": 226,
+        "tank": 13,
+        "total": 280
+      }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 36,
+      "ci": 46,
+      "tank": 28,
+      "acc": 64.46,
+      "hs": 5.44,
+      "ffGiven": 6,
+      "ffTaken": 11,
+      "alive": "29:26.57",
+      "deaths": 1,
+      "tankDmg": 56143,
+      "hitPerMin": 55.42,
+      "kills": {
+        "hunter": 23,
+        "smoker": 28,
+        "boomer": 16,
+        "charger": 24,
+        "jockey": 16,
+        "spitter": 10,
+        "si": 117,
+        "common": 933,
+        "tank": 10,
+        "total": 1060
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      26,
+      25,
+      13,
+      36
+    ],
+    "ci": [
+      26,
+      17,
+      11,
+      46
+    ],
+    "tank": [
+      16,
+      36,
+      19,
+      28
+    ],
+    "acc": [
+      53.41,
+      51.46,
+      35.83,
+      64.46
+    ],
+    "hs": [
+      4.29,
+      4.12,
+      1.72,
+      5.44
+    ],
+    "ffGiven": [
+      0,
+      12,
+      19,
+      6
+    ],
+    "ffTaken": [
+      14,
+      9,
+      3,
+      11
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 40,
+      "smokers": 73,
+      "hunters": 52,
+      "jockeys": 64,
+      "chargers": 58,
+      "spitters": 40,
+      "totalSI": 327,
+      "siMin": 11.090175,
+      "tanks": 49,
+      "tankMin": 1.66183,
+      "commons": 2033,
+      "ciMin": 68.949012
+    },
+    "timeAlive": {
+      "full": "29:29.13",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 10,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "10:39.83",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "11:12.80",
+          "steam": "U:1:409055257",
+          "name": "Ada is tryin to be better",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "12:36.80",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "21:33.47",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "29:29.13",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "29:29.13",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "29:29.13",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "29:29.13",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "29:29.13",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "29:31.13",
+          "steam": "U:1:844519371",
+          "name": "Eternity",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "29:31.13",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "29:31.13",
+          "steam": "U:1:1248479084",
+          "name": "Vanilla",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "29:31.13",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "29:31.13",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "join": "10:39.83",
+      "leave": "11:12.80"
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": "12:36.80",
+      "leave": "21:33.47"
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "19:14.10",
+        "secs": 1154.1,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "kit",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_iHealth",
+        "before": 3.0,
+        "after": 80.0
+      },
+      {
+        "t": "27:37.03",
+        "secs": 1657.03,
+        "user": "呆毛啵起Q",
+        "userSteam": "76561198972963482",
+        "item": "molotov"
+      },
+      {
+        "t": "27:41.07",
+        "secs": 1661.07,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pipebomb"
+      },
+      {
+        "t": "28:08.43",
+        "secs": 1688.43,
+        "user": "远洋 钻石湾",
+        "userSteam": "76561198873643294",
+        "item": "molotov"
+      },
+      {
+        "t": "28:33.53",
+        "secs": 1713.53,
+        "user": "呆毛啵起Q",
+        "userSteam": "76561198972963482",
+        "item": "pill"
+      },
+      {
+        "t": "28:37.27",
+        "secs": 1717.27,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "28:43.80",
+        "secs": 1723.8,
+        "user": "呆毛啵起Q",
+        "userSteam": "76561198972963482",
+        "item": "kit",
+        "target": "呆毛啵起Q",
+        "targetSteam": "76561198972963482",
+        "prop": "m_iHealth",
+        "before": 9.0,
+        "after": 81.0
+      },
+      {
+        "t": "28:58.43",
+        "secs": 1738.43,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "27:31.60",
+        "secs": 1651.6,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "28:29.03",
+        "secs": 1709.03,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "revive"
+      },
+      {
+        "t": "28:45.77",
+        "secs": 1725.77,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "28:48.87",
+        "secs": 1728.87,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "28:56.43",
+        "secs": 1736.43,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "revive"
+      },
+      {
+        "t": "29:02.07",
+        "secs": 1742.07,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "29:10.57",
+        "secs": 1750.57,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "death"
+      },
+      {
+        "t": "29:12.57",
+        "secs": 1752.57,
+        "player": "呆毛啵起Q",
+        "steam": "76561198972963482",
+        "event": "incap"
+      },
+      {
+        "t": "29:19.70",
+        "secs": 1759.7,
+        "player": "呆毛啵起Q",
+        "steam": "76561198972963482",
+        "event": "death"
+      },
+      {
+        "t": "29:26.60",
+        "secs": 1766.6,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "death"
+      },
+      {
+        "t": "29:28.87",
+        "secs": 1768.87,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "29:10.53",
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "29:19.67",
+        "player": "呆毛啵起Q",
+        "steam": "76561198972963482",
+        "weapon": "hunter_claw",
+        "headshot": false
+      },
+      {
+        "t": "29:26.57",
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "04:30.20",
+        "secs": 270.19999172000007,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "04:31.00",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "06:26.33",
+        "secs": 386.3333308600001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "06:27.47",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "08:05.17",
+        "secs": 485.16666913500006,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "08:05.80",
+        "rescuer": "76561198972963482"
+      },
+      {
+        "t": "08:46.07",
+        "secs": 526.0666711800001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "08:46.90",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "13:22.93",
+        "secs": 802.9333516900001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "13:24.13",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "17:32.17",
+        "secs": 1052.166697485,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "17:32.83",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "17:43.67",
+        "secs": 1063.66669806,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "17:44.17",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "18:20.93",
+        "secs": 1100.93336659,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "18:21.33",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "18:50.50",
+        "secs": 1130.500034735,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "hunter",
+        "end": "18:51.17",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "22:52.87",
+        "secs": 1372.86671352,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "22:54.20",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "24:02.90",
+        "secs": 1442.900050355,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "24:04.07",
+        "rescuer": "76561198972963482"
+      },
+      {
+        "t": "25:59.47",
+        "secs": 1559.46672285,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "hunter",
+        "end": "26:00.07",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "26:50.60",
+        "secs": 1610.6000587400001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "26:51.90",
+        "rescuer": "76561198972963482"
+      },
+      {
+        "t": "27:45.17",
+        "secs": 1665.166728135,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "hunter",
+        "end": "27:45.87",
+        "rescuer": "76561198972963482"
+      },
+      {
+        "t": "28:17.67",
+        "secs": 1697.66672976,
+        "player": "呆毛啵起Q",
+        "steam": "76561198972963482",
+        "kind": "jockey",
+        "end": "28:21.50",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "28:56.13",
+        "secs": 1736.13339835,
+        "player": "呆毛啵起Q",
+        "steam": "76561198972963482",
+        "kind": "charger",
+        "end": "28:56.23"
+      },
+      {
+        "t": "28:57.00",
+        "secs": 1737.00006506,
+        "player": "呆毛啵起Q",
+        "steam": "76561198972963482",
+        "kind": "charger",
+        "end": "28:59.97",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "28:59.50",
+        "secs": 1739.500065185,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "charger",
+        "end": "29:03.53",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "29:01.93",
+        "secs": 1741.93339864,
+        "player": "呆毛啵起Q",
+        "steam": "76561198972963482",
+        "kind": "smoker",
+        "end": "29:09.07",
+        "rescuer": "76561198873643294"
+      },
+      {
+        "t": "29:10.67",
+        "secs": 1750.6667324100001,
+        "player": "呆毛啵起Q",
+        "steam": "76561198972963482",
+        "kind": "hunter",
+        "end": "29:19.70"
+      },
+      {
+        "t": "29:22.33",
+        "secs": 1762.33339966,
+        "player": "远洋 钻石湾",
+        "steam": "76561198873643294",
+        "kind": "hunter",
+        "end": "29:22.97",
+        "rescuer": "76561198999242989"
+      }
+    ],
+    "damage": {
+      "76561199757657404": 764,
+      "76561198999242989": 692,
+      "76561198873643294": 104,
+      "76561198972963482": 470,
+      "76561198369320985": 1
+    },
+    "revives": [
+      {
+        "t": "27:41.57",
+        "secs": 1661.566727955,
+        "rescuer": "Cxzstar",
+        "rescuerSteam": "76561198999242989",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "27:42.17",
+        "success": false
+      },
+      {
+        "t": "27:42.57",
+        "secs": 1662.566728005,
+        "rescuer": "远洋 钻石湾",
+        "rescuerSteam": "76561198873643294",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "27:43.07",
+        "success": false
+      },
+      {
+        "t": "27:53.57",
+        "secs": 1673.566728555,
+        "rescuer": "远洋 钻石湾",
+        "rescuerSteam": "76561198873643294",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "27:56.43",
+        "success": false
+      },
+      {
+        "t": "28:14.67",
+        "secs": 1694.66672961,
+        "rescuer": "呆毛啵起Q",
+        "rescuerSteam": "76561198972963482",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "28:17.67",
+        "success": false
+      },
+      {
+        "t": "28:23.97",
+        "secs": 1703.966730075,
+        "rescuer": "呆毛啵起Q",
+        "rescuerSteam": "76561198972963482",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "28:29.03",
+        "success": true
+      },
+      {
+        "t": "28:51.37",
+        "secs": 1731.366731445,
+        "rescuer": "远洋 钻石湾",
+        "rescuerSteam": "76561198873643294",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "end": "28:56.43",
+        "success": true
+      },
+      {
+        "t": "28:55.23",
+        "secs": 1735.233398305,
+        "rescuer": "呆毛啵起Q",
+        "rescuerSteam": "76561198972963482",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "28:56.10",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-26 20:44:13",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-204413-c10m4_mainstreet/auto-20261226-204413-c10m4_mainstreet.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-204413-c10m4_mainstreet/auto-20261226-204413-c10m4_mainstreet.dem",
+  "id": 932
+},
+{
+  "map": "c5m4_quarter",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "02:16.20",
+  "siMin": 5.286343,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 47.34,
+      "hs": 2.39,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:16.20",
+      "deaths": 1,
+      "tankDmg": 5047,
+      "hitPerMin": 113.66,
+      "kills": {
+        "hunter": 2,
+        "smoker": 3,
+        "boomer": 1,
+        "charger": 3,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 12,
+        "common": 122,
+        "tank": 1,
+        "total": 135
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      47.34
+    ],
+    "hs": [
+      2.39
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 3,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 3,
+      "spitters": 2,
+      "totalSI": 12,
+      "siMin": 5.286343,
+      "tanks": 1,
+      "tankMin": 0.440528,
+      "commons": 122,
+      "ciMin": 53.744487
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:16.20"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:16.20",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "2:16.20",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "2:18.23",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "2:18.23",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "02:07.37",
+        "secs": 127.37,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "02:15.77",
+        "secs": 135.77,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "02:15.73",
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "weapon": "world",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:08.53",
+        "secs": 128.53334295000002,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "02:15.77"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 21:08:29",
+  "id": 933
+},
+{
+  "map": "c5m4_quarter",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "01:09.40",
+  "siMin": 2.593658,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 46.74,
+      "hs": 5.43,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:09.40",
+      "deaths": 0,
+      "tankDmg": 1372,
+      "hitPerMin": 74.35,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 3,
+        "common": 57,
+        "tank": 0,
+        "total": 60
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      46.74
+    ],
+    "hs": [
+      5.43
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 3,
+      "siMin": 2.593658,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 57,
+      "ciMin": 49.279518
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:09.40"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:09.40",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "1:09.40",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "1:11.40",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "1:11.40",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:09.07",
+        "secs": 69.07,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198369320985": 94
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 21:11:16",
+  "id": 934
+},
+{
+  "map": "c5m4_quarter",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "04:30.00",
+  "siMin": 5.777777,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 48.77,
+      "hs": 5.04,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:30.00",
+      "deaths": 0,
+      "tankDmg": 11998,
+      "hitPerMin": 79.56,
+      "kills": {
+        "hunter": 4,
+        "smoker": 4,
+        "boomer": 4,
+        "charger": 5,
+        "jockey": 6,
+        "spitter": 3,
+        "si": 26,
+        "common": 238,
+        "tank": 3,
+        "total": 267
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      48.77
+    ],
+    "hs": [
+      5.04
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 4,
+      "smokers": 4,
+      "hunters": 4,
+      "jockeys": 6,
+      "chargers": 5,
+      "spitters": 3,
+      "totalSI": 26,
+      "siMin": 5.777777,
+      "tanks": 3,
+      "tankMin": 0.666666,
+      "commons": 238,
+      "ciMin": 52.888889
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:30.00"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "4:30.00",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "4:30.00",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "4:32.07",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "4:32.07",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "02:11.67",
+        "secs": 131.67,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "03:03.37",
+        "secs": 183.37,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "03:43.00",
+        "secs": 223.0,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "03:51.70",
+        "secs": 231.7,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 50.0,
+        "after": 90.0
+      },
+      {
+        "t": "04:07.80",
+        "secs": 247.8,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "04:29.87",
+        "secs": 269.87,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:40.73",
+        "secs": 220.73333086999995,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "03:40.77"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 158
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 21:12:56",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-211256-c5m4_quarter/auto-20261226-211256-c5m4_quarter.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-211256-c5m4_quarter/auto-20261226-211256-c5m4_quarter.dem",
+  "id": 935
+},
+{
+  "map": "c5m4_quarter",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "01:21.43",
+  "siMin": 2.947197,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 49.01,
+      "hs": 2.65,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:21.43",
+      "deaths": 1,
+      "tankDmg": 4000,
+      "hitPerMin": 109.05,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 4,
+        "common": 50,
+        "tank": 1,
+        "total": 55
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      49.01
+    ],
+    "hs": [
+      2.65
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 4,
+      "siMin": 2.947197,
+      "tanks": 1,
+      "tankMin": 0.736799,
+      "commons": 50,
+      "ciMin": 36.839969
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:21.43"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:21.43",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "1:21.43",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "1:23.47",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "1:23.47",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:20.57",
+        "secs": 80.57,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "01:20.53",
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "weapon": "world",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:15.13",
+        "secs": 75.13328968499998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "01:20.57"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 21:18:03",
+  "id": 936
+},
+{
+  "map": "c5m4_quarter",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:02.83",
+  "siMin": 4.266179,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 48.7,
+      "hs": 6.22,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:02.83",
+      "deaths": 0,
+      "tankDmg": 8000,
+      "hitPerMin": 92.54,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 3,
+        "jockey": 1,
+        "spitter": 3,
+        "si": 13,
+        "common": 143,
+        "tank": 2,
+        "total": 158
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      48.7
+    ],
+    "hs": [
+      6.22
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 3,
+      "spitters": 3,
+      "totalSI": 13,
+      "siMin": 4.266179,
+      "tanks": 2,
+      "tankMin": 0.656335,
+      "commons": 143,
+      "ciMin": 46.927974
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:02.83"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "3:02.83",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "3:02.83",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "3:04.83",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "3:04.83",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "02:10.77",
+        "secs": 130.77,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "02:50.83",
+        "secs": 170.83,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "03:02.73",
+        "secs": 182.73,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:01.53",
+        "secs": 61.53336393499996,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "01:01.57"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 114
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 21:19:53",
+  "id": 937
+},
+{
+  "map": "c5m4_quarter",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "10:55.43",
+  "siMin": 9.428875,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 48.39,
+      "hs": 5.4,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "10:55.43",
+      "deaths": 0,
+      "tankDmg": 39658,
+      "hitPerMin": 91.08,
+      "kills": {
+        "hunter": 23,
+        "smoker": 19,
+        "boomer": 12,
+        "charger": 19,
+        "jockey": 19,
+        "spitter": 11,
+        "si": 103,
+        "common": 553,
+        "tank": 10,
+        "total": 666
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      48.39
+    ],
+    "hs": [
+      5.4
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 7,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 12,
+      "smokers": 19,
+      "hunters": 23,
+      "jockeys": 19,
+      "chargers": 19,
+      "spitters": 11,
+      "totalSI": 103,
+      "siMin": 9.428875,
+      "tanks": 10,
+      "tankMin": 0.915424,
+      "commons": 553,
+      "ciMin": 50.622997
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "10:55.43"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 8,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "5:01.07",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "5:01.07",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "5:01.60",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "10:55.43",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "10:55.43",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "10:55.43",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "10:57.50",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "10:57.50",
+          "steam": "U:1:1747269814",
+          "name": "求生小小生",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "10:57.50",
+          "steam": "U:1:1845222596",
+          "name": "爆刘继芬",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "5:01.07",
+      "leave": null
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "03:13.40",
+        "secs": 193.4,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "03:45.97",
+        "secs": 225.97,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "04:15.47",
+        "secs": 255.47,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 44.0,
+        "after": 88.0
+      },
+      {
+        "t": "04:38.93",
+        "secs": 278.93,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "05:42.57",
+        "secs": 342.57,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "06:09.20",
+        "secs": 369.2,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "06:40.33",
+        "secs": 400.33,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "06:48.67",
+        "secs": 408.67,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 46.920822,
+        "after": 79.17889
+      },
+      {
+        "t": "07:34.00",
+        "secs": 454.0,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "07:58.37",
+        "secs": 478.37,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 43.40176,
+        "after": 91.495605
+      },
+      {
+        "t": "08:05.43",
+        "secs": 485.43,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 43.40176,
+        "after": 91.495605
+      },
+      {
+        "t": "08:27.80",
+        "secs": 507.8,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "08:44.57",
+        "secs": 524.57,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "09:22.70",
+        "secs": 562.7,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      }
+    ],
+    "states": [
+      {
+        "t": "10:55.03",
+        "secs": 655.03,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "05:52.77",
+        "secs": 352.76666819999997,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "05:54.03"
+      },
+      {
+        "t": "06:41.40",
+        "secs": 401.400003965,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "06:46.80",
+        "rescuer": "76561198369320985"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 241
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 21:23:25",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-212325-c5m4_quarter/auto-20261226-212325-c5m4_quarter.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-212325-c5m4_quarter/auto-20261226-212325-c5m4_quarter.dem",
+  "id": 938
+},
+{
+  "map": "c9m1_alleys",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "14:32.20",
+  "siMin": 12.451272,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 27,
+      "ci": 16,
+      "tank": 42,
+      "acc": 56.76,
+      "hs": 4.86,
+      "ffGiven": 9,
+      "ffTaken": 1,
+      "alive": "14:32.20",
+      "deaths": 0,
+      "tankDmg": 28982,
+      "hitPerMin": 43.34,
+      "kills": {
+        "hunter": 10,
+        "smoker": 6,
+        "boomer": 4,
+        "charger": 16,
+        "jockey": 8,
+        "spitter": 5,
+        "si": 49,
+        "common": 130,
+        "tank": 8,
+        "total": 187
+      }
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 29,
+      "ci": 8,
+      "tank": 30,
+      "acc": 32.97,
+      "hs": 3.23,
+      "ffGiven": 6,
+      "ffTaken": 3,
+      "alive": "14:29.37",
+      "deaths": 1,
+      "tankDmg": 20462,
+      "hitPerMin": 29.51,
+      "kills": {
+        "hunter": 7,
+        "smoker": 14,
+        "boomer": 10,
+        "charger": 4,
+        "jockey": 10,
+        "spitter": 7,
+        "si": 52,
+        "common": 66,
+        "tank": 2,
+        "total": 120
+      }
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 29,
+      "ci": 35,
+      "tank": 14,
+      "acc": 36.99,
+      "hs": 2.36,
+      "ffGiven": 1,
+      "ffTaken": 9,
+      "alive": "14:32.20",
+      "deaths": 0,
+      "tankDmg": 9615,
+      "hitPerMin": 45.2,
+      "kills": {
+        "hunter": 18,
+        "smoker": 8,
+        "boomer": 7,
+        "charger": 6,
+        "jockey": 8,
+        "spitter": 6,
+        "si": 53,
+        "common": 279,
+        "tank": 3,
+        "total": 335
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 15,
+      "ci": 41,
+      "tank": 13,
+      "acc": 40.95,
+      "hs": 2.73,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "14:19.03",
+      "deaths": 1,
+      "tankDmg": 9180,
+      "hitPerMin": 42.31,
+      "kills": {
+        "hunter": 4,
+        "smoker": 2,
+        "boomer": 3,
+        "charger": 4,
+        "jockey": 9,
+        "spitter": 5,
+        "si": 27,
+        "common": 327,
+        "tank": 4,
+        "total": 358
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      27,
+      29,
+      29,
+      15
+    ],
+    "ci": [
+      16,
+      8,
+      35,
+      41
+    ],
+    "tank": [
+      42,
+      30,
+      14,
+      13
+    ],
+    "acc": [
+      56.76,
+      32.97,
+      36.99,
+      40.95
+    ],
+    "hs": [
+      4.86,
+      3.23,
+      2.36,
+      2.73
+    ],
+    "ffGiven": [
+      9,
+      6,
+      1,
+      0
+    ],
+    "ffTaken": [
+      1,
+      3,
+      9,
+      3
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 24,
+      "smokers": 30,
+      "hunters": 39,
+      "jockeys": 35,
+      "chargers": 30,
+      "spitters": 23,
+      "totalSI": 181,
+      "siMin": 12.451272,
+      "tanks": 16,
+      "tankMin": 1.100664,
+      "commons": 802,
+      "ciMin": 55.170829
+    },
+    "timeAlive": {
+      "full": "14:32.20",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "12:16.30",
+        "secs": 736.3,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "kit",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "14:01.63",
+        "secs": 841.63,
+        "user": "爆刘继芬",
+        "userSteam": "76561199805488324",
+        "item": "molotov"
+      },
+      {
+        "t": "14:10.43",
+        "secs": 850.43,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pipebomb"
+      },
+      {
+        "t": "14:19.13",
+        "secs": 859.13,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pill",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      }
+    ],
+    "states": [
+      {
+        "t": "11:58.93",
+        "secs": 718.93,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "12:10.03",
+        "secs": 730.03,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "revive"
+      },
+      {
+        "t": "13:45.43",
+        "secs": 825.43,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "14:12.47",
+        "secs": 852.47,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "incap"
+      },
+      {
+        "t": "14:19.07",
+        "secs": 859.07,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "death"
+      },
+      {
+        "t": "14:29.40",
+        "secs": 869.4,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "death"
+      },
+      {
+        "t": "14:29.63",
+        "secs": 869.63,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "14:31.73",
+        "secs": 871.73,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "14:19.03",
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "weapon": "tank_claw",
+        "headshot": false
+      },
+      {
+        "t": "14:29.37",
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "weapon": "tank_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "05:40.27",
+        "secs": 340.26674006999997,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "charger",
+        "end": "05:40.53",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "05:41.30",
+        "secs": 341.300073455,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "charger",
+        "end": "05:42.70",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "10:51.77",
+        "secs": 651.766755645,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "hunter",
+        "end": "10:53.57",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "11:53.13",
+        "secs": 713.13342538,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "charger",
+        "end": "11:53.30",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "11:54.07",
+        "secs": 714.06675876,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "charger",
+        "end": "11:54.70",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "13:34.17",
+        "secs": 814.1667637649999,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "charger",
+        "end": "13:34.97",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "13:35.73",
+        "secs": 815.73343051,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "charger",
+        "end": "13:36.40",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "13:48.87",
+        "secs": 828.8667644999999,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "13:53.57",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "14:19.63",
+        "secs": 859.633432705,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "jockey",
+        "end": "14:29.63"
+      },
+      {
+        "t": "14:30.17",
+        "secs": 870.166766565,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "14:31.73"
+      }
+    ],
+    "damage": {
+      "76561199757657404": 397,
+      "76561199707535542": 475,
+      "76561198369320985": 98,
+      "76561199805488324": 390
+    },
+    "revives": [
+      {
+        "t": "12:05.00",
+        "secs": 725.0000926399999,
+        "rescuer": "符炫",
+        "rescuerSteam": "76561199757657404",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "end": "12:10.03",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-26 21:42:02",
+  "id": 939
+},
+{
+  "map": "c11m5_runway",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "98:56.03",
+  "siMin": 12.250604,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "狐狸猪",
+      "steam": "76561199213385289",
+      "si": 23,
+      "ci": 25,
+      "tank": 28,
+      "acc": 48.78,
+      "hs": 2.34,
+      "ffGiven": 25,
+      "ffTaken": 0,
+      "alive": "98:56.03",
+      "deaths": 0,
+      "tankDmg": 313657,
+      "hitPerMin": 95.64,
+      "kills": {
+        "hunter": 53,
+        "smoker": 47,
+        "boomer": 47,
+        "charger": 43,
+        "jockey": 44,
+        "spitter": 46,
+        "si": 280,
+        "common": 2202,
+        "tank": 71,
+        "total": 2553
+      }
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "si": 23,
+      "ci": 18,
+      "tank": 31,
+      "acc": 58.31,
+      "hs": 4.29,
+      "ffGiven": 23,
+      "ffTaken": 25,
+      "alive": "98:30.57",
+      "deaths": 1,
+      "tankDmg": 354509,
+      "hitPerMin": 93.38,
+      "kills": {
+        "hunter": 61,
+        "smoker": 43,
+        "boomer": 37,
+        "charger": 56,
+        "jockey": 53,
+        "spitter": 29,
+        "si": 279,
+        "common": 1588,
+        "tank": 98,
+        "total": 1965
+      }
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 19,
+      "ci": 27,
+      "tank": 18,
+      "acc": 49.84,
+      "hs": 2.54,
+      "ffGiven": 7,
+      "ffTaken": 17,
+      "alive": "85:09.80",
+      "deaths": 1,
+      "tankDmg": 206571,
+      "hitPerMin": 76.56,
+      "kills": {
+        "hunter": 37,
+        "smoker": 37,
+        "boomer": 31,
+        "charger": 47,
+        "jockey": 39,
+        "spitter": 35,
+        "si": 226,
+        "common": 2349,
+        "tank": 61,
+        "total": 2636
+      }
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "si": 32,
+      "ci": 29,
+      "tank": 19,
+      "acc": 52.57,
+      "hs": 3.45,
+      "ffGiven": 19,
+      "ffTaken": 21,
+      "alive": "98:56.03",
+      "deaths": 0,
+      "tankDmg": 219115,
+      "hitPerMin": 85.25,
+      "kills": {
+        "hunter": 73,
+        "smoker": 53,
+        "boomer": 51,
+        "charger": 64,
+        "jockey": 92,
+        "spitter": 54,
+        "si": 387,
+        "common": 2509,
+        "tank": 55,
+        "total": 2951
+      },
+      "reconnect": "53:32.43"
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 3,
+      "ci": 2,
+      "tank": 4,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 45678,
+      "hitPerMin": null,
+      "mid": "41:32.20",
+      "left": "53:30.67",
+      "kills": {
+        "hunter": 11,
+        "smoker": 10,
+        "boomer": 4,
+        "charger": 4,
+        "jockey": 6,
+        "spitter": 5,
+        "si": 40,
+        "common": 133,
+        "tank": 6,
+        "total": 179
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      23,
+      23,
+      19,
+      32,
+      3
+    ],
+    "ci": [
+      25,
+      18,
+      27,
+      29,
+      2
+    ],
+    "tank": [
+      28,
+      31,
+      18,
+      19,
+      4
+    ],
+    "acc": [
+      48.78,
+      58.31,
+      49.84,
+      52.57,
+      0
+    ],
+    "hs": [
+      2.34,
+      4.29,
+      2.54,
+      3.45,
+      0
+    ],
+    "ffGiven": [
+      25,
+      23,
+      7,
+      19,
+      0
+    ],
+    "ffTaken": [
+      0,
+      25,
+      17,
+      21,
+      0
+    ],
+    "med": [
+      {
+        "kits": 3,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 1
+      },
+      {
+        "kits": 2,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 4,
+        "pills": 2,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 3,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 4,
+        "p": 3,
+        "b": 2
+      },
+      {
+        "m": 4,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 170,
+      "smokers": 190,
+      "hunters": 235,
+      "jockeys": 234,
+      "chargers": 214,
+      "spitters": 169,
+      "totalSI": 1212,
+      "siMin": 12.250604,
+      "tanks": 291,
+      "tankMin": 2.941358,
+      "commons": 8781,
+      "ciMin": 88.75624
+    },
+    "timeAlive": {
+      "full": "98:56.03",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 4,
+      "reconnects": 2,
+      "joins": 6,
+      "teamSwitches": 8,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "26:13.93",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "27:33.03",
+          "steam": "U:1:1012697754",
+          "name": "呆毛啵起Q",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "28:00.17",
+          "steam": "U:1:1012697754",
+          "name": "呆毛啵起Q",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "30:43.00",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "41:22.97",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "41:32.20",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "52:10.03",
+          "steam": "U:1:1133650991",
+          "name": "命运中的男人",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "53:30.67",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "53:32.43",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "68:42.13",
+          "steam": "U:1:1012697754",
+          "name": "呆毛啵起Q",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "68:53.50",
+          "steam": "U:1:1012697754",
+          "name": "呆毛啵起Q",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "89:43.43",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "89:55.47",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "90:07.53",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "98:56.03",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "98:56.03",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "98:58.07",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "98:58.07",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "命运中的男人",
+      "steam": "76561199093916719",
+      "join": "26:13.93",
+      "leave": "52:10.03"
+    },
+    {
+      "name": "呆毛啵起Q",
+      "steam": "76561198972963482",
+      "join": "27:33.03",
+      "leave": "68:53.50"
+    },
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": "89:43.43",
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "00:00.10",
+        "secs": 0.1,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "pipebomb"
+      },
+      {
+        "t": "29:32.10",
+        "secs": 1772.1,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "molotov"
+      },
+      {
+        "t": "29:43.70",
+        "secs": 1783.7,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 3.0,
+        "after": 80.0
+      },
+      {
+        "t": "29:44.03",
+        "secs": 1784.03,
+        "user": "ヰ世界情緒",
+        "userSteam": "76561199076925118",
+        "item": "kit",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "prop": "m_iHealth",
+        "before": 12.0,
+        "after": 82.0
+      },
+      {
+        "t": "36:02.57",
+        "secs": 2162.57,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pill"
+      },
+      {
+        "t": "36:41.37",
+        "secs": 2201.37,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "kit",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_iHealth",
+        "before": 8.0,
+        "after": 81.0
+      },
+      {
+        "t": "40:12.90",
+        "secs": 2412.9,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pipebomb"
+      },
+      {
+        "t": "41:26.67",
+        "secs": 2486.67,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "41:35.87",
+        "secs": 2495.87,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "pill",
+        "target": "无云",
+        "targetSteam": "76561199472908675",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 28.0
+      },
+      {
+        "t": "42:56.10",
+        "secs": 2576.1,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "kit",
+        "target": "Et",
+        "targetSteam": "76561198804785099",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "44:19.47",
+        "secs": 2659.47,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 22.0,
+        "after": 84.0
+      },
+      {
+        "t": "47:53.83",
+        "secs": 2873.83,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "kit",
+        "target": "无云",
+        "targetSteam": "76561199472908675",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "48:50.90",
+        "secs": 2930.9,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "pill"
+      },
+      {
+        "t": "50:23.30",
+        "secs": 3023.3,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 13.0,
+        "after": 82.0
+      },
+      {
+        "t": "54:04.50",
+        "secs": 3244.5,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "molotov"
+      },
+      {
+        "t": "55:03.50",
+        "secs": 3303.5,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "pipebomb"
+      },
+      {
+        "t": "59:34.27",
+        "secs": 3574.27,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pill",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "61:10.60",
+        "secs": 3670.6,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "kit",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "62:01.13",
+        "secs": 3721.13,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "62:01.77",
+        "secs": 3721.77,
+        "user": "ヰ世界情緒",
+        "userSteam": "76561199076925118",
+        "item": "molotov"
+      },
+      {
+        "t": "62:41.03",
+        "secs": 3761.03,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "kit",
+        "target": "Et",
+        "targetSteam": "76561198804785099",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "66:14.77",
+        "secs": 3974.77,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "pill",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 50.048874
+      },
+      {
+        "t": "66:31.47",
+        "secs": 3991.47,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "67:03.40",
+        "secs": 4023.4,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "molotov"
+      },
+      {
+        "t": "67:11.20",
+        "secs": 4031.2,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "bile"
+      },
+      {
+        "t": "67:49.17",
+        "secs": 4069.17,
+        "user": "ヰ世界情緒",
+        "userSteam": "76561199076925118",
+        "item": "kit",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "76:07.03",
+        "secs": 4567.03,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_iHealth",
+        "before": 2.0,
+        "after": 80.0
+      },
+      {
+        "t": "79:28.40",
+        "secs": 4768.4,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pipebomb"
+      },
+      {
+        "t": "80:33.20",
+        "secs": 4833.2,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pipebomb"
+      },
+      {
+        "t": "80:35.70",
+        "secs": 4835.7,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "molotov"
+      },
+      {
+        "t": "85:52.90",
+        "secs": 5152.9,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "86:59.63",
+        "secs": 5219.63,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "adrenaline",
+        "target": "Et",
+        "targetSteam": "76561198804785099",
+        "prop": "m_healthBuffer",
+        "before": 7.4291306,
+        "after": 32.258064
+      },
+      {
+        "t": "87:01.37",
+        "secs": 5221.37,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "molotov"
+      },
+      {
+        "t": "87:52.80",
+        "secs": 5272.8,
+        "user": "ヰ世界情緒",
+        "userSteam": "76561199076925118",
+        "item": "adrenaline",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "prop": "m_healthBuffer",
+        "before": 22.28739,
+        "after": 47.116325
+      },
+      {
+        "t": "88:08.27",
+        "secs": 5288.27,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "kit",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "88:20.57",
+        "secs": 5300.57,
+        "user": "Et",
+        "userSteam": "76561198804785099",
+        "item": "pill",
+        "target": "Et",
+        "targetSteam": "76561198804785099",
+        "prop": "m_healthBuffer",
+        "before": 5.6695995,
+        "after": 50.048874
+      },
+      {
+        "t": "89:14.83",
+        "secs": 5354.83,
+        "user": "ヰ世界情緒",
+        "userSteam": "76561199076925118",
+        "item": "molotov"
+      },
+      {
+        "t": "92:26.70",
+        "secs": 5546.7,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pill",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "93:05.70",
+        "secs": 5585.7,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "adrenaline",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_healthBuffer",
+        "before": 50.048874,
+        "after": 64.51613
+      },
+      {
+        "t": "93:30.23",
+        "secs": 5610.23,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "96:30.17",
+        "secs": 5790.17,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "bile"
+      },
+      {
+        "t": "98:40.93",
+        "secs": 5920.93,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "41:23.00",
+        "secs": 2483.0,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "death"
+      },
+      {
+        "t": "41:32.23",
+        "secs": 2492.23,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "respawn"
+      },
+      {
+        "t": "46:53.17",
+        "secs": 2813.17,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "incap"
+      },
+      {
+        "t": "47:02.20",
+        "secs": 2822.2,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "revive"
+      },
+      {
+        "t": "53:30.70",
+        "secs": 3210.7,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "death"
+      },
+      {
+        "t": "53:32.47",
+        "secs": 3212.47,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "respawn"
+      },
+      {
+        "t": "61:55.77",
+        "secs": 3715.77,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "event": "incap"
+      },
+      {
+        "t": "62:16.47",
+        "secs": 3736.47,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "event": "revive"
+      },
+      {
+        "t": "63:58.13",
+        "secs": 3838.13,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "64:15.70",
+        "secs": 3855.7,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "revive"
+      },
+      {
+        "t": "66:56.97",
+        "secs": 4016.97,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "incap"
+      },
+      {
+        "t": "67:20.23",
+        "secs": 4040.23,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "revive"
+      },
+      {
+        "t": "80:25.53",
+        "secs": 4825.53,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "80:39.60",
+        "secs": 4839.6,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "revive"
+      },
+      {
+        "t": "83:18.93",
+        "secs": 4998.93,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "83:24.73",
+        "secs": 5004.73,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "revive"
+      },
+      {
+        "t": "83:24.73",
+        "secs": 5004.73,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "85:09.83",
+        "secs": 5109.83,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "death"
+      },
+      {
+        "t": "85:14.33",
+        "secs": 5114.33,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "respawn"
+      },
+      {
+        "t": "85:14.33",
+        "secs": 5114.33,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "thirdstrike_clear"
+      },
+      {
+        "t": "85:49.23",
+        "secs": 5149.23,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "event": "incap"
+      },
+      {
+        "t": "86:01.33",
+        "secs": 5161.33,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "event": "revive"
+      },
+      {
+        "t": "86:56.23",
+        "secs": 5216.23,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "incap"
+      },
+      {
+        "t": "87:08.70",
+        "secs": 5228.7,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "revive"
+      },
+      {
+        "t": "87:32.03",
+        "secs": 5252.03,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "incap"
+      },
+      {
+        "t": "87:38.73",
+        "secs": 5258.73,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "revive"
+      },
+      {
+        "t": "87:38.73",
+        "secs": 5258.73,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "88:08.27",
+        "secs": 5288.27,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "thirdstrike_clear"
+      },
+      {
+        "t": "95:00.63",
+        "secs": 5700.63,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "event": "incap"
+      },
+      {
+        "t": "95:09.27",
+        "secs": 5709.27,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "event": "revive"
+      },
+      {
+        "t": "95:09.27",
+        "secs": 5709.27,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "95:27.30",
+        "secs": 5727.3,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "95:44.27",
+        "secs": 5744.27,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "revive"
+      },
+      {
+        "t": "98:30.60",
+        "secs": 5910.6,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "event": "death"
+      },
+      {
+        "t": "98:43.87",
+        "secs": 5923.87,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "98:49.33",
+        "secs": 5929.33,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "event": "incap"
+      },
+      {
+        "t": "98:55.10",
+        "secs": 5935.1,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "85:09.80",
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "weapon": "rifle_ak47",
+        "headshot": false
+      },
+      {
+        "t": "98:30.57",
+        "player": "Et",
+        "steam": "76561198804785099",
+        "weapon": "charger_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "08:44.23",
+        "secs": 524.23342941,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "hunter",
+        "end": "08:44.63",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "22:21.20",
+        "secs": 1341.200136925,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "22:21.27",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "22:37.33",
+        "secs": 1357.333471065,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "22:38.77",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "25:14.37",
+        "secs": 1514.3668122499998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "25:14.93",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "25:15.93",
+        "secs": 1515.9334789949999,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "25:17.13",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "26:29.27",
+        "secs": 1589.266815995,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "26:29.77",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "27:02.77",
+        "secs": 1622.76681767,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "27:03.30",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "27:34.93",
+        "secs": 1654.9334859449998,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "27:34.97",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "29:24.57",
+        "secs": 1764.56682476,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "29:28.13",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "29:25.43",
+        "secs": 1765.4334914699998,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "charger",
+        "end": "29:25.53",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "29:26.30",
+        "secs": 1766.30015818,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "charger",
+        "end": "29:26.67",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "31:21.50",
+        "secs": 1881.50016394,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "31:21.93",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "33:44.30",
+        "secs": 2024.30017108,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "33:44.47",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "35:57.13",
+        "secs": 2157.133511055,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "charger",
+        "end": "35:58.27",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "40:56.03",
+        "secs": 2456.0335259999997,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "40:56.13",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "41:08.07",
+        "secs": 2468.0668599349997,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "smoker",
+        "end": "41:11.23",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "41:25.50",
+        "secs": 2485.50019414,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "charger",
+        "end": "41:26.43"
+      },
+      {
+        "t": "41:27.20",
+        "secs": 2487.200194225,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "charger",
+        "end": "41:29.90",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "43:00.63",
+        "secs": 2580.6335322299997,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "43:01.50",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "43:01.23",
+        "secs": 2581.2335322599997,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "jockey",
+        "end": "43:03.13",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "43:30.60",
+        "secs": 2610.600200395,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "43:31.17",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "43:32.17",
+        "secs": 2612.16686714,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "43:34.17",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "45:13.90",
+        "secs": 2713.90020556,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "jockey",
+        "end": "45:14.10",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "46:11.90",
+        "secs": 2771.9002084599997,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "46:12.67",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "46:52.90",
+        "secs": 2812.90021051,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "charger",
+        "end": "46:53.17"
+      },
+      {
+        "t": "46:53.93",
+        "secs": 2813.9335438949997,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "charger",
+        "end": "46:56.23",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "48:39.97",
+        "secs": 2919.96688253,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "48:41.00",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "48:41.77",
+        "secs": 2921.7668826199997,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "48:44.63",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "52:29.03",
+        "secs": 3149.03356065,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "52:29.77",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "53:10.90",
+        "secs": 3190.90022941,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "53:11.80",
+        "rescuer": "76561199472908675"
+      },
+      {
+        "t": "54:40.27",
+        "secs": 3280.2669005449998,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "54:40.67",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "55:05.57",
+        "secs": 3305.5669018099998,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "jockey",
+        "end": "55:06.30",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "58:37.63",
+        "secs": 3517.63357908,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "58:38.33",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "58:39.10",
+        "secs": 3519.10024582,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "58:40.03",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "59:05.03",
+        "secs": 3545.03358045,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "charger",
+        "end": "59:05.40",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "59:06.40",
+        "secs": 3546.400247185,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "charger",
+        "end": "59:07.10",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "59:06.77",
+        "secs": 3546.76691387,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "59:07.43",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "62:17.57",
+        "secs": 3737.5669234099996,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "62:17.60",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "66:27.77",
+        "secs": 3987.76693592,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "hunter",
+        "end": "66:28.97",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "66:56.87",
+        "secs": 4016.866937375,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "hunter",
+        "end": "66:57.97",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "73:32.10",
+        "secs": 4412.10029047,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "hunter",
+        "end": "73:33.33",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "74:46.10",
+        "secs": 4486.10029417,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "charger",
+        "end": "74:46.60",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "77:38.73",
+        "secs": 4658.733636135,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "hunter",
+        "end": "77:40.57",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "77:46.80",
+        "secs": 4666.800303205,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "hunter",
+        "end": "77:48.43",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "79:12.93",
+        "secs": 4752.933640845,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "hunter",
+        "end": "79:14.20",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "81:43.50",
+        "secs": 4903.50031504,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "81:44.03",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "85:00.57",
+        "secs": 5100.56699156,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "charger",
+        "end": "85:02.47",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "85:04.83",
+        "secs": 5104.833658439999,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "85:06.57",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "85:54.10",
+        "secs": 5154.1003275699995,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "jockey",
+        "end": "85:55.40",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "86:50.73",
+        "secs": 5210.733663735,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "hunter",
+        "end": "86:52.17",
+        "rescuer": "76561199076925118"
+      },
+      {
+        "t": "87:32.73",
+        "secs": 5252.733665835,
+        "player": "Et",
+        "steam": "76561198804785099",
+        "kind": "hunter",
+        "end": "87:34.43",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "88:52.63",
+        "secs": 5332.63366983,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "hunter",
+        "end": "88:54.33",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "88:57.50",
+        "secs": 5337.5003367399995,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "charger",
+        "end": "88:57.83",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "88:58.60",
+        "secs": 5338.600336795,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "charger",
+        "end": "88:59.27",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "90:06.93",
+        "secs": 5406.933673545,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "hunter",
+        "end": "90:08.17",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "92:06.53",
+        "secs": 5526.533679525,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "hunter",
+        "end": "92:07.03",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "92:08.07",
+        "secs": 5528.067012935,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "hunter",
+        "end": "92:09.97",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "92:35.17",
+        "secs": 5555.167014289999,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "hunter",
+        "end": "92:36.40",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "92:36.57",
+        "secs": 5556.56701436,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "92:37.00",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "92:40.83",
+        "secs": 5560.833681239999,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "smoker",
+        "end": "92:41.63",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "93:27.83",
+        "secs": 5607.83368359,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "93:28.27",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "96:45.03",
+        "secs": 5805.03369345,
+        "player": "ヰ世界情緒",
+        "steam": "76561199076925118",
+        "kind": "smoker",
+        "end": "96:46.47",
+        "rescuer": "76561199208744812"
+      }
+    ],
+    "damage": {
+      "76561199213385289": 400,
+      "76561199208744812": 1700,
+      "76561199076925118": 1317,
+      "76561198804785099": 1130,
+      "76561199093916719": 1,
+      "76561198972963482": 2,
+      "76561199472908675": 403,
+      "76561199802535334": 2
+    },
+    "revives": [
+      {
+        "t": "46:57.17",
+        "secs": 2817.16687739,
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
+        "target": "无云",
+        "targetSteam": "76561199472908675",
+        "end": "47:02.20",
+        "success": true
+      },
+      {
+        "t": "62:11.47",
+        "secs": 3731.4669231049998,
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
+        "target": "Et",
+        "targetSteam": "76561198804785099",
+        "end": "62:16.47",
+        "success": true
+      },
+      {
+        "t": "64:06.37",
+        "secs": 3846.36692885,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "64:09.70",
+        "success": true
+      },
+      {
+        "t": "64:10.70",
+        "secs": 3850.7002623999997,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "64:15.70",
+        "success": true
+      },
+      {
+        "t": "67:15.23",
+        "secs": 4035.23360496,
+        "rescuer": "Et",
+        "rescuerSteam": "76561198804785099",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "end": "67:20.23",
+        "success": true
+      },
+      {
+        "t": "80:34.50",
+        "secs": 4834.50031159,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "80:39.60",
+        "success": true
+      },
+      {
+        "t": "83:19.67",
+        "secs": 4999.666986515,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "83:24.73",
+        "success": true
+      },
+      {
+        "t": "85:53.23",
+        "secs": 5153.23366086,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Et",
+        "targetSteam": "76561198804785099",
+        "end": "85:55.10",
+        "success": true
+      },
+      {
+        "t": "85:56.30",
+        "secs": 5156.30032768,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Et",
+        "targetSteam": "76561198804785099",
+        "end": "86:01.33",
+        "success": true
+      },
+      {
+        "t": "87:03.70",
+        "secs": 5223.7003310499995,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "end": "87:08.70",
+        "success": true
+      },
+      {
+        "t": "87:33.67",
+        "secs": 5253.666999215,
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
+        "target": "ヰ世界情緒",
+        "targetSteam": "76561199076925118",
+        "end": "87:38.73",
+        "success": true
+      },
+      {
+        "t": "95:04.23",
+        "secs": 5704.23368841,
+        "rescuer": "ヰ世界情緒",
+        "rescuerSteam": "76561199076925118",
+        "target": "Et",
+        "targetSteam": "76561198804785099",
+        "end": "95:09.27",
+        "success": true
+      },
+      {
+        "t": "95:39.27",
+        "secs": 5739.267023495,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "95:44.27",
+        "success": true
+      },
+      {
+        "t": "98:45.87",
+        "secs": 5925.867032825,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "98:46.27",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-26 21:48:36",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-214836-c11m5_runway/auto-20261226-214836-c11m5_runway.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-214836-c11m5_runway/auto-20261226-214836-c11m5_runway.dem",
+  "id": 940
+},
+{
+  "map": "c8m2_subway",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "22:19.36",
+  "siMin": 15.634252,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 20,
+      "ci": 40,
+      "tank": 25,
+      "acc": 44.39,
+      "hs": 2.84,
+      "ffGiven": 12,
+      "ffTaken": 6,
+      "alive": "22:19.36",
+      "deaths": 0,
+      "tankDmg": 33734,
+      "hitPerMin": 65.0,
+      "kills": {
+        "hunter": 17,
+        "smoker": 15,
+        "boomer": 6,
+        "charger": 9,
+        "jockey": 18,
+        "spitter": 5,
+        "si": 70,
+        "common": 613,
+        "tank": 9,
+        "total": 692
+      }
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 17,
+      "ci": 21,
+      "tank": 31,
+      "acc": 36.39,
+      "hs": 2.78,
+      "ffGiven": 8,
+      "ffTaken": 3,
+      "alive": "22:02.20",
+      "deaths": 1,
+      "tankDmg": 41908,
+      "hitPerMin": 59.71,
+      "kills": {
+        "hunter": 15,
+        "smoker": 18,
+        "boomer": 2,
+        "charger": 14,
+        "jockey": 5,
+        "spitter": 6,
+        "si": 60,
+        "common": 322,
+        "tank": 6,
+        "total": 388
+      }
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 49,
+      "ci": 16,
+      "tank": 21,
+      "acc": 37.82,
+      "hs": 3.46,
+      "ffGiven": 2,
+      "ffTaken": 7,
+      "alive": "22:19.36",
+      "deaths": 0,
+      "tankDmg": 28975,
+      "hitPerMin": 61.28,
+      "kills": {
+        "hunter": 22,
+        "smoker": 34,
+        "boomer": 31,
+        "charger": 22,
+        "jockey": 35,
+        "spitter": 28,
+        "si": 172,
+        "common": 250,
+        "tank": 8,
+        "total": 430
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 13,
+      "ci": 24,
+      "tank": 23,
+      "acc": 45.0,
+      "hs": 3.62,
+      "ffGiven": 10,
+      "ffTaken": 16,
+      "alive": "21:41.10",
+      "deaths": 1,
+      "tankDmg": 31379,
+      "hitPerMin": 50.62,
+      "kills": {
+        "hunter": 10,
+        "smoker": 7,
+        "boomer": 7,
+        "charger": 6,
+        "jockey": 11,
+        "spitter": 6,
+        "si": 47,
+        "common": 365,
+        "tank": 11,
+        "total": 423
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      20,
+      17,
+      49,
+      13
+    ],
+    "ci": [
+      40,
+      21,
+      16,
+      24
+    ],
+    "tank": [
+      25,
+      31,
+      21,
+      23
+    ],
+    "acc": [
+      44.39,
+      36.39,
+      37.82,
+      45.0
+    ],
+    "hs": [
+      2.84,
+      2.78,
+      3.46,
+      3.62
+    ],
+    "ffGiven": [
+      12,
+      8,
+      2,
+      10
+    ],
+    "ffTaken": [
+      6,
+      3,
+      7,
+      16
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 46,
+      "smokers": 74,
+      "hunters": 64,
+      "jockeys": 69,
+      "chargers": 51,
+      "spitters": 45,
+      "totalSI": 349,
+      "siMin": 15.634252,
+      "tanks": 34,
+      "tankMin": 1.523107,
+      "commons": 1550,
+      "ciMin": 69.435791
+    },
+    "timeAlive": {
+      "full": "22:19.36",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "15:08.73",
+          "steam": "U:1:1012697754",
+          "name": "呆毛啵起Q",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "16:17.33",
+          "steam": "U:1:1012697754",
+          "name": "呆毛啵起Q",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "呆毛啵起Q",
+      "steam": "76561198972963482",
+      "join": "15:08.73",
+      "leave": "16:17.33"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "14:07.90",
+        "secs": 847.9,
+        "user": "爆刘继芬",
+        "userSteam": "76561199805488324",
+        "item": "pill"
+      },
+      {
+        "t": "14:38.07",
+        "secs": 878.07,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "14:54.40",
+        "secs": 894.4,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "pill"
+      },
+      {
+        "t": "15:25.50",
+        "secs": 925.5,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "kit",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "15:36.80",
+        "secs": 936.8,
+        "user": "爆刘继芬",
+        "userSteam": "76561199805488324",
+        "item": "kit",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "15:43.57",
+        "secs": 943.57,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "16:03.53",
+        "secs": 963.53,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "16:10.17",
+        "secs": 970.17,
+        "user": "爆刘继芬",
+        "userSteam": "76561199805488324",
+        "item": "molotov"
+      },
+      {
+        "t": "17:47.90",
+        "secs": 1067.9,
+        "user": "爆刘继芬",
+        "userSteam": "76561199805488324",
+        "item": "pill",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "17:53.43",
+        "secs": 1073.43,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "kit",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "19:27.20",
+        "secs": 1167.2,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "19:29.63",
+        "secs": 1169.63,
+        "user": "爆刘继芬",
+        "userSteam": "76561199805488324",
+        "item": "pill",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "prop": "m_healthBuffer",
+        "before": 3.1280546,
+        "after": 51.6129
+      },
+      {
+        "t": "20:11.67",
+        "secs": 1211.67,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "21:10.07",
+        "secs": 1270.07,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "adrenaline",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 25.024437
+      },
+      {
+        "t": "21:35.03",
+        "secs": 1295.03,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pill",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 79.56989
+      },
+      {
+        "t": "21:37.53",
+        "secs": 1297.53,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "22:02.43",
+        "secs": 1322.43,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "adrenaline",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "prop": "m_healthBuffer",
+        "before": 52.394913,
+        "after": 73.11828
+      },
+      {
+        "t": "22:10.00",
+        "secs": 1330.0,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "14:14.13",
+        "secs": 854.13,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "14:21.07",
+        "secs": 861.07,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "revive"
+      },
+      {
+        "t": "15:36.07",
+        "secs": 936.07,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "16:23.40",
+        "secs": 983.4,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "revive"
+      },
+      {
+        "t": "21:04.73",
+        "secs": 1264.73,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "incap"
+      },
+      {
+        "t": "21:07.17",
+        "secs": 1267.17,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "21:19.47",
+        "secs": 1279.47,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "revive"
+      },
+      {
+        "t": "21:25.20",
+        "secs": 1285.2,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "incap"
+      },
+      {
+        "t": "21:29.03",
+        "secs": 1289.03,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "21:33.20",
+        "secs": 1293.2,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "revive"
+      },
+      {
+        "t": "21:41.13",
+        "secs": 1301.13,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "death"
+      },
+      {
+        "t": "22:02.23",
+        "secs": 1322.23,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "death"
+      },
+      {
+        "t": "22:18.37",
+        "secs": 1338.37,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "22:19.07",
+        "secs": 1339.07,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "21:41.10",
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "22:02.20",
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "07:15.27",
+        "secs": 435.26675479500005,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "07:15.83",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "13:11.97",
+        "secs": 791.96677263,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "charger",
+        "end": "13:12.07",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "13:12.83",
+        "secs": 792.83343934,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "charger",
+        "end": "13:13.93",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "13:18.73",
+        "secs": 798.7334396350001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "13:20.53",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "13:56.60",
+        "secs": 836.6001081950001,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "13:56.67",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "13:59.97",
+        "secs": 839.96677503,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "14:02.77"
+      },
+      {
+        "t": "14:43.17",
+        "secs": 883.1667771900001,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "smoker",
+        "end": "14:45.40"
+      },
+      {
+        "t": "14:46.17",
+        "secs": 886.1667773400001,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "smoker",
+        "end": "14:51.63"
+      },
+      {
+        "t": "14:49.50",
+        "secs": 889.50011084,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "14:52.10"
+      },
+      {
+        "t": "15:05.23",
+        "secs": 905.23344496,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "smoker",
+        "end": "15:07.10",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "15:10.27",
+        "secs": 910.2667785450001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "hunter",
+        "end": "15:11.73",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "17:23.10",
+        "secs": 1043.10011852,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "jockey",
+        "end": "17:24.97",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "17:36.20",
+        "secs": 1056.200119175,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "charger",
+        "end": "17:37.03",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "17:37.80",
+        "secs": 1057.800119255,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "charger",
+        "end": "17:38.73",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "17:40.20",
+        "secs": 1060.200119375,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "hunter",
+        "end": "17:43.13",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "17:48.27",
+        "secs": 1068.266786445,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "jockey",
+        "end": "17:48.73",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "20:27.33",
+        "secs": 1227.333461065,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "jockey",
+        "end": "20:28.60",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "20:29.03",
+        "secs": 1229.03346115,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "20:31.40",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "21:04.07",
+        "secs": 1264.066796235,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "smoker",
+        "end": "21:13.60"
+      },
+      {
+        "t": "21:19.80",
+        "secs": 1279.800130355,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "21:22.50",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "21:37.17",
+        "secs": 1297.16679789,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "21:39.87",
+        "rescuer": "76561199707535542"
+      }
+    ],
+    "damage": {
+      "76561199805488324": 848,
+      "76561199707535542": 765,
+      "76561199757657404": 776,
+      "76561198369320985": 139,
+      "76561198972963482": 1
+    },
+    "revives": [
+      {
+        "t": "14:16.03",
+        "secs": 856.0334425,
+        "rescuer": "符炫",
+        "rescuerSteam": "76561199757657404",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "end": "14:21.07",
+        "success": true
+      },
+      {
+        "t": "15:39.73",
+        "secs": 939.733446685,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:39.77",
+        "success": false
+      },
+      {
+        "t": "15:39.80",
+        "secs": 939.800113355,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:39.87",
+        "success": false
+      },
+      {
+        "t": "15:39.90",
+        "secs": 939.90011336,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:39.97",
+        "success": false
+      },
+      {
+        "t": "15:40.00",
+        "secs": 940.0001133650001,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:40.07",
+        "success": false
+      },
+      {
+        "t": "15:40.10",
+        "secs": 940.10011337,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:40.17",
+        "success": false
+      },
+      {
+        "t": "15:40.20",
+        "secs": 940.200113375,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:40.27",
+        "success": false
+      },
+      {
+        "t": "15:40.30",
+        "secs": 940.30011338,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:40.37",
+        "success": false
+      },
+      {
+        "t": "15:41.17",
+        "secs": 941.16678009,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:41.23",
+        "success": false
+      },
+      {
+        "t": "15:41.27",
+        "secs": 941.2667800950001,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:41.33",
+        "success": false
+      },
+      {
+        "t": "15:41.37",
+        "secs": 941.3667801,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:41.43",
+        "success": false
+      },
+      {
+        "t": "15:41.47",
+        "secs": 941.466780105,
+        "rescuer": "爆刘继芬",
+        "rescuerSteam": "76561199805488324",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "15:41.53",
+        "success": false
+      },
+      {
+        "t": "16:18.33",
+        "secs": 978.3334486150001,
+        "rescuer": "求生小小生",
+        "rescuerSteam": "76561199707535542",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "16:23.40",
+        "success": true
+      },
+      {
+        "t": "21:16.93",
+        "secs": 1276.933463545,
+        "rescuer": "符炫",
+        "rescuerSteam": "76561199757657404",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "end": "21:19.47",
+        "success": true
+      },
+      {
+        "t": "21:28.13",
+        "secs": 1288.133464105,
+        "rescuer": "Ada is tryin to be better",
+        "rescuerSteam": "76561198369320985",
+        "target": "求生小小生",
+        "targetSteam": "76561199707535542",
+        "end": "21:33.20",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-26 21:59:47",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-215947-c8m2_subway/auto-20261226-215947-c8m2_subway.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-215947-c8m2_subway/auto-20261226-215947-c8m2_subway.dem",
+  "id": 941
+},
+{
+  "map": "c8m2_subway",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "25:03.90",
+  "siMin": 16.277675,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 23,
+      "ci": 30,
+      "tank": 43,
+      "acc": 49.59,
+      "hs": 3.43,
+      "ffGiven": 2,
+      "ffTaken": 14,
+      "alive": "25:03.90",
+      "deaths": 0,
+      "tankDmg": 75375,
+      "hitPerMin": 91.04,
+      "kills": {
+        "hunter": 16,
+        "smoker": 10,
+        "boomer": 7,
+        "charger": 21,
+        "jockey": 30,
+        "spitter": 10,
+        "si": 94,
+        "common": 541,
+        "tank": 18,
+        "total": 653
+      }
+    },
+    {
+      "name": "爆刘继芬",
+      "steam": "76561199805488324",
+      "si": 16,
+      "ci": 14,
+      "tank": 16,
+      "acc": 27.32,
+      "hs": 2.11,
+      "ffGiven": 26,
+      "ffTaken": 2,
+      "alive": "21:52.30",
+      "deaths": 1,
+      "tankDmg": 28888,
+      "hitPerMin": 43.81,
+      "kills": {
+        "hunter": 11,
+        "smoker": 16,
+        "boomer": 11,
+        "charger": 8,
+        "jockey": 12,
+        "spitter": 9,
+        "si": 67,
+        "common": 253,
+        "tank": 7,
+        "total": 327
+      }
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 9,
+      "ci": 41,
+      "tank": 26,
+      "acc": 43.9,
+      "hs": 2.99,
+      "ffGiven": 0,
+      "ffTaken": 8,
+      "alive": "23:05.90",
+      "deaths": 1,
+      "tankDmg": 46302,
+      "hitPerMin": 63.83,
+      "kills": {
+        "hunter": 6,
+        "smoker": 6,
+        "boomer": 7,
+        "charger": 10,
+        "jockey": 6,
+        "spitter": 3,
+        "si": 38,
+        "common": 736,
+        "tank": 10,
+        "total": 784
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 51,
+      "ci": 15,
+      "tank": 14,
+      "acc": 39.22,
+      "hs": 3.25,
+      "ffGiven": 14,
+      "ffTaken": 18,
+      "alive": "25:03.90",
+      "deaths": 0,
+      "tankDmg": 25417,
+      "hitPerMin": 57.73,
+      "kills": {
+        "hunter": 30,
+        "smoker": 49,
+        "boomer": 30,
+        "charger": 24,
+        "jockey": 50,
+        "spitter": 26,
+        "si": 209,
+        "common": 265,
+        "tank": 8,
+        "total": 482
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      23,
+      16,
+      9,
+      51
+    ],
+    "ci": [
+      30,
+      14,
+      41,
+      15
+    ],
+    "tank": [
+      43,
+      16,
+      26,
+      14
+    ],
+    "acc": [
+      49.59,
+      27.32,
+      43.9,
+      39.22
+    ],
+    "hs": [
+      3.43,
+      2.11,
+      2.99,
+      3.25
+    ],
+    "ffGiven": [
+      2,
+      26,
+      0,
+      14
+    ],
+    "ffTaken": [
+      14,
+      2,
+      8,
+      18
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 55,
+      "smokers": 81,
+      "hunters": 63,
+      "jockeys": 98,
+      "chargers": 63,
+      "spitters": 48,
+      "totalSI": 408,
+      "siMin": 16.277675,
+      "tanks": 43,
+      "tankMin": 1.715539,
+      "commons": 1795,
+      "ciMin": 71.6138
+    },
+    "timeAlive": {
+      "full": "25:03.90",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "19:06.37",
+        "secs": 1146.37,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "kit",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_iHealth",
+        "before": 10.0,
+        "after": 82.0
+      },
+      {
+        "t": "19:47.67",
+        "secs": 1187.67,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "20:00.87",
+        "secs": 1200.87,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      },
+      {
+        "t": "20:29.43",
+        "secs": 1229.43,
+        "user": "爆刘继芬",
+        "userSteam": "76561199805488324",
+        "item": "pill",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "prop": "m_healthBuffer",
+        "before": 2.346041,
+        "after": 51.221893
+      },
+      {
+        "t": "21:58.43",
+        "secs": 1318.43,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      },
+      {
+        "t": "22:39.63",
+        "secs": 1359.63,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pipebomb"
+      },
+      {
+        "t": "22:54.23",
+        "secs": 1374.23,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "molotov"
+      },
+      {
+        "t": "22:59.83",
+        "secs": 1379.83,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "adrenaline"
+      },
+      {
+        "t": "23:02.50",
+        "secs": 1382.5,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "23:20.87",
+        "secs": 1400.87,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill"
+      },
+      {
+        "t": "23:47.00",
+        "secs": 1427.0,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "pill",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_healthBuffer",
+        "before": 25.024437,
+        "after": 62.17009
+      },
+      {
+        "t": "24:52.10",
+        "secs": 1492.1,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 10.752688,
+        "after": 60.41056
+      }
+    ],
+    "states": [
+      {
+        "t": "18:27.33",
+        "secs": 1107.33,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "incap"
+      },
+      {
+        "t": "18:51.43",
+        "secs": 1131.43,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "revive"
+      },
+      {
+        "t": "19:35.13",
+        "secs": 1175.13,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "incap"
+      },
+      {
+        "t": "20:15.80",
+        "secs": 1215.8,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "revive"
+      },
+      {
+        "t": "20:15.80",
+        "secs": 1215.8,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "21:52.33",
+        "secs": 1312.33,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "event": "death"
+      },
+      {
+        "t": "22:53.43",
+        "secs": 1373.43,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "23:05.93",
+        "secs": 1385.93,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "death"
+      },
+      {
+        "t": "25:01.90",
+        "secs": 1501.9,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "25:03.80",
+        "secs": 1503.8,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "21:52.30",
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "23:05.90",
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:42.33",
+        "secs": 42.333360255000215,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "hunter",
+        "end": "00:44.13",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "02:22.57",
+        "secs": 142.56669860000022,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "02:22.70",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "03:17.27",
+        "secs": 197.26670133500022,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "03:18.57",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "05:14.20",
+        "secs": 314.2000405150002,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "05:15.97",
+        "rescuer": "76561199805488324"
+      },
+      {
+        "t": "11:11.37",
+        "secs": 671.3667250400002,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "11:11.63",
+        "rescuer": "76561199805488324"
+      },
+      {
+        "t": "13:35.63",
+        "secs": 815.6333989200002,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "13:36.93",
+        "rescuer": "76561199805488324"
+      },
+      {
+        "t": "13:48.80",
+        "secs": 828.8000662450002,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "13:48.87",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "17:24.47",
+        "secs": 1044.466743695,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "17:26.47",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "18:10.60",
+        "secs": 1090.6000793350001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "18:12.63",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "18:54.80",
+        "secs": 1134.8000815450002,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "jockey",
+        "end": "18:56.57",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "19:51.97",
+        "secs": 1191.96675107,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "charger",
+        "end": "19:52.60",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "19:53.37",
+        "secs": 1193.3667511400001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "charger",
+        "end": "19:53.97",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "20:20.67",
+        "secs": 1220.6667525050002,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "20:24.63",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "20:30.73",
+        "secs": 1230.7334196750003,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "jockey",
+        "end": "20:31.27",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "20:32.20",
+        "secs": 1232.2000864150002,
+        "player": "爆刘继芬",
+        "steam": "76561199805488324",
+        "kind": "jockey",
+        "end": "20:33.50",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "22:05.83",
+        "secs": 1325.8334244300002,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "hunter",
+        "end": "22:06.47",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "22:43.33",
+        "secs": 1363.333426305,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "hunter",
+        "end": "22:44.17",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "23:26.73",
+        "secs": 1406.7334284750002,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "23:27.70",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "24:21.70",
+        "secs": 1461.70009789,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "24:22.63",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "24:48.37",
+        "secs": 1488.3667658900001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "24:49.37",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "24:53.90",
+        "secs": 1493.9000995000001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "25:01.90"
+      },
+      {
+        "t": "24:54.17",
+        "secs": 1494.1667661800002,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "jockey",
+        "end": "25:03.80"
+      }
+    ],
+    "damage": {
+      "76561199757657404": 183,
+      "76561199707535542": 391,
+      "76561198999242989": 99,
+      "76561199805488324": 680
+    },
+    "revives": [
+      {
+        "t": "18:36.67",
+        "secs": 1116.6667473050002,
+        "rescuer": "符炫",
+        "rescuerSteam": "76561199757657404",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "end": "18:37.73",
+        "success": false
+      },
+      {
+        "t": "18:46.43",
+        "secs": 1126.4334144600002,
+        "rescuer": "符炫",
+        "rescuerSteam": "76561199757657404",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "end": "18:51.43",
+        "success": true
+      },
+      {
+        "t": "19:47.87",
+        "secs": 1187.866750865,
+        "rescuer": "符炫",
+        "rescuerSteam": "76561199757657404",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "end": "19:51.97",
+        "success": false
+      },
+      {
+        "t": "20:02.63",
+        "secs": 1202.6334182700002,
+        "rescuer": "符炫",
+        "rescuerSteam": "76561199757657404",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "end": "20:03.57",
+        "success": false
+      },
+      {
+        "t": "20:10.73",
+        "secs": 1210.7334186750002,
+        "rescuer": "符炫",
+        "rescuerSteam": "76561199757657404",
+        "target": "爆刘继芬",
+        "targetSteam": "76561199805488324",
+        "end": "20:15.80",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-26 22:28:41",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-222841-c8m2_subway/auto-20261226-222841-c8m2_subway.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-222841-c8m2_subway/auto-20261226-222841-c8m2_subway.dem",
+  "id": 942
+},
+{
+  "map": "c10m2_drainage",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "16:57.83",
+  "siMin": 19.570981,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 28,
+      "ci": 28,
+      "tank": 30,
+      "acc": 32.14,
+      "hs": 2.86,
+      "ffGiven": 10,
+      "ffTaken": 12,
+      "alive": "16:40.37",
+      "deaths": 1,
+      "tankDmg": 27172,
+      "hitPerMin": 66.85,
+      "kills": {
+        "hunter": 16,
+        "smoker": 19,
+        "boomer": 16,
+        "charger": 9,
+        "jockey": 19,
+        "spitter": 13,
+        "si": 92,
+        "common": 302,
+        "tank": 7,
+        "total": 401
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 32,
+      "ci": 35,
+      "tank": 18,
+      "acc": 38.08,
+      "hs": 3.76,
+      "ffGiven": 6,
+      "ffTaken": 4,
+      "alive": "16:57.83",
+      "deaths": 0,
+      "tankDmg": 16635,
+      "hitPerMin": 59.77,
+      "kills": {
+        "hunter": 28,
+        "smoker": 21,
+        "boomer": 8,
+        "charger": 17,
+        "jockey": 22,
+        "spitter": 11,
+        "si": 107,
+        "common": 375,
+        "tank": 3,
+        "total": 485
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 24,
+      "ci": 29,
+      "tank": 21,
+      "acc": 27.24,
+      "hs": 2.08,
+      "ffGiven": 3,
+      "ffTaken": 16,
+      "alive": "16:57.83",
+      "deaths": 0,
+      "tankDmg": 19171,
+      "hitPerMin": 54.76,
+      "kills": {
+        "hunter": 16,
+        "smoker": 23,
+        "boomer": 8,
+        "charger": 9,
+        "jockey": 12,
+        "spitter": 11,
+        "si": 79,
+        "common": 307,
+        "tank": 6,
+        "total": 392
+      }
+    },
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "si": 16,
+      "ci": 8,
+      "tank": 30,
+      "acc": 32.58,
+      "hs": 1.97,
+      "ffGiven": 16,
+      "ffTaken": 3,
+      "alive": "15:59.30",
+      "deaths": 1,
+      "tankDmg": 27094,
+      "hitPerMin": 53.53,
+      "kills": {
+        "hunter": 11,
+        "smoker": 7,
+        "boomer": 4,
+        "charger": 16,
+        "jockey": 12,
+        "spitter": 4,
+        "si": 54,
+        "common": 90,
+        "tank": 6,
+        "total": 150
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      28,
+      32,
+      24,
+      16
+    ],
+    "ci": [
+      28,
+      35,
+      29,
+      8
+    ],
+    "tank": [
+      30,
+      18,
+      21,
+      30
+    ],
+    "acc": [
+      32.14,
+      38.08,
+      27.24,
+      32.58
+    ],
+    "hs": [
+      2.86,
+      3.76,
+      2.08,
+      1.97
+    ],
+    "ffGiven": [
+      10,
+      6,
+      3,
+      16
+    ],
+    "ffTaken": [
+      12,
+      4,
+      16,
+      3
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 36,
+      "smokers": 70,
+      "hunters": 71,
+      "jockeys": 65,
+      "chargers": 51,
+      "spitters": 39,
+      "totalSI": 332,
+      "siMin": 19.570981,
+      "tanks": 22,
+      "tankMin": 1.296872,
+      "commons": 1074,
+      "ciMin": 63.310951
+    },
+    "timeAlive": {
+      "full": "16:57.83",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:05.17",
+          "steam": "U:1:152998314",
+          "name": "21 SKAVAGE",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "4:49.87",
+          "steam": "U:1:152998314",
+          "name": "21 SKAVAGE",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "21 SKAVAGE",
+      "steam": "76561198113264042",
+      "join": "2:05.17",
+      "leave": "4:49.87"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "15:49.53",
+        "secs": 949.53,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "15:49.80",
+        "secs": 949.8,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "pill"
+      },
+      {
+        "t": "16:09.90",
+        "secs": 969.9,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "molotov"
+      },
+      {
+        "t": "16:16.60",
+        "secs": 976.6,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill"
+      },
+      {
+        "t": "16:45.20",
+        "secs": 1005.2,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "15:52.63",
+        "secs": 952.63,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "15:59.33",
+        "secs": 959.33,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "death"
+      },
+      {
+        "t": "16:28.10",
+        "secs": 988.1,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "16:40.40",
+        "secs": 1000.4,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "death"
+      },
+      {
+        "t": "16:55.40",
+        "secs": 1015.4,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "16:57.80",
+        "secs": 1017.8,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "15:59.30",
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "16:40.37",
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "weapon": "boomer_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "13:07.93",
+        "secs": 787.9334285049999,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "13:08.90",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "14:01.30",
+        "secs": 841.30009784,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "14:02.43",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "14:04.57",
+        "secs": 844.56676467,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "14:06.13",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "14:49.23",
+        "secs": 889.23343357,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "14:50.40",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "14:52.20",
+        "secs": 892.200100385,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "14:53.43",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "15:37.10",
+        "secs": 937.10010263,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "15:39.70",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "15:40.73",
+        "secs": 940.733436145,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "15:43.10",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "15:58.77",
+        "secs": 958.76677038,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "16:02.40",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "16:04.30",
+        "secs": 964.30010399,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "hunter",
+        "end": "16:06.43",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "16:26.30",
+        "secs": 986.30010509,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "16:27.50",
+        "rescuer": "76561198369320985"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 122,
+      "76561198151367846": 398,
+      "76561198113264042": 1,
+      "76561198996940409": 398,
+      "76561198090965362": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 22:40:08",
+  "id": 943
+},
+{
+  "map": "c10m2_drainage",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "21:35.03",
+  "siMin": 19.08831,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 38,
+      "ci": 37,
+      "tank": 16,
+      "acc": 32.5,
+      "hs": 2.85,
+      "ffGiven": 30,
+      "ffTaken": 27,
+      "alive": "21:35.03",
+      "deaths": 0,
+      "tankDmg": 22937,
+      "hitPerMin": 75.01,
+      "kills": {
+        "hunter": 30,
+        "smoker": 33,
+        "boomer": 14,
+        "charger": 19,
+        "jockey": 36,
+        "spitter": 24,
+        "si": 156,
+        "common": 607,
+        "tank": 7,
+        "total": 770
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 24,
+      "ci": 22,
+      "tank": 34,
+      "acc": 48.6,
+      "hs": 4.05,
+      "ffGiven": 16,
+      "ffTaken": 14,
+      "alive": "21:35.03",
+      "deaths": 0,
+      "tankDmg": 50245,
+      "hitPerMin": 70.05,
+      "kills": {
+        "hunter": 26,
+        "smoker": 14,
+        "boomer": 7,
+        "charger": 25,
+        "jockey": 18,
+        "spitter": 7,
+        "si": 97,
+        "common": 352,
+        "tank": 13,
+        "total": 462
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 17,
+      "ci": 24,
+      "tank": 20,
+      "acc": 27.33,
+      "hs": 1.37,
+      "ffGiven": 21,
+      "ffTaken": 21,
+      "alive": "21:35.03",
+      "deaths": 0,
+      "tankDmg": 28931,
+      "hitPerMin": 58.05,
+      "kills": {
+        "hunter": 12,
+        "smoker": 16,
+        "boomer": 9,
+        "charger": 15,
+        "jockey": 15,
+        "spitter": 4,
+        "si": 71,
+        "common": 397,
+        "tank": 8,
+        "total": 476
+      }
+    },
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "si": 21,
+      "ci": 16,
+      "tank": 31,
+      "acc": 31.79,
+      "hs": 1.62,
+      "ffGiven": 17,
+      "ffTaken": 22,
+      "alive": "21:35.03",
+      "deaths": 0,
+      "tankDmg": 44997,
+      "hitPerMin": 69.26,
+      "kills": {
+        "hunter": 12,
+        "smoker": 22,
+        "boomer": 18,
+        "charger": 10,
+        "jockey": 11,
+        "spitter": 15,
+        "si": 88,
+        "common": 267,
+        "tank": 8,
+        "total": 363
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      38,
+      24,
+      17,
+      21
+    ],
+    "ci": [
+      37,
+      22,
+      24,
+      16
+    ],
+    "tank": [
+      16,
+      34,
+      20,
+      31
+    ],
+    "acc": [
+      32.5,
+      48.6,
+      27.33,
+      31.79
+    ],
+    "hs": [
+      2.85,
+      4.05,
+      1.37,
+      1.62
+    ],
+    "ffGiven": [
+      30,
+      16,
+      21,
+      17
+    ],
+    "ffTaken": [
+      27,
+      14,
+      21,
+      22
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 1,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 48,
+      "smokers": 85,
+      "hunters": 80,
+      "jockeys": 80,
+      "chargers": 69,
+      "spitters": 50,
+      "totalSI": 412,
+      "siMin": 19.08831,
+      "tanks": 36,
+      "tankMin": 1.66791,
+      "commons": 1623,
+      "ciMin": 75.194969
+    },
+    "timeAlive": {
+      "full": "21:35.03",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "9:03.80",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "9:26.20",
+          "steam": "U:1:747968228",
+          "name": "Celester",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "20:27.43",
+          "steam": "U:1:1542186301",
+          "name": "Xexon",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "21:35.03",
+          "steam": "U:1:1542186301",
+          "name": "Xexon",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "21:37.07",
+          "steam": "U:1:1542186301",
+          "name": "Xexon",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "Celester",
+      "steam": "76561198708233956",
+      "join": "9:03.80",
+      "leave": "9:26.20"
+    },
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "join": "20:27.43",
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "17:24.67",
+        "secs": 1044.67,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill"
+      },
+      {
+        "t": "19:04.23",
+        "secs": 1144.23,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "19:10.73",
+        "secs": 1150.73,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "19:45.27",
+        "secs": 1185.27,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "20:13.83",
+        "secs": 1213.83,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "20:20.47",
+        "secs": 1220.47,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "kit",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "20:29.97",
+        "secs": 1229.97,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "20:35.23",
+        "secs": 1235.23,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "20:43.70",
+        "secs": 1243.7,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "bile"
+      },
+      {
+        "t": "21:08.57",
+        "secs": 1268.57,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "21:15.97",
+        "secs": 1275.97,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "pill",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "21:16.20",
+        "secs": 1276.2,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "18:23.57",
+        "secs": 1103.57,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "18:39.67",
+        "secs": 1119.67,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "revive"
+      },
+      {
+        "t": "19:29.23",
+        "secs": 1169.23,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "19:39.10",
+        "secs": 1179.1,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "20:03.90",
+        "secs": 1203.9,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "20:14.23",
+        "secs": 1214.23,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "20:14.23",
+        "secs": 1214.23,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "20:20.47",
+        "secs": 1220.47,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "thirdstrike_clear"
+      },
+      {
+        "t": "21:11.30",
+        "secs": 1271.3,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "21:27.10",
+        "secs": 1287.1,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "21:33.90",
+        "secs": 1293.9,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "21:34.80",
+        "secs": 1294.8,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "07:18.43",
+        "secs": 438.43335717000014,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "07:18.53",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "16:04.30",
+        "secs": 964.30005013,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "16:04.37",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "16:37.37",
+        "secs": 997.3667184500001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "16:42.00",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "16:39.40",
+        "secs": 999.400051885,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "16:40.47",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "16:41.23",
+        "secs": 1001.2333853100001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "charger",
+        "end": "16:41.77",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "16:57.07",
+        "secs": 1017.0667194350001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "16:58.57",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "18:30.27",
+        "secs": 1110.266724095,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "18:32.47",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "19:39.53",
+        "secs": 1179.5333942250002,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "19:40.60",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "19:42.77",
+        "secs": 1182.76672772,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "19:43.67",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "20:03.10",
+        "secs": 1203.1000620700001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "hunter",
+        "end": "20:03.80",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "20:07.73",
+        "secs": 1207.733395635,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "20:09.03",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "20:25.13",
+        "secs": 1225.133396505,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "20:27.73",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "20:30.77",
+        "secs": 1230.7667301200001,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "20:33.07",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "20:58.87",
+        "secs": 1258.866731525,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "21:01.00",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "21:00.00",
+        "secs": 1260.0000649150002,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "21:05.80",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "21:07.43",
+        "secs": 1267.4333986200002,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "21:07.50",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "21:11.07",
+        "secs": 1271.0667321350002,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "21:11.30"
+      },
+      {
+        "t": "21:20.17",
+        "secs": 1280.16673259,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "21:21.67",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "21:21.67",
+        "secs": 1281.6667326650002,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "21:22.00",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "21:23.07",
+        "secs": 1283.0667327350002,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "charger",
+        "end": "21:23.17",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "21:23.90",
+        "secs": 1283.9000661100001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "21:27.53",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "21:29.97",
+        "secs": 1289.96673308,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "21:30.33",
+        "rescuer": "76561198090965362"
+      }
+    ],
+    "damage": {
+      "76561198090965362": 461,
+      "76561198369320985": 177,
+      "76561198708233956": 1,
+      "76561198996940409": 306,
+      "76561198151367846": 769,
+      "76561199502452029": 1
+    },
+    "revives": [
+      {
+        "t": "18:25.93",
+        "secs": 1105.933390545,
+        "rescuer": "Couchpotato533",
+        "rescuerSteam": "76561198996940409",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "end": "18:26.17",
+        "success": false
+      },
+      {
+        "t": "18:34.63",
+        "secs": 1114.63339098,
+        "rescuer": "ADA IS MY DADDY",
+        "rescuerSteam": "76561198151367846",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "end": "18:39.67",
+        "success": true
+      },
+      {
+        "t": "19:33.93",
+        "secs": 1173.933393945,
+        "rescuer": "Couchpotato533",
+        "rescuerSteam": "76561198996940409",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "19:39.10",
+        "success": true
+      },
+      {
+        "t": "20:09.17",
+        "secs": 1209.16672904,
+        "rescuer": "Couchpotato533",
+        "rescuerSteam": "76561198996940409",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "20:14.23",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-26 22:58:45",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-225845-c10m2_drainage/auto-20261226-225845-c10m2_drainage.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-225845-c10m2_drainage/auto-20261226-225845-c10m2_drainage.dem",
+  "id": 944
+},
+{
+  "map": "c11m3_garage",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "15:33.73",
+  "siMin": 13.944022,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "BOOMER",
+      "steam": "76561198349423029",
+      "si": 12,
+      "ci": 24,
+      "tank": 27,
+      "acc": 30.52,
+      "hs": 2.15,
+      "ffGiven": 25,
+      "ffTaken": 0,
+      "alive": "15:33.73",
+      "deaths": 0,
+      "tankDmg": 18497,
+      "hitPerMin": 41.13,
+      "kills": {
+        "hunter": 6,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 9,
+        "jockey": 7,
+        "spitter": 2,
+        "si": 25,
+        "common": 210,
+        "tank": 4,
+        "total": 239
+      }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 47,
+      "ci": 24,
+      "tank": 27,
+      "acc": 44.4,
+      "hs": 4.1,
+      "ffGiven": 0,
+      "ffTaken": 15,
+      "alive": "15:33.73",
+      "deaths": 0,
+      "tankDmg": 18348,
+      "hitPerMin": 59.89,
+      "kills": {
+        "hunter": 19,
+        "smoker": 14,
+        "boomer": 18,
+        "charger": 14,
+        "jockey": 21,
+        "spitter": 16,
+        "si": 102,
+        "common": 215,
+        "tank": 3,
+        "total": 320
+      }
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 18,
+      "ci": 40,
+      "tank": 27,
+      "acc": 39.0,
+      "hs": 3.92,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "14:38.23",
+      "deaths": 1,
+      "tankDmg": 18506,
+      "hitPerMin": 51.73,
+      "kills": {
+        "hunter": 7,
+        "smoker": 11,
+        "boomer": 3,
+        "charger": 8,
+        "jockey": 10,
+        "spitter": 1,
+        "si": 40,
+        "common": 355,
+        "tank": 5,
+        "total": 400
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 23,
+      "ci": 11,
+      "tank": 18,
+      "acc": 49.42,
+      "hs": 3.93,
+      "ffGiven": 0,
+      "ffTaken": 10,
+      "alive": "15:33.73",
+      "deaths": 0,
+      "tankDmg": 12260,
+      "hitPerMin": 35.6,
+      "kills": {
+        "hunter": 10,
+        "smoker": 11,
+        "boomer": 8,
+        "charger": 7,
+        "jockey": 6,
+        "spitter": 8,
+        "si": 50,
+        "common": 98,
+        "tank": 5,
+        "total": 153
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      12,
+      47,
+      18,
+      23
+    ],
+    "ci": [
+      24,
+      24,
+      40,
+      11
+    ],
+    "tank": [
+      27,
+      27,
+      27,
+      18
+    ],
+    "acc": [
+      30.52,
+      44.4,
+      39.0,
+      49.42
+    ],
+    "hs": [
+      2.15,
+      4.1,
+      3.92,
+      3.93
+    ],
+    "ffGiven": [
+      25,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      15,
+      0,
+      10
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 1
+      }
+    ],
+    "teamKills": {
+      "boomers": 29,
+      "smokers": 37,
+      "hunters": 42,
+      "jockeys": 44,
+      "chargers": 38,
+      "spitters": 27,
+      "totalSI": 217,
+      "siMin": 13.944022,
+      "tanks": 17,
+      "tankMin": 1.092388,
+      "commons": 878,
+      "ciMin": 56.41867
+    },
+    "timeAlive": {
+      "full": "15:33.73",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "13:33.40",
+        "secs": 813.4,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "pill"
+      },
+      {
+        "t": "14:01.20",
+        "secs": 841.2,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "14:15.97",
+        "secs": 855.97,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pill",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_healthBuffer",
+        "before": 14.662756,
+        "after": 29.912025
+      },
+      {
+        "t": "14:18.33",
+        "secs": 858.33,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "molotov"
+      },
+      {
+        "t": "14:25.30",
+        "secs": 865.3,
+        "user": "BOOMER",
+        "userSteam": "76561198349423029",
+        "item": "molotov"
+      },
+      {
+        "t": "14:26.50",
+        "secs": 866.5,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "kit",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "14:36.87",
+        "secs": 876.87,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 79.56989
+      },
+      {
+        "t": "14:39.33",
+        "secs": 879.33,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pipebomb"
+      },
+      {
+        "t": "14:40.13",
+        "secs": 880.13,
+        "user": "符炫",
+        "userSteam": "76561199757657404",
+        "item": "bile"
+      },
+      {
+        "t": "14:56.80",
+        "secs": 896.8,
+        "user": "BOOMER",
+        "userSteam": "76561198349423029",
+        "item": "pill",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 21.11437,
+        "after": 67.64419
+      },
+      {
+        "t": "15:02.27",
+        "secs": 902.27,
+        "user": "Cxzstar",
+        "userSteam": "76561198999242989",
+        "item": "pill",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "prop": "m_healthBuffer",
+        "before": 21.11437,
+        "after": 67.64419
+      }
+    ],
+    "states": [
+      {
+        "t": "13:52.97",
+        "secs": 832.97,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "14:01.07",
+        "secs": 841.07,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "14:11.70",
+        "secs": 851.7,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "revive"
+      },
+      {
+        "t": "14:21.83",
+        "secs": 861.83,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "14:35.17",
+        "secs": 875.17,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "revive"
+      },
+      {
+        "t": "14:38.27",
+        "secs": 878.27,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "death"
+      },
+      {
+        "t": "15:13.67",
+        "secs": 913.67,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "15:29.80",
+        "secs": 929.8,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "15:32.87",
+        "secs": 932.87,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "14:38.23",
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "04:20.27",
+        "secs": 260.2667596600001,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "jockey",
+        "end": "04:21.43",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "05:01.13",
+        "secs": 301.1334283700001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "05:01.27",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "07:38.83",
+        "secs": 458.8334362550001,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "kind": "hunter",
+        "end": "07:39.97",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "13:22.70",
+        "secs": 802.7001201150001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "smoker",
+        "end": "13:23.73",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "13:38.77",
+        "secs": 818.7667875850001,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "13:41.33",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "13:44.90",
+        "secs": 824.9001212250001,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "13:46.63",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "14:40.00",
+        "secs": 880.0001239800001,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "smoker",
+        "end": "14:49.33",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "14:40.60",
+        "secs": 880.6001240100001,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "kind": "smoker",
+        "end": "14:43.40"
+      },
+      {
+        "t": "14:44.73",
+        "secs": 884.7334575500001,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "kind": "charger",
+        "end": "14:45.63"
+      },
+      {
+        "t": "14:46.40",
+        "secs": 886.4001243000001,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "kind": "charger",
+        "end": "14:51.03",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "15:13.00",
+        "secs": 913.0001256300001,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "kind": "smoker",
+        "end": "15:17.80",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "15:19.47",
+        "secs": 919.4667926200001,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "jockey",
+        "end": "15:29.80"
+      }
+    ],
+    "damage": {
+      "76561198999242989": 485,
+      "76561198349423029": 127,
+      "76561199757657404": 614,
+      "76561199707535542": 398
+    },
+    "revives": [
+      {
+        "t": "14:06.63",
+        "secs": 846.6334556450001,
+        "rescuer": "BOOMER",
+        "rescuerSteam": "76561198349423029",
+        "target": "符炫",
+        "targetSteam": "76561199757657404",
+        "end": "14:11.70",
+        "success": true
+      },
+      {
+        "t": "14:26.60",
+        "secs": 866.6001233100001,
+        "rescuer": "BOOMER",
+        "rescuerSteam": "76561198349423029",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "end": "14:27.80",
+        "success": true
+      },
+      {
+        "t": "14:30.17",
+        "secs": 870.1667901550001,
+        "rescuer": "BOOMER",
+        "rescuerSteam": "76561198349423029",
+        "target": "Cxzstar",
+        "targetSteam": "76561198999242989",
+        "end": "14:35.17",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-26 23:03:30",
+  "id": 945
+},
+{
+  "map": "c11m3_garage",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "17:28.43",
+  "siMin": 13.906462,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "BOOMER",
+      "steam": "76561198349423029",
+      "si": 10,
+      "ci": 20,
+      "tank": 26,
+      "acc": 32.56,
+      "hs": 1.69,
+      "ffGiven": 0,
+      "ffTaken": 2,
+      "alive": "17:28.43",
+      "deaths": 0,
+      "tankDmg": 24050,
+      "hitPerMin": 46.3,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 4,
+        "charger": 10,
+        "jockey": 3,
+        "spitter": 4,
+        "si": 25,
+        "common": 215,
+        "tank": 3,
+        "total": 243
+      }
+    },
+    {
+      "name": "Cxzstar",
+      "steam": "76561198999242989",
+      "si": 53,
+      "ci": 25,
+      "tank": 21,
+      "acc": 44.53,
+      "hs": 4.65,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "17:24.23",
+      "deaths": 1,
+      "tankDmg": 18847,
+      "hitPerMin": 70.16,
+      "kills": {
+        "hunter": 21,
+        "smoker": 27,
+        "boomer": 19,
+        "charger": 22,
+        "jockey": 25,
+        "spitter": 15,
+        "si": 129,
+        "common": 272,
+        "tank": 4,
+        "total": 405
+      }
+    },
+    {
+      "name": "求生小小生",
+      "steam": "76561199707535542",
+      "si": 16,
+      "ci": 45,
+      "tank": 34,
+      "acc": 42.29,
+      "hs": 5.4,
+      "ffGiven": 0,
+      "ffTaken": 2,
+      "alive": "17:28.43",
+      "deaths": 0,
+      "tankDmg": 31406,
+      "hitPerMin": 65.01,
+      "kills": {
+        "hunter": 3,
+        "smoker": 6,
+        "boomer": 8,
+        "charger": 7,
+        "jockey": 10,
+        "spitter": 5,
+        "si": 39,
+        "common": 498,
+        "tank": 11,
+        "total": 548
+      }
+    },
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "si": 21,
+      "ci": 10,
+      "tank": 18,
+      "acc": 50.75,
+      "hs": 4.71,
+      "ffGiven": 4,
+      "ffTaken": 0,
+      "alive": "17:28.43",
+      "deaths": 1,
+      "tankDmg": 16820,
+      "hitPerMin": 36.97,
+      "kills": {
+        "hunter": 12,
+        "smoker": 11,
+        "boomer": 4,
+        "charger": 9,
+        "jockey": 6,
+        "spitter": 8,
+        "si": 50,
+        "common": 112,
+        "tank": 4,
+        "total": 166
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      10,
+      53,
+      16,
+      21
+    ],
+    "ci": [
+      20,
+      25,
+      45,
+      10
+    ],
+    "tank": [
+      26,
+      21,
+      34,
+      18
+    ],
+    "acc": [
+      32.56,
+      44.53,
+      42.29,
+      50.75
+    ],
+    "hs": [
+      1.69,
+      4.65,
+      5.4,
+      4.71
+    ],
+    "ffGiven": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "ffTaken": [
+      2,
+      0,
+      2,
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 35,
+      "smokers": 46,
+      "hunters": 38,
+      "jockeys": 44,
+      "chargers": 48,
+      "spitters": 32,
+      "totalSI": 243,
+      "siMin": 13.906462,
+      "tanks": 22,
+      "tankMin": 1.259021,
+      "commons": 1097,
+      "ciMin": 62.77938
+    },
+    "timeAlive": {
+      "full": "17:28.43",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "16:37.00",
+        "secs": 997.0,
+        "user": "BOOMER",
+        "userSteam": "76561198349423029",
+        "item": "kit",
+        "target": "BOOMER",
+        "targetSteam": "76561198349423029",
+        "prop": "m_iHealth",
+        "before": 24.0,
+        "after": 84.0
+      },
+      {
+        "t": "17:07.70",
+        "secs": 1027.7,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "17:12.30",
+        "secs": 1032.3,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "pill"
+      },
+      {
+        "t": "17:13.97",
+        "secs": 1033.97,
+        "user": "求生小小生",
+        "userSteam": "76561199707535542",
+        "item": "molotov"
+      },
+      {
+        "t": "17:17.50",
+        "secs": 1037.5,
+        "user": "BOOMER",
+        "userSteam": "76561198349423029",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "17:00.10",
+        "secs": 1020.1,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "incap"
+      },
+      {
+        "t": "17:16.23",
+        "secs": 1036.23,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "incap"
+      },
+      {
+        "t": "17:19.73",
+        "secs": 1039.73,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "event": "incap"
+      },
+      {
+        "t": "17:24.27",
+        "secs": 1044.27,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "event": "death"
+      },
+      {
+        "t": "17:28.03",
+        "secs": 1048.03,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "event": "death"
+      },
+      {
+        "t": "17:28.20",
+        "secs": 1048.2,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "17:24.23",
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "weapon": "hunter_claw",
+        "headshot": false
+      },
+      {
+        "t": "17:28.00",
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "07:32.20",
+        "secs": 452.2001368550001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "hunter",
+        "end": "07:33.73",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "08:56.07",
+        "secs": 536.0668077150001,
+        "player": "求生小小生",
+        "steam": "76561199707535542",
+        "kind": "jockey",
+        "end": "08:59.30",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "12:05.33",
+        "secs": 725.333483845,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "jockey",
+        "end": "12:08.97",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "14:08.43",
+        "secs": 848.43349,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "kind": "hunter",
+        "end": "14:09.43",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "14:19.23",
+        "secs": 859.23349054,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "charger",
+        "end": "14:20.10",
+        "rescuer": "76561198349423029"
+      },
+      {
+        "t": "14:34.57",
+        "secs": 874.56682464,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "kind": "hunter",
+        "end": "14:37.07",
+        "rescuer": "76561199757657404"
+      },
+      {
+        "t": "15:35.57",
+        "secs": 935.5668276900001,
+        "player": "BOOMER",
+        "steam": "76561198349423029",
+        "kind": "smoker",
+        "end": "15:37.30",
+        "rescuer": "76561199707535542"
+      },
+      {
+        "t": "16:50.73",
+        "secs": 1010.7334981150001,
+        "player": "符炫",
+        "steam": "76561199757657404",
+        "kind": "jockey",
+        "end": "17:00.10",
+        "rescuer": "76561198999242989"
+      },
+      {
+        "t": "17:10.27",
+        "secs": 1030.266832425,
+        "player": "Cxzstar",
+        "steam": "76561198999242989",
+        "kind": "hunter",
+        "end": "17:24.27"
+      }
+    ],
+    "damage": {
+      "76561198999242989": 396,
+      "76561199757657404": 397,
+      "76561199707535542": 135,
+      "76561198349423029": 184
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-26 23:26:09",
+  "id": 946
+},
+{
+  "map": "c11m3_garage",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "19:01.40",
+  "siMin": 14.718764,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 6,
+      "ci": 36,
+      "tank": 24,
+      "acc": 33.65,
+      "hs": 3.5,
+      "ffGiven": 0,
+      "ffTaken": 15,
+      "alive": "15:57.43",
+      "deaths": 1,
+      "tankDmg": 24804,
+      "hitPerMin": 51.57,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 8,
+        "jockey": 3,
+        "spitter": 2,
+        "si": 16,
+        "common": 425,
+        "tank": 7,
+        "total": 448
+      }
+    },
+    {
+      "name": "bananasparkle",
+      "steam": "76561198369320985",
+      "si": 59,
+      "ci": 27,
+      "tank": 37,
+      "acc": 44.99,
+      "hs": 4.81,
+      "ffGiven": 16,
+      "ffTaken": 7,
+      "alive": "18:56.03",
+      "deaths": 1,
+      "tankDmg": 38864,
+      "hitPerMin": 70.76,
+      "kills": {
+        "hunter": 37,
+        "smoker": 34,
+        "boomer": 24,
+        "charger": 29,
+        "jockey": 21,
+        "spitter": 21,
+        "si": 166,
+        "common": 323,
+        "tank": 8,
+        "total": 497
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 11,
+      "ci": 23,
+      "tank": 24,
+      "acc": 35.21,
+      "hs": 1.99,
+      "ffGiven": 20,
+      "ffTaken": 13,
+      "alive": "18:54.03",
+      "deaths": 1,
+      "tankDmg": 25024,
+      "hitPerMin": 45.47,
+      "kills": {
+        "hunter": 5,
+        "smoker": 8,
+        "boomer": 3,
+        "charger": 2,
+        "jockey": 9,
+        "spitter": 3,
+        "si": 30,
+        "common": 266,
+        "tank": 4,
+        "total": 300
+      }
+    },
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 24,
+      "ci": 14,
+      "tank": 14,
+      "acc": 35.54,
+      "hs": 4.08,
+      "ffGiven": 3,
+      "ffTaken": 4,
+      "alive": "14:05.17",
+      "deaths": 1,
+      "tankDmg": 15038,
+      "hitPerMin": 31.59,
+      "kills": {
+        "hunter": 11,
+        "smoker": 17,
+        "boomer": 9,
+        "charger": 9,
+        "jockey": 9,
+        "spitter": 13,
+        "si": 68,
+        "common": 167,
+        "tank": 6,
+        "total": 241
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      6,
+      59,
+      11,
+      24
+    ],
+    "ci": [
+      36,
+      27,
+      23,
+      14
+    ],
+    "tank": [
+      24,
+      37,
+      24,
+      14
+    ],
+    "acc": [
+      33.65,
+      44.99,
+      35.21,
+      35.54
+    ],
+    "hs": [
+      3.5,
+      4.81,
+      1.99,
+      4.08
+    ],
+    "ffGiven": [
+      0,
+      16,
+      20,
+      3
+    ],
+    "ffTaken": [
+      15,
+      7,
+      13,
+      4
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 1,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 1,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 5,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 37,
+      "smokers": 60,
+      "hunters": 54,
+      "jockeys": 42,
+      "chargers": 48,
+      "spitters": 39,
+      "totalSI": 280,
+      "siMin": 14.718764,
+      "tanks": 25,
+      "tankMin": 1.314175,
+      "commons": 1181,
+      "ciMin": 62.081645
+    },
+    "timeAlive": {
+      "full": "19:01.40",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 6,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "15:43.73",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "17:28.80",
+          "steam": "U:1:1616838454",
+          "name": "Rab",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "19:01.40",
+          "steam": "U:1:191102118",
+          "name": "BANAN IS A GAY",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "19:01.40",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "19:01.40",
+          "steam": "U:1:1616838454",
+          "name": "Rab",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "19:03.43",
+          "steam": "U:1:1616838454",
+          "name": "Rab",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "19:03.43",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "19:03.43",
+          "steam": "U:1:191102118",
+          "name": "BANAN IS A GAY",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": "15:43.73",
+      "leave": null
+    },
+    {
+      "name": "Rab",
+      "steam": "76561199577104182",
+      "join": "17:28.80",
+      "leave": null
+    },
+    {
+      "name": "BANAN IS A GAY",
+      "steam": "76561198151367846",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "13:30.30",
+        "secs": 810.3,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "13:52.10",
+        "secs": 832.1,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "molotov"
+      },
+      {
+        "t": "14:15.20",
+        "secs": 855.2,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "14:50.27",
+        "secs": 890.27,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "15:00.73",
+        "secs": 900.73,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill"
+      },
+      {
+        "t": "15:06.43",
+        "secs": 906.43,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline"
+      },
+      {
+        "t": "15:08.50",
+        "secs": 908.5,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pipebomb"
+      },
+      {
+        "t": "15:09.20",
+        "secs": 909.2,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "15:27.30",
+        "secs": 927.3,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "15:38.40",
+        "secs": 938.4,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "bile"
+      },
+      {
+        "t": "15:54.27",
+        "secs": 954.27,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pipebomb"
+      },
+      {
+        "t": "16:00.40",
+        "secs": 960.4,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "16:07.37",
+        "secs": 967.37,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "kit",
+        "target": "Xexon",
+        "targetSteam": "76561199502452029",
+        "prop": "m_iHealth",
+        "before": 24.0,
+        "after": 84.0
+      },
+      {
+        "t": "16:35.70",
+        "secs": 995.7,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "17:11.33",
+        "secs": 1031.33,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "17:32.37",
+        "secs": 1052.37,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "18:38.97",
+        "secs": 1118.97,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "13:56.10",
+        "secs": 836.1,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "14:05.20",
+        "secs": 845.2,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "death"
+      },
+      {
+        "t": "15:19.40",
+        "secs": 919.4,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "respawn"
+      },
+      {
+        "t": "15:28.43",
+        "secs": 928.43,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "15:57.47",
+        "secs": 957.47,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "death"
+      },
+      {
+        "t": "18:39.67",
+        "secs": 1119.67,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "18:47.37",
+        "secs": 1127.37,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "18:54.07",
+        "secs": 1134.07,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "death"
+      },
+      {
+        "t": "18:56.07",
+        "secs": 1136.07,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "death"
+      },
+      {
+        "t": "19:01.27",
+        "secs": 1141.27,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "14:05.17",
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "15:57.43",
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "weapon": "tank_claw",
+        "headshot": false
+      },
+      {
+        "t": "18:54.03",
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "weapon": "infected",
+        "headshot": false
+      },
+      {
+        "t": "18:56.03",
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "weapon": "charger_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "10:12.83",
+        "secs": 612.8334069050002,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "10:15.73",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "13:21.50",
+        "secs": 801.5000830050001,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "13:24.70",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "13:23.53",
+        "secs": 803.5334164400001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "hunter",
+        "end": "13:26.57",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "14:23.67",
+        "secs": 863.6667527800001,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "14:24.83",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "15:00.33",
+        "secs": 900.3334212800002,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "15:05.63",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "15:07.93",
+        "secs": 907.9334216600001,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "15:14.97",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "15:14.50",
+        "secs": 914.5000886550001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "jockey",
+        "end": "15:16.47",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "15:32.13",
+        "secs": 932.1334228700001,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "15:34.03"
+      },
+      {
+        "t": "16:46.70",
+        "secs": 1006.7000932650001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "16:46.90",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "17:17.47",
+        "secs": 1037.4667614700002,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "17:18.67",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "18:34.10",
+        "secs": 1114.1000986350002,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "18:48.30",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "18:41.03",
+        "secs": 1121.033432315,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "18:41.53"
+      },
+      {
+        "t": "18:42.30",
+        "secs": 1122.300099045,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "18:56.07"
+      }
+    ],
+    "damage": {
+      "76561198996940409": 398,
+      "76561198369320985": 476,
+      "76561199502452029": 506,
+      "76561198090965362": 390,
+      "76561198617985078": 1,
+      "76561199577104182": 1
+    },
+    "revives": [
+      {
+        "t": "15:37.93",
+        "secs": 937.9334231600001,
+        "rescuer": "Xexon",
+        "rescuerSteam": "76561199502452029",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "15:39.87",
+        "success": false
+      },
+      {
+        "t": "15:42.03",
+        "secs": 942.0334233650001,
+        "rescuer": "Xexon",
+        "rescuerSteam": "76561199502452029",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "15:43.73",
+        "success": false
+      },
+      {
+        "t": "15:45.20",
+        "secs": 945.2000901900001,
+        "rescuer": "Xexon",
+        "rescuerSteam": "76561199502452029",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "15:45.33",
+        "success": false
+      },
+      {
+        "t": "15:45.37",
+        "secs": 945.3667568650001,
+        "rescuer": "Xexon",
+        "rescuerSteam": "76561199502452029",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "15:46.17",
+        "success": false
+      },
+      {
+        "t": "15:47.07",
+        "secs": 947.0667569500001,
+        "rescuer": "Xexon",
+        "rescuerSteam": "76561199502452029",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "15:49.17",
+        "success": false
+      },
+      {
+        "t": "15:50.27",
+        "secs": 950.2667571100001,
+        "rescuer": "Xexon",
+        "rescuerSteam": "76561199502452029",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "15:54.13",
+        "success": false
+      },
+      {
+        "t": "15:54.17",
+        "secs": 954.1667573050001,
+        "rescuer": "Xexon",
+        "rescuerSteam": "76561199502452029",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "15:54.87",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-26 23:35:07",
+  "id": 947
+},
+{
+  "map": "c6m3_port",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "40:03.30",
+  "siMin": 15.0543,
+  "date": "2026-12-26",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "猪狐狸卷卷超级大傻猫",
+      "steam": "76561199213385289",
+      "si": 22,
+      "ci": 16,
+      "tank": 27,
+      "acc": 66.36,
+      "hs": 5.6,
+      "ffGiven": 12,
+      "ffTaken": 7,
+      "alive": "40:03.30",
+      "deaths": 0,
+      "tankDmg": 110575,
+      "hitPerMin": 52.95,
+      "kills": {
+        "hunter": 24,
+        "smoker": 26,
+        "boomer": 11,
+        "charger": 38,
+        "jockey": 17,
+        "spitter": 15,
+        "si": 131,
+        "common": 581,
+        "tank": 25,
+        "total": 737
+      }
+    },
+    {
+      "name": "Eternity",
+      "steam": "76561198804785099",
+      "si": 28,
+      "ci": 37,
+      "tank": 18,
+      "acc": 51.23,
+      "hs": 4.08,
+      "ffGiven": 2,
+      "ffTaken": 7,
+      "alive": "40:03.30",
+      "deaths": 0,
+      "tankDmg": 73635,
+      "hitPerMin": 79.37,
+      "kills": {
+        "hunter": 29,
+        "smoker": 41,
+        "boomer": 18,
+        "charger": 25,
+        "jockey": 33,
+        "spitter": 23,
+        "si": 169,
+        "common": 1320,
+        "tank": 23,
+        "total": 1512
+      }
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 14,
+      "ci": 12,
+      "tank": 30,
+      "acc": 55.32,
+      "hs": 3.02,
+      "ffGiven": 8,
+      "ffTaken": 74,
+      "alive": "40:03.30",
+      "deaths": 1,
+      "tankDmg": 122961,
+      "hitPerMin": 76.27,
+      "kills": {
+        "hunter": 14,
+        "smoker": 4,
+        "boomer": 14,
+        "charger": 22,
+        "jockey": 19,
+        "spitter": 12,
+        "si": 85,
+        "common": 425,
+        "tank": 30,
+        "total": 540
+      }
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "si": 36,
+      "ci": 34,
+      "tank": 25,
+      "acc": 58.78,
+      "hs": 4.86,
+      "ffGiven": 74,
+      "ffTaken": 8,
+      "alive": "40:03.30",
+      "deaths": 0,
+      "tankDmg": 101338,
+      "hitPerMin": 90.68,
+      "kills": {
+        "hunter": 31,
+        "smoker": 32,
+        "boomer": 39,
+        "charger": 36,
+        "jockey": 46,
+        "spitter": 34,
+        "si": 218,
+        "common": 1223,
+        "tank": 23,
+        "total": 1464
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      22,
+      28,
+      14,
+      36
+    ],
+    "ci": [
+      16,
+      37,
+      12,
+      34
+    ],
+    "tank": [
+      27,
+      18,
+      30,
+      25
+    ],
+    "acc": [
+      66.36,
+      51.23,
+      55.32,
+      58.78
+    ],
+    "hs": [
+      5.6,
+      4.08,
+      3.02,
+      4.86
+    ],
+    "ffGiven": [
+      12,
+      2,
+      8,
+      74
+    ],
+    "ffTaken": [
+      7,
+      7,
+      74,
+      8
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 82,
+      "smokers": 103,
+      "hunters": 98,
+      "jockeys": 115,
+      "chargers": 121,
+      "spitters": 84,
+      "totalSI": 603,
+      "siMin": 15.0543,
+      "tanks": 101,
+      "tankMin": 2.521532,
+      "commons": 3549,
+      "ciMin": 88.603172
+    },
+    "timeAlive": {
+      "full": "40:03.30",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:03.20",
+          "steam": "U:1:1842269606",
+          "name": "小龙虾",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "28:47.33",
+          "steam": "U:1:1116659390",
+          "name": "ヰ世界情緒",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "小龙虾",
+      "steam": "76561199802535334",
+      "join": null,
+      "leave": "8:03.20"
+    },
+    {
+      "name": "ヰ世界情緒",
+      "steam": "76561199076925118",
+      "join": null,
+      "leave": "28:47.33"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "28:43.37",
+        "secs": 1723.37,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "molotov"
+      },
+      {
+        "t": "28:46.17",
+        "secs": 1726.17,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "molotov"
+      },
+      {
+        "t": "28:53.47",
+        "secs": 1733.47,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "pill",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_healthBuffer",
+        "before": 20.136852,
+        "after": 69.40372
+      },
+      {
+        "t": "31:04.00",
+        "secs": 1864.0,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "molotov"
+      },
+      {
+        "t": "31:20.63",
+        "secs": 1880.63,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "pill",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 79.56989
+      },
+      {
+        "t": "31:30.27",
+        "secs": 1890.27,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "pipebomb"
+      },
+      {
+        "t": "31:36.77",
+        "secs": 1896.77,
+        "user": "与小猫为伴",
+        "userSteam": "76561199213385289",
+        "item": "kit",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "32:07.83",
+        "secs": 1927.83,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "33:45.07",
+        "secs": 2025.07,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "kit",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "39:22.10",
+        "secs": 2362.1,
+        "user": "无云",
+        "userSteam": "76561199472908675",
+        "item": "molotov"
+      },
+      {
+        "t": "39:54.37",
+        "secs": 2394.37,
+        "user": "Eternity",
+        "userSteam": "76561198804785099",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "28:14.97",
+        "secs": 1694.97,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "event": "incap"
+      },
+      {
+        "t": "28:43.97",
+        "secs": 1723.97,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "event": "revive"
+      },
+      {
+        "t": "30:52.17",
+        "secs": 1852.17,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "incap"
+      },
+      {
+        "t": "31:18.93",
+        "secs": 1878.93,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "revive"
+      },
+      {
+        "t": "31:25.43",
+        "secs": 1885.43,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "31:36.57",
+        "secs": 1896.57,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "revive"
+      },
+      {
+        "t": "39:23.07",
+        "secs": 2363.07,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "39:57.70",
+        "secs": 2397.7,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "event": "incap"
+      },
+      {
+        "t": "40:02.47",
+        "secs": 2402.47,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "event": "incap"
+      },
+      {
+        "t": "40:03.17",
+        "secs": 2403.17,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:22.07",
+        "secs": 202.06655660500013,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "03:22.13",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "06:12.80",
+        "secs": 372.79989847500013,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "06:14.57",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "10:34.80",
+        "secs": 634.7999115750001,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "10:35.40",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "12:53.43",
+        "secs": 773.4332518400001,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "smoker",
+        "end": "12:53.57",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "13:22.97",
+        "secs": 802.9665866500001,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "jockey",
+        "end": "13:26.17",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "16:27.80",
+        "secs": 987.7999292250001,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "charger",
+        "end": "16:28.30",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "16:29.07",
+        "secs": 989.0665959550001,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "charger",
+        "end": "16:29.27",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "17:31.73",
+        "secs": 1051.733265755,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "17:32.30",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "17:33.13",
+        "secs": 1053.133265825,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "hunter",
+        "end": "17:34.40",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "17:39.80",
+        "secs": 1059.799932825,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "smoker",
+        "end": "17:41.07",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "17:56.40",
+        "secs": 1076.399933655,
+        "player": "Eternity",
+        "steam": "76561198804785099",
+        "kind": "hunter",
+        "end": "17:58.07",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "21:01.70",
+        "secs": 1261.69994292,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "21:02.10",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "27:54.20",
+        "secs": 1674.1999635450002,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "27:57.17"
+      },
+      {
+        "t": "27:58.97",
+        "secs": 1678.9666304500001,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "jockey",
+        "end": "28:14.97",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "28:04.47",
+        "secs": 1684.466630725,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "28:06.67",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "32:57.17",
+        "secs": 1977.16664536,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "33:00.10",
+        "rescuer": "76561199213385289"
+      },
+      {
+        "t": "33:45.50",
+        "secs": 2025.4999811100001,
+        "player": "无云",
+        "steam": "76561199472908675",
+        "kind": "hunter",
+        "end": "33:46.47",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "33:57.83",
+        "secs": 2037.8333150600001,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "charger",
+        "end": "33:59.10"
+      },
+      {
+        "t": "34:00.10",
+        "secs": 2040.09998184,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "charger",
+        "end": "34:02.27",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "39:15.97",
+        "secs": 2355.9666643,
+        "player": "与小猫为伴",
+        "steam": "76561199213385289",
+        "kind": "smoker",
+        "end": "39:24.77",
+        "rescuer": "76561198804785099"
+      },
+      {
+        "t": "39:17.87",
+        "secs": 2357.866664395,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "39:23.57",
+        "rescuer": "76561198804785099"
+      }
+    ],
+    "damage": {
+      "76561199472908675": 96,
+      "76561198804785099": 457,
+      "76561199213385289": 473,
+      "76561199208744812": 716
+    },
+    "revives": [
+      {
+        "t": "28:21.60",
+        "secs": 1701.599964915,
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "end": "28:21.70",
+        "success": false
+      },
+      {
+        "t": "28:38.93",
+        "secs": 1718.933299115,
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
+        "target": "与小猫为伴",
+        "targetSteam": "76561199213385289",
+        "end": "28:43.97",
+        "success": true
+      },
+      {
+        "t": "31:06.20",
+        "secs": 1866.199973145,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "end": "31:08.33",
+        "success": false
+      },
+      {
+        "t": "31:08.37",
+        "secs": 1868.3666399200001,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "end": "31:12.63",
+        "success": true
+      },
+      {
+        "t": "31:13.83",
+        "secs": 1873.83330686,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Eternity",
+        "targetSteam": "76561198804785099",
+        "end": "31:18.93",
+        "success": true
+      },
+      {
+        "t": "31:31.40",
+        "secs": 1891.399974405,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "31:31.53",
+        "success": true
+      },
+      {
+        "t": "31:31.57",
+        "secs": 1891.56664108,
+        "rescuer": "与小猫为伴",
+        "rescuerSteam": "76561199213385289",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "31:36.57",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-26 23:41:33",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-234133-c6m3_port/auto-20261226-234133-c6m3_port.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261226-234133-c6m3_port/auto-20261226-234133-c6m3_port.dem",
+  "id": 948
+},
+{
+  "map": "c9m2_lots",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "17:07.20",
+  "siMin": 15.245326,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 18,
+      "ci": 46,
+      "tank": 29,
+      "acc": 39.03,
+      "hs": 3.17,
+      "ffGiven": 4,
+      "ffTaken": 1,
+      "alive": "17:07.20",
+      "deaths": 1,
+      "tankDmg": 29202,
+      "hitPerMin": 74.88,
+      "kills": {
+        "hunter": 16,
+        "smoker": 4,
+        "boomer": 6,
+        "charger": 9,
+        "jockey": 7,
+        "spitter": 6,
+        "si": 48,
+        "common": 535,
+        "tank": 7,
+        "total": 590
+      }
+    },
+    {
+      "name": "bananasparkle",
+      "steam": "76561198369320985",
+      "si": 30,
+      "ci": 17,
+      "tank": 24,
+      "acc": 44.23,
+      "hs": 3.92,
+      "ffGiven": 1,
+      "ffTaken": 14,
+      "alive": "16:51.50",
+      "deaths": 1,
+      "tankDmg": 23805,
+      "hitPerMin": 54.67,
+      "kills": {
+        "hunter": 18,
+        "smoker": 14,
+        "boomer": 6,
+        "charger": 14,
+        "jockey": 19,
+        "spitter": 6,
+        "si": 77,
+        "common": 192,
+        "tank": 6,
+        "total": 275
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 30,
+      "ci": 19,
+      "tank": 19,
+      "acc": 32.05,
+      "hs": 2.72,
+      "ffGiven": 6,
+      "ffTaken": 0,
+      "alive": "17:02.03",
+      "deaths": 1,
+      "tankDmg": 18495,
+      "hitPerMin": 53.04,
+      "kills": {
+        "hunter": 15,
+        "smoker": 2,
+        "boomer": 17,
+        "charger": 16,
+        "jockey": 18,
+        "spitter": 11,
+        "si": 79,
+        "common": 219,
+        "tank": 5,
+        "total": 303
+      }
+    },
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 22,
+      "ci": 19,
+      "tank": 28,
+      "acc": 28.39,
+      "hs": 3.0,
+      "ffGiven": 6,
+      "ffTaken": 2,
+      "alive": "17:07.20",
+      "deaths": 1,
+      "tankDmg": 28093,
+      "hitPerMin": 44.28,
+      "kills": {
+        "hunter": 8,
+        "smoker": 18,
+        "boomer": 6,
+        "charger": 15,
+        "jockey": 6,
+        "spitter": 4,
+        "si": 57,
+        "common": 216,
+        "tank": 6,
+        "total": 279
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      18,
+      30,
+      30,
+      22
+    ],
+    "ci": [
+      46,
+      17,
+      19,
+      19
+    ],
+    "tank": [
+      29,
+      24,
+      19,
+      28
+    ],
+    "acc": [
+      39.03,
+      44.23,
+      32.05,
+      28.39
+    ],
+    "hs": [
+      3.17,
+      3.92,
+      2.72,
+      3.0
+    ],
+    "ffGiven": [
+      4,
+      1,
+      6,
+      6
+    ],
+    "ffTaken": [
+      1,
+      14,
+      0,
+      2
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 35,
+      "smokers": 38,
+      "hunters": 57,
+      "jockeys": 50,
+      "chargers": 54,
+      "spitters": 27,
+      "totalSI": 261,
+      "siMin": 15.245326,
+      "tanks": 24,
+      "tankMin": 1.401869,
+      "commons": 1162,
+      "ciMin": 67.873825
+    },
+    "timeAlive": {
+      "full": "17:07.20",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:08.47",
+          "steam": "U:1:1616838454",
+          "name": "Rab",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "1:39.33",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "17:07.20",
+          "steam": "U:1:191102118",
+          "name": "BANAN IS A GAY",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "17:09.23",
+          "steam": "U:1:191102118",
+          "name": "BANAN IS A GAY",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "Rab",
+      "steam": "76561199577104182",
+      "join": null,
+      "leave": "0:08.47"
+    },
+    {
+      "name": "ff victim",
+      "steam": "76561198617985078",
+      "join": null,
+      "leave": "1:39.33"
+    },
+    {
+      "name": "BANAN IS A GAY",
+      "steam": "76561198151367846",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "14:31.17",
+        "secs": 871.17,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "bananasparkle",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 32.0,
+        "after": 86.0
+      },
+      {
+        "t": "16:42.70",
+        "secs": 1002.7,
+        "user": "bananasparkle",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "16:50.23",
+        "secs": 1010.23,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "molotov"
+      },
+      {
+        "t": "16:58.33",
+        "secs": 1018.33,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "16:36.07",
+        "secs": 996.07,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "16:42.77",
+        "secs": 1002.77,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "16:51.53",
+        "secs": 1011.53,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "event": "death"
+      },
+      {
+        "t": "16:58.27",
+        "secs": 1018.27,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "17:02.07",
+        "secs": 1022.07,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "death"
+      },
+      {
+        "t": "17:06.70",
+        "secs": 1026.7,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "16:51.50",
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "weapon": "tank_claw",
+        "headshot": false
+      },
+      {
+        "t": "17:02.03",
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:17.20",
+        "secs": 197.2000585,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "03:19.10",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "05:57.90",
+        "secs": 357.900066535,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "05:59.23",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "08:40.27",
+        "secs": 520.26674132,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "08:40.40",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "08:49.47",
+        "secs": 529.46674178,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "08:49.57",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "09:55.03",
+        "secs": 595.033411725,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "09:55.07",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "10:56.40",
+        "secs": 656.40008146,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "10:56.43",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "11:05.57",
+        "secs": 665.566748585,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "11:05.67",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "11:44.30",
+        "secs": 704.300083855,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "11:45.83",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "11:51.27",
+        "secs": 711.26675087,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "11:52.30",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "16:19.10",
+        "secs": 979.100097595,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "16:19.67",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "16:33.07",
+        "secs": 993.06676496,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "16:39.67",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "16:34.07",
+        "secs": 994.06676501,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "16:36.07",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "16:36.20",
+        "secs": 996.20009845,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "16:45.23",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "16:44.70",
+        "secs": 1004.700098875,
+        "player": "bananasparkle",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "16:47.37",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "16:50.13",
+        "secs": 1010.13343248,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "hunter",
+        "end": "16:58.67"
+      },
+      {
+        "t": "17:00.10",
+        "secs": 1020.100099645,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "hunter",
+        "end": "17:11.80"
+      },
+      {
+        "t": "17:01.27",
+        "secs": 1021.26676637,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "hunter",
+        "end": "17:09.67"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 450,
+      "76561198996940409": 289,
+      "76561198090965362": 396,
+      "76561199502452029": 149
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 00:00:07",
+  "id": 949
+},
+{
+  "map": "c13m4_cutthroatcreek",
+  "category": "trio",
+  "bots": [
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "00:18.43",
+  "siMin": 6.509945,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 0,
+      "ci": 100,
+      "tank": 0,
+      "acc": 28.57,
+      "hs": 14.29,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "0:15.13",
+      "deaths": 1,
+      "tankDmg": 0,
+      "hitPerMin": 6.51,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 2,
+        "tank": 0,
+        "total": 2
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 50,
+      "ci": 0,
+      "tank": 0,
+      "acc": 100.0,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:18.43",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 6.51,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 0,
+        "tank": 0,
+        "total": 1
+      }
+    },
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "si": 50,
+      "ci": 0,
+      "tank": 0,
+      "acc": 25.0,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:18.43",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 6.51,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 1,
+        "common": 0,
+        "tank": 0,
+        "total": 1
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      0,
+      50,
+      50
+    ],
+    "ci": [
+      100,
+      0,
+      0
+    ],
+    "tank": [
+      0,
+      0,
+      0
+    ],
+    "acc": [
+      28.57,
+      100.0,
+      25.0
+    ],
+    "hs": [
+      14.29,
+      0.0,
+      0.0
+    ],
+    "ffGiven": [
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 2,
+      "siMin": 6.509945,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 2,
+      "ciMin": 6.509945
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "00:18.43",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:15.17",
+        "secs": 15.17,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "death"
+      },
+      {
+        "t": "00:18.07",
+        "secs": 18.07,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "00:18.07",
+        "secs": 18.07,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "hang"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "00:15.13",
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198369320985": 30,
+      "76561198996940409": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 01:35:01",
+  "id": 950
+},
+{
+  "map": "c13m4_cutthroatcreek",
+  "category": "trio",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "27:29.43",
+  "siMin": 13.677424,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 52,
+      "ci": 15,
+      "tank": 19,
+      "acc": 37.52,
+      "hs": 3.81,
+      "ffGiven": 4,
+      "ffTaken": 14,
+      "alive": "27:27.13",
+      "deaths": 1,
+      "tankDmg": 36113,
+      "hitPerMin": 42.31,
+      "kills": {
+        "hunter": 37,
+        "smoker": 40,
+        "boomer": 33,
+        "charger": 22,
+        "jockey": 32,
+        "spitter": 30,
+        "si": 194,
+        "common": 243,
+        "tank": 9,
+        "total": 446
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 24,
+      "ci": 76,
+      "tank": 43,
+      "acc": 59.68,
+      "hs": 12.96,
+      "ffGiven": 41,
+      "ffTaken": 10,
+      "alive": "27:29.43",
+      "deaths": 0,
+      "tankDmg": 80787,
+      "hitPerMin": 66.5,
+      "kills": {
+        "hunter": 20,
+        "smoker": 6,
+        "boomer": 9,
+        "charger": 29,
+        "jockey": 13,
+        "spitter": 12,
+        "si": 89,
+        "common": 1248,
+        "tank": 21,
+        "total": 1358
+      }
+    },
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "si": 25,
+      "ci": 9,
+      "tank": 38,
+      "acc": 42.44,
+      "hs": 3.36,
+      "ffGiven": 9,
+      "ffTaken": 30,
+      "alive": "27:29.43",
+      "deaths": 0,
+      "tankDmg": 70477,
+      "hitPerMin": 45.03,
+      "kills": {
+        "hunter": 18,
+        "smoker": 30,
+        "boomer": 6,
+        "charger": 13,
+        "jockey": 18,
+        "spitter": 8,
+        "si": 93,
+        "common": 146,
+        "tank": 16,
+        "total": 255
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      52,
+      24,
+      25
+    ],
+    "ci": [
+      15,
+      76,
+      9
+    ],
+    "tank": [
+      19,
+      43,
+      38
+    ],
+    "acc": [
+      37.52,
+      59.68,
+      42.44
+    ],
+    "hs": [
+      3.81,
+      12.96,
+      3.36
+    ],
+    "ffGiven": [
+      4,
+      41,
+      9
+    ],
+    "ffTaken": [
+      14,
+      10,
+      30
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 5,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 4,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 48,
+      "smokers": 76,
+      "hunters": 75,
+      "jockeys": 63,
+      "chargers": 64,
+      "spitters": 50,
+      "totalSI": 376,
+      "siMin": 13.677424,
+      "tanks": 46,
+      "tankMin": 1.673301,
+      "commons": 1637,
+      "ciMin": 59.547721
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "27:29.43",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "6:56.47",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "6:56.47",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "join": "6:56.47",
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "09:18.83",
+        "secs": 558.83,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 21.0,
+        "after": 84.0
+      },
+      {
+        "t": "15:24.57",
+        "secs": 924.57,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 24.0,
+        "after": 84.0
+      },
+      {
+        "t": "19:53.13",
+        "secs": 1193.13,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "20:04.30",
+        "secs": 1204.3,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 9.0,
+        "after": 81.0
+      },
+      {
+        "t": "21:28.87",
+        "secs": 1288.87,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "23:22.63",
+        "secs": 1402.63,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "molotov"
+      },
+      {
+        "t": "23:26.73",
+        "secs": 1406.73,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "24:31.27",
+        "secs": 1471.27,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "25:01.73",
+        "secs": 1501.73,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "25:05.00",
+        "secs": 1505.0,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "25:06.67",
+        "secs": 1506.67,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "25:06.67",
+        "secs": 1506.67,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "25:15.57",
+        "secs": 1515.57,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "molotov"
+      },
+      {
+        "t": "25:38.07",
+        "secs": 1538.07,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "26:35.37",
+        "secs": 1595.37,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "26:46.80",
+        "secs": 1606.8,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill"
+      },
+      {
+        "t": "26:58.10",
+        "secs": 1618.1,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "pill",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 75.46432
+      }
+    ],
+    "states": [
+      {
+        "t": "11:11.53",
+        "secs": 671.53,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "11:11.53",
+        "secs": 671.53,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang"
+      },
+      {
+        "t": "11:14.57",
+        "secs": 674.57,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "11:14.57",
+        "secs": 674.57,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang_release"
+      },
+      {
+        "t": "24:54.17",
+        "secs": 1494.17,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "24:54.17",
+        "secs": 1494.17,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang"
+      },
+      {
+        "t": "24:57.17",
+        "secs": 1497.17,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "24:57.17",
+        "secs": 1497.17,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang_release"
+      },
+      {
+        "t": "26:29.97",
+        "secs": 1589.97,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "26:56.07",
+        "secs": 1616.07,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "27:07.13",
+        "secs": 1627.13,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "27:07.13",
+        "secs": 1627.13,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "hang"
+      },
+      {
+        "t": "27:14.87",
+        "secs": 1634.87,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "27:27.17",
+        "secs": 1647.17,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "death"
+      },
+      {
+        "t": "27:29.37",
+        "secs": 1649.37,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "27:27.13",
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "weapon": "hunter_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "08:57.63",
+        "secs": 537.6332444100001,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "08:59.20",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "11:10.43",
+        "secs": 670.4332510500001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "11:11.20",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "18:30.00",
+        "secs": 1109.999939695,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "18:31.63",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "19:46.83",
+        "secs": 1186.83327687,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "19:49.07",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "20:34.27",
+        "secs": 1234.266612575,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "20:34.30",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "21:27.00",
+        "secs": 1286.999948545,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "21:27.37",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "21:44.60",
+        "secs": 1304.599949425,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "21:47.87",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "22:34.30",
+        "secs": 1354.2999519100001,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "22:34.70",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "23:12.87",
+        "secs": 1392.8666205050001,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "23:13.10",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "23:13.87",
+        "secs": 1393.866620555,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "23:15.20",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "23:16.40",
+        "secs": 1396.399954015,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "23:18.03",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "23:19.33",
+        "secs": 1399.333287495,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "23:20.77",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "24:19.60",
+        "secs": 1459.599957175,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "24:19.67"
+      },
+      {
+        "t": "24:19.67",
+        "secs": 1459.666623845,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "24:22.93",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "24:54.20",
+        "secs": 1494.1999589050001,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "24:57.27",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "25:40.47",
+        "secs": 1540.466627885,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "25:41.10"
+      },
+      {
+        "t": "25:48.03",
+        "secs": 1548.03329493,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "charger",
+        "end": "25:48.40",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "25:51.07",
+        "secs": 1551.066628415,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "25:52.13"
+      },
+      {
+        "t": "26:38.50",
+        "secs": 1598.49996412,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "26:38.73",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "26:58.10",
+        "secs": 1618.0999651,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "26:58.93"
+      },
+      {
+        "t": "27:22.37",
+        "secs": 1642.36663298,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "27:29.37"
+      },
+      {
+        "t": "27:22.67",
+        "secs": 1642.666632995,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "hunter",
+        "end": "27:27.17"
+      }
+    ],
+    "damage": {
+      "76561199074117227": 1,
+      "76561198369320985": 480,
+      "76561198996940409": 827,
+      "76561198151367846": 398
+    },
+    "revives": [
+      {
+        "t": "26:51.07",
+        "secs": 1611.066631415,
+        "rescuer": "Couchpotato533",
+        "rescuerSteam": "76561198996940409",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "26:56.07",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-27 01:37:39",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-013739-c13m4_cutthroatcreek/auto-20261227-013739-c13m4_cutthroatcreek.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-013739-c13m4_cutthroatcreek/auto-20261227-013739-c13m4_cutthroatcreek.dem",
+  "id": 951
+},
+{
+  "map": "c13m4_cutthroatcreek",
+  "category": "trio",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "30:25.10",
+  "siMin": 12.722589,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 15,
+      "ci": 21,
+      "tank": 31,
+      "acc": 53.36,
+      "hs": 10.36,
+      "ffGiven": 8,
+      "ffTaken": 39,
+      "alive": "30:25.10",
+      "deaths": 0,
+      "tankDmg": 73217,
+      "hitPerMin": 36.06,
+      "kills": {
+        "hunter": 11,
+        "smoker": 2,
+        "boomer": 6,
+        "charger": 12,
+        "jockey": 15,
+        "spitter": 13,
+        "si": 59,
+        "common": 401,
+        "tank": 14,
+        "total": 474
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 68,
+      "ci": 15,
+      "tank": 29,
+      "acc": 51.37,
+      "hs": 5.97,
+      "ffGiven": 15,
+      "ffTaken": 7,
+      "alive": "30:08.27",
+      "deaths": 1,
+      "tankDmg": 67954,
+      "hitPerMin": 52.34,
+      "kills": {
+        "hunter": 46,
+        "smoker": 68,
+        "boomer": 29,
+        "charger": 41,
+        "jockey": 39,
+        "spitter": 39,
+        "si": 262,
+        "common": 286,
+        "tank": 14,
+        "total": 562
+      }
+    },
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "si": 17,
+      "ci": 64,
+      "tank": 40,
+      "acc": 59.71,
+      "hs": 13.01,
+      "ffGiven": 43,
+      "ffTaken": 20,
+      "alive": "30:25.10",
+      "deaths": 0,
+      "tankDmg": 93524,
+      "hitPerMin": 65.49,
+      "kills": {
+        "hunter": 15,
+        "smoker": 8,
+        "boomer": 10,
+        "charger": 12,
+        "jockey": 15,
+        "spitter": 6,
+        "si": 66,
+        "common": 1209,
+        "tank": 29,
+        "total": 1304
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      15,
+      68,
+      17
+    ],
+    "ci": [
+      21,
+      15,
+      64
+    ],
+    "tank": [
+      31,
+      29,
+      40
+    ],
+    "acc": [
+      53.36,
+      51.37,
+      59.71
+    ],
+    "hs": [
+      10.36,
+      5.97,
+      13.01
+    ],
+    "ffGiven": [
+      8,
+      15,
+      43
+    ],
+    "ffTaken": [
+      39,
+      7,
+      20
+    ],
+    "med": [
+      {
+        "kits": 3,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 3,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 3,
+        "p": 0,
+        "b": 1
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 45,
+      "smokers": 78,
+      "hunters": 72,
+      "jockeys": 69,
+      "chargers": 65,
+      "spitters": 58,
+      "totalSI": 387,
+      "siMin": 12.722589,
+      "tanks": 57,
+      "tankMin": 1.873869,
+      "commons": 1896,
+      "ciMin": 62.330829
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "30:25.10",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "8:29.47",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "8:29.47",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "join": "8:29.47",
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "05:43.80",
+        "secs": 343.8,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "09:08.13",
+        "secs": 548.13,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "kit",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_iHealth",
+        "before": 42.0,
+        "after": 88.0
+      },
+      {
+        "t": "09:20.63",
+        "secs": 560.63,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "kit",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_iHealth",
+        "before": 46.0,
+        "after": 89.0
+      },
+      {
+        "t": "14:54.97",
+        "secs": 894.97,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "pill"
+      },
+      {
+        "t": "15:13.00",
+        "secs": 913.0,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill"
+      },
+      {
+        "t": "15:27.93",
+        "secs": 927.93,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "kit",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "15:41.07",
+        "secs": 941.07,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "molotov"
+      },
+      {
+        "t": "15:42.30",
+        "secs": 942.3,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "kit",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "15:53.67",
+        "secs": 953.67,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "20:18.53",
+        "secs": 1218.53,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "pill",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "20:36.87",
+        "secs": 1236.87,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "molotov"
+      },
+      {
+        "t": "20:44.00",
+        "secs": 1244.0,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "20:48.83",
+        "secs": 1248.83,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "kit",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "23:20.13",
+        "secs": 1400.13,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "pill",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "24:23.63",
+        "secs": 1463.63,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "27:36.70",
+        "secs": 1656.7,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "molotov"
+      },
+      {
+        "t": "28:53.63",
+        "secs": 1733.63,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "bile"
+      },
+      {
+        "t": "29:13.33",
+        "secs": 1753.33,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "pill",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 76.83284
+      },
+      {
+        "t": "29:49.83",
+        "secs": 1789.83,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 16.422289,
+        "after": 41.25122
+      },
+      {
+        "t": "29:56.50",
+        "secs": 1796.5,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 16.422289,
+        "after": 41.25122
+      }
+    ],
+    "states": [
+      {
+        "t": "05:37.43",
+        "secs": 337.43,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "05:37.43",
+        "secs": 337.43,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "hang"
+      },
+      {
+        "t": "05:53.13",
+        "secs": 353.13,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "05:53.13",
+        "secs": 353.13,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "hang_release"
+      },
+      {
+        "t": "24:06.33",
+        "secs": 1446.33,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "24:16.13",
+        "secs": 1456.13,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "28:47.57",
+        "secs": 1727.57,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "29:01.63",
+        "secs": 1741.63,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "29:37.57",
+        "secs": 1777.57,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "29:37.57",
+        "secs": 1777.57,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "hang"
+      },
+      {
+        "t": "29:40.63",
+        "secs": 1780.63,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "revive"
+      },
+      {
+        "t": "29:40.63",
+        "secs": 1780.63,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "hang_release"
+      },
+      {
+        "t": "30:02.30",
+        "secs": 1802.3,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      },
+      {
+        "t": "30:08.30",
+        "secs": 1808.3,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "death"
+      },
+      {
+        "t": "30:22.10",
+        "secs": 1822.1,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "30:24.50",
+        "secs": 1824.5,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "30:08.27",
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "weapon": "tank_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:51.27",
+        "secs": 171.2666839750001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "02:52.03",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "08:20.73",
+        "secs": 500.7333671150001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "jockey",
+        "end": "08:22.37",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "08:50.60",
+        "secs": 530.6000352750001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "08:52.63",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "09:09.63",
+        "secs": 549.6333695600001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "hunter",
+        "end": "09:11.63",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "12:06.23",
+        "secs": 726.2333783900001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "charger",
+        "end": "12:06.43",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "12:07.20",
+        "secs": 727.2000451050001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "charger",
+        "end": "12:07.57",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "14:31.90",
+        "secs": 871.90005234,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "14:32.90",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "14:50.83",
+        "secs": 890.83338662,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "14:58.70",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "15:02.27",
+        "secs": 902.2667205250001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "jockey",
+        "end": "15:03.67",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "15:06.47",
+        "secs": 906.4667207350001,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "jockey",
+        "end": "15:08.67",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "15:13.83",
+        "secs": 913.8333877700001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "charger",
+        "end": "15:13.93",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "15:14.70",
+        "secs": 914.7000544800001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "charger",
+        "end": "15:14.90",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "15:25.10",
+        "secs": 925.100055,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "charger",
+        "end": "15:25.40",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "15:26.17",
+        "secs": 926.16672172,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "charger",
+        "end": "15:26.67",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "15:45.33",
+        "secs": 945.333389345,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "15:45.97",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "17:30.57",
+        "secs": 1050.56672794,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "17:33.13",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "17:33.50",
+        "secs": 1053.50006142,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "17:36.47",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "18:13.60",
+        "secs": 1093.6000634250001,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "18:14.50",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "20:09.83",
+        "secs": 1209.83340257,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "20:12.00",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "20:27.63",
+        "secs": 1227.63340346,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "20:31.37",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "23:25.53",
+        "secs": 1405.533412355,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "23:27.93"
+      },
+      {
+        "t": "25:34.67",
+        "secs": 1534.666752145,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "25:36.60",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "25:37.23",
+        "secs": 1537.23341894,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "25:39.37",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "26:04.93",
+        "secs": 1564.933420325,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "26:07.90",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "26:08.47",
+        "secs": 1568.466753835,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "26:09.60",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "26:33.07",
+        "secs": 1593.066755065,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "26:35.93"
+      },
+      {
+        "t": "28:16.17",
+        "secs": 1696.16676022,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "charger",
+        "end": "28:16.40",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "28:17.17",
+        "secs": 1697.16676027,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "charger",
+        "end": "28:18.50",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "28:20.07",
+        "secs": 1700.066760415,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "28:22.30",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "28:33.03",
+        "secs": 1713.03342773,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "jockey",
+        "end": "28:34.20",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "28:45.57",
+        "secs": 1725.56676169,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "jockey",
+        "end": "28:46.57",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "29:04.30",
+        "secs": 1744.30009596,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "29:04.73",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "29:10.57",
+        "secs": 1750.56676294,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "29:11.17"
+      },
+      {
+        "t": "30:22.50",
+        "secs": 1822.50009987,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "jockey",
+        "end": "30:24.50",
+        "rescuer": "76561198996940409"
+      }
+    ],
+    "damage": {
+      "76561198996940409": 605,
+      "76561198151367846": 801,
+      "76561199074117227": 1,
+      "76561198369320985": 629
+    },
+    "revives": [
+      {
+        "t": "05:48.10",
+        "secs": 348.1000261500001,
+        "rescuer": "Couchpotato533",
+        "rescuerSteam": "76561198996940409",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "05:53.13",
+        "success": true
+      },
+      {
+        "t": "24:11.10",
+        "secs": 1451.1000813,
+        "rescuer": "Ada is tryin to be better",
+        "rescuerSteam": "76561198369320985",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "24:16.13",
+        "success": true
+      },
+      {
+        "t": "28:56.63",
+        "secs": 1736.63342891,
+        "rescuer": "Ada is tryin to be better",
+        "rescuerSteam": "76561198369320985",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "29:01.63",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-27 02:08:24",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-020824-c13m4_cutthroatcreek/auto-20261227-020824-c13m4_cutthroatcreek.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-020824-c13m4_cutthroatcreek/auto-20261227-020824-c13m4_cutthroatcreek.dem",
+  "id": 952
+},
+{
+  "map": "c13m4_cutthroatcreek",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "45:47.16",
+  "siMin": 14.589574,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Couchpotato533",
+      "steam": "76561198996940409",
+      "si": 43,
+      "ci": 12,
+      "tank": 16,
+      "acc": 37.12,
+      "hs": 4.2,
+      "ffGiven": 6,
+      "ffTaken": 4,
+      "alive": "37:32.83",
+      "deaths": 3,
+      "tankDmg": 59731,
+      "hitPerMin": 38.57,
+      "kills": {
+        "hunter": 50,
+        "smoker": 70,
+        "boomer": 48,
+        "charger": 34,
+        "jockey": 47,
+        "spitter": 40,
+        "si": 289,
+        "common": 352,
+        "tank": 6,
+        "total": 647
+      },
+      "aliveFinal": "41:06.30"
+    },
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "si": 11,
+      "ci": 12,
+      "tank": 11,
+      "acc": 35.39,
+      "hs": 3.27,
+      "ffGiven": 3,
+      "ffTaken": 14,
+      "alive": "45:44.33",
+      "deaths": 1,
+      "tankDmg": 40903,
+      "hitPerMin": 23.15,
+      "kills": {
+        "hunter": 12,
+        "smoker": 23,
+        "boomer": 12,
+        "charger": 4,
+        "jockey": 13,
+        "spitter": 11,
+        "si": 75,
+        "common": 352,
+        "tank": 6,
+        "total": 433
+      }
+    },
+    {
+      "name": "Ada is tryin to be better",
+      "steam": "76561198369320985",
+      "si": 22,
+      "ci": 67,
+      "tank": 33,
+      "acc": 58.3,
+      "hs": 11.58,
+      "ffGiven": 1,
+      "ffTaken": 3,
+      "alive": "45:47.16",
+      "deaths": 0,
+      "tankDmg": 125591,
+      "hitPerMin": 64.67,
+      "kills": {
+        "hunter": 41,
+        "smoker": 5,
+        "boomer": 14,
+        "charger": 38,
+        "jockey": 32,
+        "spitter": 18,
+        "si": 148,
+        "common": 1968,
+        "tank": 52,
+        "total": 2168
+      }
+    },
+    {
+      "name": "ADA IS MY DADDY",
+      "steam": "76561198151367846",
+      "si": 23,
+      "ci": 9,
+      "tank": 40,
+      "acc": 45.44,
+      "hs": 4.92,
+      "ffGiven": 17,
+      "ffTaken": 6,
+      "alive": "45:33.00",
+      "deaths": 1,
+      "tankDmg": 150524,
+      "hitPerMin": 51.02,
+      "kills": {
+        "hunter": 35,
+        "smoker": 29,
+        "boomer": 20,
+        "charger": 19,
+        "jockey": 28,
+        "spitter": 25,
+        "si": 156,
+        "common": 270,
+        "tank": 30,
+        "total": 456
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      43,
+      11,
+      22,
+      23
+    ],
+    "ci": [
+      12,
+      12,
+      67,
+      9
+    ],
+    "tank": [
+      16,
+      11,
+      33,
+      40
+    ],
+    "acc": [
+      37.12,
+      35.39,
+      58.3,
+      45.44
+    ],
+    "hs": [
+      4.2,
+      3.27,
+      11.58,
+      4.92
+    ],
+    "ffGiven": [
+      6,
+      3,
+      1,
+      17
+    ],
+    "ffTaken": [
+      4,
+      14,
+      3,
+      6
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 2,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 4,
+        "pills": 9,
+        "defibs": 0,
+        "defibUsed": 2,
+        "adr": 3
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 6,
+        "p": 2,
+        "b": 1
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 94,
+      "smokers": 127,
+      "hunters": 138,
+      "jockeys": 120,
+      "chargers": 95,
+      "spitters": 94,
+      "totalSI": 668,
+      "siMin": 14.589574,
+      "tanks": 94,
+      "tankMin": 2.053024,
+      "commons": 2942,
+      "ciMin": 64.255287
+    },
+    "timeAlive": {
+      "full": "45:47.16",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "16:41.97",
+        "secs": 1001.97,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "18:53.07",
+        "secs": 1133.07,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 36.0,
+        "after": 87.0
+      },
+      {
+        "t": "27:02.00",
+        "secs": 1622.0,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "27:25.10",
+        "secs": 1645.1,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill"
+      },
+      {
+        "t": "27:49.47",
+        "secs": 1669.47,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 4.0,
+        "after": 80.0
+      },
+      {
+        "t": "28:02.10",
+        "secs": 1682.1,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "30:37.90",
+        "secs": 1837.9,
+        "user": "Couchpotato533",
+        "userSteam": "76561198996940409",
+        "item": "molotov"
+      },
+      {
+        "t": "36:37.20",
+        "secs": 2197.2,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "36:44.77",
+        "secs": 2204.77,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 32.844578,
+        "after": 81.91593
+      },
+      {
+        "t": "36:58.87",
+        "secs": 2218.87,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "37:33.80",
+        "secs": 2253.8,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "37:56.70",
+        "secs": 2276.7,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "38:00.13",
+        "secs": 2280.13,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 30.303032,
+        "after": 79.9609
+      },
+      {
+        "t": "38:32.60",
+        "secs": 2312.6,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "bile"
+      },
+      {
+        "t": "38:35.63",
+        "secs": 2315.63,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 14.076246,
+        "after": 36.363636
+      },
+      {
+        "t": "38:51.87",
+        "secs": 2331.87,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "39:10.43",
+        "secs": 2350.43,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 3.5190616,
+        "after": 52.981422
+      },
+      {
+        "t": "39:17.97",
+        "secs": 2357.97,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 27.95699,
+        "after": 76.83284
+      },
+      {
+        "t": "39:28.87",
+        "secs": 2368.87,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 24.828934,
+        "after": 48.875854
+      },
+      {
+        "t": "39:39.97",
+        "secs": 2379.97,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "39:44.23",
+        "secs": 2384.23,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 39.29619,
+        "after": 88.75855
+      },
+      {
+        "t": "39:56.80",
+        "secs": 2396.8,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pipebomb"
+      },
+      {
+        "t": "40:01.90",
+        "secs": 2401.9,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "pill",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_healthBuffer",
+        "before": 81.72043,
+        "after": 98.92473
+      },
+      {
+        "t": "40:15.57",
+        "secs": 2415.57,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "molotov"
+      },
+      {
+        "t": "40:21.27",
+        "secs": 2421.27,
+        "user": "Ada is tryin to be better",
+        "userSteam": "76561198369320985",
+        "item": "adrenaline"
+      },
+      {
+        "t": "41:34.73",
+        "secs": 2494.73,
+        "user": "ADA IS MY DADDY",
+        "userSteam": "76561198151367846",
+        "item": "molotov"
+      },
+      {
+        "t": "41:37.10",
+        "secs": 2497.1,
+        "user": "梦墨子虚",
+        "userSteam": "76561199074117227",
+        "item": "kit",
+        "target": "Ada is tryin to be better",
+        "targetSteam": "76561198369320985",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      }
+    ],
+    "states": [
+      {
+        "t": "11:09.03",
+        "secs": 669.03,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "11:09.03",
+        "secs": 669.03,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "hang"
+      },
+      {
+        "t": "11:16.80",
+        "secs": 676.8,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "11:16.80",
+        "secs": 676.8,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "hang_release"
+      },
+      {
+        "t": "15:16.67",
+        "secs": 916.67,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "15:16.67",
+        "secs": 916.67,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang"
+      },
+      {
+        "t": "15:24.23",
+        "secs": 924.23,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "15:24.23",
+        "secs": 924.23,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang_release"
+      },
+      {
+        "t": "15:45.43",
+        "secs": 945.43,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "15:45.43",
+        "secs": 945.43,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang"
+      },
+      {
+        "t": "15:56.13",
+        "secs": 956.13,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "15:56.13",
+        "secs": 956.13,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang_release"
+      },
+      {
+        "t": "27:56.87",
+        "secs": 1676.87,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "27:56.87",
+        "secs": 1676.87,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "hang"
+      },
+      {
+        "t": "28:03.60",
+        "secs": 1683.6,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "revive"
+      },
+      {
+        "t": "28:03.60",
+        "secs": 1683.6,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "hang_release"
+      },
+      {
+        "t": "33:52.77",
+        "secs": 2032.77,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "33:52.77",
+        "secs": 2032.77,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang"
+      },
+      {
+        "t": "34:00.80",
+        "secs": 2040.8,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "revive"
+      },
+      {
+        "t": "34:00.80",
+        "secs": 2040.8,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "hang_release"
+      },
+      {
+        "t": "37:32.87",
+        "secs": 2252.87,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "death"
+      },
+      {
+        "t": "38:46.00",
+        "secs": 2326.0,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "respawn"
+      },
+      {
+        "t": "38:59.03",
+        "secs": 2339.03,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "39:15.77",
+        "secs": 2355.77,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "death"
+      },
+      {
+        "t": "40:32.13",
+        "secs": 2432.13,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "respawn"
+      },
+      {
+        "t": "40:43.70",
+        "secs": 2443.7,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "incap"
+      },
+      {
+        "t": "40:43.70",
+        "secs": 2443.7,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "hang"
+      },
+      {
+        "t": "40:46.70",
+        "secs": 2446.7,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "revive"
+      },
+      {
+        "t": "40:46.70",
+        "secs": 2446.7,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "hang_release"
+      },
+      {
+        "t": "40:50.03",
+        "secs": 2450.03,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "incap"
+      },
+      {
+        "t": "41:06.33",
+        "secs": 2466.33,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "event": "death"
+      },
+      {
+        "t": "44:31.97",
+        "secs": 2671.97,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "incap"
+      },
+      {
+        "t": "44:31.97",
+        "secs": 2671.97,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "hang"
+      },
+      {
+        "t": "44:54.83",
+        "secs": 2694.83,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "incap"
+      },
+      {
+        "t": "45:32.43",
+        "secs": 2732.43,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "hang_release"
+      },
+      {
+        "t": "45:33.03",
+        "secs": 2733.03,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "event": "death"
+      },
+      {
+        "t": "45:44.37",
+        "secs": 2744.37,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "death"
+      },
+      {
+        "t": "45:47.00",
+        "secs": 2747.0,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "37:32.83",
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "39:15.73",
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "weapon": "boomer_claw",
+        "headshot": false
+      },
+      {
+        "t": "41:06.30",
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "weapon": "boomer_claw",
+        "headshot": false
+      },
+      {
+        "t": "45:33.00",
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "45:44.33",
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "11:29.43",
+        "secs": 689.4335637799998,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "smoker",
+        "end": "11:30.77",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "15:15.73",
+        "secs": 915.7335750949998,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "15:16.67"
+      },
+      {
+        "t": "15:43.80",
+        "secs": 943.8002431649998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "15:46.50",
+        "rescuer": "76561199074117227"
+      },
+      {
+        "t": "15:44.30",
+        "secs": 944.3002431899997,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "15:45.43",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "18:21.00",
+        "secs": 1101.0002510249997,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "18:24.40",
+        "rescuer": "76561199074117227"
+      },
+      {
+        "t": "21:03.93",
+        "secs": 1263.9335925049998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "21:07.77",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "22:42.40",
+        "secs": 1362.4002640949998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "22:43.97",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "22:56.57",
+        "secs": 1376.5669314699996,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "hunter",
+        "end": "22:57.57",
+        "rescuer": "76561199074117227"
+      },
+      {
+        "t": "27:55.37",
+        "secs": 1675.3669464099996,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "27:56.63",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "30:17.57",
+        "secs": 1817.5669535199997,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "30:17.70",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "31:44.47",
+        "secs": 1904.4669578649998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "smoker",
+        "end": "31:48.00",
+        "rescuer": "76561199074117227"
+      },
+      {
+        "t": "33:47.57",
+        "secs": 2027.5669640199997,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "smoker",
+        "end": "33:49.23",
+        "rescuer": "76561199074117227"
+      },
+      {
+        "t": "33:51.80",
+        "secs": 2031.8002975649997,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "smoker",
+        "end": "33:52.77",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "38:30.30",
+        "secs": 2310.30031149,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "38:31.47",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "39:05.90",
+        "secs": 2345.9003132699995,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "jockey",
+        "end": "39:09.07",
+        "rescuer": "76561198151367846"
+      },
+      {
+        "t": "40:33.67",
+        "secs": 2433.6669843249997,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "jockey",
+        "end": "40:36.10",
+        "rescuer": "76561199074117227"
+      },
+      {
+        "t": "40:40.30",
+        "secs": 2440.3003179899997,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "charger",
+        "end": "40:41.43",
+        "rescuer": "76561198996940409"
+      },
+      {
+        "t": "40:42.20",
+        "secs": 2442.2003180849997,
+        "player": "Couchpotato533",
+        "steam": "76561198996940409",
+        "kind": "charger",
+        "end": "40:44.27",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "44:02.00",
+        "secs": 2642.0003280749997,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "44:02.17",
+        "rescuer": "76561199074117227"
+      },
+      {
+        "t": "44:02.93",
+        "secs": 2642.9336614549998,
+        "player": "Ada is tryin to be better",
+        "steam": "76561198369320985",
+        "kind": "charger",
+        "end": "44:03.10",
+        "rescuer": "76561199074117227"
+      },
+      {
+        "t": "44:30.67",
+        "secs": 2670.666996175,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "smoker",
+        "end": "44:31.90",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "44:53.83",
+        "secs": 2693.8336639999998,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "hunter",
+        "end": "44:56.23",
+        "rescuer": "76561198369320985"
+      },
+      {
+        "t": "45:33.13",
+        "secs": 2733.1336659649996,
+        "player": "ADA IS MY DADDY",
+        "steam": "76561198151367846",
+        "kind": "hunter",
+        "end": "45:34.10"
+      }
+    ],
+    "damage": {
+      "76561198369320985": 373,
+      "76561198151367846": 814,
+      "76561198996940409": 1412,
+      "76561199074117227": 654
+    },
+    "revives": [
+      {
+        "t": "11:11.80",
+        "secs": 671.8002295649998,
+        "rescuer": "梦墨子虚",
+        "rescuerSteam": "76561199074117227",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "11:16.80",
+        "success": true
+      },
+      {
+        "t": "15:19.23",
+        "secs": 919.2335752699997,
+        "rescuer": "ADA IS MY DADDY",
+        "rescuerSteam": "76561198151367846",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "15:24.23",
+        "success": true
+      },
+      {
+        "t": "15:51.13",
+        "secs": 951.1335768649998,
+        "rescuer": "ADA IS MY DADDY",
+        "rescuerSteam": "76561198151367846",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "15:56.13",
+        "success": true
+      },
+      {
+        "t": "27:58.57",
+        "secs": 1678.5669465699998,
+        "rescuer": "Couchpotato533",
+        "rescuerSteam": "76561198996940409",
+        "target": "ADA IS MY DADDY",
+        "targetSteam": "76561198151367846",
+        "end": "28:03.60",
+        "success": true
+      },
+      {
+        "t": "33:55.73",
+        "secs": 2035.7336310949997,
+        "rescuer": "ADA IS MY DADDY",
+        "rescuerSteam": "76561198151367846",
+        "target": "Couchpotato533",
+        "targetSteam": "76561198996940409",
+        "end": "34:00.80",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-27 02:43:54",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-024354-c13m4_cutthroatcreek/auto-20261227-024354-c13m4_cutthroatcreek.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-024354-c13m4_cutthroatcreek/auto-20261227-024354-c13m4_cutthroatcreek.dem",
+  "id": 953
 }
 ];
 
