@@ -393049,6 +393049,1647 @@ const DEMOS = [
   },
   "recorded": "2026-12-27 17:45:50",
   "id": 979
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "01:53.66",
+  "siMin": 3.167146,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 48.57,
+      "hs": 7.14,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:53.66",
+      "deaths": 1,
+      "tankDmg": 360,
+      "hitPerMin": 17.95,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 6,
+        "common": 31,
+        "tank": 0,
+        "total": 37
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      48.57
+    ],
+    "hs": [
+      7.14
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 2,
+      "spitters": 1,
+      "totalSI": 6,
+      "siMin": 3.167146,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 31,
+      "ciMin": 16.36359
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:53.66"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:40.90",
+        "secs": 40.9,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "01:53.00",
+        "secs": 113.0,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:45.50",
+        "secs": 105.50032292499961,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "hunter",
+        "end": "01:58.50"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 157
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:06:16",
+  "id": 980
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "02:42.33",
+  "siMin": 1.848052,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 51.16,
+      "hs": 6.98,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:42.33",
+      "deaths": 0,
+      "tankDmg": 180,
+      "hitPerMin": 16.26,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 5,
+        "common": 39,
+        "tank": 0,
+        "total": 44
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      51.16
+    ],
+    "hs": [
+      6.98
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 1,
+      "chargers": 2,
+      "spitters": 0,
+      "totalSI": 5,
+      "siMin": 1.848052,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 39,
+      "ciMin": 14.414813
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:42.33"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:38.20",
+        "secs": 158.2,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "02:41.97",
+        "secs": 161.97,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:29.70",
+        "secs": 149.69967603499938,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "02:35.47"
+      },
+      {
+        "t": "02:39.47",
+        "secs": 159.46634318999938,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "hunter",
+        "end": "02:46.03"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 115
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:08:35",
+  "id": 981
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "01:37.86",
+  "siMin": 1.839245,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 50.91,
+      "hs": 1.82,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:37.86",
+      "deaths": 0,
+      "tankDmg": 2130,
+      "hitPerMin": 17.17,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 3,
+        "common": 35,
+        "tank": 0,
+        "total": 38
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      50.91
+    ],
+    "hs": [
+      1.82
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 3,
+      "siMin": 1.839245,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 35,
+      "ciMin": 21.457864
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:37.86"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:54.23",
+        "secs": 54.23,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "01:37.10",
+        "secs": 97.1,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:22.27",
+        "secs": 82.26620921999945,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "01:37.10"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:11:42",
+  "id": 982
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "06:01.36",
+  "siMin": 4.150913,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 48.9,
+      "hs": 5.15,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "06:01.36",
+      "deaths": 0,
+      "tankDmg": 650,
+      "hitPerMin": 22.08,
+      "kills": {
+        "hunter": 3,
+        "smoker": 5,
+        "boomer": 3,
+        "charger": 4,
+        "jockey": 5,
+        "spitter": 5,
+        "si": 25,
+        "common": 111,
+        "tank": 0,
+        "total": 136
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      48.9
+    ],
+    "hs": [
+      5.15
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 5,
+      "hunters": 3,
+      "jockeys": 5,
+      "chargers": 4,
+      "spitters": 5,
+      "totalSI": 25,
+      "siMin": 4.150913,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 111,
+      "ciMin": 18.430057
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "06:01.36"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "04:12.17",
+        "secs": 252.17,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "pill"
+      },
+      {
+        "t": "04:53.87",
+        "secs": 293.87,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "molotov"
+      },
+      {
+        "t": "05:05.80",
+        "secs": 305.8,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "adrenaline",
+        "target": "調理農務系很有趣",
+        "targetSteam": "76561198293307156",
+        "prop": "m_healthBuffer",
+        "before": 32.844578,
+        "after": 57.478004
+      },
+      {
+        "t": "05:27.10",
+        "secs": 327.1,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "pill",
+        "target": "調理農務系很有趣",
+        "targetSteam": "76561198293307156",
+        "prop": "m_healthBuffer",
+        "before": 25.80645,
+        "after": 74.682304
+      }
+    ],
+    "states": [
+      {
+        "t": "06:01.17",
+        "secs": 361.17,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:29.60",
+        "secs": 149.59952274500034,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "02:30.43"
+      },
+      {
+        "t": "04:56.07",
+        "secs": 296.06619673500035,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "04:56.97"
+      },
+      {
+        "t": "04:56.97",
+        "secs": 296.9661967800003,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "05:01.80",
+        "rescuer": "76561198293307156"
+      },
+      {
+        "t": "05:57.93",
+        "secs": 357.9328664950003,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "05:58.27"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 109
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:14:25",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-191425-c1m4_atrium/auto-20261227-191425-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-191425-c1m4_atrium/auto-20261227-191425-c1m4_atrium.dem",
+  "id": 983
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "00:05.36",
+  "siMin": 0.0,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:05.36",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 0.0
+    }
+  ],
+  "stats": {
+    "si": [
+      0
+    ],
+    "ci": [
+      0
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      0
+    ],
+    "hs": [
+      0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 0,
+      "siMin": 0.0,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 0,
+      "ciMin": 0.0
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:05.36"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {},
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:21:19",
+  "id": 984
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "02:31.79",
+  "siMin": 1.976287,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 38.37,
+      "hs": 2.33,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:31.79",
+      "deaths": 0,
+      "tankDmg": 90,
+      "hitPerMin": 13.04,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 5,
+        "common": 38,
+        "tank": 0,
+        "total": 43
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      38.37
+    ],
+    "hs": [
+      2.33
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 2,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 5,
+      "siMin": 1.976287,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 38,
+      "ciMin": 15.019783
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:31.79"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "02:31.00",
+        "secs": 151.0,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198293307156": 141
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:21:35",
+  "id": 985
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "04:09.16",
+  "siMin": 3.371232,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 49.73,
+      "hs": 4.86,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:09.16",
+      "deaths": 0,
+      "tankDmg": 4180,
+      "hitPerMin": 22.15,
+      "kills": {
+        "hunter": 2,
+        "smoker": 3,
+        "boomer": 2,
+        "charger": 3,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 14,
+        "common": 74,
+        "tank": 1,
+        "total": 89
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      49.73
+    ],
+    "hs": [
+      4.86
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 3,
+      "hunters": 2,
+      "jockeys": 2,
+      "chargers": 3,
+      "spitters": 2,
+      "totalSI": 14,
+      "siMin": 3.371232,
+      "tanks": 1,
+      "tankMin": 0.240802,
+      "commons": 74,
+      "ciMin": 17.819374
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:09.16"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:39.30",
+        "secs": 159.3,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "pill"
+      },
+      {
+        "t": "02:41.47",
+        "secs": 161.47,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "molotov"
+      },
+      {
+        "t": "03:21.57",
+        "secs": 201.57,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "pill",
+        "target": "調理農務系很有趣",
+        "targetSteam": "76561198293307156",
+        "prop": "m_healthBuffer",
+        "before": 50.048874,
+        "after": 88.56305
+      }
+    ],
+    "states": [
+      {
+        "t": "04:08.37",
+        "secs": 248.37,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:55.47",
+        "secs": 235.46698931500006,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "04:08.37"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:24:58",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-192458-c1m4_atrium/auto-20261227-192458-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-192458-c1m4_atrium/auto-20261227-192458-c1m4_atrium.dem",
+  "id": 986
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "02:20.26",
+  "siMin": 3.849811,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 45.54,
+      "hs": 3.57,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:20.26",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 21.82,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 2,
+        "si": 9,
+        "common": 35,
+        "tank": 0,
+        "total": 44
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      45.54
+    ],
+    "hs": [
+      3.57
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 2,
+      "totalSI": 9,
+      "siMin": 3.849811,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 35,
+      "ciMin": 14.971489
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:20.26"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "02:19.83",
+        "secs": 139.83,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:52.57",
+        "secs": 112.56659861499989,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "01:55.73",
+        "rescuer": "76561198293307156"
+      },
+      {
+        "t": "02:08.83",
+        "secs": 128.83326609499989,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "02:19.83"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 96
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:31:33",
+  "id": 987
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "01:41.63",
+  "siMin": 2.951802,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 59.77,
+      "hs": 10.34,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:41.63",
+      "deaths": 0,
+      "tankDmg": 180,
+      "hitPerMin": 30.7,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 5,
+        "common": 45,
+        "tank": 0,
+        "total": 50
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      59.77
+    ],
+    "hs": [
+      10.34
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 2,
+      "spitters": 0,
+      "totalSI": 5,
+      "siMin": 2.951802,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 45,
+      "ciMin": 26.566223
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:41.63"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:40.77",
+        "secs": 100.77,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:31.77",
+        "secs": 91.76614283999928,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "jockey",
+        "end": "01:40.77"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 96
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:34:37",
+  "id": 988
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "12:59.90",
+  "siMin": 4.539041,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "調理農務芒物系",
+      "steam": "76561198293307156",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 42.96,
+      "hs": 5.6,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "12:59.90",
+      "deaths": 0,
+      "tankDmg": 12000,
+      "hitPerMin": 18.31,
+      "kills": {
+        "hunter": 8,
+        "smoker": 11,
+        "boomer": 8,
+        "charger": 8,
+        "jockey": 13,
+        "spitter": 11,
+        "si": 59,
+        "common": 198,
+        "tank": 3,
+        "total": 260
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      42.96
+    ],
+    "hs": [
+      5.6
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 4,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 8,
+      "smokers": 11,
+      "hunters": 8,
+      "jockeys": 13,
+      "chargers": 8,
+      "spitters": 11,
+      "totalSI": 59,
+      "siMin": 4.539041,
+      "tanks": 3,
+      "tankMin": 0.230798,
+      "commons": 198,
+      "ciMin": 15.232714
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "12:59.90"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:41.50",
+        "secs": 101.5,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "molotov"
+      },
+      {
+        "t": "05:56.33",
+        "secs": 356.33,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "pipebomb"
+      },
+      {
+        "t": "06:05.33",
+        "secs": 365.33,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "pill"
+      },
+      {
+        "t": "07:24.03",
+        "secs": 444.03,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "pill",
+        "target": "調理農務系很有趣",
+        "targetSteam": "76561198293307156",
+        "prop": "m_healthBuffer",
+        "before": 50.048874,
+        "after": 78.78788
+      },
+      {
+        "t": "09:29.53",
+        "secs": 569.53,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "adrenaline"
+      },
+      {
+        "t": "09:34.70",
+        "secs": 574.7,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "molotov"
+      },
+      {
+        "t": "10:27.43",
+        "secs": 627.43,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "molotov"
+      },
+      {
+        "t": "11:07.43",
+        "secs": 667.43,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "kit",
+        "target": "調理農務系很有趣",
+        "targetSteam": "76561198293307156",
+        "prop": "m_iHealth",
+        "before": 6.0,
+        "after": 81.0
+      },
+      {
+        "t": "12:19.13",
+        "secs": 739.13,
+        "user": "調理農務系很有趣",
+        "userSteam": "76561198293307156",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "12:59.83",
+        "secs": 779.83,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:55.63",
+        "secs": 175.63370312000012,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "02:58.10"
+      },
+      {
+        "t": "06:11.70",
+        "secs": 371.7003795900001,
+        "player": "調理農務系很有趣",
+        "steam": "76561198293307156",
+        "kind": "smoker",
+        "end": "06:11.87",
+        "rescuer": "76561198293307156"
+      }
+    ],
+    "damage": {
+      "76561198293307156": 174
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 19:36:48",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-193648-c1m4_atrium/auto-20261227-193648-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-193648-c1m4_atrium/auto-20261227-193648-c1m4_atrium.dem",
+  "id": 989
 }
 ];
 
