@@ -381582,6 +381582,325 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-024354-c13m4_cutthroatcreek/auto-20261227-024354-c13m4_cutthroatcreek.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261227-024354-c13m4_cutthroatcreek/auto-20261227-024354-c13m4_cutthroatcreek.dem",
   "id": 953
+},
+{
+  "map": "c1m2_streets",
+  "category": "full-team",
+  "bots": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [
+    "Coach",
+    "Rochelle",
+    "Ellis"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "11:26.80",
+  "siMin": 8.823528,
+  "date": "2026-12-27",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "si": 38,
+      "ci": 45,
+      "tank": 36,
+      "acc": 26.44,
+      "hs": 1.23,
+      "ffGiven": 73,
+      "ffTaken": 0,
+      "alive": "11:26.80",
+      "deaths": 0,
+      "tankDmg": 15573,
+      "hitPerMin": 86.4,
+      "kills": {
+        "hunter": 4,
+        "smoker": 4,
+        "boomer": 8,
+        "charger": 8,
+        "jockey": 8,
+        "spitter": 6,
+        "si": 38,
+        "common": 280,
+        "tank": 2,
+        "total": 320
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 14,
+      "ci": 12,
+      "tank": 14,
+      "acc": 44.18,
+      "hs": 4.73,
+      "ffGiven": 0,
+      "ffTaken": 3,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 6137,
+      "hitPerMin": 35.12,
+      "bot": true,
+      "kills": {
+        "hunter": 3,
+        "smoker": 3,
+        "boomer": 2,
+        "charger": 4,
+        "jockey": 0,
+        "spitter": 2,
+        "si": 14,
+        "common": 76,
+        "tank": 0,
+        "total": 90
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 25,
+      "ci": 29,
+      "tank": 32,
+      "acc": 49.71,
+      "hs": 3.0,
+      "ffGiven": 0,
+      "ffTaken": 69,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 13847,
+      "hitPerMin": 73.91,
+      "bot": true,
+      "kills": {
+        "hunter": 6,
+        "smoker": 5,
+        "boomer": 2,
+        "charger": 4,
+        "jockey": 4,
+        "spitter": 4,
+        "si": 25,
+        "common": 179,
+        "tank": 0,
+        "total": 204
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 24,
+      "ci": 14,
+      "tank": 19,
+      "acc": 47.6,
+      "hs": 4.97,
+      "ffGiven": 0,
+      "ffTaken": 1,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 8167,
+      "hitPerMin": 46.83,
+      "bot": true,
+      "kills": {
+        "hunter": 4,
+        "smoker": 3,
+        "boomer": 2,
+        "charger": 3,
+        "jockey": 6,
+        "spitter": 6,
+        "si": 24,
+        "common": 89,
+        "tank": 0,
+        "total": 113
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      38,
+      14,
+      25,
+      24
+    ],
+    "ci": [
+      45,
+      12,
+      29,
+      14
+    ],
+    "tank": [
+      36,
+      14,
+      32,
+      19
+    ],
+    "acc": [
+      26.44,
+      44.18,
+      49.71,
+      47.6
+    ],
+    "hs": [
+      1.23,
+      4.73,
+      3.0,
+      4.97
+    ],
+    "ffGiven": [
+      73,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      3,
+      69,
+      1
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 14,
+      "smokers": 15,
+      "hunters": 17,
+      "jockeys": 18,
+      "chargers": 19,
+      "spitters": 18,
+      "totalSI": 101,
+      "siMin": 8.823528,
+      "tanks": 11,
+      "tankMin": 0.960978,
+      "commons": 624,
+      "ciMin": 54.513675
+    },
+    "timeAlive": {
+      "full": "11:26.80",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "07:08.93",
+        "secs": 428.93,
+        "user": "梦墨子虚",
+        "userSteam": "76561199074117227",
+        "item": "molotov"
+      },
+      {
+        "t": "07:39.27",
+        "secs": 459.27,
+        "user": "梦墨子虚",
+        "userSteam": "76561199074117227",
+        "item": "kit",
+        "target": "梦墨子虚",
+        "targetSteam": "76561199074117227",
+        "prop": "m_iHealth",
+        "before": 26.0,
+        "after": 85.0
+      }
+    ],
+    "states": [
+      {
+        "t": "11:16.53",
+        "secs": 676.53,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "04:31.67",
+        "secs": 271.6667459100001,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "smoker",
+        "end": "04:37.90"
+      },
+      {
+        "t": "09:51.00",
+        "secs": 591.00009521,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "smoker",
+        "end": "09:53.47"
+      }
+    ],
+    "damage": {
+      "76561199074117227": 236
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-27 16:07:21",
+  "id": 954
 }
 ];
 
