@@ -420629,6 +420629,619 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-001632-c4m1_milltown_a/auto-20261228-001632-c4m1_milltown_a.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-001632-c4m1_milltown_a/auto-20261228-001632-c4m1_milltown_a.dem",
   "id": 1060
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "03:25.06",
+  "siMin": 4.68141,
+  "date": "2026-12-28",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NVIDIA",
+      "steam": "76561198004662077",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 65.42,
+      "hs": 14.02,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:25.06",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 20.48,
+      "kills": {
+        "hunter": 5,
+        "smoker": 2,
+        "boomer": 1,
+        "charger": 3,
+        "jockey": 3,
+        "spitter": 2,
+        "si": 16,
+        "common": 44,
+        "tank": 0,
+        "total": 60
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      65.42
+    ],
+    "hs": [
+      14.02
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 2,
+      "hunters": 5,
+      "jockeys": 3,
+      "chargers": 3,
+      "spitters": 2,
+      "totalSI": 16,
+      "siMin": 4.68141,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 44,
+      "ciMin": 12.873878
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:25.06"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "03:24.40",
+        "secs": 204.4,
+        "player": "NVIDIA",
+        "steam": "76561198004662077",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:22.17",
+        "secs": 202.16639985499629,
+        "player": "NVIDIA",
+        "steam": "76561198004662077",
+        "kind": "jockey",
+        "end": "03:24.40"
+      }
+    ],
+    "damage": {
+      "76561198004662077": 73
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-28 15:26:10",
+  "id": 1061
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "10:08.76",
+  "siMin": 5.420805,
+  "date": "2026-12-28",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NVIDIA",
+      "steam": "76561198004662077",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 64.2,
+      "hs": 7.59,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "10:08.76",
+      "deaths": 0,
+      "tankDmg": 4360,
+      "hitPerMin": 32.52,
+      "kills": {
+        "hunter": 9,
+        "smoker": 11,
+        "boomer": 10,
+        "charger": 10,
+        "jockey": 9,
+        "spitter": 6,
+        "si": 55,
+        "common": 246,
+        "tank": 1,
+        "total": 302
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      64.2
+    ],
+    "hs": [
+      7.59
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 10,
+      "smokers": 11,
+      "hunters": 9,
+      "jockeys": 9,
+      "chargers": 10,
+      "spitters": 6,
+      "totalSI": 55,
+      "siMin": 5.420805,
+      "tanks": 1,
+      "tankMin": 0.09856,
+      "commons": 246,
+      "ciMin": 24.245784
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "10:08.76"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:54.30",
+        "secs": 174.3,
+        "user": "NVIDIA",
+        "userSteam": "76561198004662077",
+        "item": "molotov"
+      },
+      {
+        "t": "09:58.30",
+        "secs": 598.3,
+        "user": "NVIDIA",
+        "userSteam": "76561198004662077",
+        "item": "pill"
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:17.67",
+        "secs": 137.66557644499838,
+        "player": "NVIDIA",
+        "steam": "76561198004662077",
+        "kind": "smoker",
+        "end": "02:17.73"
+      },
+      {
+        "t": "08:00.30",
+        "secs": 480.29892690999833,
+        "player": "NVIDIA",
+        "steam": "76561198004662077",
+        "kind": "smoker",
+        "end": "08:01.80"
+      },
+      {
+        "t": "08:04.00",
+        "secs": 483.99892709499835,
+        "player": "NVIDIA",
+        "steam": "76561198004662077",
+        "kind": "smoker",
+        "end": "08:04.10"
+      },
+      {
+        "t": "10:03.27",
+        "secs": 603.2655997249983,
+        "player": "NVIDIA",
+        "steam": "76561198004662077",
+        "kind": "jockey",
+        "end": "10:10.80"
+      }
+    ],
+    "damage": {
+      "76561198004662077": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-28 15:30:44",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-153044-c1m4_atrium/auto-20261228-153044-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-153044-c1m4_atrium/auto-20261228-153044-c1m4_atrium.dem",
+  "id": 1062
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "04:38.03",
+  "siMin": 4.100258,
+  "date": "2026-12-28",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NVIDIA",
+      "steam": "76561198004662077",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 63.55,
+      "hs": 6.4,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:38.03",
+      "deaths": 0,
+      "tankDmg": 540,
+      "hitPerMin": 27.84,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 4,
+        "charger": 3,
+        "jockey": 4,
+        "spitter": 4,
+        "si": 19,
+        "common": 100,
+        "tank": 0,
+        "total": 119
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      63.55
+    ],
+    "hs": [
+      6.4
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 4,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 4,
+      "chargers": 3,
+      "spitters": 4,
+      "totalSI": 19,
+      "siMin": 4.100258,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 100,
+      "ciMin": 21.580307
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:38.03"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "04:32.56",
+        "secs": 272.5645830599969,
+        "player": "NVIDIA",
+        "steam": "76561198004662077",
+        "kind": "charger",
+        "end": "04:33.06"
+      },
+      {
+        "t": "04:33.83",
+        "secs": 273.8312497899969,
+        "player": "NVIDIA",
+        "steam": "76561198004662077",
+        "kind": "charger",
+        "end": "04:40.06"
+      }
+    ],
+    "damage": {
+      "76561198004662077": 61
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-28 15:41:50",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-154150-c1m4_atrium/auto-20261228-154150-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-154150-c1m4_atrium/auto-20261228-154150-c1m4_atrium.dem",
+  "id": 1063
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "07:39.96",
+  "siMin": 6.000458,
+  "date": "2026-12-28",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NVIDIA",
+      "steam": "76561198004662077",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 60.47,
+      "hs": 11.5,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "07:39.96",
+      "deaths": 0,
+      "tankDmg": 4270,
+      "hitPerMin": 26.74,
+      "kills": {
+        "hunter": 7,
+        "smoker": 8,
+        "boomer": 6,
+        "charger": 8,
+        "jockey": 9,
+        "spitter": 8,
+        "si": 46,
+        "common": 144,
+        "tank": 1,
+        "total": 191
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      60.47
+    ],
+    "hs": [
+      11.5
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 6,
+      "smokers": 8,
+      "hunters": 7,
+      "jockeys": 9,
+      "chargers": 8,
+      "spitters": 8,
+      "totalSI": 46,
+      "siMin": 6.000458,
+      "tanks": 1,
+      "tankMin": 0.130444,
+      "commons": 144,
+      "ciMin": 18.784044
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "07:39.96"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "07:32.50",
+        "secs": 452.4981729599968,
+        "player": "NVIDIA",
+        "steam": "76561198004662077",
+        "kind": "jockey",
+        "end": "07:42.00"
+      }
+    ],
+    "damage": {
+      "76561198004662077": 68
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-28 15:47:30",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-154730-c1m4_atrium/auto-20261228-154730-c1m4_atrium.dem",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-154730-c1m4_atrium/auto-20261228-154730-c1m4_atrium.dem",
+  "id": 1064
 }
 ];
 
