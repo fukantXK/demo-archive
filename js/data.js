@@ -644,8 +644,8 @@ const DEMOS = [
     }
   },
   "id": 4,
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204431-c2m5_concert/auto-20261204-204431-c2m5_concert.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204431-c2m5_concert/auto-20261204-204431-c2m5_concert.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204431-c2m5_concert/auto-20261204-204431-c2m5_concert.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261204-204431-c2m5_concert/auto-20261204-204431-c2m5_concert.dem.zip",
   "botsAlive": [],
   "recorded": "2026-12-04 20:44:31",
   "events": {
