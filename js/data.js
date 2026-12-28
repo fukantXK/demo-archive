@@ -421242,6 +421242,302 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-154730-c1m4_atrium/auto-20261228-154730-c1m4_atrium.dem",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261228-154730-c1m4_atrium/auto-20261228-154730-c1m4_atrium.dem",
   "id": 1064
+},
+{
+  "map": "c7m1_docks",
+  "category": "full-team",
+  "bots": [
+    "Francis",
+    "Louis",
+    "Bill"
+  ],
+  "botsAlive": [
+    "Francis",
+    "Louis",
+    "Bill"
+  ],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "05:00.30",
+  "siMin": 6.393606,
+  "date": "2026-12-28",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Luna",
+      "steam": "76561198708233956",
+      "si": 16,
+      "ci": 30,
+      "tank": 29,
+      "acc": 33.14,
+      "hs": 2.64,
+      "ffGiven": 24,
+      "ffTaken": 0,
+      "alive": "05:00.30",
+      "deaths": 0,
+      "tankDmg": 5851,
+      "hitPerMin": 45.15,
+      "kills": {
+        "hunter": 2,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 5,
+        "common": 88,
+        "tank": 1,
+        "total": 94
+      }
+    },
+    {
+      "name": "Francis",
+      "steam": "",
+      "si": 25,
+      "ci": 17,
+      "tank": 15,
+      "acc": 69.31,
+      "hs": 11.39,
+      "ffGiven": 0,
+      "ffTaken": 12,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 3035,
+      "hitPerMin": 27.97,
+      "bot": true,
+      "kills": {
+        "hunter": 2,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 8,
+        "common": 51,
+        "tank": 0,
+        "total": 59
+      }
+    },
+    {
+      "name": "Louis",
+      "steam": "",
+      "si": 16,
+      "ci": 28,
+      "tank": 35,
+      "acc": 46.02,
+      "hs": 5.11,
+      "ffGiven": 0,
+      "ffTaken": 6,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 7074,
+      "hitPerMin": 48.55,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 5,
+        "common": 83,
+        "tank": 0,
+        "total": 88
+      }
+    },
+    {
+      "name": "Bill",
+      "steam": "",
+      "si": 44,
+      "ci": 25,
+      "tank": 20,
+      "acc": 41.86,
+      "hs": 2.71,
+      "ffGiven": 0,
+      "ffTaken": 6,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 4040,
+      "hitPerMin": 43.16,
+      "bot": true,
+      "kills": {
+        "hunter": 3,
+        "smoker": 2,
+        "boomer": 2,
+        "charger": 4,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 14,
+        "common": 74,
+        "tank": 0,
+        "total": 88
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      16,
+      25,
+      16,
+      44
+    ],
+    "ci": [
+      30,
+      17,
+      28,
+      25
+    ],
+    "tank": [
+      29,
+      15,
+      35,
+      20
+    ],
+    "acc": [
+      33.14,
+      69.31,
+      46.02,
+      41.86
+    ],
+    "hs": [
+      2.64,
+      11.39,
+      5.11,
+      2.71
+    ],
+    "ffGiven": [
+      24,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      12,
+      6,
+      6
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 1,
+        "b": 2
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 4,
+      "hunters": 8,
+      "jockeys": 5,
+      "chargers": 7,
+      "spitters": 3,
+      "totalSI": 32,
+      "siMin": 6.393606,
+      "tanks": 4,
+      "tankMin": 0.7992,
+      "commons": 296,
+      "ciMin": 59.140857
+    },
+    "timeAlive": {
+      "full": "05:00.30",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:00.80",
+        "secs": 120.8,
+        "user": "Luna",
+        "userSteam": "76561198708233956",
+        "item": "bile"
+      },
+      {
+        "t": "02:59.60",
+        "secs": 179.6,
+        "user": "Luna",
+        "userSteam": "76561198708233956",
+        "item": "bile"
+      },
+      {
+        "t": "04:28.00",
+        "secs": 268.0,
+        "user": "Luna",
+        "userSteam": "76561198708233956",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198708233956": 72
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-28 16:53:29",
+  "id": 1065
 }
 ];
 
