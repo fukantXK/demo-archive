@@ -88908,8 +88908,8 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-12 19:41:03",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-194103-c11m5_runway/auto-20261212-194103-c11m5_runway.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-194103-c11m5_runway/auto-20261212-194103-c11m5_runway.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-194103-c11m5_runway/auto-20261212-194103-c11m5_runway.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-194103-c11m5_runway/auto-20261212-194103-c11m5_runway.dem.zip",
   "id": 385,
   "spectators": [
     {
@@ -90076,8 +90076,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-12 19:07:21",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-190721-c5m3_cemetery/auto-20261212-190721-c5m3_cemetery.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-190721-c5m3_cemetery/auto-20261212-190721-c5m3_cemetery.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-190721-c5m3_cemetery/auto-20261212-190721-c5m3_cemetery.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-190721-c5m3_cemetery/auto-20261212-190721-c5m3_cemetery.dem.zip",
   "id": 387,
   "spectators": [
     {
@@ -91193,8 +91193,8 @@ const DEMOS = [
     ]
   },
   "recorded": "2026-12-12 19:22:17",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-192217-c5m2_park/auto-20261212-192217-c5m2_park.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-192217-c5m2_park/auto-20261212-192217-c5m2_park.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-192217-c5m2_park/auto-20261212-192217-c5m2_park.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-192217-c5m2_park/auto-20261212-192217-c5m2_park.dem.zip",
   "id": 388,
   "spectators": [
     {
@@ -94345,8 +94345,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-12 17:37:02",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-173702-c1m4_atrium/auto-20261212-173702-c1m4_atrium.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-173702-c1m4_atrium/auto-20261212-173702-c1m4_atrium.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-173702-c1m4_atrium/auto-20261212-173702-c1m4_atrium.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261212-173702-c1m4_atrium/auto-20261212-173702-c1m4_atrium.dem.zip",
   "id": 399,
   "spectators": [
     {
@@ -135460,8 +135460,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 21:05:38",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-210538-c1m2_streets/auto-20261214-210538-c1m2_streets.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-210538-c1m2_streets/auto-20261214-210538-c1m2_streets.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-210538-c1m2_streets/auto-20261214-210538-c1m2_streets.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-210538-c1m2_streets/auto-20261214-210538-c1m2_streets.dem.zip",
   "id": 356,
   "spectators": [
     {
@@ -136019,8 +136019,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 20:59:15",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205915-c1m2_streets/auto-20261214-205915-c1m2_streets.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205915-c1m2_streets/auto-20261214-205915-c1m2_streets.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205915-c1m2_streets/auto-20261214-205915-c1m2_streets.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205915-c1m2_streets/auto-20261214-205915-c1m2_streets.dem.zip",
   "id": 358,
   "spectators": [
     {
@@ -136683,8 +136683,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 20:54:47",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205447-c1m2_streets/auto-20261214-205447-c1m2_streets.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205447-c1m2_streets/auto-20261214-205447-c1m2_streets.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205447-c1m2_streets/auto-20261214-205447-c1m2_streets.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-205447-c1m2_streets/auto-20261214-205447-c1m2_streets.dem.zip",
   "id": 361,
   "spectators": [
     {
@@ -137284,8 +137284,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 20:24:45",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-202445-c1m2_streets/auto-20261214-202445-c1m2_streets.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-202445-c1m2_streets/auto-20261214-202445-c1m2_streets.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-202445-c1m2_streets/auto-20261214-202445-c1m2_streets.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-202445-c1m2_streets/auto-20261214-202445-c1m2_streets.dem.zip",
   "id": 364
 },
 {
@@ -137529,8 +137529,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 20:32:53",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-203253-c1m2_streets/auto-20261214-203253-c1m2_streets.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-203253-c1m2_streets/auto-20261214-203253-c1m2_streets.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-203253-c1m2_streets/auto-20261214-203253-c1m2_streets.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-203253-c1m2_streets/auto-20261214-203253-c1m2_streets.dem.zip",
   "id": 365
 },
 {
@@ -139521,8 +139521,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 15:58:53",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-155853-c2m5_concert/auto-20261214-155853-c2m5_concert.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-155853-c2m5_concert/auto-20261214-155853-c2m5_concert.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-155853-c2m5_concert/auto-20261214-155853-c2m5_concert.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-155853-c2m5_concert/auto-20261214-155853-c2m5_concert.dem.zip",
   "id": 376
 },
 {
@@ -140355,8 +140355,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-14 15:48:23",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-154823-c1m4_atrium/auto-20261214-154823-c1m4_atrium.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-154823-c1m4_atrium/auto-20261214-154823-c1m4_atrium.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-154823-c1m4_atrium/auto-20261214-154823-c1m4_atrium.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261214-154823-c1m4_atrium/auto-20261214-154823-c1m4_atrium.dem.zip",
   "id": 381,
   "spectators": [
     {
@@ -144429,8 +144429,8 @@ const DEMOS = [
     "revives": []
   },
   "recorded": "2026-12-15 17:18:40",
-  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-171840-c5m2_park/auto-20261215-171840-c5m2_park.dem",
-  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-171840-c5m2_park/auto-20261215-171840-c5m2_park.dem",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-171840-c5m2_park/auto-20261215-171840-c5m2_park.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261215-171840-c5m2_park/auto-20261215-171840-c5m2_park.dem.zip",
   "id": 389
 },
 {
