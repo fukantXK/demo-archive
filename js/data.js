@@ -440396,6 +440396,1006 @@ const DEMOS = [
   },
   "recorded": "2026-12-29 14:40:55",
   "id": 1098
+},
+{
+  "map": "c2m1_highway",
+  "category": "full-team",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "substitution": null,
+  "server": "Friendship Club",
+  "time": "01:43.70",
+  "siMin": 4.050022,
+  "date": "2026-12-29",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "绘如初",
+      "steam": "76561198792994771",
+      "si": 14,
+      "ci": 23,
+      "tank": 57,
+      "acc": 78.38,
+      "hs": 16.22,
+      "ffGiven": 6,
+      "ffTaken": 0,
+      "alive": "01:43.70",
+      "deaths": 1,
+      "tankDmg": 2295,
+      "hitPerMin": 16.78,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 19,
+        "tank": 0,
+        "total": 20
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 29,
+      "ci": 20,
+      "tank": 8,
+      "acc": 71.79,
+      "hs": 7.69,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 326,
+      "hitPerMin": 16.2,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 2,
+        "common": 17,
+        "tank": 0,
+        "total": 19
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 43,
+      "ci": 27,
+      "tank": 25,
+      "acc": 71.43,
+      "hs": 14.29,
+      "ffGiven": 0,
+      "ffTaken": 6,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 981,
+      "hitPerMin": 23.14,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 3,
+        "common": 22,
+        "tank": 0,
+        "total": 25
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 14,
+      "ci": 30,
+      "tank": 10,
+      "acc": 45.81,
+      "hs": 1.94,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 398,
+      "hitPerMin": 41.08,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 1,
+        "common": 25,
+        "tank": 0,
+        "total": 26
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      14,
+      29,
+      43,
+      14
+    ],
+    "ci": [
+      23,
+      20,
+      27,
+      30
+    ],
+    "tank": [
+      57,
+      8,
+      25,
+      10
+    ],
+    "acc": [
+      78.38,
+      71.79,
+      71.43,
+      45.81
+    ],
+    "hs": [
+      16.22,
+      7.69,
+      14.29,
+      1.94
+    ],
+    "ffGiven": [
+      6,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      6,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 1,
+      "chargers": 2,
+      "spitters": 1,
+      "totalSI": 7,
+      "siMin": 4.050022,
+      "tanks": 1,
+      "tankMin": 0.578574,
+      "commons": 83,
+      "ciMin": 48.021694
+    },
+    "timeAlive": {
+      "full": "01:43.70",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:22.14",
+        "secs": 82.14,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "event": "incap"
+      },
+      {
+        "t": "01:43.44",
+        "secs": 103.44,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "01:43.40",
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:14.24",
+        "secs": 14.236453859986511,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "kind": "hunter",
+        "end": "00:16.80"
+      },
+      {
+        "t": "00:52.70",
+        "secs": 52.70312244998651,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "kind": "smoker",
+        "end": "00:59.70"
+      },
+      {
+        "t": "01:19.14",
+        "secs": 79.1364571049865,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "kind": "jockey",
+        "end": "01:22.14"
+      }
+    ],
+    "damage": {
+      "76561198792994771": 397
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-29 14:20:07",
+  "id": 1099
+},
+{
+  "map": "c2m1_highway",
+  "category": "full-team",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "substitution": null,
+  "server": "Friendship Club",
+  "time": "05:36.14",
+  "siMin": 5.354901,
+  "date": "2026-12-29",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "绘如初",
+      "steam": "76561198792994771",
+      "si": 43,
+      "ci": 13,
+      "tank": 28,
+      "acc": 41.49,
+      "hs": 9.57,
+      "ffGiven": 19,
+      "ffTaken": 0,
+      "alive": "05:36.14",
+      "deaths": 0,
+      "tankDmg": 4442,
+      "hitPerMin": 20.88,
+      "kills": {
+        "hunter": 3,
+        "smoker": 3,
+        "boomer": 1,
+        "charger": 3,
+        "jockey": 0,
+        "spitter": 3,
+        "si": 13,
+        "common": 42,
+        "tank": 1,
+        "total": 56
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 13,
+      "ci": 34,
+      "tank": 18,
+      "acc": 58.09,
+      "hs": 7.51,
+      "ffGiven": 0,
+      "ffTaken": 2,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2814,
+      "hitPerMin": 35.88,
+      "bot": true,
+      "kills": {
+        "hunter": 2,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 4,
+        "common": 110,
+        "tank": 0,
+        "total": 114
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 23,
+      "ci": 29,
+      "tank": 28,
+      "acc": 58.81,
+      "hs": 8.81,
+      "ffGiven": 0,
+      "ffTaken": 13,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 4538,
+      "hitPerMin": 36.95,
+      "bot": true,
+      "kills": {
+        "hunter": 2,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 0,
+        "si": 7,
+        "common": 93,
+        "tank": 0,
+        "total": 100
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 20,
+      "ci": 25,
+      "tank": 26,
+      "acc": 46.98,
+      "hs": 4.44,
+      "ffGiven": 0,
+      "ffTaken": 4,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 4204,
+      "hitPerMin": 52.84,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 6,
+        "common": 80,
+        "tank": 0,
+        "total": 86
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      43,
+      13,
+      23,
+      20
+    ],
+    "ci": [
+      13,
+      34,
+      29,
+      25
+    ],
+    "tank": [
+      28,
+      18,
+      28,
+      26
+    ],
+    "acc": [
+      41.49,
+      58.09,
+      58.81,
+      46.98
+    ],
+    "hs": [
+      9.57,
+      7.51,
+      8.81,
+      4.44
+    ],
+    "ffGiven": [
+      19,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      2,
+      13,
+      4
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 4,
+      "hunters": 7,
+      "jockeys": 4,
+      "chargers": 6,
+      "spitters": 6,
+      "totalSI": 30,
+      "siMin": 5.354901,
+      "tanks": 4,
+      "tankMin": 0.713986,
+      "commons": 325,
+      "ciMin": 58.011436
+    },
+    "timeAlive": {
+      "full": "05:36.14",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "02:30.07",
+        "secs": 150.07,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "event": "incap"
+      },
+      {
+        "t": "02:37.94",
+        "secs": 157.94,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "event": "revive"
+      },
+      {
+        "t": "05:36.11",
+        "secs": 336.11,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:26.61",
+        "secs": 146.60727718998788,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "kind": "smoker",
+        "end": "02:31.34"
+      },
+      {
+        "t": "04:57.97",
+        "secs": 297.9739514249879,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "kind": "smoker",
+        "end": "04:59.81"
+      },
+      {
+        "t": "04:59.81",
+        "secs": 299.80728484998787,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "kind": "hunter",
+        "end": "05:00.94"
+      }
+    ],
+    "damage": {
+      "76561198792994771": 487
+    },
+    "revives": [
+      {
+        "t": "02:32.94",
+        "secs": 152.9406108399879,
+        "rescuer": "Ellis",
+        "rescuerSteam": "",
+        "target": "绘如初",
+        "targetSteam": "76561198792994771",
+        "end": "02:37.94",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-29 14:22:45",
+  "id": 1100
+},
+{
+  "map": "c2m1_highway",
+  "category": "full-team",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "substitution": null,
+  "server": "Friendship Club",
+  "time": "03:07.43",
+  "siMin": 4.8016,
+  "date": "2026-12-29",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "绘如初",
+      "steam": "76561198792994771",
+      "si": 27,
+      "ci": 26,
+      "tank": 37,
+      "acc": 60.38,
+      "hs": 8.81,
+      "ffGiven": 9,
+      "ffTaken": 0,
+      "alive": "03:07.43",
+      "deaths": 0,
+      "tankDmg": 2961,
+      "hitPerMin": 30.73,
+      "kills": {
+        "hunter": 1,
+        "smoker": 2,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 4,
+        "common": 44,
+        "tank": 0,
+        "total": 48
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 40,
+      "ci": 33,
+      "tank": 14,
+      "acc": 70.59,
+      "hs": 16.18,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1090,
+      "hitPerMin": 30.73,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 6,
+        "common": 56,
+        "tank": 0,
+        "total": 62
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 20,
+      "ci": 26,
+      "tank": 32,
+      "acc": 67.81,
+      "hs": 16.44,
+      "ffGiven": 0,
+      "ffTaken": 2,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2521,
+      "hitPerMin": 31.69,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 3,
+        "common": 45,
+        "tank": 0,
+        "total": 48
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 13,
+      "ci": 15,
+      "tank": 17,
+      "acc": 37.55,
+      "hs": 2.18,
+      "ffGiven": 0,
+      "ffTaken": 7,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1359,
+      "hitPerMin": 27.53,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 2,
+        "common": 25,
+        "tank": 0,
+        "total": 27
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      27,
+      40,
+      20,
+      13
+    ],
+    "ci": [
+      26,
+      33,
+      26,
+      15
+    ],
+    "tank": [
+      37,
+      14,
+      32,
+      17
+    ],
+    "acc": [
+      60.38,
+      70.59,
+      67.81,
+      37.55
+    ],
+    "hs": [
+      8.81,
+      16.18,
+      16.44,
+      2.18
+    ],
+    "ffGiven": [
+      9,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      2,
+      7
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 3,
+      "hunters": 2,
+      "jockeys": 2,
+      "chargers": 3,
+      "spitters": 3,
+      "totalSI": 15,
+      "siMin": 4.8016,
+      "tanks": 1,
+      "tankMin": 0.320106,
+      "commons": 170,
+      "ciMin": 54.41814
+    },
+    "timeAlive": {
+      "full": "03:07.43",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:54.77",
+        "secs": 114.77,
+        "user": "绘如初",
+        "userSteam": "76561198792994771",
+        "item": "kit",
+        "target": "绘如初",
+        "targetSteam": "76561198792994771",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      }
+    ],
+    "states": [
+      {
+        "t": "01:27.64",
+        "secs": 87.64,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "event": "incap"
+      },
+      {
+        "t": "01:36.87",
+        "secs": 96.87,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "event": "revive"
+      },
+      {
+        "t": "03:06.74",
+        "secs": 186.74,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:47.14",
+        "secs": 47.1374929850065,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "kind": "jockey",
+        "end": "00:47.87"
+      },
+      {
+        "t": "01:08.90",
+        "secs": 68.9041607400065,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "kind": "smoker",
+        "end": "01:09.60"
+      },
+      {
+        "t": "01:59.07",
+        "secs": 119.0708299150065,
+        "player": "绘如初",
+        "steam": "76561198792994771",
+        "kind": "smoker",
+        "end": "01:59.60",
+        "rescuer": "76561198792994771"
+      }
+    ],
+    "damage": {
+      "76561198792994771": 473
+    },
+    "revives": [
+      {
+        "t": "01:31.90",
+        "secs": 91.9041618900065,
+        "rescuer": "Ellis",
+        "rescuerSteam": "",
+        "target": "绘如初",
+        "targetSteam": "76561198792994771",
+        "end": "01:36.87",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-29 14:30:02",
+  "id": 1101
 }
 ];
 
