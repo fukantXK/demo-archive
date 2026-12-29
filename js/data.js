@@ -439934,6 +439934,144 @@ const DEMOS = [
   },
   "recorded": "2026-12-29 03:00:20",
   "id": 1095
+},
+{
+  "map": "c5m2_park",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "00:50.26",
+  "siMin": 4.774536,
+  "date": "2026-12-29",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 49.21,
+      "hs": 7.94,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:50.26",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 37.0,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 4,
+        "common": 37,
+        "tank": 0,
+        "total": 41
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      49.21
+    ],
+    "hs": [
+      7.94
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 1,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 4,
+      "siMin": 4.774536,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 37,
+      "ciMin": 44.164459
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:50.26"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:45.83",
+        "secs": 45.83332944499998,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "00:52.30"
+      }
+    ],
+    "damage": {
+      "76561198617985078": 30
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-29 14:31:53",
+  "id": 1096
 }
 ];
 
