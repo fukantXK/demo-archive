@@ -440072,6 +440072,330 @@ const DEMOS = [
   },
   "recorded": "2026-12-29 14:31:53",
   "id": 1096
+},
+{
+  "map": "c10m3_ranchhouse",
+  "category": "solo",
+  "bots": [
+    "Zoey",
+    "Louis",
+    "Francis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "00:24.83",
+  "siMin": 2.416106,
+  "date": "2026-12-29",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 68.42,
+      "hs": 10.53,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:24.83",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 31.41,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 39,
+        "tank": 0,
+        "total": 40
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      68.42
+    ],
+    "hs": [
+      10.53
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 2,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 1,
+      "siMin": 2.416106,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 39,
+      "ciMin": 94.228149
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:24.83"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:07.00",
+        "secs": 7.0,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pipebomb"
+      },
+      {
+        "t": "00:18.10",
+        "secs": 18.1,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:20.87",
+        "secs": 20.866677134999993,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "hunter",
+        "end": "00:26.87"
+      }
+    ],
+    "damage": {
+      "76561198617985078": 47
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-29 14:38:39",
+  "id": 1097
+},
+{
+  "map": "c10m3_ranchhouse",
+  "category": "solo",
+  "bots": [
+    "Zoey",
+    "Louis",
+    "Francis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:26.30",
+  "siMin": 7.270963,
+  "date": "2026-12-29",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 68.32,
+      "hs": 11.18,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:26.30",
+      "deaths": 0,
+      "tankDmg": 11773,
+      "hitPerMin": 63.98,
+      "kills": {
+        "hunter": 5,
+        "smoker": 3,
+        "boomer": 3,
+        "charger": 4,
+        "jockey": 6,
+        "spitter": 4,
+        "si": 25,
+        "common": 190,
+        "tank": 2,
+        "total": 217
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      68.32
+    ],
+    "hs": [
+      11.18
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 3,
+      "hunters": 5,
+      "jockeys": 6,
+      "chargers": 4,
+      "spitters": 4,
+      "totalSI": 25,
+      "siMin": 7.270963,
+      "tanks": 2,
+      "tankMin": 0.581677,
+      "commons": 190,
+      "ciMin": 55.259323
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:26.30"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "00:47.50",
+        "secs": 47.5,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "molotov"
+      },
+      {
+        "t": "02:59.33",
+        "secs": 179.33,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "03:25.33",
+        "secs": 205.33,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:04.37",
+        "secs": 124.36668257000001,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "hunter",
+        "end": "02:05.30",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "03:14.17",
+        "secs": 194.16668606000002,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "03:17.40",
+        "rescuer": "76561198617985078"
+      }
+    ],
+    "damage": {
+      "76561198617985078": 149
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-29 14:40:55",
+  "id": 1098
 }
 ];
 
