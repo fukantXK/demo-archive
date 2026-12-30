@@ -456004,6 +456004,1212 @@ const DEMOS = [
   },
   "recorded": "2026-12-30 05:59:06",
   "id": 1126
+},
+{
+  "map": "c10m2_drainage",
+  "category": "full-team",
+  "bots": [
+    "Bill",
+    "Louis",
+    "Zoey"
+  ],
+  "botsAlive": [
+    "Bill"
+  ],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "04:50.76",
+  "siMin": 8.047688,
+  "date": "2026-12-30",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Raft",
+      "steam": "76561198929624695",
+      "si": 67,
+      "ci": 48,
+      "tank": 38,
+      "acc": 36.57,
+      "hs": 2.58,
+      "ffGiven": 2,
+      "ffTaken": 0,
+      "alive": "04:50.76",
+      "deaths": 1,
+      "tankDmg": 4593,
+      "hitPerMin": 49.73,
+      "kills": {
+        "hunter": 3,
+        "smoker": 4,
+        "boomer": 5,
+        "charger": 3,
+        "jockey": 6,
+        "spitter": 5,
+        "si": 26,
+        "common": 117,
+        "tank": 1,
+        "total": 144
+      }
+    },
+    {
+      "name": "liangbee5355",
+      "steam": "76561199790479353",
+      "si": 0,
+      "ci": 1,
+      "tank": 7,
+      "acc": 28.57,
+      "hs": 4.08,
+      "ffGiven": 10,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 823,
+      "hitPerMin": 2.89,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 3,
+        "tank": 0,
+        "total": 3
+      },
+      "mid": "1:59.13"
+    },
+    {
+      "name": "BuZZcocks",
+      "steam": "76561198198910391",
+      "si": 3,
+      "ci": 5,
+      "tank": 0,
+      "acc": 23.38,
+      "hs": 3.9,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 3.71,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 12,
+        "tank": 0,
+        "total": 13
+      },
+      "mid": "3:28.50"
+    },
+    {
+      "name": "Bill",
+      "steam": "",
+      "si": 15,
+      "ci": 21,
+      "tank": 21,
+      "acc": 27.06,
+      "hs": 3.67,
+      "ffGiven": 0,
+      "ffTaken": 12,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2576,
+      "hitPerMin": 24.35,
+      "bot": true,
+      "kills": {
+        "hunter": 2,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 6,
+        "common": 51,
+        "tank": 0,
+        "total": 57
+      }
+    },
+    {
+      "name": "Louis",
+      "steam": "",
+      "si": 10,
+      "ci": 22,
+      "tank": 30,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 3506,
+      "hitPerMin": null,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 4,
+        "common": 54,
+        "tank": 1,
+        "total": 59
+      }
+    },
+    {
+      "name": "Zoey",
+      "steam": "",
+      "si": 5,
+      "ci": 4,
+      "tank": 4,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 498,
+      "hitPerMin": null,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 2,
+        "common": 9,
+        "tank": 0,
+        "total": 11
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      67,
+      0,
+      3,
+      15,
+      10,
+      5
+    ],
+    "ci": [
+      48,
+      1,
+      5,
+      21,
+      22,
+      4
+    ],
+    "tank": [
+      38,
+      7,
+      0,
+      21,
+      30,
+      4
+    ],
+    "acc": [
+      36.57,
+      28.57,
+      23.38,
+      27.06,
+      0,
+      0
+    ],
+    "hs": [
+      2.58,
+      4.08,
+      3.9,
+      3.67,
+      0,
+      0
+    ],
+    "ffGiven": [
+      2,
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0,
+      12,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 6,
+      "smokers": 6,
+      "hunters": 6,
+      "jockeys": 8,
+      "chargers": 5,
+      "spitters": 8,
+      "totalSI": 39,
+      "siMin": 8.047688,
+      "tanks": 3,
+      "tankMin": 0.619053,
+      "commons": 246,
+      "ciMin": 50.762344
+    },
+    "timeAlive": {
+      "full": "04:50.76",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:57.07",
+          "steam": "U:1:1830213625",
+          "name": "liangbee5355",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "1:59.13",
+          "steam": "U:1:1830213625",
+          "name": "liangbee5355",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "3:26.20",
+          "steam": "U:1:238644663",
+          "name": "BuZZcocks",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "3:28.50",
+          "steam": "U:1:238644663",
+          "name": "BuZZcocks",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:45.53",
+        "secs": 165.53,
+        "user": "liangbee5355",
+        "userSteam": "76561199790479353",
+        "item": "kit",
+        "target": "liangbee5355",
+        "targetSteam": "76561199790479353",
+        "prop": "m_iHealth",
+        "before": 14.0,
+        "after": 82.0
+      },
+      {
+        "t": "03:00.07",
+        "secs": 180.07,
+        "user": "Raft",
+        "userSteam": "76561198929624695",
+        "item": "molotov"
+      },
+      {
+        "t": "03:27.03",
+        "secs": 207.03,
+        "user": "Raft",
+        "userSteam": "76561198929624695",
+        "item": "pill",
+        "target": "BuZZcocks",
+        "targetSteam": "76561198198910391",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 71.0
+      },
+      {
+        "t": "03:47.60",
+        "secs": 227.6,
+        "user": "Raft",
+        "userSteam": "76561198929624695",
+        "item": "pipebomb"
+      },
+      {
+        "t": "04:26.40",
+        "secs": 266.4,
+        "user": "liangbee5355",
+        "userSteam": "76561199790479353",
+        "item": "pill"
+      }
+    ],
+    "states": [
+      {
+        "t": "01:59.17",
+        "secs": 119.17,
+        "player": "liangbee5355",
+        "steam": "76561199790479353",
+        "event": "respawn"
+      },
+      {
+        "t": "03:28.53",
+        "secs": 208.53,
+        "player": "BuZZcocks",
+        "steam": "76561198198910391",
+        "event": "respawn"
+      },
+      {
+        "t": "04:10.97",
+        "secs": 250.97,
+        "player": "Raft",
+        "steam": "76561198929624695",
+        "event": "incap"
+      },
+      {
+        "t": "04:22.33",
+        "secs": 262.33,
+        "player": "BuZZcocks",
+        "steam": "76561198198910391",
+        "event": "incap"
+      },
+      {
+        "t": "04:32.27",
+        "secs": 272.27,
+        "player": "BuZZcocks",
+        "steam": "76561198198910391",
+        "event": "death"
+      },
+      {
+        "t": "04:50.13",
+        "secs": 290.13,
+        "player": "liangbee5355",
+        "steam": "76561199790479353",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "04:32.23",
+        "player": "BuZZcocks",
+        "steam": "76561198198910391",
+        "weapon": "hunter_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [
+      {
+        "t": "01:57.10",
+        "ent": 3,
+        "owner": "liangbee5355",
+        "ownerSteam": "76561199790479353",
+        "takeover": true
+      },
+      {
+        "t": "01:59.17",
+        "ent": 3,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "03:26.23",
+        "ent": 5,
+        "owner": "BuZZcocks",
+        "ownerSteam": "76561198198910391",
+        "takeover": true
+      },
+      {
+        "t": "03:28.53",
+        "ent": 5,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "01:41.50",
+        "secs": 101.50002387000005,
+        "player": "Raft",
+        "steam": "76561198929624695",
+        "kind": "smoker",
+        "end": "01:41.60"
+      },
+      {
+        "t": "02:30.07",
+        "secs": 150.06669296500004,
+        "player": "Raft",
+        "steam": "76561198929624695",
+        "kind": "smoker",
+        "end": "02:30.33",
+        "rescuer": "76561198929624695"
+      },
+      {
+        "t": "04:05.73",
+        "secs": 245.73336441500004,
+        "player": "Raft",
+        "steam": "76561198929624695",
+        "kind": "charger",
+        "end": "04:06.03"
+      },
+      {
+        "t": "04:06.80",
+        "secs": 246.80003113500004,
+        "player": "Raft",
+        "steam": "76561198929624695",
+        "kind": "charger",
+        "end": "04:12.93",
+        "rescuer": "76561198198910391"
+      },
+      {
+        "t": "04:18.70",
+        "secs": 258.70003173000003,
+        "player": "BuZZcocks",
+        "steam": "76561198198910391",
+        "kind": "hunter",
+        "end": "04:32.27"
+      }
+    ],
+    "damage": {
+      "76561199790479353": 208,
+      "76561198929624695": 382,
+      "76561198198910391": 368
+    },
+    "revives": [
+      {
+        "t": "04:16.87",
+        "secs": 256.86669830500006,
+        "rescuer": "BuZZcocks",
+        "rescuerSteam": "76561198198910391",
+        "target": "Raft",
+        "targetSteam": "76561198929624695",
+        "end": "04:18.70",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-30 16:42:01",
+  "id": 1127
+},
+{
+  "map": "c10m2_drainage",
+  "category": "full-team",
+  "bots": [
+    "Bill",
+    "Louis",
+    "Zoey"
+  ],
+  "botsAlive": [
+    "Bill",
+    "Louis"
+  ],
+  "substitution": {
+    "left": [
+      "liangbee5355"
+    ],
+    "joined": [
+      "Klāe."
+    ]
+  },
+  "server": "[CSS] Singapore 2",
+  "time": "10:38.53",
+  "siMin": 14.28273,
+  "date": "2026-12-30",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Raft",
+      "steam": "76561198929624695",
+      "si": 55,
+      "ci": 44,
+      "tank": 24,
+      "acc": 34.56,
+      "hs": 2.16,
+      "ffGiven": 87,
+      "ffTaken": 0,
+      "alive": "10:38.53",
+      "deaths": 0,
+      "tankDmg": 8981,
+      "hitPerMin": 61.55,
+      "kills": {
+        "hunter": 12,
+        "smoker": 20,
+        "boomer": 11,
+        "charger": 16,
+        "jockey": 15,
+        "spitter": 10,
+        "si": 84,
+        "common": 251,
+        "tank": 4,
+        "total": 339
+      }
+    },
+    {
+      "name": "liangbee5355",
+      "steam": "76561199790479353",
+      "si": 3,
+      "ci": 3,
+      "tank": 3,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "10:38.53",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": null,
+      "left": "0:16.47",
+      "estimated": true
+    },
+    {
+      "name": "Klāe.",
+      "steam": "76561198877530638",
+      "si": 22,
+      "ci": 12,
+      "tank": 16,
+      "acc": 41.23,
+      "hs": 4.47,
+      "ffGiven": 1,
+      "ffTaken": 5,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 5980,
+      "hitPerMin": 32.04,
+      "kills": {
+        "hunter": 8,
+        "smoker": 7,
+        "boomer": 2,
+        "charger": 4,
+        "jockey": 6,
+        "spitter": 6,
+        "si": 33,
+        "common": 71,
+        "tank": 1,
+        "total": 105
+      },
+      "mid": "3:51.00",
+      "left": "10:42.03"
+    },
+    {
+      "name": "Bill",
+      "steam": "",
+      "si": 9,
+      "ci": 24,
+      "tank": 30,
+      "acc": 37.47,
+      "hs": 3.49,
+      "ffGiven": 0,
+      "ffTaken": 50,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 11152,
+      "hitPerMin": 38.34,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 2,
+        "boomer": 4,
+        "charger": 4,
+        "jockey": 0,
+        "spitter": 3,
+        "si": 14,
+        "common": 139,
+        "tank": 0,
+        "total": 153
+      }
+    },
+    {
+      "name": "Louis",
+      "steam": "",
+      "si": 11,
+      "ci": 17,
+      "tank": 27,
+      "acc": 38.42,
+      "hs": 4.11,
+      "ffGiven": 0,
+      "ffTaken": 33,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 10067,
+      "hitPerMin": 34.3,
+      "bot": true,
+      "kills": {
+        "hunter": 2,
+        "smoker": 4,
+        "boomer": 0,
+        "charger": 5,
+        "jockey": 5,
+        "spitter": 1,
+        "si": 17,
+        "common": 96,
+        "tank": 0,
+        "total": 113
+      }
+    },
+    {
+      "name": "Zoey",
+      "steam": "",
+      "si": 3,
+      "ci": 3,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1542,
+      "hitPerMin": null,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 2,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 4,
+        "common": 16,
+        "tank": 1,
+        "total": 21
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      55,
+      3,
+      22,
+      9,
+      11,
+      3
+    ],
+    "ci": [
+      44,
+      3,
+      12,
+      24,
+      17,
+      3
+    ],
+    "tank": [
+      24,
+      3,
+      16,
+      30,
+      27,
+      0
+    ],
+    "acc": [
+      34.56,
+      0,
+      41.23,
+      37.47,
+      38.42,
+      0
+    ],
+    "hs": [
+      2.16,
+      0,
+      4.47,
+      3.49,
+      4.11,
+      0
+    ],
+    "ffGiven": [
+      87,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      5,
+      50,
+      33,
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 1,
+        "pills": 2,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 2,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 1,
+        "b": 1
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 19,
+      "smokers": 33,
+      "hunters": 23,
+      "jockeys": 27,
+      "chargers": 29,
+      "spitters": 21,
+      "totalSI": 152,
+      "siMin": 14.28273,
+      "tanks": 9,
+      "tankMin": 0.845687,
+      "commons": 573,
+      "ciMin": 53.842132
+    },
+    "timeAlive": {
+      "full": "10:38.53",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 2,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 1,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:16.47",
+          "steam": "U:1:1830213625",
+          "name": "liangbee5355",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "3:46.90",
+          "steam": "U:1:917264910",
+          "name": "Klāe.",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "3:51.00",
+          "steam": "U:1:917264910",
+          "name": "Klāe.",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "10:42.03",
+          "steam": "U:1:917264910",
+          "name": "Klāe.",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "04:36.53",
+        "secs": 276.53,
+        "user": "Raft",
+        "userSteam": "76561198929624695",
+        "item": "bile"
+      },
+      {
+        "t": "04:44.10",
+        "secs": 284.1,
+        "user": "Klāe.",
+        "userSteam": "76561198877530638",
+        "item": "bile"
+      },
+      {
+        "t": "04:49.03",
+        "secs": 289.03,
+        "user": "Raft",
+        "userSteam": "76561198929624695",
+        "item": "pill"
+      },
+      {
+        "t": "05:54.83",
+        "secs": 354.83,
+        "user": "Klāe.",
+        "userSteam": "76561198877530638",
+        "item": "kit",
+        "target": "Klāe.",
+        "targetSteam": "76561198877530638",
+        "prop": "m_iHealth",
+        "before": 38.0,
+        "after": 87.0
+      },
+      {
+        "t": "05:56.60",
+        "secs": 356.6,
+        "user": "Raft",
+        "userSteam": "76561198929624695",
+        "item": "pill",
+        "target": "Raft",
+        "targetSteam": "76561198929624695",
+        "prop": "m_healthBuffer",
+        "before": 25.024437,
+        "after": 56.69599
+      },
+      {
+        "t": "06:41.83",
+        "secs": 401.83,
+        "user": "Klāe.",
+        "userSteam": "76561198877530638",
+        "item": "kit",
+        "target": "Raft",
+        "targetSteam": "76561198929624695",
+        "prop": "m_iHealth",
+        "before": 15.0,
+        "after": 83.0
+      },
+      {
+        "t": "07:15.20",
+        "secs": 435.2,
+        "user": "Raft",
+        "userSteam": "76561198929624695",
+        "item": "pipebomb"
+      },
+      {
+        "t": "08:17.20",
+        "secs": 497.2,
+        "user": "Raft",
+        "userSteam": "76561198929624695",
+        "item": "pipebomb"
+      },
+      {
+        "t": "08:31.93",
+        "secs": 511.93,
+        "user": "Klāe.",
+        "userSteam": "76561198877530638",
+        "item": "molotov"
+      },
+      {
+        "t": "09:13.30",
+        "secs": 553.3,
+        "user": "Klāe.",
+        "userSteam": "76561198877530638",
+        "item": "pill"
+      },
+      {
+        "t": "09:30.17",
+        "secs": 570.17,
+        "user": "Raft",
+        "userSteam": "76561198929624695",
+        "item": "molotov"
+      },
+      {
+        "t": "10:32.07",
+        "secs": 632.07,
+        "user": "Klāe.",
+        "userSteam": "76561198877530638",
+        "item": "pill",
+        "target": "Klāe.",
+        "targetSteam": "76561198877530638",
+        "prop": "m_healthBuffer",
+        "before": 50.048874,
+        "after": 78.78788
+      },
+      {
+        "t": "10:33.93",
+        "secs": 633.93,
+        "user": "Klāe.",
+        "userSteam": "76561198877530638",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "10:26.60",
+        "secs": 626.6,
+        "player": "Raft",
+        "steam": "76561198929624695",
+        "event": "incap"
+      },
+      {
+        "t": "10:37.97",
+        "secs": 637.97,
+        "player": "Klāe.",
+        "steam": "76561198877530638",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [
+      {
+        "t": "03:46.93",
+        "ent": 4,
+        "owner": "Klāe.",
+        "ownerSteam": "76561198877530638",
+        "takeover": true
+      },
+      {
+        "t": "03:50.67",
+        "ent": 3,
+        "owner": "Klāe.",
+        "ownerSteam": "76561198877530638",
+        "takeover": true
+      },
+      {
+        "t": "03:50.67",
+        "ent": 4,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "03:51.03",
+        "ent": 3,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "00:06.47",
+        "secs": 6.466701730000086,
+        "player": "liangbee5355",
+        "steam": "76561199790479353",
+        "kind": "jockey",
+        "end": "00:06.83"
+      },
+      {
+        "t": "04:29.80",
+        "secs": 269.8000482300001,
+        "player": "Raft",
+        "steam": "76561198929624695",
+        "kind": "smoker",
+        "end": "04:33.00",
+        "rescuer": "76561198929624695"
+      },
+      {
+        "t": "04:36.33",
+        "secs": 276.33338189000006,
+        "player": "Raft",
+        "steam": "76561198929624695",
+        "kind": "smoker",
+        "end": "04:37.67"
+      },
+      {
+        "t": "08:57.87",
+        "secs": 537.8667283000001,
+        "player": "Klāe.",
+        "steam": "76561198877530638",
+        "kind": "charger",
+        "end": "08:58.23",
+        "rescuer": "76561198929624695"
+      },
+      {
+        "t": "08:59.00",
+        "secs": 539.00006169,
+        "player": "Klāe.",
+        "steam": "76561198877530638",
+        "kind": "charger",
+        "end": "09:00.33",
+        "rescuer": "76561198929624695"
+      },
+      {
+        "t": "10:14.00",
+        "secs": 614.0000654400001,
+        "player": "Raft",
+        "steam": "76561198929624695",
+        "kind": "hunter",
+        "end": "10:16.70",
+        "rescuer": "76561198877530638"
+      },
+      {
+        "t": "10:36.07",
+        "secs": 636.06673321,
+        "player": "Klāe.",
+        "steam": "76561198877530638",
+        "kind": "charger",
+        "end": "10:36.20",
+        "rescuer": "76561198929624695"
+      },
+      {
+        "t": "10:36.97",
+        "secs": 636.966733255,
+        "player": "Klāe.",
+        "steam": "76561198877530638",
+        "kind": "charger",
+        "end": "10:40.17"
+      }
+    ],
+    "damage": {
+      "76561199790479353": 14,
+      "76561198929624695": 295,
+      "76561198877530638": 111
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-30 16:48:52",
+  "id": 1128
 }
 ];
 
