@@ -457210,6 +457210,2705 @@ const DEMOS = [
   },
   "recorded": "2026-12-30 16:48:52",
   "id": 1128
+},
+{
+  "map": "c10m2_drainage",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "24:30.16",
+  "siMin": 19.099874,
+  "date": "2026-12-30",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Konjic",
+      "steam": "76561199213664919",
+      "si": 29,
+      "ci": 30,
+      "tank": 26,
+      "acc": 44.12,
+      "hs": 3.84,
+      "ffGiven": 6,
+      "ffTaken": 6,
+      "alive": "24:30.16",
+      "deaths": 0,
+      "tankDmg": 51307,
+      "hitPerMin": 80.24,
+      "kills": {
+        "hunter": 28,
+        "smoker": 21,
+        "boomer": 13,
+        "charger": 25,
+        "jockey": 34,
+        "spitter": 17,
+        "si": 138,
+        "common": 564,
+        "tank": 14,
+        "total": 716
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 34,
+      "ci": 26,
+      "tank": 23,
+      "acc": 47.27,
+      "hs": 4.25,
+      "ffGiven": 9,
+      "ffTaken": 12,
+      "alive": "24:30.16",
+      "deaths": 0,
+      "tankDmg": 45025,
+      "hitPerMin": 80.85,
+      "kills": {
+        "hunter": 32,
+        "smoker": 44,
+        "boomer": 21,
+        "charger": 20,
+        "jockey": 26,
+        "spitter": 14,
+        "si": 157,
+        "common": 493,
+        "tank": 8,
+        "total": 658
+      }
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 20,
+      "ci": 21,
+      "tank": 31,
+      "acc": 39.14,
+      "hs": 2.36,
+      "ffGiven": 18,
+      "ffTaken": 10,
+      "alive": "24:30.16",
+      "deaths": 1,
+      "tankDmg": 60604,
+      "hitPerMin": 82.73,
+      "kills": {
+        "hunter": 14,
+        "smoker": 19,
+        "boomer": 16,
+        "charger": 11,
+        "jockey": 20,
+        "spitter": 14,
+        "si": 94,
+        "common": 406,
+        "tank": 21,
+        "total": 521
+      }
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 17,
+      "ci": 23,
+      "tank": 20,
+      "acc": 43.93,
+      "hs": 2.77,
+      "ffGiven": 12,
+      "ffTaken": 17,
+      "alive": "24:30.16",
+      "deaths": 0,
+      "tankDmg": 39064,
+      "hitPerMin": 59.46,
+      "kills": {
+        "hunter": 9,
+        "smoker": 5,
+        "boomer": 4,
+        "charger": 25,
+        "jockey": 29,
+        "spitter": 7,
+        "si": 79,
+        "common": 446,
+        "tank": 6,
+        "total": 531
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      29,
+      34,
+      20,
+      17
+    ],
+    "ci": [
+      30,
+      26,
+      21,
+      23
+    ],
+    "tank": [
+      26,
+      23,
+      31,
+      20
+    ],
+    "acc": [
+      44.12,
+      47.27,
+      39.14,
+      43.93
+    ],
+    "hs": [
+      3.84,
+      4.25,
+      2.36,
+      2.77
+    ],
+    "ffGiven": [
+      6,
+      9,
+      18,
+      12
+    ],
+    "ffTaken": [
+      6,
+      12,
+      10,
+      17
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 54,
+      "smokers": 89,
+      "hunters": 83,
+      "jockeys": 109,
+      "chargers": 81,
+      "spitters": 52,
+      "totalSI": 468,
+      "siMin": 19.099874,
+      "tanks": 49,
+      "tankMin": 1.999773,
+      "commons": 1909,
+      "ciMin": 77.90953
+    },
+    "timeAlive": {
+      "full": "24:30.16",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "20:03.03",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "21:16.97",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "join": "20:03.03",
+      "leave": "21:16.97"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "16:16.13",
+        "secs": 976.13,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "18:51.73",
+        "secs": 1131.73,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "21:50.40",
+        "secs": 1310.4,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "pill"
+      },
+      {
+        "t": "23:04.43",
+        "secs": 1384.43,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "molotov"
+      },
+      {
+        "t": "23:20.87",
+        "secs": 1400.87,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "kit",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "23:57.33",
+        "secs": 1437.33,
+        "user": "Konjic",
+        "userSteam": "76561199213664919",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "22:59.47",
+        "secs": 1379.47,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "23:05.90",
+        "secs": 1385.9,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "revive"
+      },
+      {
+        "t": "23:28.33",
+        "secs": 1408.33,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      },
+      {
+        "t": "23:44.30",
+        "secs": 1424.3,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "revive"
+      },
+      {
+        "t": "24:02.20",
+        "secs": 1442.2,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      },
+      {
+        "t": "24:20.37",
+        "secs": 1460.37,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "24:24.40",
+        "secs": 1464.4,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "24:29.63",
+        "secs": 1469.63,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "14:32.93",
+        "secs": 872.9333368050001,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "14:33.63",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "16:06.47",
+        "secs": 966.466674815,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "16:06.70"
+      },
+      {
+        "t": "16:07.47",
+        "secs": 967.4666748650001,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "16:12.47",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "17:59.17",
+        "secs": 1079.16668045,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "18:00.27",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "19:03.13",
+        "secs": 1143.1333503150001,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "smoker",
+        "end": "19:04.40",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "19:23.93",
+        "secs": 1163.933351355,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "19:25.13",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "21:16.60",
+        "secs": 1276.600023655,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "21:18.07",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "21:32.93",
+        "secs": 1292.933357805,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "21:39.40",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "21:37.70",
+        "secs": 1297.70002471,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "21:38.97",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "21:44.80",
+        "secs": 1304.800025065,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "hunter",
+        "end": "21:46.77",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "22:19.77",
+        "secs": 1339.76669348,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "22:21.00",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "23:06.80",
+        "secs": 1386.800029165,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "smoker",
+        "end": "23:08.53"
+      },
+      {
+        "t": "23:08.60",
+        "secs": 1388.600029255,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "23:10.10",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "23:36.67",
+        "secs": 1416.666697325,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "23:38.03"
+      },
+      {
+        "t": "23:44.13",
+        "secs": 1424.133364365,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "23:48.27",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "23:48.57",
+        "secs": 1428.56669792,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "23:53.90",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "23:58.30",
+        "secs": 1438.3000317400001,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "smoker",
+        "end": "24:00.00",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "23:59.40",
+        "secs": 1439.4000317950001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "24:00.90",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "24:07.03",
+        "secs": 1447.03336551,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "24:07.20",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "24:17.60",
+        "secs": 1457.600032705,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "24:20.37"
+      },
+      {
+        "t": "24:24.30",
+        "secs": 1464.30003304,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "24:24.70"
+      }
+    ],
+    "damage": {
+      "76561199208744812": 267,
+      "76561198090965362": 272,
+      "76561199213664919": 624,
+      "76561198617985078": 425,
+      "76561199074117227": 1
+    },
+    "revives": [
+      {
+        "t": "23:00.87",
+        "secs": 1380.866695535,
+        "rescuer": "Konjic",
+        "rescuerSteam": "76561199213664919",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "end": "23:05.90",
+        "success": true
+      },
+      {
+        "t": "23:32.03",
+        "secs": 1412.03336376,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "23:32.10",
+        "success": false
+      },
+      {
+        "t": "23:33.10",
+        "secs": 1413.10003048,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "23:36.67",
+        "success": true
+      },
+      {
+        "t": "23:38.30",
+        "secs": 1418.30003074,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "23:39.00",
+        "success": true
+      },
+      {
+        "t": "23:39.20",
+        "secs": 1419.200030785,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "23:44.30",
+        "success": true
+      },
+      {
+        "t": "24:05.07",
+        "secs": 1445.066698745,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "24:07.03",
+        "success": false
+      },
+      {
+        "t": "24:22.20",
+        "secs": 1462.200032935,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "24:24.40",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-30 15:21:36",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261230-152136-c10m2_drainage/auto-20261230-152136-c10m2_drainage.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261230-152136-c10m2_drainage/auto-20261230-152136-c10m2_drainage.dem.zip",
+  "id": 1129
+},
+{
+  "map": "c3m3_shantytown",
+  "category": "full-team",
+  "bots": [
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "21:46.10",
+  "siMin": 10.106422,
+  "date": "2026-12-30",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Konjic",
+      "steam": "76561199213664919",
+      "si": 18,
+      "ci": 31,
+      "tank": 21,
+      "acc": 36.47,
+      "hs": 2.86,
+      "ffGiven": 3,
+      "ffTaken": 3,
+      "alive": "21:04.03",
+      "deaths": 1,
+      "tankDmg": 28304,
+      "hitPerMin": 38.68,
+      "kills": {
+        "hunter": 10,
+        "smoker": 8,
+        "boomer": 6,
+        "charger": 4,
+        "jockey": 8,
+        "spitter": 4,
+        "si": 40,
+        "common": 433,
+        "tank": 5,
+        "total": 478
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 37,
+      "ci": 16,
+      "tank": 31,
+      "acc": 56.68,
+      "hs": 6.54,
+      "ffGiven": 4,
+      "ffTaken": 3,
+      "alive": "21:46.10",
+      "deaths": 0,
+      "tankDmg": 42233,
+      "hitPerMin": 37.03,
+      "kills": {
+        "hunter": 13,
+        "smoker": 16,
+        "boomer": 13,
+        "charger": 14,
+        "jockey": 13,
+        "spitter": 13,
+        "si": 82,
+        "common": 215,
+        "tank": 5,
+        "total": 302
+      },
+      "reconnect": "2:26.43"
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 11,
+      "ci": 22,
+      "tank": 22,
+      "acc": 33.89,
+      "hs": 1.66,
+      "ffGiven": 3,
+      "ffTaken": 4,
+      "alive": "21:36.27",
+      "deaths": 1,
+      "tankDmg": 30308,
+      "hitPerMin": 31.93,
+      "kills": {
+        "hunter": 11,
+        "smoker": 0,
+        "boomer": 3,
+        "charger": 7,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 24,
+        "common": 300,
+        "tank": 13,
+        "total": 337
+      }
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 34,
+      "ci": 31,
+      "tank": 25,
+      "acc": 52.45,
+      "hs": 4.05,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "21:40.53",
+      "deaths": 1,
+      "tankDmg": 33898,
+      "hitPerMin": 45.25,
+      "kills": {
+        "hunter": 11,
+        "smoker": 16,
+        "boomer": 6,
+        "charger": 13,
+        "jockey": 11,
+        "spitter": 17,
+        "si": 74,
+        "common": 429,
+        "tank": 10,
+        "total": 513
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 0,
+      "ci": 0,
+      "tank": 1,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 90,
+      "hitPerMin": null,
+      "bot": true
+    }
+  ],
+  "stats": {
+    "si": [
+      18,
+      37,
+      11,
+      34,
+      0
+    ],
+    "ci": [
+      31,
+      16,
+      22,
+      31,
+      0
+    ],
+    "tank": [
+      21,
+      31,
+      22,
+      25,
+      1
+    ],
+    "acc": [
+      36.47,
+      56.68,
+      33.89,
+      52.45,
+      0
+    ],
+    "hs": [
+      2.86,
+      6.54,
+      1.66,
+      4.05,
+      0
+    ],
+    "ffGiven": [
+      3,
+      4,
+      3,
+      0,
+      0
+    ],
+    "ffTaken": [
+      3,
+      3,
+      4,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 28,
+      "smokers": 40,
+      "hunters": 45,
+      "jockeys": 34,
+      "chargers": 38,
+      "spitters": 35,
+      "totalSI": 220,
+      "siMin": 10.106422,
+      "tanks": 33,
+      "tankMin": 1.515963,
+      "commons": 1377,
+      "ciMin": 63.257019
+    },
+    "timeAlive": {
+      "full": "21:46.10",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "2:25.03",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "2:26.43",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "4:04.03",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "8:13.43",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": "4:04.03",
+      "leave": "8:13.43"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "19:42.07",
+        "secs": 1182.07,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "molotov"
+      },
+      {
+        "t": "19:42.27",
+        "secs": 1182.27,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "pill"
+      },
+      {
+        "t": "19:47.10",
+        "secs": 1187.1,
+        "user": "Konjic",
+        "userSteam": "76561199213664919",
+        "item": "pill"
+      },
+      {
+        "t": "19:57.40",
+        "secs": 1197.4,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "pipebomb"
+      },
+      {
+        "t": "20:33.40",
+        "secs": 1233.4,
+        "user": "Konjic",
+        "userSteam": "76561199213664919",
+        "item": "molotov"
+      },
+      {
+        "t": "20:48.43",
+        "secs": 1248.43,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "molotov"
+      },
+      {
+        "t": "21:10.27",
+        "secs": 1270.27,
+        "user": "Jade",
+        "userSteam": "76561198617985078",
+        "item": "molotov"
+      },
+      {
+        "t": "21:19.67",
+        "secs": 1279.67,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "pill",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "prop": "m_healthBuffer",
+        "before": 12.316715,
+        "after": 57.2825
+      }
+    ],
+    "states": [
+      {
+        "t": "02:25.07",
+        "secs": 145.07,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "death"
+      },
+      {
+        "t": "02:26.47",
+        "secs": 146.47,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "respawn"
+      },
+      {
+        "t": "19:33.83",
+        "secs": 1173.83,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "20:05.50",
+        "secs": 1205.5,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "revive"
+      },
+      {
+        "t": "20:21.63",
+        "secs": 1221.63,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "20:39.33",
+        "secs": 1239.33,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      },
+      {
+        "t": "20:39.87",
+        "secs": 1239.87,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "revive"
+      },
+      {
+        "t": "20:39.87",
+        "secs": 1239.87,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "20:57.63",
+        "secs": 1257.63,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "21:04.07",
+        "secs": 1264.07,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "death"
+      },
+      {
+        "t": "21:36.30",
+        "secs": 1296.3,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "death"
+      },
+      {
+        "t": "21:40.57",
+        "secs": 1300.57,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "death"
+      },
+      {
+        "t": "21:45.13",
+        "secs": 1305.13,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "21:04.03",
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "weapon": "boomer_claw",
+        "headshot": false
+      },
+      {
+        "t": "21:36.27",
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "weapon": "smoker_claw",
+        "headshot": false
+      },
+      {
+        "t": "21:40.53",
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [
+      {
+        "t": "02:25.07",
+        "ent": 12,
+        "owner": "Jade",
+        "ownerSteam": "76561198617985078",
+        "takeover": true
+      },
+      {
+        "t": "02:26.47",
+        "ent": 12,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "05:11.57",
+        "secs": 311.5667169400001,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "hunter",
+        "end": "05:12.53",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "13:44.80",
+        "secs": 824.8000759350001,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "hunter",
+        "end": "13:47.30",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "14:44.80",
+        "secs": 884.8000789350001,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "14:47.07",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "14:55.43",
+        "secs": 895.4334128,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "14:56.33",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "15:00.43",
+        "secs": 900.43341305,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "15:02.00",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "19:18.97",
+        "secs": 1158.96675931,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "hunter",
+        "end": "19:20.73",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "19:35.67",
+        "secs": 1175.6667601450001,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "jockey",
+        "end": "19:40.17",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "19:37.93",
+        "secs": 1177.933426925,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "19:38.07",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "20:12.63",
+        "secs": 1212.6334286600002,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "20:13.27",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "20:17.17",
+        "secs": 1217.16676222,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "20:19.60"
+      },
+      {
+        "t": "20:28.57",
+        "secs": 1228.56676279,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "smoker",
+        "end": "20:31.23",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "20:59.17",
+        "secs": 1259.16676432,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "21:01.47",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "21:14.20",
+        "secs": 1274.200098405,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "21:14.40"
+      },
+      {
+        "t": "21:28.50",
+        "secs": 1288.50009912,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "smoker",
+        "end": "21:36.30"
+      },
+      {
+        "t": "21:31.97",
+        "secs": 1291.96676596,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "jockey",
+        "end": "21:45.13"
+      }
+    ],
+    "damage": {
+      "76561198617985078": 195,
+      "76561199757657404": 1,
+      "76561199208744812": 398,
+      "76561199213664919": 398,
+      "76561198090965362": 677
+    },
+    "revives": [
+      {
+        "t": "20:00.47",
+        "secs": 1200.4667613850002,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "end": "20:05.50",
+        "success": true
+      },
+      {
+        "t": "20:25.73",
+        "secs": 1225.733429315,
+        "rescuer": "Konjic",
+        "rescuerSteam": "76561199213664919",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "end": "20:28.57",
+        "success": false
+      },
+      {
+        "t": "20:29.17",
+        "secs": 1229.16676282,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "end": "20:29.27",
+        "success": true
+      },
+      {
+        "t": "20:34.80",
+        "secs": 1234.8000964350001,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "end": "20:39.87",
+        "success": true
+      },
+      {
+        "t": "20:48.60",
+        "secs": 1248.600097125,
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "20:48.93",
+        "success": false
+      },
+      {
+        "t": "20:50.93",
+        "secs": 1250.933430575,
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "20:52.97",
+        "success": false
+      },
+      {
+        "t": "20:58.57",
+        "secs": 1258.56676429,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "20:59.17",
+        "success": false
+      },
+      {
+        "t": "21:03.87",
+        "secs": 1263.8667645550001,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "21:03.97",
+        "success": false
+      },
+      {
+        "t": "21:04.00",
+        "secs": 1264.000097895,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "21:05.50",
+        "success": false
+      }
+    ]
+  },
+  "recorded": "2026-12-30 15:52:44",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261230-155244-c3m3_shantytown/auto-20261230-155244-c3m3_shantytown.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261230-155244-c3m3_shantytown/auto-20261230-155244-c3m3_shantytown.dem.zip",
+  "id": 1130
+},
+{
+  "map": "c13m4_cutthroatcreek",
+  "category": "full-team",
+  "bots": [
+    "Rochelle",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": {
+    "left": [
+      "Jade",
+      "PIZ ≧◉◡◉≦"
+    ],
+    "joined": []
+  },
+  "server": "[CSS] Hong Kong 2",
+  "time": "32:47.96",
+  "siMin": 16.006368,
+  "date": "2026-12-30",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Konjic",
+      "steam": "76561199213664919",
+      "si": 14,
+      "ci": 73,
+      "tank": 26,
+      "acc": 62.91,
+      "hs": 14.84,
+      "ffGiven": 26,
+      "ffTaken": 0,
+      "alive": "32:04.10",
+      "deaths": 1,
+      "tankDmg": 67675,
+      "hitPerMin": 66.56,
+      "kills": {
+        "hunter": 13,
+        "smoker": 6,
+        "boomer": 6,
+        "charger": 22,
+        "jockey": 16,
+        "spitter": 13,
+        "si": 76,
+        "common": 1525,
+        "tank": 22,
+        "total": 1623
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 25,
+      "ci": 9,
+      "tank": 37,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "32:36.47",
+      "deaths": 1,
+      "tankDmg": 94760,
+      "hitPerMin": null,
+      "kills": {
+        "hunter": 18,
+        "smoker": 35,
+        "boomer": 16,
+        "charger": 23,
+        "jockey": 25,
+        "spitter": 12,
+        "si": 129,
+        "common": 192,
+        "tank": 24,
+        "total": 345
+      },
+      "left": "32:38.73"
+    },
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "si": 16,
+      "ci": 9,
+      "tank": 14,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "32:28.23",
+      "deaths": 1,
+      "tankDmg": 36597,
+      "hitPerMin": null,
+      "kills": {
+        "hunter": 15,
+        "smoker": 20,
+        "boomer": 11,
+        "charger": 13,
+        "jockey": 18,
+        "spitter": 7,
+        "si": 84,
+        "common": 183,
+        "tank": 11,
+        "total": 278
+      },
+      "left": "32:33.73"
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 45,
+      "ci": 9,
+      "tank": 23,
+      "acc": 61.97,
+      "hs": 8.34,
+      "ffGiven": 0,
+      "ffTaken": 7,
+      "alive": "32:47.96",
+      "deaths": 0,
+      "tankDmg": 58521,
+      "hitPerMin": 42.38,
+      "kills": {
+        "hunter": 32,
+        "smoker": 52,
+        "boomer": 34,
+        "charger": 31,
+        "jockey": 55,
+        "spitter": 32,
+        "si": 236,
+        "common": 177,
+        "tank": 7,
+        "total": 420
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      14,
+      25,
+      16,
+      45
+    ],
+    "ci": [
+      73,
+      9,
+      9,
+      9
+    ],
+    "tank": [
+      26,
+      37,
+      14,
+      23
+    ],
+    "acc": [
+      62.91,
+      0,
+      0,
+      61.97
+    ],
+    "hs": [
+      14.84,
+      0,
+      0,
+      8.34
+    ],
+    "ffGiven": [
+      26,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0,
+      7
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 3,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 1,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 67,
+      "smokers": 113,
+      "hunters": 78,
+      "jockeys": 114,
+      "chargers": 89,
+      "spitters": 64,
+      "totalSI": 525,
+      "siMin": 16.006368,
+      "tanks": 64,
+      "tankMin": 1.951252,
+      "commons": 2077,
+      "ciMin": 63.324241
+    },
+    "timeAlive": {
+      "full": "32:47.96",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 3,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "6:44.90",
+          "steam": "U:1:1797391676",
+          "name": "符炫",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 1
+        },
+        {
+          "time": "32:33.73",
+          "steam": "U:1:130699634",
+          "name": "PIZ ≧◉◡◉≦",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "32:38.73",
+          "steam": "U:1:657719350",
+          "name": "ff victim",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "符炫",
+      "steam": "76561199757657404",
+      "join": null,
+      "leave": "6:44.90"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "16:34.00",
+        "secs": 994.0,
+        "user": "Konjic",
+        "userSteam": "76561199213664919",
+        "item": "pill",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "prop": "m_healthBuffer",
+        "before": 29.912025,
+        "after": 79.56989
+      },
+      {
+        "t": "17:34.47",
+        "secs": 1054.47,
+        "user": "Konjic",
+        "userSteam": "76561199213664919",
+        "item": "kit",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "27:06.07",
+        "secs": 1626.07,
+        "user": "PIZ ≧◉◡◉≦",
+        "userSteam": "76561198090965362",
+        "item": "kit",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "30:47.60",
+        "secs": 1847.6,
+        "user": "Konjic",
+        "userSteam": "76561199213664919",
+        "item": "molotov"
+      },
+      {
+        "t": "31:42.43",
+        "secs": 1902.43,
+        "user": "Konjic",
+        "userSteam": "76561199213664919",
+        "item": "molotov"
+      },
+      {
+        "t": "31:48.50",
+        "secs": 1908.5,
+        "user": "Konjic",
+        "userSteam": "76561199213664919",
+        "item": "molotov"
+      },
+      {
+        "t": "32:16.97",
+        "secs": 1936.97,
+        "user": "Vanilla",
+        "userSteam": "76561199208744812",
+        "item": "pipebomb"
+      }
+    ],
+    "states": [
+      {
+        "t": "16:11.47",
+        "secs": 971.47,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      },
+      {
+        "t": "16:32.70",
+        "secs": 992.7,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "revive"
+      },
+      {
+        "t": "26:03.83",
+        "secs": 1563.83,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      },
+      {
+        "t": "26:19.33",
+        "secs": 1579.33,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "revive"
+      },
+      {
+        "t": "26:46.40",
+        "secs": 1606.4,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      },
+      {
+        "t": "26:58.90",
+        "secs": 1618.9,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "revive"
+      },
+      {
+        "t": "26:58.90",
+        "secs": 1618.9,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "thirdstrike"
+      },
+      {
+        "t": "27:06.07",
+        "secs": 1626.07,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "thirdstrike_clear"
+      },
+      {
+        "t": "29:27.40",
+        "secs": 1767.4,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "29:27.40",
+        "secs": 1767.4,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "hang"
+      },
+      {
+        "t": "29:35.83",
+        "secs": 1775.83,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "revive"
+      },
+      {
+        "t": "29:35.83",
+        "secs": 1775.83,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "hang_release"
+      },
+      {
+        "t": "29:38.83",
+        "secs": 1778.83,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "29:49.07",
+        "secs": 1789.07,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "revive"
+      },
+      {
+        "t": "30:34.37",
+        "secs": 1834.37,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "30:47.30",
+        "secs": 1847.3,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "revive"
+      },
+      {
+        "t": "31:17.37",
+        "secs": 1877.37,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      },
+      {
+        "t": "31:32.00",
+        "secs": 1892.0,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "revive"
+      },
+      {
+        "t": "31:48.60",
+        "secs": 1908.6,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      },
+      {
+        "t": "31:57.63",
+        "secs": 1917.63,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "32:04.13",
+        "secs": 1924.13,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "death"
+      },
+      {
+        "t": "32:12.90",
+        "secs": 1932.9,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "incap"
+      },
+      {
+        "t": "32:28.27",
+        "secs": 1948.27,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "event": "death"
+      },
+      {
+        "t": "32:36.50",
+        "secs": 1956.5,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "death"
+      },
+      {
+        "t": "32:47.20",
+        "secs": 1967.2,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "32:04.10",
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "weapon": "tank_claw",
+        "headshot": false
+      },
+      {
+        "t": "32:28.23",
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "weapon": "worldspawn",
+        "headshot": false
+      },
+      {
+        "t": "32:36.47",
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "weapon": "tank_claw",
+        "headshot": false
+      }
+    ],
+    "bots": [
+      {
+        "t": "32:33.77",
+        "ent": 14,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      },
+      {
+        "t": "32:38.77",
+        "ent": 6,
+        "owner": "",
+        "ownerSteam": "",
+        "takeover": false
+      }
+    ],
+    "control": [
+      {
+        "t": "09:10.73",
+        "secs": 550.733395805,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "09:10.93",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "14:43.53",
+        "secs": 883.533412445,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "jockey",
+        "end": "14:44.27",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "16:05.13",
+        "secs": 965.1334165249999,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "charger",
+        "end": "16:07.10",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "19:02.27",
+        "secs": 1142.266758715,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "smoker",
+        "end": "19:03.60",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "26:35.10",
+        "secs": 1595.1001146899998,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "26:35.13",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "27:09.90",
+        "secs": 1629.90011643,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "27:11.30"
+      },
+      {
+        "t": "27:38.13",
+        "secs": 1658.133451175,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "smoker",
+        "end": "27:39.73",
+        "rescuer": "76561198090965362"
+      },
+      {
+        "t": "29:37.90",
+        "secs": 1777.90012383,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "29:38.47"
+      },
+      {
+        "t": "29:39.40",
+        "secs": 1779.4001239049999,
+        "player": "PIZ ≧◉◡◉≦",
+        "steam": "76561198090965362",
+        "kind": "jockey",
+        "end": "29:41.93",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "30:37.97",
+        "secs": 1837.9667935,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "jockey",
+        "end": "30:41.43",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "30:47.90",
+        "secs": 1847.90012733,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "jockey",
+        "end": "30:49.90",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "31:41.43",
+        "secs": 1901.43346334,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "smoker",
+        "end": "31:43.77",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "32:46.20",
+        "secs": 1966.200133245,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "jockey",
+        "end": "32:47.20",
+        "rescuer": "76561199208744812"
+      }
+    ],
+    "damage": {
+      "76561198617985078": 947,
+      "76561199213664919": 1709,
+      "76561198090965362": 697,
+      "76561199208744812": 97
+    },
+    "revives": [
+      {
+        "t": "16:26.53",
+        "secs": 986.533417595,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "16:27.63",
+        "success": true
+      },
+      {
+        "t": "16:27.67",
+        "secs": 987.6667509849999,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "16:32.70",
+        "success": true
+      },
+      {
+        "t": "26:14.30",
+        "secs": 1574.30011365,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "26:19.33",
+        "success": true
+      },
+      {
+        "t": "26:53.80",
+        "secs": 1613.800115625,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "26:58.90",
+        "success": true
+      },
+      {
+        "t": "29:30.73",
+        "secs": 1770.7334568049998,
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "end": "29:35.83",
+        "success": true
+      },
+      {
+        "t": "29:44.00",
+        "secs": 1784.0001241349999,
+        "rescuer": "PIZ ≧◉◡◉≦",
+        "rescuerSteam": "76561198090965362",
+        "target": "Jade",
+        "targetSteam": "76561198617985078",
+        "end": "29:49.07",
+        "success": true
+      },
+      {
+        "t": "30:37.13",
+        "secs": 1837.1334601249998,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "end": "30:37.97",
+        "success": true
+      },
+      {
+        "t": "30:38.03",
+        "secs": 1838.03346017,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "end": "30:38.50",
+        "success": true
+      },
+      {
+        "t": "30:42.20",
+        "secs": 1842.2001270449998,
+        "rescuer": "Jade",
+        "rescuerSteam": "76561198617985078",
+        "target": "PIZ ≧◉◡◉≦",
+        "targetSteam": "76561198090965362",
+        "end": "30:47.30",
+        "success": true
+      },
+      {
+        "t": "31:26.90",
+        "secs": 1886.9001292799999,
+        "rescuer": "Vanilla",
+        "rescuerSteam": "76561199208744812",
+        "target": "Konjic",
+        "targetSteam": "76561199213664919",
+        "end": "31:32.00",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-30 16:20:33",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261230-162033-c13m4_cutthroatcreek/auto-20261230-162033-c13m4_cutthroatcreek.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261230-162033-c13m4_cutthroatcreek/auto-20261230-162033-c13m4_cutthroatcreek.dem.zip",
+  "id": 1131
+},
+{
+  "map": "c9m1_alleys",
+  "category": "full-team",
+  "bots": [],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "16:56.63",
+  "siMin": 12.511884,
+  "date": "2026-12-30",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Konjic",
+      "steam": "76561199213664919",
+      "si": 35,
+      "ci": 18,
+      "tank": 33,
+      "acc": 42.32,
+      "hs": 3.46,
+      "ffGiven": 0,
+      "ffTaken": 6,
+      "alive": "16:36.70",
+      "deaths": 1,
+      "tankDmg": 32783,
+      "hitPerMin": 44.74,
+      "kills": {
+        "hunter": 11,
+        "smoker": 24,
+        "boomer": 9,
+        "charger": 10,
+        "jockey": 11,
+        "spitter": 10,
+        "si": 75,
+        "common": 191,
+        "tank": 6,
+        "total": 272
+      }
+    },
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 15,
+      "ci": 13,
+      "tank": 32,
+      "acc": 45.48,
+      "hs": 3.53,
+      "ffGiven": 2,
+      "ffTaken": 2,
+      "alive": "16:56.63",
+      "deaths": 1,
+      "tankDmg": 31847,
+      "hitPerMin": 34.17,
+      "kills": {
+        "hunter": 5,
+        "smoker": 10,
+        "boomer": 2,
+        "charger": 6,
+        "jockey": 6,
+        "spitter": 3,
+        "si": 32,
+        "common": 140,
+        "tank": 7,
+        "total": 179
+      }
+    },
+    {
+      "name": "Vanilla",
+      "steam": "76561199208744812",
+      "si": 29,
+      "ci": 32,
+      "tank": 19,
+      "acc": 46.43,
+      "hs": 2.97,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "16:56.63",
+      "deaths": 0,
+      "tankDmg": 18460,
+      "hitPerMin": 55.3,
+      "kills": {
+        "hunter": 16,
+        "smoker": 6,
+        "boomer": 7,
+        "charger": 9,
+        "jockey": 13,
+        "spitter": 10,
+        "si": 61,
+        "common": 342,
+        "tank": 2,
+        "total": 405
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 21,
+      "ci": 37,
+      "tank": 16,
+      "acc": 39.08,
+      "hs": 2.71,
+      "ffGiven": 8,
+      "ffTaken": 2,
+      "alive": "16:56.63",
+      "deaths": 0,
+      "tankDmg": 15897,
+      "hitPerMin": 50.28,
+      "kills": {
+        "hunter": 14,
+        "smoker": 9,
+        "boomer": 3,
+        "charger": 9,
+        "jockey": 6,
+        "spitter": 3,
+        "si": 44,
+        "common": 387,
+        "tank": 8,
+        "total": 439
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      35,
+      15,
+      29,
+      21
+    ],
+    "ci": [
+      18,
+      13,
+      32,
+      37
+    ],
+    "tank": [
+      33,
+      32,
+      19,
+      16
+    ],
+    "acc": [
+      42.32,
+      45.48,
+      46.43,
+      39.08
+    ],
+    "hs": [
+      3.46,
+      3.53,
+      2.97,
+      2.71
+    ],
+    "ffGiven": [
+      0,
+      2,
+      0,
+      8
+    ],
+    "ffTaken": [
+      6,
+      2,
+      0,
+      2
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 21,
+      "smokers": 49,
+      "hunters": 46,
+      "jockeys": 36,
+      "chargers": 34,
+      "spitters": 26,
+      "totalSI": 212,
+      "siMin": 12.511884,
+      "tanks": 23,
+      "tankMin": 1.357421,
+      "commons": 1060,
+      "ciMin": 62.559425
+    },
+    "timeAlive": {
+      "full": "16:56.63",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 4,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "16:56.63",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "16:56.63",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "16:58.70",
+          "steam": "U:1:1512642947",
+          "name": "无云",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        },
+        {
+          "time": "16:58.70",
+          "steam": "U:1:1253119561",
+          "name": "与小猫为伴",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "与小猫为伴",
+      "steam": "76561199213385289",
+      "join": null,
+      "leave": null
+    },
+    {
+      "name": "无云",
+      "steam": "76561199472908675",
+      "join": null,
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "16:13.47",
+        "secs": 973.47,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "16:10.00",
+        "secs": 970.0,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "16:25.13",
+        "secs": 985.13,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "revive"
+      },
+      {
+        "t": "16:36.23",
+        "secs": 996.23,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      },
+      {
+        "t": "16:36.73",
+        "secs": 996.73,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "death"
+      },
+      {
+        "t": "16:53.23",
+        "secs": 1013.23,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "event": "incap"
+      },
+      {
+        "t": "16:55.43",
+        "secs": 1015.43,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      },
+      {
+        "t": "16:56.63",
+        "secs": 1016.63,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "16:36.70",
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "weapon": "trigger_hurt",
+        "headshot": false
+      },
+      {
+        "t": "16:57.10",
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "weapon": "trigger_hurt",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:07.80",
+        "secs": 7.800016225000101,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "charger",
+        "end": "00:08.20",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "05:45.07",
+        "secs": 345.0666997550001,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "hunter",
+        "end": "05:45.90",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "09:02.57",
+        "secs": 542.5667096300001,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "hunter",
+        "end": "09:03.03",
+        "rescuer": "76561199213664919"
+      },
+      {
+        "t": "11:34.23",
+        "secs": 694.23338388,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "11:34.67",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "12:10.77",
+        "secs": 730.7667190400001,
+        "player": "Vanilla",
+        "steam": "76561199208744812",
+        "kind": "smoker",
+        "end": "12:12.30",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "13:59.77",
+        "secs": 839.7667244900001,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "hunter",
+        "end": "14:00.87",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "16:04.20",
+        "secs": 964.2000640450001,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "hunter",
+        "end": "16:09.13",
+        "rescuer": "76561199208744812"
+      },
+      {
+        "t": "16:24.07",
+        "secs": 984.066731705,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "16:25.90",
+        "rescuer": "76561199502452029"
+      }
+    ],
+    "damage": {
+      "76561199208744812": 413,
+      "76561198617985078": 90,
+      "76561199502452029": 65,
+      "76561199213664919": 369
+    },
+    "revives": [
+      {
+        "t": "16:20.13",
+        "secs": 980.133398175,
+        "rescuer": "Konjic",
+        "rescuerSteam": "76561199213664919",
+        "target": "Vanilla",
+        "targetSteam": "76561199208744812",
+        "end": "16:25.13",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-30 17:11:00",
+  "id": 1132
 }
 ];
 
