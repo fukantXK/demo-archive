@@ -483355,6 +483355,1282 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261231-114749-c1m4_atrium/auto-20261231-114749-c1m4_atrium.dem.zip",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261231-114749-c1m4_atrium/auto-20261231-114749-c1m4_atrium.dem.zip",
   "id": 1189
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:07.00",
+  "siMin": 1.791044,
+  "date": "2026-12-31",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 72.92,
+      "hs": 6.25,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:07.00",
+      "deaths": 0,
+      "tankDmg": 573,
+      "hitPerMin": 31.34,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 2,
+        "common": 30,
+        "tank": 0,
+        "total": 32
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      72.92
+    ],
+    "hs": [
+      6.25
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 2,
+      "siMin": 1.791044,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 30,
+      "ciMin": 26.865671
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:07.00"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561199502452029": 1
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-31 13:32:51",
+  "id": 1190
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "04:11.33",
+  "siMin": 2.625967,
+  "date": "2026-12-31",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 60.67,
+      "hs": 6.67,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:11.33",
+      "deaths": 1,
+      "tankDmg": 810,
+      "hitPerMin": 21.72,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 0,
+        "charger": 2,
+        "jockey": 2,
+        "spitter": 3,
+        "si": 11,
+        "common": 60,
+        "tank": 0,
+        "total": 71
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      60.67
+    ],
+    "hs": [
+      6.67
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 2,
+      "chargers": 2,
+      "spitters": 3,
+      "totalSI": 11,
+      "siMin": 2.625967,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 60,
+      "ciMin": 14.323458
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:11.33"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:18.97",
+          "steam": "U:1:1113851499",
+          "name": "梦墨子虚",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "join": null,
+      "leave": "0:18.97"
+    }
+  ],
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "04:10.94",
+        "secs": 250.94,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "04:10.90",
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "weapon": "worldspawn",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:36.10",
+        "secs": 216.1026049049987,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "03:36.34",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "03:48.50",
+        "secs": 228.50260552499873,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "hunter",
+        "end": "03:49.24"
+      }
+    ],
+    "damage": {
+      "76561199502452029": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-31 13:34:21",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261231-133421-c1m4_atrium/auto-20261231-133421-c1m4_atrium.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261231-133421-c1m4_atrium/auto-20261231-133421-c1m4_atrium.dem.zip",
+  "id": 1191
+},
+{
+  "map": "c3m1_plankcountry",
+  "category": "full-team",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:42.13",
+  "siMin": 4.440789,
+  "date": "2026-12-31",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "si": 42,
+      "ci": 25,
+      "tank": 26,
+      "acc": 42.01,
+      "hs": 2.21,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:42.13",
+      "deaths": 1,
+      "tankDmg": 2028,
+      "hitPerMin": 63.28,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 2,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 2,
+        "si": 5,
+        "common": 32,
+        "tank": 0,
+        "total": 37
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 8,
+      "ci": 19,
+      "tank": 18,
+      "acc": 63.39,
+      "hs": 13.39,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1416,
+      "hitPerMin": 26.27,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 1,
+        "common": 24,
+        "tank": 0,
+        "total": 25
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 25,
+      "ci": 28,
+      "tank": 22,
+      "acc": 72.73,
+      "hs": 18.18,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1723,
+      "hitPerMin": 23.68,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 3,
+        "common": 36,
+        "tank": 0,
+        "total": 39
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 25,
+      "ci": 29,
+      "tank": 34,
+      "acc": 40.0,
+      "hs": 2.5,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 2691,
+      "hitPerMin": 65.13,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 3,
+        "common": 37,
+        "tank": 0,
+        "total": 40
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      42,
+      8,
+      25,
+      25
+    ],
+    "ci": [
+      25,
+      19,
+      28,
+      29
+    ],
+    "tank": [
+      26,
+      18,
+      22,
+      34
+    ],
+    "acc": [
+      42.01,
+      63.39,
+      72.73,
+      40.0
+    ],
+    "hs": [
+      2.21,
+      13.39,
+      18.18,
+      2.5
+    ],
+    "ffGiven": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 2,
+      "smokers": 3,
+      "hunters": 0,
+      "jockeys": 3,
+      "chargers": 1,
+      "spitters": 3,
+      "totalSI": 12,
+      "siMin": 4.440789,
+      "tanks": 1,
+      "tankMin": 0.370065,
+      "commons": 129,
+      "ciMin": 47.738483
+    },
+    "timeAlive": {
+      "full": "02:42.13",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:48.50",
+        "secs": 108.5,
+        "user": "梦墨子虚",
+        "userSteam": "76561199074117227",
+        "item": "kit",
+        "target": "梦墨子虚",
+        "targetSteam": "76561199074117227",
+        "prop": "m_iHealth",
+        "before": 39.0,
+        "after": 87.0
+      }
+    ],
+    "states": [
+      {
+        "t": "01:13.57",
+        "secs": 73.57,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "incap"
+      },
+      {
+        "t": "01:13.57",
+        "secs": 73.57,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "hang"
+      },
+      {
+        "t": "01:19.97",
+        "secs": 79.97,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "revive"
+      },
+      {
+        "t": "01:19.97",
+        "secs": 79.97,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "hang_release"
+      },
+      {
+        "t": "02:24.67",
+        "secs": 144.67,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "incap"
+      },
+      {
+        "t": "02:42.60",
+        "secs": 162.6,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "death"
+      }
+    ],
+    "deaths": [
+      {
+        "t": "02:42.57",
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "weapon": "infected",
+        "headshot": false
+      }
+    ],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:08.57",
+        "secs": 68.566678655,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "jockey",
+        "end": "01:13.57"
+      },
+      {
+        "t": "02:31.80",
+        "secs": 151.80001615,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "hunter",
+        "end": "02:32.83"
+      }
+    ],
+    "damage": {
+      "76561199074117227": 703
+    },
+    "revives": [
+      {
+        "t": "01:15.03",
+        "secs": 75.033345645,
+        "rescuer": "Ellis",
+        "rescuerSteam": "",
+        "target": "梦墨子虚",
+        "targetSteam": "76561199074117227",
+        "end": "01:19.97",
+        "success": true
+      }
+    ]
+  },
+  "recorded": "2026-12-31 13:38:04",
+  "id": 1192
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "03:41.50",
+  "siMin": 3.792325,
+  "date": "2026-12-31",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 50.34,
+      "hs": 7.59,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:41.50",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 19.77,
+      "kills": {
+        "hunter": 2,
+        "smoker": 2,
+        "boomer": 3,
+        "charger": 2,
+        "jockey": 1,
+        "spitter": 4,
+        "si": 14,
+        "common": 52,
+        "tank": 0,
+        "total": 66
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      50.34
+    ],
+    "hs": [
+      7.59
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 1,
+      "chargers": 2,
+      "spitters": 4,
+      "totalSI": 14,
+      "siMin": 3.792325,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 52,
+      "ciMin": 14.085779
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:41.50"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:36.43",
+        "secs": 216.43333307999853,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "03:43.53"
+      }
+    ],
+    "damage": {
+      "76561199502452029": 45
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-31 13:39:24",
+  "id": 1193
+},
+{
+  "map": "c3m1_plankcountry",
+  "category": "full-team",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "04:17.70",
+  "siMin": 4.190919,
+  "date": "2026-12-31",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "si": 44,
+      "ci": 35,
+      "tank": 42,
+      "acc": 45.16,
+      "hs": 2.15,
+      "ffGiven": 8,
+      "ffTaken": 0,
+      "alive": "04:17.70",
+      "deaths": 0,
+      "tankDmg": 4986,
+      "hitPerMin": 48.89,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 4,
+        "spitter": 3,
+        "si": 8,
+        "common": 92,
+        "tank": 1,
+        "total": 101
+      }
+    },
+    {
+      "name": "Ellis",
+      "steam": "",
+      "si": 39,
+      "ci": 19,
+      "tank": 17,
+      "acc": 52.36,
+      "hs": 14.66,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1995,
+      "hitPerMin": 23.28,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 2,
+        "charger": 1,
+        "jockey": 1,
+        "spitter": 1,
+        "si": 7,
+        "common": 49,
+        "tank": 0,
+        "total": 56
+      }
+    },
+    {
+      "name": "Coach",
+      "steam": "",
+      "si": 6,
+      "ci": 28,
+      "tank": 7,
+      "acc": 73.17,
+      "hs": 9.76,
+      "ffGiven": 0,
+      "ffTaken": 8,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 828,
+      "hitPerMin": 27.94,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 1,
+        "spitter": 0,
+        "si": 1,
+        "common": 72,
+        "tank": 0,
+        "total": 73
+      }
+    },
+    {
+      "name": "Rochelle",
+      "steam": "",
+      "si": 11,
+      "ci": 18,
+      "tank": 35,
+      "acc": 43.06,
+      "hs": 3.93,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 4152,
+      "hitPerMin": 48.43,
+      "bot": true,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 2,
+        "common": 48,
+        "tank": 0,
+        "total": 50
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      44,
+      39,
+      6,
+      11
+    ],
+    "ci": [
+      35,
+      19,
+      28,
+      18
+    ],
+    "tank": [
+      42,
+      17,
+      7,
+      35
+    ],
+    "acc": [
+      45.16,
+      52.36,
+      73.17,
+      43.06
+    ],
+    "hs": [
+      2.15,
+      14.66,
+      9.76,
+      3.93
+    ],
+    "ffGiven": [
+      8,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      8,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 2,
+      "hunters": 2,
+      "jockeys": 6,
+      "chargers": 1,
+      "spitters": 4,
+      "totalSI": 18,
+      "siMin": 4.190919,
+      "tanks": 2,
+      "tankMin": 0.465657,
+      "commons": 261,
+      "ciMin": 60.768333
+    },
+    "timeAlive": {
+      "full": "04:17.70",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:19.07",
+        "secs": 139.07,
+        "user": "梦墨子虚",
+        "userSteam": "76561199074117227",
+        "item": "molotov"
+      },
+      {
+        "t": "02:24.63",
+        "secs": 144.63,
+        "user": "梦墨子虚",
+        "userSteam": "76561199074117227",
+        "item": "pill"
+      },
+      {
+        "t": "04:03.53",
+        "secs": 243.53,
+        "user": "梦墨子虚",
+        "userSteam": "76561199074117227",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "04:17.50",
+        "secs": 257.5,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "04:09.00",
+        "secs": 248.999999565,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "jockey",
+        "end": "04:17.50"
+      }
+    ],
+    "damage": {
+      "76561199074117227": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-31 13:41:54",
+  "id": 1194
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "01:38.56",
+  "siMin": 1.82618,
+  "date": "2026-12-31",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 61.97,
+      "hs": 2.82,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:38.56",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 26.78,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 3,
+        "common": 49,
+        "tank": 0,
+        "total": 52
+      },
+      "left": "1:42.30"
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      61.97
+    ],
+    "hs": [
+      2.82
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 3,
+      "siMin": 1.82618,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 49,
+      "ciMin": 29.827608
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:38.56"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:42.30",
+          "steam": "U:1:1542186301",
+          "name": "Xexon",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        }
+      ]
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:34.53",
+        "secs": 94.53307646499928,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "hunter",
+        "end": "01:40.60"
+      }
+    ],
+    "damage": {
+      "76561199502452029": 56
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-31 13:43:15",
+  "id": 1195
 }
 ];
 
