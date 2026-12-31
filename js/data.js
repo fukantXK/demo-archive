@@ -492676,6 +492676,144 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261231-212841-c5m3_cemetery/auto-20261231-212841-c5m3_cemetery.dem.zip",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261231-212841-c5m3_cemetery/auto-20261231-212841-c5m3_cemetery.dem.zip",
   "id": 1231
+},
+{
+  "map": "c5m3_cemetery",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Coach",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Singapore 2",
+  "time": "00:42.90",
+  "siMin": 1.398601,
+  "date": "2026-12-31",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "RAY",
+      "steam": "76561199489185788",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 86.96,
+      "hs": 26.09,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:42.90",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 27.97,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 8,
+        "tank": 0,
+        "total": 9
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      86.96
+    ],
+    "hs": [
+      26.09
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 1,
+      "siMin": 1.398601,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 8,
+      "ciMin": 11.188809
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:42.90"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:37.37",
+        "secs": 37.36667139,
+        "player": "RAY",
+        "steam": "76561199489185788",
+        "kind": "hunter",
+        "end": "00:44.93"
+      }
+    ],
+    "damage": {
+      "76561199489185788": 61
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-31 22:26:31",
+  "id": 1232
 }
 ];
 
