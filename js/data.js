@@ -489055,6 +489055,152 @@ const DEMOS = [
   "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261231-141616-c1m4_atrium/auto-20261231-141616-c1m4_atrium.dem.zip",
   "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20261231-141616-c1m4_atrium/auto-20261231-141616-c1m4_atrium.dem.zip",
   "id": 1213
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Ellis",
+    "Rochelle",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "02:42.93",
+  "siMin": 3.314238,
+  "date": "2026-12-31",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Konjic",
+      "steam": "76561199213664919",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 48.66,
+      "hs": 5.35,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:42.93",
+      "deaths": 0,
+      "tankDmg": 1350,
+      "hitPerMin": 33.51,
+      "kills": {
+        "hunter": 1,
+        "smoker": 1,
+        "boomer": 1,
+        "charger": 2,
+        "jockey": 3,
+        "spitter": 1,
+        "si": 9,
+        "common": 61,
+        "tank": 0,
+        "total": 70
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      48.66
+    ],
+    "hs": [
+      5.35
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 1,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 1,
+      "jockeys": 3,
+      "chargers": 2,
+      "spitters": 1,
+      "totalSI": 9,
+      "siMin": 3.314238,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 61,
+      "ciMin": 22.463172
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:42.93"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "02:26.97",
+        "secs": 146.97,
+        "user": "Konjic",
+        "userSteam": "76561199213664919",
+        "item": "pill"
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:37.40",
+        "secs": 157.40001639000005,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "kind": "smoker",
+        "end": "02:44.97"
+      }
+    ],
+    "damage": {
+      "76561199213664919": 99
+    },
+    "revives": []
+  },
+  "recorded": "2026-12-31 16:19:23",
+  "id": 1214
 }
 ];
 
