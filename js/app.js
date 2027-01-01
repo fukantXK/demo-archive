@@ -160,6 +160,34 @@ function playerLinks(players) {
     .join(", ");
 }
 
+// SteamID 各种格式 -> SteamID64（支持 64 位、U:1:xxx、STEAM_x:y:z、个人资料 /profiles/ 链接）
+const STEAM64_BASE = 76561197960265728n;
+function steamIdToSteam64(input) {
+  const s = String(input || "").trim();
+  if (!s) return "";
+  let m = s.match(/steamcommunity\.com\/profiles\/(\d{6,20})/i);
+  if (m) return m[1];
+  if (/^\d{6,20}$/.test(s)) return s;
+  m = s.match(/^\[?U:1:(\d+)\]?$/i);
+  if (m) return (STEAM64_BASE + BigInt(m[1])).toString();
+  m = s.match(/^STEAM_[0-5]:([01]):(\d+)$/i);
+  if (m) return (STEAM64_BASE + BigInt(Number(m[2]) * 2 + Number(m[1]))).toString();
+  return "";
+}
+function playerMatchesQuery(p, q) {
+  const raw = String(q || "").trim();
+  if (!raw) return true;
+  const low = raw.toLowerCase();
+  if (low === "bot" && p.bot) return true;
+  if (String(p.name || "").toLowerCase().includes(low)) return true;
+  const sid = steamIdToSteam64(raw);
+  if (sid && p.steam) {
+    if (p.steam === sid) return true;
+    if (/^\d{6,20}$/.test(raw) && p.steam.startsWith(sid)) return true;
+  }
+  return false;
+}
+
 /* ===================== 主题 ===================== */
 function initTheme() {
   const saved = localStorage.getItem("da-theme");
@@ -282,8 +310,7 @@ function filteredDemos() {
   if (archiveState.category) list = list.filter((d) => d.category === archiveState.category);
   if (archiveState.hasDownload) list = list.filter((d) => !!d.demoUrl);
   if (archiveState.player) {
-    const q = archiveState.player.toLowerCase();
-    list = list.filter((d) => d.players.some((p) => p.name.toLowerCase().includes(q)));
+    list = list.filter((d) => (d.players || []).some((p) => playerMatchesQuery(p, archiveState.player)));
   }
   if (archiveState.min !== "") {
     const min = parseFloat(archiveState.min) * 60;
@@ -1769,18 +1796,11 @@ function displayPlayerName(v) {
   return s;
 }
 
-// 支持：Steam 昵称（模糊）、SteamID64（完整或前缀）、Steam 个人资料链接
+// 支持：Steam 昵称（模糊）、SteamID64/U:1/STEAM_ 格式、Steam 个人资料链接
 function searchPlayers(q) {
   const query = String(q || "").trim();
   if (!query) return [];
-  const url = query.match(/steamcommunity\.com\/profiles\/(\d{6,20})/i);
-  if (url) return playerIndex().filter((p) => p.steam === url[1]);
-  if (/^\d{6,20}$/.test(query)) {
-    const exact = playerIndex().filter((p) => p.steam === query);
-    return exact.length ? exact : playerIndex().filter((p) => p.steam.startsWith(query));
-  }
-  const low = query.toLowerCase();
-  return playerIndex().filter((p) => (p.name || "").toLowerCase().includes(low));
+  return playerIndex().filter((p) => playerMatchesQuery(p, query));
 }
 
 function bindQueryRows(box) {
