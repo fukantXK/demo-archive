@@ -40611,7 +40611,7 @@ const DEMOS = [
       "deaths": 0
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 25,
       "ci": 56,
@@ -40745,7 +40745,7 @@ const DEMOS = [
       "deaths": 0
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 65,
       "ci": 45,
@@ -40879,7 +40879,7 @@ const DEMOS = [
       "deaths": 0
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 47,
       "ci": 54,
@@ -41016,7 +41016,7 @@ const DEMOS = [
       "deaths": 0
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 48,
       "ci": 50,
@@ -41164,7 +41164,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 47,
       "ci": 66,
@@ -41557,13 +41557,13 @@ const DEMOS = [
         {
           "time": "0:00.00",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join"
         },
         {
           "time": "0:00.00",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch"
         }
       ]
@@ -41573,7 +41573,7 @@ const DEMOS = [
   "recorded": "2026-12-08 15:04:55",
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "0:00.00",
       "leave": null
@@ -46904,7 +46904,7 @@ const DEMOS = [
         {
           "time": "25:43.47",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join"
         },
         {
@@ -46916,7 +46916,7 @@ const DEMOS = [
         {
           "time": "26:31.60",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave"
         },
         {
@@ -47368,7 +47368,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "25:43.47",
       "leave": "26:31.60"
@@ -81625,7 +81625,7 @@ const DEMOS = [
         {
           "time": "141:52.10",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -81633,7 +81633,7 @@ const DEMOS = [
         {
           "time": "143:02.63",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -82987,7 +82987,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "141:52.10",
       "leave": "143:02.63"
@@ -90344,7 +90344,7 @@ const DEMOS = [
         {
           "time": "10:10.20",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -90352,7 +90352,7 @@ const DEMOS = [
         {
           "time": "19:29.47",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -91198,7 +91198,7 @@ const DEMOS = [
   "id": 388,
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "10:10.20",
       "leave": "19:29.47"
@@ -98390,7 +98390,7 @@ const DEMOS = [
         {
           "time": "11:27.00",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -98398,7 +98398,7 @@ const DEMOS = [
         {
           "time": "11:27.00",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -98915,7 +98915,7 @@ const DEMOS = [
   "id": 277,
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "11:27.00",
       "leave": null
@@ -99189,7 +99189,7 @@ const DEMOS = [
         {
           "time": "8:10.20",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 2
@@ -99197,7 +99197,7 @@ const DEMOS = [
         {
           "time": "9:56.27",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -99205,7 +99205,7 @@ const DEMOS = [
         {
           "time": "9:57.73",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -99253,7 +99253,7 @@ const DEMOS = [
       {
         "t": "09:57.77",
         "secs": 597.77,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "respawn"
       },
@@ -99281,14 +99281,14 @@ const DEMOS = [
       {
         "t": "14:27.83",
         "secs": 867.83,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
       {
         "t": "14:38.30",
         "secs": 878.3,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "death"
       },
@@ -99324,7 +99324,7 @@ const DEMOS = [
     "deaths": [
       {
         "t": "14:38.27",
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "weapon": "infected",
         "headshot": false
@@ -99355,7 +99355,7 @@ const DEMOS = [
       {
         "t": "09:56.30",
         "ent": 5,
-        "owner": "ff victim",
+        "owner": "Jade",
         "ownerSteam": "76561198617985078",
         "takeover": true
       },
@@ -99380,7 +99380,7 @@ const DEMOS = [
       {
         "t": "06:52.00",
         "secs": 412.000007895,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "smoker",
         "end": "07:01.20",
@@ -99398,7 +99398,7 @@ const DEMOS = [
       {
         "t": "07:04.03",
         "secs": 424.03334183,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "smoker",
         "end": "07:05.77",
@@ -99434,7 +99434,7 @@ const DEMOS = [
       {
         "t": "12:48.93",
         "secs": 768.933359075,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "smoker",
         "end": "12:50.83",
@@ -99470,7 +99470,7 @@ const DEMOS = [
       {
         "t": "14:17.57",
         "secs": 857.56669684,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "smoker",
         "end": "14:17.67",
@@ -99529,7 +99529,7 @@ const DEMOS = [
       {
         "t": "13:48.80",
         "secs": 828.800028735,
-        "rescuer": "ff victim",
+        "rescuer": "Jade",
         "rescuerSteam": "76561198617985078",
         "target": "y星程",
         "targetSteam": "76561199822355417",
@@ -116150,7 +116150,7 @@ const DEMOS = [
         {
           "time": "38:37.83",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -116190,7 +116190,7 @@ const DEMOS = [
         {
           "time": "38:39.93",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -116922,7 +116922,7 @@ const DEMOS = [
       "leave": "37:32.60"
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -122565,7 +122565,7 @@ const DEMOS = [
         {
           "time": "3:12.50",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -122573,7 +122573,7 @@ const DEMOS = [
         {
           "time": "3:14.53",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -122707,7 +122707,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -122846,7 +122846,7 @@ const DEMOS = [
         {
           "time": "1:46.03",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -122854,7 +122854,7 @@ const DEMOS = [
         {
           "time": "1:48.03",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -122913,7 +122913,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -123213,7 +123213,7 @@ const DEMOS = [
         {
           "time": "2:48.47",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -123221,7 +123221,7 @@ const DEMOS = [
         {
           "time": "2:48.47",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -123229,7 +123229,7 @@ const DEMOS = [
         {
           "time": "3:13.50",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 2
@@ -123253,7 +123253,7 @@ const DEMOS = [
         {
           "time": "3:42.60",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -123261,7 +123261,7 @@ const DEMOS = [
         {
           "time": "3:44.67",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -123351,7 +123351,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "2:48.47",
       "leave": null
@@ -140999,7 +140999,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "eeee",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 90,
       "ci": 54,
@@ -141188,7 +141188,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "eeee",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 36,
       "ci": 14,
@@ -141449,7 +141449,7 @@ const DEMOS = [
       {
         "t": "18:18.30",
         "secs": 1098.3,
-        "user": "eeee",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pill"
       },
@@ -141486,7 +141486,7 @@ const DEMOS = [
       {
         "t": "18:37.40",
         "secs": 1117.4,
-        "player": "eeee",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       }
@@ -141497,7 +141497,7 @@ const DEMOS = [
       {
         "t": "01:11.93",
         "secs": 71.93344770000013,
-        "player": "eeee",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "hunter",
         "end": "01:14.33",
@@ -141515,7 +141515,7 @@ const DEMOS = [
       {
         "t": "06:25.13",
         "secs": 385.1334633600001,
-        "player": "eeee",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "jockey",
         "end": "06:28.00",
@@ -141596,7 +141596,7 @@ const DEMOS = [
       {
         "t": "17:49.90",
         "secs": 1069.900164265,
-        "player": "eeee",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "smoker",
         "end": "17:50.83",
@@ -141605,7 +141605,7 @@ const DEMOS = [
       {
         "t": "18:04.47",
         "secs": 1084.46683166,
-        "player": "eeee",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "jockey",
         "end": "18:05.67",
@@ -141682,7 +141682,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "eeee",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 26,
       "ci": 10,
@@ -141926,7 +141926,7 @@ const DEMOS = [
       {
         "t": "14:23.27",
         "secs": 863.27,
-        "user": "eeee",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pill"
       },
@@ -141940,7 +141940,7 @@ const DEMOS = [
       {
         "t": "14:34.10",
         "secs": 874.1,
-        "user": "eeee",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pipebomb"
       },
@@ -141970,7 +141970,7 @@ const DEMOS = [
       {
         "t": "14:35.43",
         "secs": 875.43,
-        "player": "eeee",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
@@ -141991,7 +141991,7 @@ const DEMOS = [
       {
         "t": "15:20.93",
         "secs": 920.93,
-        "player": "eeee",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "death"
       },
@@ -142020,7 +142020,7 @@ const DEMOS = [
       },
       {
         "t": "15:20.90",
-        "player": "eeee",
+        "player": "Jade",
         "steam": "76561198617985078",
         "weapon": "worldspawn",
         "headshot": false
@@ -142049,7 +142049,7 @@ const DEMOS = [
       {
         "t": "07:48.00",
         "secs": 468.000093465,
-        "player": "eeee",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "smoker",
         "end": "07:48.03",
@@ -142123,7 +142123,7 @@ const DEMOS = [
         "secs": 911.03344895,
         "rescuer": "21 SKAVAGE",
         "rescuerSteam": "76561198113264042",
-        "target": "eeee",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "end": "15:15.83",
         "success": false
@@ -158091,7 +158091,7 @@ const DEMOS = [
         {
           "time": "15:46.37",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -158099,7 +158099,7 @@ const DEMOS = [
         {
           "time": "15:48.43",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -158185,7 +158185,7 @@ const DEMOS = [
   "id": 441,
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -169741,7 +169741,7 @@ const DEMOS = [
         {
           "time": "1:16.50",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -170615,7 +170615,7 @@ const DEMOS = [
         {
           "time": "0:36.53",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 2
@@ -170623,7 +170623,7 @@ const DEMOS = [
         {
           "time": "1:11.83",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -170631,7 +170631,7 @@ const DEMOS = [
         {
           "time": "1:13.90",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -170680,7 +170680,7 @@ const DEMOS = [
       {
         "t": "16:06.57",
         "secs": 966.57,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pipebomb"
       },
@@ -170694,7 +170694,7 @@ const DEMOS = [
       {
         "t": "18:57.23",
         "secs": 1137.23,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pill"
       },
@@ -170739,10 +170739,10 @@ const DEMOS = [
       {
         "t": "20:08.33",
         "secs": 1208.33,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "kit",
-        "target": "ff victim",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "prop": "m_iHealth",
         "before": 12.0,
@@ -170765,10 +170765,10 @@ const DEMOS = [
       {
         "t": "21:18.07",
         "secs": 1278.07,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pill",
-        "target": "ff victim",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "prop": "m_healthBuffer",
         "before": 29.912025,
@@ -170789,7 +170789,7 @@ const DEMOS = [
       {
         "t": "21:37.73",
         "secs": 1297.73,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "molotov"
       },
@@ -170808,14 +170808,14 @@ const DEMOS = [
       {
         "t": "22:06.60",
         "secs": 1326.6,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "bile"
       },
       {
         "t": "22:16.87",
         "secs": 1336.87,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "kit",
         "target": "Xexon",
@@ -170827,17 +170827,17 @@ const DEMOS = [
       {
         "t": "22:50.70",
         "secs": 1370.7,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "molotov"
       },
       {
         "t": "23:37.77",
         "secs": 1417.77,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "adrenaline",
-        "target": "ff victim",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "prop": "m_healthBuffer",
         "before": 38.709675,
@@ -170846,10 +170846,10 @@ const DEMOS = [
       {
         "t": "23:43.07",
         "secs": 1423.07,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pill",
-        "target": "ff victim",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "prop": "m_healthBuffer",
         "before": 38.709675,
@@ -170858,17 +170858,17 @@ const DEMOS = [
       {
         "t": "24:12.67",
         "secs": 1452.67,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "molotov"
       },
       {
         "t": "24:14.50",
         "secs": 1454.5,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pill",
-        "target": "ff victim",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "prop": "m_healthBuffer",
         "before": 45.5523,
@@ -170877,7 +170877,7 @@ const DEMOS = [
       {
         "t": "24:42.97",
         "secs": 1482.97,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "pipebomb"
       },
@@ -170891,10 +170891,10 @@ const DEMOS = [
       {
         "t": "25:05.23",
         "secs": 1505.23,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "adrenaline",
-        "target": "ff victim",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "prop": "m_healthBuffer",
         "before": 37.341152,
@@ -170933,14 +170933,14 @@ const DEMOS = [
       {
         "t": "21:01.17",
         "secs": 1261.17,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
       {
         "t": "21:12.00",
         "secs": 1272.0,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "revive"
       },
@@ -171052,7 +171052,7 @@ const DEMOS = [
       {
         "t": "25:17.17",
         "secs": 1517.17,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
@@ -171098,7 +171098,7 @@ const DEMOS = [
       {
         "t": "01:11.87",
         "ent": 7,
-        "owner": "ff victim",
+        "owner": "Jade",
         "ownerSteam": "76561198617985078",
         "takeover": true
       },
@@ -171176,7 +171176,7 @@ const DEMOS = [
       {
         "t": "11:17.03",
         "secs": 677.0333907550001,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "jockey",
         "end": "11:17.87",
@@ -171194,7 +171194,7 @@ const DEMOS = [
       {
         "t": "14:29.00",
         "secs": 869.0000670200002,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "hunter",
         "end": "14:30.17",
@@ -171238,7 +171238,7 @@ const DEMOS = [
       {
         "t": "18:47.40",
         "secs": 1127.40007994,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "charger",
         "end": "18:48.53"
@@ -171246,7 +171246,7 @@ const DEMOS = [
       {
         "t": "18:49.30",
         "secs": 1129.300080035,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "charger",
         "end": "18:52.37",
@@ -171255,7 +171255,7 @@ const DEMOS = [
       {
         "t": "18:54.73",
         "secs": 1134.7334136400002,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "smoker",
         "end": "18:55.27",
@@ -171343,7 +171343,7 @@ const DEMOS = [
       {
         "t": "25:13.33",
         "secs": 1513.3334325700002,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "charger",
         "end": "25:13.47",
@@ -171393,7 +171393,7 @@ const DEMOS = [
         "secs": 1267.00008692,
         "rescuer": "Xexon",
         "rescuerSteam": "76561199502452029",
-        "target": "ff victim",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "end": "21:12.00",
         "success": true
@@ -172816,7 +172816,7 @@ const DEMOS = [
         {
           "time": "2:22.73",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 2
@@ -172824,7 +172824,7 @@ const DEMOS = [
         {
           "time": "2:23.93",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -172926,14 +172926,14 @@ const DEMOS = [
       {
         "t": "02:22.77",
         "secs": 142.77,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "death"
       },
       {
         "t": "02:23.97",
         "secs": 143.97,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "respawn"
       },
@@ -172968,28 +172968,28 @@ const DEMOS = [
       {
         "t": "26:51.77",
         "secs": 1611.77,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
       {
         "t": "27:10.57",
         "secs": 1630.57,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "death"
       },
       {
         "t": "27:59.63",
         "secs": 1679.63,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "respawn"
       },
       {
         "t": "28:10.27",
         "secs": 1690.27,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
@@ -173018,7 +173018,7 @@ const DEMOS = [
       },
       {
         "t": "27:10.53",
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "weapon": "infected",
         "headshot": false
@@ -173055,7 +173055,7 @@ const DEMOS = [
       {
         "t": "06:29.50",
         "secs": 389.50000041500016,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "smoker",
         "end": "06:29.87",
@@ -173082,7 +173082,7 @@ const DEMOS = [
       {
         "t": "23:36.80",
         "secs": 1416.80005178,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "smoker",
         "end": "23:36.97",
@@ -173143,7 +173143,7 @@ const DEMOS = [
       {
         "t": "28:02.80",
         "secs": 1682.8000650800002,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "charger",
         "end": "28:03.13",
@@ -173152,7 +173152,7 @@ const DEMOS = [
       {
         "t": "28:03.90",
         "secs": 1683.9000651350002,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "kind": "charger",
         "end": "28:05.77",
@@ -178762,7 +178762,7 @@ const DEMOS = [
         {
           "time": "0:39.57",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -178906,7 +178906,7 @@ const DEMOS = [
         {
           "time": "105:11.43",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -178970,7 +178970,7 @@ const DEMOS = [
         {
           "time": "110:32.90",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -179010,7 +179010,7 @@ const DEMOS = [
         {
           "time": "110:35.00",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -179656,7 +179656,7 @@ const DEMOS = [
   "id": 549,
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "105:11.43",
       "leave": null
@@ -194918,7 +194918,7 @@ const DEMOS = [
         {
           "time": "28:12.33",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -194926,7 +194926,7 @@ const DEMOS = [
         {
           "time": "28:12.33",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -194934,7 +194934,7 @@ const DEMOS = [
         {
           "time": "28:20.40",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 2
@@ -194950,7 +194950,7 @@ const DEMOS = [
         {
           "time": "31:39.47",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -194958,7 +194958,7 @@ const DEMOS = [
         {
           "time": "31:41.53",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -195264,7 +195264,7 @@ const DEMOS = [
   "id": 574,
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "28:12.33",
       "leave": null
@@ -202477,7 +202477,7 @@ const DEMOS = [
         {
           "time": "3:33.77",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -202485,7 +202485,7 @@ const DEMOS = [
         {
           "time": "3:33.77",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -207090,7 +207090,7 @@ const DEMOS = [
         {
           "time": "1:11.67",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -207106,7 +207106,7 @@ const DEMOS = [
         {
           "time": "25:51.57",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -207865,7 +207865,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "1:11.67",
       "leave": "25:51.57"
@@ -222910,7 +222910,7 @@ const DEMOS = [
         {
           "time": "2:53.30",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -222918,7 +222918,7 @@ const DEMOS = [
         {
           "time": "2:53.30",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -222926,7 +222926,7 @@ const DEMOS = [
         {
           "time": "3:41.60",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 2
@@ -222942,7 +222942,7 @@ const DEMOS = [
         {
           "time": "4:47.03",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -222950,7 +222950,7 @@ const DEMOS = [
         {
           "time": "4:49.07",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -222968,7 +222968,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "2:53.30",
       "leave": null
@@ -223165,7 +223165,7 @@ const DEMOS = [
         {
           "time": "1:13.53",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -223181,7 +223181,7 @@ const DEMOS = [
         {
           "time": "1:15.53",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -223197,7 +223197,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -223358,7 +223358,7 @@ const DEMOS = [
         {
           "time": "5:19.53",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -223366,7 +223366,7 @@ const DEMOS = [
         {
           "time": "5:21.60",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -223390,7 +223390,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -223584,7 +223584,7 @@ const DEMOS = [
         {
           "time": "0:05.00",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 2
@@ -223600,7 +223600,7 @@ const DEMOS = [
         {
           "time": "6:50.93",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -223608,7 +223608,7 @@ const DEMOS = [
         {
           "time": "6:52.97",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -223626,7 +223626,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -223854,7 +223854,7 @@ const DEMOS = [
         {
           "time": "0:33.27",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -223870,7 +223870,7 @@ const DEMOS = [
         {
           "time": "0:35.37",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -223886,7 +223886,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -227117,7 +227117,7 @@ const DEMOS = [
         {
           "time": "1:58.93",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -227125,7 +227125,7 @@ const DEMOS = [
         {
           "time": "2:00.97",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -227135,7 +227135,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -227302,7 +227302,7 @@ const DEMOS = [
         {
           "time": "0:49.87",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -227310,7 +227310,7 @@ const DEMOS = [
         {
           "time": "0:51.90",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -227320,7 +227320,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -227487,7 +227487,7 @@ const DEMOS = [
         {
           "time": "3:28.47",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -227495,7 +227495,7 @@ const DEMOS = [
         {
           "time": "3:30.50",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -227505,7 +227505,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -227672,7 +227672,7 @@ const DEMOS = [
         {
           "time": "5:12.80",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -227680,7 +227680,7 @@ const DEMOS = [
         {
           "time": "5:13.77",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -227688,7 +227688,7 @@ const DEMOS = [
         {
           "time": "5:13.77",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -227696,7 +227696,7 @@ const DEMOS = [
         {
           "time": "5:14.83",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 2
@@ -227706,7 +227706,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -229183,7 +229183,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "被猫绑架了",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 38,
       "ci": 7,
@@ -229680,7 +229680,7 @@ const DEMOS = [
       {
         "t": "54:03.87",
         "secs": 3243.87,
-        "user": "ff victim",
+        "user": "Jade",
         "userSteam": "76561198617985078",
         "item": "molotov"
       },
@@ -229934,35 +229934,35 @@ const DEMOS = [
       {
         "t": "69:07.50",
         "secs": 4147.5,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
       {
         "t": "69:15.10",
         "secs": 4155.1,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "revive"
       },
       {
         "t": "72:36.00",
         "secs": 4356.0,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "incap"
       },
       {
         "t": "72:49.40",
         "secs": 4369.4,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "revive"
       },
       {
         "t": "72:49.40",
         "secs": 4369.4,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "thirdstrike"
       },
@@ -229983,7 +229983,7 @@ const DEMOS = [
       {
         "t": "73:23.60",
         "secs": 4403.6,
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "event": "death"
       },
@@ -230019,7 +230019,7 @@ const DEMOS = [
       },
       {
         "t": "73:23.57",
-        "player": "ff victim",
+        "player": "Jade",
         "steam": "76561198617985078",
         "weapon": "tank_claw",
         "headshot": false
@@ -230328,7 +230328,7 @@ const DEMOS = [
       {
         "t": "25:31.37",
         "secs": 1531.3668559699995,
-        "rescuer": "ff victim",
+        "rescuer": "Jade",
         "rescuerSteam": "76561198617985078",
         "target": "与小猫为伴",
         "targetSteam": "76561199213385289",
@@ -230338,7 +230338,7 @@ const DEMOS = [
       {
         "t": "34:58.80",
         "secs": 2098.8002176749997,
-        "rescuer": "ff victim",
+        "rescuer": "Jade",
         "rescuerSteam": "76561198617985078",
         "target": "ヰ世界情緒",
         "targetSteam": "76561199076925118",
@@ -230460,7 +230460,7 @@ const DEMOS = [
         "secs": 4150.066986905,
         "rescuer": "Vanilla",
         "rescuerSteam": "76561199208744812",
-        "target": "ff victim",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "end": "69:15.10",
         "success": true
@@ -230470,7 +230470,7 @@ const DEMOS = [
         "secs": 4364.400330955,
         "rescuer": "Vanilla",
         "rescuerSteam": "76561199208744812",
-        "target": "ff victim",
+        "target": "Jade",
         "targetSteam": "76561198617985078",
         "end": "72:49.40",
         "success": true
@@ -232218,7 +232218,7 @@ const DEMOS = [
         {
           "time": "3:01.63",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -232226,7 +232226,7 @@ const DEMOS = [
         {
           "time": "3:01.63",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -232234,7 +232234,7 @@ const DEMOS = [
         {
           "time": "3:24.07",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 2
@@ -232242,7 +232242,7 @@ const DEMOS = [
         {
           "time": "14:12.67",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -232250,7 +232250,7 @@ const DEMOS = [
         {
           "time": "14:14.70",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -232260,7 +232260,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "3:01.63",
       "leave": null
@@ -233403,7 +233403,7 @@ const DEMOS = [
         {
           "time": "25:43.13",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -233411,7 +233411,7 @@ const DEMOS = [
         {
           "time": "25:45.23",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -233421,7 +233421,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -233943,7 +233943,7 @@ const DEMOS = [
         {
           "time": "4:54.17",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -254357,7 +254357,7 @@ const DEMOS = [
         {
           "time": "0:30.07",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -254415,7 +254415,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": "0:30.07"
@@ -330507,7 +330507,7 @@ const DEMOS = [
         {
           "time": "6:02.47",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 2
@@ -330515,7 +330515,7 @@ const DEMOS = [
         {
           "time": "7:39.07",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -330523,7 +330523,7 @@ const DEMOS = [
         {
           "time": "7:41.10",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -346639,7 +346639,7 @@ const DEMOS = [
         {
           "time": "30:45.17",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -346647,7 +346647,7 @@ const DEMOS = [
         {
           "time": "32:25.30",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -346691,7 +346691,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "30:45.17",
       "leave": "32:25.30"
@@ -353142,7 +353142,7 @@ const DEMOS = [
         {
           "time": "34:46.83",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -353150,7 +353150,7 @@ const DEMOS = [
         {
           "time": "36:29.20",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -353158,7 +353158,7 @@ const DEMOS = [
         {
           "time": "36:31.27",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -353174,7 +353174,7 @@ const DEMOS = [
       "leave": "29:07.47"
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "34:46.83",
       "leave": null
@@ -353900,7 +353900,7 @@ const DEMOS = [
         {
           "time": "123:18.70",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -353908,7 +353908,7 @@ const DEMOS = [
         {
           "time": "130:49.60",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -353948,7 +353948,7 @@ const DEMOS = [
         {
           "time": "130:51.70",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -353988,7 +353988,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "123:18.70",
       "leave": null
@@ -357910,7 +357910,7 @@ const DEMOS = [
         {
           "time": "3:28.67",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -357918,7 +357918,7 @@ const DEMOS = [
         {
           "time": "58:40.43",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -357926,7 +357926,7 @@ const DEMOS = [
         {
           "time": "58:42.47",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -357936,7 +357936,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "3:28.67",
       "leave": null
@@ -360183,7 +360183,7 @@ const DEMOS = [
         {
           "time": "19:26.30",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -360255,7 +360255,7 @@ const DEMOS = [
         {
           "time": "19:28.37",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -360277,7 +360277,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -366841,7 +366841,7 @@ const DEMOS = [
         {
           "time": "20:32.77",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -366849,7 +366849,7 @@ const DEMOS = [
         {
           "time": "21:51.03",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -366933,7 +366933,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "20:32.77",
       "leave": "21:51.03"
@@ -376802,7 +376802,7 @@ const DEMOS = [
         {
           "time": "15:43.73",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -376826,7 +376826,7 @@ const DEMOS = [
         {
           "time": "19:01.40",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -376850,7 +376850,7 @@ const DEMOS = [
         {
           "time": "19:03.43",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -376868,7 +376868,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "15:43.73",
       "leave": null
@@ -378311,7 +378311,7 @@ const DEMOS = [
         {
           "time": "1:39.33",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -378343,7 +378343,7 @@ const DEMOS = [
       "leave": "0:08.47"
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": "1:39.33"
@@ -400411,7 +400411,7 @@ const DEMOS = [
         {
           "time": "1:19.27",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -400419,7 +400419,7 @@ const DEMOS = [
         {
           "time": "1:21.27",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -400429,7 +400429,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": null
@@ -410040,7 +410040,7 @@ const DEMOS = [
         {
           "time": "0:08.10",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -410050,7 +410050,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": null,
       "leave": "0:08.10"
@@ -422216,7 +422216,7 @@ const DEMOS = [
         {
           "time": "5:12.33",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -422224,7 +422224,7 @@ const DEMOS = [
         {
           "time": "5:37.73",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -422232,7 +422232,7 @@ const DEMOS = [
         {
           "time": "6:47.87",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -422256,7 +422256,7 @@ const DEMOS = [
         {
           "time": "20:25.90",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -422264,7 +422264,7 @@ const DEMOS = [
         {
           "time": "20:27.93",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -422274,7 +422274,7 @@ const DEMOS = [
   },
   "spectators": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "5:12.33",
       "leave": null
@@ -423370,7 +423370,7 @@ const DEMOS = [
         {
           "time": "14:58.47",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -423378,7 +423378,7 @@ const DEMOS = [
         {
           "time": "18:19.97",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -423386,7 +423386,7 @@ const DEMOS = [
         {
           "time": "21:49.03",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -423394,7 +423394,7 @@ const DEMOS = [
         {
           "time": "22:37.67",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -423402,7 +423402,7 @@ const DEMOS = [
         {
           "time": "22:49.93",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 3,
           "oldteam": 1
@@ -423410,7 +423410,7 @@ const DEMOS = [
         {
           "time": "22:52.03",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 3
@@ -423426,7 +423426,7 @@ const DEMOS = [
       "leave": "10:52.53"
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "18:19.97",
       "leave": null
@@ -458159,7 +458159,7 @@ const DEMOS = [
         {
           "time": "2:25.03",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 1,
           "oldteam": 2
@@ -458167,7 +458167,7 @@ const DEMOS = [
         {
           "time": "2:26.43",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "switch",
           "team": 2,
           "oldteam": 1
@@ -458910,7 +458910,7 @@ const DEMOS = [
         {
           "time": "32:38.73",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 2
@@ -495780,7 +495780,7 @@ const DEMOS = [
         {
           "time": "19:42.77",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "join",
           "team": 1,
           "oldteam": 0
@@ -495804,7 +495804,7 @@ const DEMOS = [
         {
           "time": "24:00.30",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 1
@@ -495908,7 +495908,7 @@ const DEMOS = [
       "leave": null
     },
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "join": "19:42.77",
       "leave": "24:00.30"
