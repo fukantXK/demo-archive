@@ -76,7 +76,7 @@
             <option value="oldest" data-en="Oldest">最早提交</option>
             <option value="highest" data-en="Highest time">成绩最高</option>
           </select>
-          <input type="text" id="filterPlayer" placeholder="玩家搜索" data-placeholder-en="Player search">
+          <input type="text" id="filterPlayer" placeholder="玩家名 / SteamID" data-placeholder-en="Player name / SteamID">
           <label class="download-only" title="只显示达到时长门槛、有 GitHub 存档直链的记录" data-title-en="Only records above the duration threshold with a direct GitHub archive link">
             <input type="checkbox" id="filterHasDownload">
             <span data-en="Downloadable only">只看有下载链接</span>
@@ -601,7 +601,7 @@
       <section class="view hidden" id="view-besttimes">
         <h1 class="page-title" data-en="Best Times">最佳时间</h1>
         <div class="filters">
-          <input type="text" id="bestTimesInput" placeholder="Steam 昵称 / SteamID64 / Steam 个人资料链接" data-placeholder-en="Steam nickname / SteamID64 / Steam profile link" style="flex:1;min-width:260px" autocomplete="off">
+          <input type="text" id="bestTimesInput" placeholder="Steam 昵称 / SteamID（64 / U:1 / STEAM_）/ 个人资料链接" data-placeholder-en="Steam nickname / SteamID (64 / U:1 / STEAM_) / profile link" style="flex:1;min-width:260px" autocomplete="off">
           <button class="btn primary" id="bestTimesSearch" data-en="Search">查询</button>
         </div>
         <div id="bestTimesResults">
@@ -613,7 +613,7 @@
       <section class="view hidden" id="view-playerstats">
         <h1 class="page-title" data-en="Player Stats">玩家统计</h1>
         <div class="filters">
-          <input type="text" id="playerStatsInput" placeholder="Steam 昵称 / SteamID64 / Steam 个人资料链接" data-placeholder-en="Steam nickname / SteamID64 / Steam profile link" style="flex:1;min-width:260px" autocomplete="off">
+          <input type="text" id="playerStatsInput" placeholder="Steam 昵称 / SteamID（64 / U:1 / STEAM_）/ 个人资料链接" data-placeholder-en="Steam nickname / SteamID (64 / U:1 / STEAM_) / profile link" style="flex:1;min-width:260px" autocomplete="off">
           <button class="btn primary" id="playerStatsSearch" data-en="Search">查询</button>
         </div>
         <div id="playerStatsResults">
