@@ -536091,6 +536091,347 @@ const DEMOS = [
   },
   "recorded": "2027-01-01 21:56:53",
   "id": 1309
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "01:30.20",
+  "siMin": 1.995561,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 41.82,
+      "hs": 3.64,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:30.20",
+      "deaths": 0,
+      "tankDmg": 90,
+      "hitPerMin": 15.3,
+      "kills": {
+        "hunter": 1,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 3,
+        "common": 17,
+        "tank": 0,
+        "total": 20
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      41.82
+    ],
+    "hs": [
+      3.64
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 1,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 3,
+      "siMin": 1.995561,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 17,
+      "ciMin": 11.308179
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:30.20"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:30.17",
+        "secs": 90.17,
+        "player": "没睡醒",
+        "steam": "76561199657798865",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:21.67",
+        "secs": 81.66686123999996,
+        "player": "没睡醒",
+        "steam": "76561199657798865",
+        "kind": "jockey",
+        "end": "01:30.17"
+      }
+    ],
+    "damage": {
+      "76561199657798865": 98
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 22:16:07",
+  "id": 1310
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Coach",
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "02:01.79",
+  "siMin": 0.492611,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "没睡醒",
+      "steam": "76561199657798865",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 40.68,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "02:01.79",
+      "deaths": 0,
+      "tankDmg": 360,
+      "hitPerMin": 11.82,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 1,
+        "common": 23,
+        "tank": 0,
+        "total": 24
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      40.68
+    ],
+    "hs": [
+      0.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 1,
+      "siMin": 0.492611,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 23,
+      "ciMin": 11.330067
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "02:01.79"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 1,
+      "teamSwitches": 3,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "0:20.07",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "0:20.07",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "0:52.60",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "switch",
+          "team": 1,
+          "oldteam": 2
+        },
+        {
+          "time": "2:01.80",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "switch",
+          "team": 3,
+          "oldteam": 1
+        },
+        {
+          "time": "2:03.47",
+          "steam": "U:1:1862089689",
+          "name": "y星程",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 3
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "y星程",
+      "steam": "76561199822355417",
+      "join": "0:20.07",
+      "leave": null
+    }
+  ],
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "02:01.00",
+        "secs": 121.0,
+        "player": "没睡醒",
+        "steam": "76561199657798865",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:44.87",
+        "secs": 104.86647082000027,
+        "player": "没睡醒",
+        "steam": "76561199657798865",
+        "kind": "jockey",
+        "end": "02:01.00"
+      }
+    ],
+    "damage": {
+      "76561199657798865": 98
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 22:18:09",
+  "id": 1311
 }
 ];
 
