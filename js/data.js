@@ -522074,6 +522074,1421 @@ const DEMOS = [
   },
   "recorded": "2027-01-01 11:55:06",
   "id": 1274
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "01:29.93",
+  "siMin": 2.668635,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NRyu",
+      "steam": "76561198800695889",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 44.0,
+      "hs": 2.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "01:29.93",
+      "deaths": 0,
+      "tankDmg": 180,
+      "hitPerMin": 14.68,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 2,
+        "spitter": 1,
+        "si": 4,
+        "common": 33,
+        "tank": 0,
+        "total": 37
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      44.0
+    ],
+    "hs": [
+      2.0
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 1,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 0,
+      "hunters": 0,
+      "jockeys": 2,
+      "chargers": 1,
+      "spitters": 1,
+      "totalSI": 4,
+      "siMin": 2.668635,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 33,
+      "ciMin": 22.016244
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "01:29.93"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "01:12.87",
+        "secs": 72.87,
+        "user": "NRyu",
+        "userSteam": "76561198800695889",
+        "item": "kit",
+        "target": "NRyu",
+        "targetSteam": "76561198800695889",
+        "prop": "m_iHealth",
+        "before": 31.0,
+        "after": 86.0
+      }
+    ],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:32.47",
+        "secs": 32.46692045999638,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "charger",
+        "end": "00:33.23",
+        "rescuer": "76561198800695889"
+      },
+      {
+        "t": "00:34.23",
+        "secs": 34.233587214996376,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "charger",
+        "end": "00:38.43",
+        "rescuer": "76561198800695889"
+      },
+      {
+        "t": "01:25.37",
+        "secs": 85.36692310499637,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "hunter",
+        "end": "01:31.97"
+      }
+    ],
+    "damage": {
+      "76561198800695889": 120
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 12:02:46",
+  "id": 1275
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "05:28.86",
+  "siMin": 5.108445,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NRyu",
+      "steam": "76561198800695889",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 49.37,
+      "hs": 12.13,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "05:28.86",
+      "deaths": 0,
+      "tankDmg": 895,
+      "hitPerMin": 21.53,
+      "kills": {
+        "hunter": 4,
+        "smoker": 5,
+        "boomer": 5,
+        "charger": 6,
+        "jockey": 5,
+        "spitter": 3,
+        "si": 28,
+        "common": 86,
+        "tank": 0,
+        "total": 114
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      49.37
+    ],
+    "hs": [
+      12.13
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 5,
+      "hunters": 4,
+      "jockeys": 5,
+      "chargers": 6,
+      "spitters": 3,
+      "totalSI": 28,
+      "siMin": 5.108445,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 86,
+      "ciMin": 15.690224
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "05:28.86"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "05:28.63",
+        "secs": 328.63,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "05:20.10",
+        "secs": 320.1005328949997,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "smoker",
+        "end": "05:30.90"
+      }
+    ],
+    "damage": {
+      "76561198800695889": 118
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 12:04:31",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-120431-c1m4_atrium/auto-20270101-120431-c1m4_atrium.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-120431-c1m4_atrium/auto-20270101-120431-c1m4_atrium.dem.zip",
+  "id": 1276
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "04:30.83",
+  "siMin": 5.095408,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NRyu",
+      "steam": "76561198800695889",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 48.21,
+      "hs": 10.77,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "04:30.83",
+      "deaths": 0,
+      "tankDmg": 270,
+      "hitPerMin": 20.82,
+      "kills": {
+        "hunter": 4,
+        "smoker": 5,
+        "boomer": 3,
+        "charger": 4,
+        "jockey": 4,
+        "spitter": 3,
+        "si": 23,
+        "common": 67,
+        "tank": 0,
+        "total": 90
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      48.21
+    ],
+    "hs": [
+      10.77
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 5,
+      "hunters": 4,
+      "jockeys": 4,
+      "chargers": 4,
+      "spitters": 3,
+      "totalSI": 23,
+      "siMin": 5.095408,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 67,
+      "ciMin": 14.843147
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "04:30.83"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "04:26.17",
+        "secs": 266.16536310000197,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "jockey",
+        "end": "04:32.87"
+      }
+    ],
+    "damage": {
+      "76561198800695889": 29
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 12:10:18",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-121018-c1m4_atrium/auto-20270101-121018-c1m4_atrium.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-121018-c1m4_atrium/auto-20270101-121018-c1m4_atrium.dem.zip",
+  "id": 1277
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:48.46",
+  "siMin": 4.989826,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NRyu",
+      "steam": "76561198800695889",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 54.6,
+      "hs": 7.47,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:48.46",
+      "deaths": 0,
+      "tankDmg": 270,
+      "hitPerMin": 24.95,
+      "kills": {
+        "hunter": 3,
+        "smoker": 3,
+        "boomer": 4,
+        "charger": 3,
+        "jockey": 3,
+        "spitter": 3,
+        "si": 19,
+        "common": 67,
+        "tank": 0,
+        "total": 86
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      54.6
+    ],
+    "hs": [
+      7.47
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 4,
+      "smokers": 3,
+      "hunters": 3,
+      "jockeys": 3,
+      "chargers": 3,
+      "spitters": 3,
+      "totalSI": 19,
+      "siMin": 4.989826,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 67,
+      "ciMin": 17.595705
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:48.46"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:45.10",
+        "secs": 225.0981731650021,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "charger",
+        "end": "03:45.60"
+      },
+      {
+        "t": "03:46.36",
+        "secs": 226.3648398950021,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "charger",
+        "end": "03:50.50"
+      }
+    ],
+    "damage": {
+      "76561198800695889": 35
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 12:15:02",
+  "id": 1278
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:21.83",
+  "siMin": 4.459153,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NRyu",
+      "steam": "76561198800695889",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 50.0,
+      "hs": 6.02,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:21.83",
+      "deaths": 0,
+      "tankDmg": 90,
+      "hitPerMin": 24.67,
+      "kills": {
+        "hunter": 2,
+        "smoker": 1,
+        "boomer": 3,
+        "charger": 3,
+        "jockey": 3,
+        "spitter": 3,
+        "si": 15,
+        "common": 50,
+        "tank": 0,
+        "total": 65
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      50.0
+    ],
+    "hs": [
+      6.02
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 1,
+      "hunters": 2,
+      "jockeys": 3,
+      "chargers": 3,
+      "spitters": 3,
+      "totalSI": 15,
+      "siMin": 4.459153,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 50,
+      "ciMin": 14.863844
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:21.83"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:18.20",
+        "secs": 198.19869648500125,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "jockey",
+        "end": "03:23.87"
+      }
+    ],
+    "damage": {
+      "76561198800695889": 24
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 12:19:08",
+  "id": 1279
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "03:34.26",
+  "siMin": 3.920367,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NRyu",
+      "steam": "76561198800695889",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 52.59,
+      "hs": 7.41,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "03:34.26",
+      "deaths": 0,
+      "tankDmg": 360,
+      "hitPerMin": 19.88,
+      "kills": {
+        "hunter": 3,
+        "smoker": 3,
+        "boomer": 3,
+        "charger": 1,
+        "jockey": 2,
+        "spitter": 2,
+        "si": 14,
+        "common": 68,
+        "tank": 0,
+        "total": 82
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      52.59
+    ],
+    "hs": [
+      7.41
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 3,
+      "smokers": 3,
+      "hunters": 3,
+      "jockeys": 2,
+      "chargers": 1,
+      "spitters": 2,
+      "totalSI": 14,
+      "siMin": 3.920367,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 68,
+      "ciMin": 19.041784
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "03:34.26"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "03:30.33",
+        "secs": 210.33228646999822,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "jockey",
+        "end": "03:36.30"
+      }
+    ],
+    "damage": {
+      "76561198800695889": 24
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 12:22:45",
+  "id": 1280
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "10:56.03",
+  "siMin": 5.213135,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NRyu",
+      "steam": "76561198800695889",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 66.19,
+      "hs": 12.71,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "10:56.03",
+      "deaths": 0,
+      "tankDmg": 3420,
+      "hitPerMin": 25.24,
+      "kills": {
+        "hunter": 8,
+        "smoker": 14,
+        "boomer": 6,
+        "charger": 10,
+        "jockey": 10,
+        "spitter": 9,
+        "si": 57,
+        "common": 161,
+        "tank": 0,
+        "total": 218
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      66.19
+    ],
+    "hs": [
+      12.71
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 6,
+      "smokers": 14,
+      "hunters": 8,
+      "jockeys": 10,
+      "chargers": 10,
+      "spitters": 9,
+      "totalSI": 57,
+      "siMin": 5.213135,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 161,
+      "ciMin": 14.724821
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "10:56.03"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "10:55.37",
+        "secs": 655.37,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "06:16.84",
+        "secs": 376.8351460400023,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "smoker",
+        "end": "06:17.24"
+      }
+    ],
+    "damage": {
+      "76561198800695889": 120
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 12:26:32",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-122632-c1m4_atrium/auto-20270101-122632-c1m4_atrium.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-122632-c1m4_atrium/auto-20270101-122632-c1m4_atrium.dem.zip",
+  "id": 1281
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "18:10.06",
+  "siMin": 6.384932,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NRyu",
+      "steam": "76561198800695889",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 56.55,
+      "hs": 9.62,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "18:10.06",
+      "deaths": 0,
+      "tankDmg": 10790,
+      "hitPerMin": 26.86,
+      "kills": {
+        "hunter": 18,
+        "smoker": 23,
+        "boomer": 16,
+        "charger": 18,
+        "jockey": 19,
+        "spitter": 22,
+        "si": 116,
+        "common": 258,
+        "tank": 2,
+        "total": 376
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      56.55
+    ],
+    "hs": [
+      9.62
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 2,
+        "pills": 3,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 1
+      }
+    ],
+    "throwables": [
+      {
+        "m": 2,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 16,
+      "smokers": 23,
+      "hunters": 18,
+      "jockeys": 19,
+      "chargers": 18,
+      "spitters": 22,
+      "totalSI": 116,
+      "siMin": 6.384932,
+      "tanks": 2,
+      "tankMin": 0.110085,
+      "commons": 258,
+      "ciMin": 14.200968
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "18:10.06"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [
+      {
+        "t": "09:17.07",
+        "secs": 557.07,
+        "user": "NRyu",
+        "userSteam": "76561198800695889",
+        "item": "pill"
+      },
+      {
+        "t": "09:25.00",
+        "secs": 565.0,
+        "user": "NRyu",
+        "userSteam": "76561198800695889",
+        "item": "molotov"
+      },
+      {
+        "t": "10:47.40",
+        "secs": 647.4,
+        "user": "NRyu",
+        "userSteam": "76561198800695889",
+        "item": "pill",
+        "target": "NRyu",
+        "targetSteam": "76561198800695889",
+        "prop": "m_healthBuffer",
+        "before": 50.048874,
+        "after": 75.65982
+      },
+      {
+        "t": "11:56.03",
+        "secs": 716.03,
+        "user": "NRyu",
+        "userSteam": "76561198800695889",
+        "item": "kit",
+        "target": "NRyu",
+        "targetSteam": "76561198800695889",
+        "prop": "m_iHealth",
+        "before": 2.0,
+        "after": 80.0
+      },
+      {
+        "t": "12:57.03",
+        "secs": 777.03,
+        "user": "NRyu",
+        "userSteam": "76561198800695889",
+        "item": "pill",
+        "target": "NRyu",
+        "targetSteam": "76561198800695889",
+        "prop": "m_healthBuffer",
+        "before": 0.0,
+        "after": 50.048874
+      },
+      {
+        "t": "14:31.33",
+        "secs": 871.33,
+        "user": "NRyu",
+        "userSteam": "76561198800695889",
+        "item": "molotov"
+      },
+      {
+        "t": "14:43.57",
+        "secs": 883.57,
+        "user": "NRyu",
+        "userSteam": "76561198800695889",
+        "item": "adrenaline",
+        "target": "NRyu",
+        "targetSteam": "76561198800695889",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      },
+      {
+        "t": "14:50.27",
+        "secs": 890.27,
+        "user": "NRyu",
+        "userSteam": "76561198800695889",
+        "item": "kit",
+        "target": "NRyu",
+        "targetSteam": "76561198800695889",
+        "prop": "m_iHealth",
+        "before": 1.0,
+        "after": 80.0
+      }
+    ],
+    "states": [
+      {
+        "t": "18:09.13",
+        "secs": 1089.13,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "09:52.30",
+        "secs": 592.2997084450025,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "charger",
+        "end": "09:52.43",
+        "rescuer": "76561198800695889"
+      },
+      {
+        "t": "18:02.13",
+        "secs": 1082.1330662700025,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "jockey",
+        "end": "18:09.13"
+      }
+    ],
+    "damage": {
+      "76561198800695889": 256
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 12:37:57",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-123757-c1m4_atrium/auto-20270101-123757-c1m4_atrium.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-123757-c1m4_atrium/auto-20270101-123757-c1m4_atrium.dem.zip",
+  "id": 1282
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Coach",
+    "Nick"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Nanjing 1",
+  "time": "06:12.00",
+  "siMin": 5.645161,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "NRyu",
+      "steam": "76561198800695889",
+      "si": 100,
+      "ci": 100,
+      "tank": 100,
+      "acc": 52.41,
+      "hs": 8.36,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "06:12.00",
+      "deaths": 0,
+      "tankDmg": 990,
+      "hitPerMin": 26.29,
+      "kills": {
+        "hunter": 4,
+        "smoker": 6,
+        "boomer": 5,
+        "charger": 7,
+        "jockey": 7,
+        "spitter": 6,
+        "si": 35,
+        "common": 101,
+        "tank": 0,
+        "total": 136
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      100
+    ],
+    "acc": [
+      52.41
+    ],
+    "hs": [
+      8.36
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 5,
+      "smokers": 6,
+      "hunters": 4,
+      "jockeys": 7,
+      "chargers": 7,
+      "spitters": 6,
+      "totalSI": 35,
+      "siMin": 5.645161,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 101,
+      "ciMin": 16.290323
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "06:12.00"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "05:44.77",
+        "secs": 344.7666653049971,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "smoker",
+        "end": "05:44.80",
+        "rescuer": "76561198800695889"
+      },
+      {
+        "t": "06:08.20",
+        "secs": 368.1999998099971,
+        "player": "NRyu",
+        "steam": "76561198800695889",
+        "kind": "charger",
+        "end": "06:14.03"
+      }
+    ],
+    "damage": {
+      "76561198800695889": 81
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 12:56:40",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-125640-c1m4_atrium/auto-20270101-125640-c1m4_atrium.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-125640-c1m4_atrium/auto-20270101-125640-c1m4_atrium.dem.zip",
+  "id": 1283
 }
 ];
 
