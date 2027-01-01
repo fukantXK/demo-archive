@@ -230491,7 +230491,7 @@ const DEMOS = [
   "botsAlive": [],
   "substitution": {
     "left": [
-      "ff victim"
+      "Jade"
     ],
     "joined": [
       "无云"
@@ -230505,7 +230505,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 3,
       "ci": 7,
@@ -230853,7 +230853,7 @@ const DEMOS = [
         {
           "time": "9:20.80",
           "steam": "U:1:657719350",
-          "name": "ff victim",
+          "name": "Jade",
           "action": "leave",
           "team": 0,
           "oldteam": 2
@@ -314469,7 +314469,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "ff victim",
+      "name": "Jade",
       "steam": "76561198617985078",
       "si": 21,
       "ci": 17,
