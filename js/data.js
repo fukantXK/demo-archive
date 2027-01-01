@@ -501030,7 +501030,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "Hunter  BOT y星程",
+      "name": "y星程",
       "steam": "76561199822355417",
       "si": 27,
       "ci": 8,
@@ -501597,7 +501597,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "Charger  BOT y星程",
+      "name": "y星程",
       "steam": "76561199822355417",
       "si": 17,
       "ci": 25,
@@ -510571,7 +510571,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "Spitter  BOT Fish",
+      "name": "Fish",
       "steam": "76561198451562591",
       "si": 19,
       "ci": 27,
@@ -513985,7 +513985,7 @@ const DEMOS = [
       }
     },
     {
-      "name": "Jockey  BOT Fish",
+      "name": "Fish",
       "steam": "76561198451562591",
       "si": 9,
       "ci": 16,
