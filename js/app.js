@@ -150,14 +150,20 @@ function catLabel(c) {
   return L(zh, en);
 }
 
-function playerLinks(players) {
-  return (players || [])
+function playerLinks(players, demo) {
+  let html = (players || [])
     .map((p) => {
       if (p.bot) return `${esc(p.name)}<span class="ptag ptag-bot" title="${esc(L("机器人（BOT）", "Bot"))}">BOT</span>`;
       if (!p.steam) return esc(p.name);
       return `<a class="player-link" href="#player=${encodeURIComponent(p.steam)}" data-player="${esc(p.steam)}">${esc(p.name)}</a>`;
     })
     .join(", ");
+  // 满编 + BOT 补位但 BOT 没进 players 的旧数据：补一句说明，避免“满编只有两个人”
+  if (demo && demo.category === "full-team" && demo.bots && demo.bots.length &&
+      !(players || []).some((p) => p.bot)) {
+    html += ` <span class="muted">${L(`（含 ${demo.bots.length} BOT 补位）`, ` (${demo.bots.length} BOT filling)`)}</span>`;
+  }
+  return html;
 }
 
 // SteamID 各种格式 -> SteamID64（支持 64 位、U:1:xxx、STEAM_x:y:z、个人资料 /profiles/ 链接）
@@ -385,7 +391,7 @@ function groupedHtml(list) {
         rows.forEach((d, i) => {
           html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
           html += `<td class="rank">${i + 1}</td>`;
-          html += `<td>${playerLinks(d.players)}</td>`;
+          html += `<td>${playerLinks(d.players, d)}</td>`;
           html += `<td class="num time">${esc(d.time)}</td>`;
           html += `<td class="num">${fmtNum(d.siMin)}</td>`;
           html += `<td>${formatDate(d.date)}</td>`;
@@ -410,7 +416,7 @@ function flatHtml(list) {
     html += `<td class="rank">${i + 1}</td>`;
     html += `<td data-map="${esc(d.map)}" style="cursor:pointer" title="${esc(L("查看地图页", "View map page"))}">${esc(m.name)}</td>`;
     html += `<td>${esc(catLabel(d.category))}</td>`;
-    html += `<td>${playerLinks(d.players)}</td>`;
+    html += `<td>${playerLinks(d.players, d)}</td>`;
     html += `<td class="num time">${esc(d.time)}</td>`;
     html += `<td class="num">${fmtNum(d.siMin)}</td>`;
     html += `<td>${formatDate(d.date)}</td>`;
@@ -846,7 +852,7 @@ function renderLeaderboard() {
     rows.slice(0, 5).forEach((d, i) => {
       html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
       html += `<td class="rank">${i + 1}</td>`;
-      html += `<td>${playerLinks(d.players)}</td>`;
+      html += `<td>${playerLinks(d.players, d)}</td>`;
       html += `<td class="num time">${esc(d.time)}</td>`;
       html += `<td class="num">${fmtNum(d.siMin)}</td>`;
       html += `<td>${formatDate(d.date)}</td>`;
@@ -977,7 +983,7 @@ function renderHistory() {
   rows.forEach((d, i) => {
     html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer">`;
     html += `<td class="rank">${i + 1}</td>`;
-    html += `<td>${playerLinks(d.players)}</td>`;
+    html += `<td>${playerLinks(d.players, d)}</td>`;
     html += `<td class="num time">${esc(d.time)}</td>`;
     html += `<td class="num">${fmtNum(d.siMin)}</td>`;
     html += `<td>${formatDate(d.date)}</td>`;
@@ -1750,7 +1756,7 @@ function renderMap(mapId) {
     html += `<div class="panel"><h2>${esc(catLabel(cat))} · ${L("最佳", "Best")} ${Math.min(rows.length, 10)}</h2>`;
     html += `<div class="table-wrap"><table><thead><tr><th class="rank">#</th><th>${L("玩家", "Player")}</th><th class="num">${L("最终时间", "Time")}</th><th class="num">SI/min</th><th>${L("日期", "Date")}</th><th>${L("下载", "Download")}</th></tr></thead><tbody>`;
     rows.slice(0, 10).forEach((d, i) => {
-      html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer"><td class="rank">${i + 1}</td><td>${playerLinks(d.players)}</td><td class="num time">${esc(d.time)}</td><td class="num">${fmtNum(d.siMin)}</td><td>${formatDate(d.date)}</td><td>${downloadCell(d)}</td></tr>`;
+      html += `<tr data-id="${d.id}" class="demo-row" style="cursor:pointer"><td class="rank">${i + 1}</td><td>${playerLinks(d.players, d)}</td><td class="num time">${esc(d.time)}</td><td class="num">${fmtNum(d.siMin)}</td><td>${formatDate(d.date)}</td><td>${downloadCell(d)}</td></tr>`;
     });
     html += "</tbody></table></div>";
     if (rows.length > 10) html += `<p class="muted">${L(`共 ${rows.length} 条，这里只列最佳 10 条。`, `${rows.length} records in total — showing the best 10.`)}</p>`;
