@@ -535433,6 +535433,664 @@ const DEMOS = [
   },
   "recorded": "2027-01-01 20:17:57",
   "id": 1306
+},
+{
+  "map": "c5m4_quarter",
+  "category": "duo",
+  "bots": [
+    "Rochelle",
+    "Ellis"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "00:29.63",
+  "siMin": 6.074241,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 67,
+      "ci": 54,
+      "tank": 0,
+      "acc": 88.0,
+      "hs": 28.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:29.63",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 44.54,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 1,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 2,
+        "common": 21,
+        "tank": 0,
+        "total": 23
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 33,
+      "ci": 46,
+      "tank": 0,
+      "acc": 47.06,
+      "hs": 0.0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:29.63",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 32.4,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 18,
+        "tank": 0,
+        "total": 19
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      67,
+      33
+    ],
+    "ci": [
+      54,
+      46
+    ],
+    "tank": [
+      0,
+      0
+    ],
+    "acc": [
+      88.0,
+      47.06
+    ],
+    "hs": [
+      28.0,
+      0.0
+    ],
+    "ffGiven": [
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 1,
+      "spitters": 0,
+      "totalSI": 3,
+      "siMin": 6.074241,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 39,
+      "ciMin": 78.965133
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "00:29.63",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:27.87",
+        "secs": 27.87,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "00:21.90",
+        "secs": 21.899997279999983,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "charger",
+        "end": "00:29.50",
+        "rescuer": "76561199502452029"
+      }
+    ],
+    "damage": {
+      "76561198617985078": 108,
+      "76561199502452029": 1
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 21:35:38",
+  "id": 1307
+},
+{
+  "map": "c5m4_quarter",
+  "category": "duo",
+  "bots": [
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "12:26.93",
+  "siMin": 9.880398,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 38,
+      "ci": 57,
+      "tank": 49,
+      "acc": 39.98,
+      "hs": 5.14,
+      "ffGiven": 1,
+      "ffTaken": 3,
+      "alive": "12:26.93",
+      "deaths": 0,
+      "tankDmg": 25637,
+      "hitPerMin": 68.76,
+      "kills": {
+        "hunter": 7,
+        "smoker": 9,
+        "boomer": 3,
+        "charger": 8,
+        "jockey": 14,
+        "spitter": 6,
+        "si": 47,
+        "common": 390,
+        "tank": 6,
+        "total": 443
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 62,
+      "ci": 43,
+      "tank": 51,
+      "acc": 44.3,
+      "hs": 3.75,
+      "ffGiven": 3,
+      "ffTaken": 1,
+      "alive": "12:26.93",
+      "deaths": 0,
+      "tankDmg": 26363,
+      "hitPerMin": 71.17,
+      "kills": {
+        "hunter": 16,
+        "smoker": 14,
+        "boomer": 9,
+        "charger": 14,
+        "jockey": 15,
+        "spitter": 8,
+        "si": 76,
+        "common": 297,
+        "tank": 7,
+        "total": 380
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      38,
+      62
+    ],
+    "ci": [
+      57,
+      43
+    ],
+    "tank": [
+      49,
+      51
+    ],
+    "acc": [
+      39.98,
+      44.3
+    ],
+    "hs": [
+      5.14,
+      3.75
+    ],
+    "ffGiven": [
+      1,
+      3
+    ],
+    "ffTaken": [
+      3,
+      1
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 1,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 12,
+      "smokers": 23,
+      "hunters": 23,
+      "jockeys": 29,
+      "chargers": 22,
+      "spitters": 14,
+      "totalSI": 123,
+      "siMin": 9.880398,
+      "tanks": 13,
+      "tankMin": 1.044269,
+      "commons": 687,
+      "ciMin": 55.185646
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "12:26.93",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 1,
+      "reconnects": 0,
+      "joins": 2,
+      "teamSwitches": 2,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": [
+        {
+          "time": "1:20.70",
+          "steam": "U:1:915114231",
+          "name": "Ittōsai",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "1:20.70",
+          "steam": "U:1:915114231",
+          "name": "Ittōsai",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        },
+        {
+          "time": "1:24.20",
+          "steam": "U:1:915114231",
+          "name": "Ittōsai",
+          "action": "leave",
+          "team": 0,
+          "oldteam": 2
+        },
+        {
+          "time": "1:32.97",
+          "steam": "U:1:130699634",
+          "name": "PIZ ≧◉◡◉≦",
+          "action": "join",
+          "team": 1,
+          "oldteam": 0
+        },
+        {
+          "time": "1:32.97",
+          "steam": "U:1:130699634",
+          "name": "PIZ ≧◉◡◉≦",
+          "action": "switch",
+          "team": 2,
+          "oldteam": 1
+        }
+      ]
+    }
+  },
+  "spectators": [
+    {
+      "name": "PIZ ≧◉◡◉≦",
+      "steam": "76561198090965362",
+      "join": "1:32.97",
+      "leave": null
+    },
+    {
+      "name": "Ittōsai",
+      "steam": "76561198875379959",
+      "join": "1:20.70",
+      "leave": "1:24.20"
+    }
+  ],
+  "events": {
+    "items": [
+      {
+        "t": "08:35.57",
+        "secs": 515.57,
+        "user": "Xexon",
+        "userSteam": "76561199502452029",
+        "item": "molotov"
+      }
+    ],
+    "states": [
+      {
+        "t": "11:59.57",
+        "secs": 719.57,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "event": "incap"
+      },
+      {
+        "t": "12:26.77",
+        "secs": 746.77,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "02:37.27",
+        "secs": 157.26670385,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "smoker",
+        "end": "02:38.63",
+        "rescuer": "76561199502452029"
+      },
+      {
+        "t": "03:39.20",
+        "secs": 219.20004028,
+        "player": "Jade",
+        "steam": "76561198617985078",
+        "kind": "smoker",
+        "end": "03:41.93",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "03:47.87",
+        "secs": 227.86670738,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "jockey",
+        "end": "03:51.10",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "09:56.20",
+        "secs": 596.20005913,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "09:56.27",
+        "rescuer": "76561198617985078"
+      },
+      {
+        "t": "09:57.03",
+        "secs": 597.0333925049999,
+        "player": "Xexon",
+        "steam": "76561199502452029",
+        "kind": "charger",
+        "end": "09:58.40",
+        "rescuer": "76561198617985078"
+      }
+    ],
+    "damage": {
+      "76561198617985078": 99,
+      "76561198875379959": 1,
+      "76561199502452029": 158,
+      "76561198090965362": 1
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 21:39:11",
+  "demoUrl": "https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-213911-c5m4_quarter/auto-20270101-213911-c5m4_quarter.dem.zip",
+  "demoMirror": "https://gh-proxy.com/https://github.com/fukantXK/demo-archive/releases/download/demo-auto-20270101-213911-c5m4_quarter/auto-20270101-213911-c5m4_quarter.dem.zip",
+  "id": 1308
+},
+{
+  "map": "c5m4_quarter",
+  "category": "duo",
+  "bots": [
+    "Ellis",
+    "Rochelle"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "00:22.09",
+  "siMin": 5.42987,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Xexon",
+      "steam": "76561199502452029",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 43.33,
+      "hs": 3.33,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:22.09",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 35.29,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 2,
+        "common": 5,
+        "tank": 0,
+        "total": 7
+      }
+    },
+    {
+      "name": "Jade",
+      "steam": "76561198617985078",
+      "si": 0,
+      "ci": 0,
+      "tank": 0,
+      "acc": 0,
+      "hs": 0,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:22.09",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 0.0
+    }
+  ],
+  "stats": {
+    "si": [
+      100,
+      0
+    ],
+    "ci": [
+      100,
+      0
+    ],
+    "tank": [
+      0,
+      0
+    ],
+    "acc": [
+      43.33,
+      0
+    ],
+    "hs": [
+      3.33,
+      0
+    ],
+    "ffGiven": [
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 2,
+      "siMin": 5.42987,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 5,
+      "ciMin": 13.574675
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "00:22.09",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561198617985078": 8,
+      "76561199502452029": 2
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 21:56:53",
+  "id": 1309
 }
 ];
 
