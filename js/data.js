@@ -521937,6 +521937,143 @@ const DEMOS = [
   },
   "recorded": "2027-01-01 01:31:03",
   "id": 1273
+},
+{
+  "map": "c1m4_atrium",
+  "category": "solo",
+  "bots": [
+    "Rochelle",
+    "Ellis",
+    "Coach"
+  ],
+  "botsAlive": [],
+  "substitution": null,
+  "server": "[CSS] Hong Kong 2",
+  "time": "00:36.96",
+  "siMin": 1.623084,
+  "date": "2027-01-01",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "Konjic",
+      "steam": "76561199213664919",
+      "si": 100,
+      "ci": 100,
+      "tank": 0,
+      "acc": 44.44,
+      "hs": 7.41,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "00:36.96",
+      "deaths": 0,
+      "tankDmg": 0,
+      "hitPerMin": 19.48,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 7,
+        "tank": 0,
+        "total": 8
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      100
+    ],
+    "ci": [
+      100
+    ],
+    "tank": [
+      0
+    ],
+    "acc": [
+      44.44
+    ],
+    "hs": [
+      7.41
+    ],
+    "ffGiven": [
+      0
+    ],
+    "ffTaken": [
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 0,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 0,
+      "totalSI": 1,
+      "siMin": 1.623084,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 7,
+      "ciMin": 11.361589
+    },
+    "timeAlive": {
+      "full": "-",
+      "trio": "-",
+      "duo": "-",
+      "solo": "00:36.96"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "00:36.83",
+        "secs": 36.83,
+        "player": "Konjic",
+        "steam": "76561199213664919",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [],
+    "damage": {
+      "76561199213664919": 86
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-01 11:55:06",
+  "id": 1274
 }
 ];
 
