@@ -554902,6 +554902,297 @@ const DEMOS = [
   },
   "recorded": "2027-01-02 01:54:05",
   "id": 1342
+},
+{
+  "map": "c8m3_sewers",
+  "category": "full-team",
+  "bots": [
+    "Zoey",
+    "Louis",
+    "Francis"
+  ],
+  "botsAlive": [
+    "Zoey",
+    "Louis",
+    "Francis"
+  ],
+  "substitution": null,
+  "server": "[CSS] Nanjing 2",
+  "time": "01:38.83",
+  "siMin": 1.821247,
+  "date": "2027-01-02",
+  "region": "Asia & Oceania",
+  "verified": true,
+  "players": [
+    {
+      "name": "梦墨子虚",
+      "steam": "76561199074117227",
+      "si": 0,
+      "ci": 16,
+      "tank": 31,
+      "acc": 55.32,
+      "hs": 0.0,
+      "ffGiven": 7,
+      "ffTaken": 0,
+      "alive": "01:38.83",
+      "deaths": 0,
+      "tankDmg": 1193,
+      "hitPerMin": 15.78,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 13,
+        "tank": 0,
+        "total": 13
+      }
+    },
+    {
+      "name": "Zoey",
+      "steam": "",
+      "si": 67,
+      "ci": 31,
+      "tank": 19,
+      "acc": 43.4,
+      "hs": 5.66,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 734,
+      "hitPerMin": 27.93,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 1,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 1,
+        "si": 2,
+        "common": 25,
+        "tank": 0,
+        "total": 27
+      }
+    },
+    {
+      "name": "Louis",
+      "steam": "",
+      "si": 33,
+      "ci": 35,
+      "tank": 29,
+      "acc": 38.79,
+      "hs": 3.02,
+      "ffGiven": 0,
+      "ffTaken": 7,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 1120,
+      "hitPerMin": 54.64,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 1,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 1,
+        "common": 28,
+        "tank": 0,
+        "total": 29
+      }
+    },
+    {
+      "name": "Francis",
+      "steam": "",
+      "si": 0,
+      "ci": 18,
+      "tank": 20,
+      "acc": 32.95,
+      "hs": 6.82,
+      "ffGiven": 0,
+      "ffTaken": 0,
+      "alive": "-",
+      "deaths": 0,
+      "tankDmg": 758,
+      "hitPerMin": 17.61,
+      "bot": true,
+      "kills": {
+        "hunter": 0,
+        "smoker": 0,
+        "boomer": 0,
+        "charger": 0,
+        "jockey": 0,
+        "spitter": 0,
+        "si": 0,
+        "common": 14,
+        "tank": 0,
+        "total": 14
+      }
+    }
+  ],
+  "stats": {
+    "si": [
+      0,
+      67,
+      33,
+      0
+    ],
+    "ci": [
+      16,
+      31,
+      35,
+      18
+    ],
+    "tank": [
+      31,
+      19,
+      29,
+      20
+    ],
+    "acc": [
+      55.32,
+      43.4,
+      38.79,
+      32.95
+    ],
+    "hs": [
+      0.0,
+      5.66,
+      3.02,
+      6.82
+    ],
+    "ffGiven": [
+      7,
+      0,
+      0,
+      0
+    ],
+    "ffTaken": [
+      0,
+      0,
+      7,
+      0
+    ],
+    "med": [
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      },
+      {
+        "kits": 0,
+        "pills": 0,
+        "defibs": 0,
+        "defibUsed": 0,
+        "adr": 0
+      }
+    ],
+    "throwables": [
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      },
+      {
+        "m": 0,
+        "p": 0,
+        "b": 0
+      }
+    ],
+    "teamKills": {
+      "boomers": 1,
+      "smokers": 1,
+      "hunters": 0,
+      "jockeys": 0,
+      "chargers": 0,
+      "spitters": 1,
+      "totalSI": 3,
+      "siMin": 1.821247,
+      "tanks": 0,
+      "tankMin": 0.0,
+      "commons": 80,
+      "ciMin": 48.566612
+    },
+    "timeAlive": {
+      "full": "01:38.83",
+      "trio": "-",
+      "duo": "-",
+      "solo": "-"
+    },
+    "miscEvents": [],
+    "clips": [],
+    "connections": {
+      "disconnects": 0,
+      "reconnects": 0,
+      "joins": 0,
+      "teamSwitches": 0,
+      "subs": null,
+      "charSwitches": null,
+      "timeline": []
+    }
+  },
+  "events": {
+    "items": [],
+    "states": [
+      {
+        "t": "01:35.77",
+        "secs": 95.77,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "event": "incap"
+      }
+    ],
+    "deaths": [],
+    "bots": [],
+    "control": [
+      {
+        "t": "01:20.93",
+        "secs": 80.933329105,
+        "player": "梦墨子虚",
+        "steam": "76561199074117227",
+        "kind": "jockey",
+        "end": "01:35.77"
+      }
+    ],
+    "damage": {
+      "76561199074117227": 153
+    },
+    "revives": []
+  },
+  "recorded": "2027-01-02 14:35:17",
+  "id": 1343
 }
 ];
 
