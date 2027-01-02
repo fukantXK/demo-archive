@@ -552636,7 +552636,7 @@ const DEMOS = [
   "verified": true,
   "players": [
     {
-      "name": "or(s):  \\ N.Y.S... STEAM_ID_STOP_IGNOR Agent 007",
+      "name": "Agent 007",
       "steam": "76561199188704667",
       "si": 7,
       "ci": 16,
